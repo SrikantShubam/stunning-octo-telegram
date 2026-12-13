@@ -1,0 +1,882 @@
+{
+  "slug": "gst-registration",
+  "output": "gst-registration-improved.html",
+  "service": "GST registration",
+  "category": {
+    "name": "Taxation",
+    "href": "../index.html#division-taxation",
+    "url": "https://mmdai.in/taxation/"
+  },
+  "seo": {
+    "title": "GST Registration in Ranchi: Process, Documents, Fees | MMDAI (improved)",
+    "description": "Check if you need GST, see the documents for your business type, and register with MMDAI's Ranchi tax team. Plus short videos and a complete guide to GST registration.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample: improved after the UX review.</strong> Proof figures and the document policy are placeholders. <a href=\"compare.html\">Compare side by side</a> · <a href=\"gst-registration.html\">Original</a>",
+  "cta": "Start registration",
+  "team": "our tax team",
+  "price": {
+    "fee": "₹1,499",
+    "suffix": "+ GST",
+    "summary": "Govt fee nil · GSTIN in 3–7 working days"
+  },
+  "hero": {
+    "title": "GST registration",
+    "title_muted": "in Ranchi, done for you.",
+    "promise": "We prepare and file your application. We answer the officer's questions. You get your GSTIN certificate.",
+    "facts": [
+      [
+        "Our fee",
+        "₹1,499 <small>+ GST</small>"
+      ],
+      [
+        "Government fee",
+        "Nil"
+      ],
+      [
+        "Time to GSTIN",
+        "3–7 working days <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "PAN, Aadhaar, address proof, bank proof"
+      ]
+    ],
+    "urgency": "Crossed the turnover limit? You have <strong>30 days</strong> to apply. Registering late means paying tax on past sales, plus a penalty."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "GST registrations filed"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[CA name]",
+        "checks every application, ICAI no. [000000]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Not sure you need GST?",
+    "intro": "Three quick questions. See what the law says for your business.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "supply",
+        "legend": "1. What do you sell?",
+        "options": [
+          [
+            "goods",
+            "Goods"
+          ],
+          [
+            "services",
+            "Services"
+          ],
+          [
+            "both",
+            "Both"
+          ]
+        ]
+      },
+      {
+        "name": "turnover",
+        "legend": "2. Turnover this financial year",
+        "options": [
+          [
+            "u20",
+            "Under ₹20 lakh"
+          ],
+          [
+            "20-40",
+            "₹20 to 40 lakh"
+          ],
+          [
+            "o40",
+            "Over ₹40 lakh"
+          ]
+        ]
+      },
+      {
+        "name": "reach",
+        "legend": "3. Do you sell to other states or on Amazon, Flipkart or Meesho?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "No"
+          ]
+        ],
+        "summary_prefix": "other states or marketplaces"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "reach": [
+            "yes"
+          ],
+          "supply": [
+            "goods",
+            "both"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, registration is compulsory.",
+        "text": "Selling goods to other states, or through an online marketplace, needs GST registration from the first sale, whatever your turnover."
+      },
+      {
+        "when": {
+          "turnover": [
+            "o40"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, registration is compulsory.",
+        "text": "Your turnover is above the ₹40 lakh limit for goods and the ₹20 lakh limit for services. Apply within 30 days of crossing it."
+      },
+      {
+        "when": {
+          "turnover": [
+            "20-40"
+          ],
+          "supply": [
+            "services",
+            "both"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, registration is compulsory.",
+        "text": "For services, the limit is ₹20 lakh a year, and your turnover is above it. Apply within 30 days of crossing it."
+      },
+      {
+        "when": {
+          "turnover": [
+            "20-40"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Probably not yet, but check soon.",
+        "text": "For goods alone the general limit is ₹40 lakh, but a few states use a lower limit. We confirm Jharkhand's limit and when you will cross it."
+      },
+      {
+        "when": {
+          "reach": [
+            "yes"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Not compulsory yet.",
+        "text": "Services across states under ₹20 lakh a year are exempt. Many businesses still register so that buyers can claim input tax credit."
+      },
+      {
+        "when": {},
+        "result": "no",
+        "verdict": "Not compulsory yet.",
+        "text": "You are under the limit. You can still register voluntarily if your buyers want GST invoices or you want to claim input tax credit."
+      }
+    ],
+    "yes_button": "Start registration",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies to you.",
+    "note": "General guidance based on the GST law, not tax advice. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "GST registration on the portal, step by step",
+    "hook": "Full walkthrough",
+    "length": "12:40",
+    "image": "intro-image.webp",
+    "heading": "Watch the whole registration,",
+    "heading_muted": "from documents to certificate.",
+    "kicker": "MMDAI tax team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "Before you start: what to keep ready"
+      ],
+      [
+        "1:15",
+        "Part A: PAN, mobile and email"
+      ],
+      [
+        "3:30",
+        "Part B: business and promoter details"
+      ],
+      [
+        "6:10",
+        "Uploading documents"
+      ],
+      [
+        "8:45",
+        "Aadhaar authentication and your ARN"
+      ],
+      [
+        "10:30",
+        "Tracking status and downloading the certificate"
+      ]
+    ],
+    "ladder_text": "Every step on the GST portal, from documents to certificate."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents for your business type",
+    "group_label": "Business type",
+    "groups": [
+      {
+        "key": "proprietor",
+        "label": "Proprietor",
+        "items": [
+          "PAN card of the owner",
+          "Aadhaar of the owner",
+          "Photograph of the owner",
+          "Proof of business address (electricity bill or property tax receipt)",
+          "Rent agreement and owner's NOC, if rented",
+          "Cancelled cheque or bank statement"
+        ]
+      },
+      {
+        "key": "partnership",
+        "label": "Partnership",
+        "items": [
+          "PAN card of the firm",
+          "Partnership deed",
+          "PAN, Aadhaar and photo of each partner",
+          "Authorisation letter for the signing partner",
+          "Proof of business address, plus rent agreement and NOC if rented",
+          "Cancelled cheque or statement in the firm's name"
+        ]
+      },
+      {
+        "key": "llp",
+        "label": "LLP",
+        "items": [
+          "PAN card of the LLP",
+          "Certificate of incorporation and LLP agreement",
+          "PAN, Aadhaar and photo of designated partners",
+          "Authorisation for the signing partner",
+          "Proof of business address, plus rent agreement and NOC if rented",
+          "Cancelled cheque or statement in the LLP's name"
+        ]
+      },
+      {
+        "key": "company",
+        "label": "Company",
+        "items": [
+          "PAN card of the company",
+          "Certificate of incorporation, MOA and AOA",
+          "PAN, Aadhaar and photo of each director",
+          "Board resolution naming the signatory",
+          "Proof of business address, plus rent agreement and NOC if rented",
+          "Cancelled cheque or statement in the company's name"
+        ]
+      }
+    ],
+    "foot": "Photos or scans on WhatsApp are enough. Nothing to courier."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Free eligibility call",
+        "We confirm you need GST and which type of registration fits."
+      ],
+      [
+        "Share documents",
+        "Send PAN, Aadhaar, address and bank proof on WhatsApp or email."
+      ],
+      [
+        "We file, you get the ARN",
+        "We file on the GST portal and you receive the application reference number."
+      ],
+      [
+        "Aadhaar authentication",
+        "You complete a one-time OTP on your Aadhaar-linked phone."
+      ],
+      [
+        "GSTIN and certificate",
+        "The officer approves the application and your certificate is issued."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We handle it from eligibility to certificate.",
+    "heading_muted": "You approve one OTP.",
+    "rows": [
+      [
+        "Eligibility check",
+        "We confirm whether you must register, the right type of registration and the right business activity codes before anything is filed."
+      ],
+      [
+        "Complete application",
+        "Our team fills Parts A and B of the application from your documents, checking that names and addresses match your PAN and proofs."
+      ],
+      [
+        "Officer queries handled",
+        "If the officer issues a clarification notice, we draft and file the reply within the 7-working-day window."
+      ],
+      [
+        "Certificate and first steps",
+        "You receive your GSTIN certificate, plus a checklist of what to do in the first month: invoices, signboard and your first returns."
+      ]
+    ],
+    "not_included": [
+      "Physical verification visit, if the officer orders one (you or a representative must be present)",
+      "GST return filing after registration (available as a plan below)",
+      "Trade licence, Udyam or other registrations (separate services)"
+    ],
+    "figures": [
+      [
+        "15",
+        "characters in your GSTIN, used on every invoice and return"
+      ],
+      [
+        "₹0",
+        "government fee to register for GST"
+      ],
+      [
+        "30 days",
+        "to apply once you become liable to register"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "The government fee is nil.",
+    "items": [
+      {
+        "name": "Registration",
+        "price": "₹1,499",
+        "items": [
+          "GST registration",
+          "Officer queries handled",
+          "Certificate and first-month checklist"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Registration + 3 months of returns",
+        "price": "₹3,999",
+        "items": [
+          "Everything in Registration",
+          "GSTR-1 and GSTR-3B for 3 months",
+          "Reminder before each due date"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Registration + 12 months of returns",
+        "price": "₹11,999",
+        "items": [
+          "Everything in the 3-month plan",
+          "Returns for a full year",
+          "Annual review call"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "gst-60",
+      "title": "GST in 60 seconds",
+      "hook": "What GST is and who pays it",
+      "length": "0:58",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "need-gst",
+      "title": "Do you need GST?",
+      "hook": "Three questions to find out",
+      "length": "0:45",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "docs",
+      "title": "The documents list",
+      "hook": "What to keep ready before you apply",
+      "length": "0:52",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "gstin",
+      "title": "Your GSTIN, decoded",
+      "hook": "What all 15 characters mean",
+      "length": "0:40",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "rejected",
+      "title": "Why applications get rejected",
+      "hook": "Five mistakes we fix every week",
+      "length": "1:05",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "first-30",
+      "title": "Your first 30 days",
+      "hook": "Invoices, signboard and first returns",
+      "length": "0:55",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "GST or composition scheme: which suits a small shop?",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Your first GST return: GSTR-1 and GSTR-3B in plain words",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "Input tax credit: what you can and cannot claim",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Do freelancers need GST registration?",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "E-way bills: when you need one and how to make it",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Udyam and GST registration: what is the difference?",
+      "read_time": "4 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on what comes after registration, and the complete guide.",
+  "guide": {
+    "title": "Everything about GST registration",
+    "intro": "What GST is, who must register, the documents, the steps, the time it takes and what comes after. Tap a question to open it.",
+    "reviewed": "Reviewed by [Tax lead name, qualification] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. rent agreement",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "who",
+        "label": "Who must register"
+      },
+      {
+        "key": "process",
+        "label": "Documents and process"
+      },
+      {
+        "key": "cost",
+        "label": "Cost and time"
+      },
+      {
+        "key": "after",
+        "label": "After registration"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-gst",
+        "label": "What is GST?",
+        "question": "What is GST?",
+        "topic": "basics",
+        "body": "\n<p>GST, the Goods and Services Tax, is India's single indirect tax on the supply of goods and services. It came into force on 1 July 2017 and replaced a long list of older taxes, including VAT, excise duty, service tax and entry tax.</p>\n<p>GST is charged at each stage of the supply chain, but each business only pays tax on the value it adds. It does this by claiming credit for the GST it has already paid on its purchases, called input tax credit. The final customer bears the tax.</p>\n<p>Within a state, GST is split into CGST (to the centre) and SGST (to the state). On sales between states, a single IGST is charged instead.</p>\n",
+        "watch": "gst-60"
+      },
+      {
+        "id": "what-is-registration",
+        "label": "What is GST registration?",
+        "question": "What is GST registration?",
+        "topic": "basics",
+        "body": "\n<p>GST registration is the process of enrolling your business with the GST department on the official GST portal. Once approved, the business receives a GSTIN and a registration certificate (form GST REG-06).</p>\n<p>Only a registered business can legally collect GST from customers, issue tax invoices and claim input tax credit on its purchases. Registration is per state: a business operating in two states needs a separate registration in each.</p>\n<p class=\"key-fact\"><strong>Key fact:</strong> registering is free on the GST portal. What you pay a firm like MMDAI for is preparing the application correctly and handling the officer's questions.</p>",
+        "watch": null
+      },
+      {
+        "id": "what-is-gstin",
+        "label": "What is a GSTIN?",
+        "question": "What is a GSTIN?",
+        "topic": "basics",
+        "body": "\n<p>A GSTIN (GST Identification Number) is the 15-character number given to every registered business. It goes on every invoice, e-way bill and return you file. Each part of it means something. Here is MMDAI's own GSTIN as an example:</p>\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Characters</th><th scope=\"col\">Example</th><th scope=\"col\">What it means</th></tr></thead><tbody><tr><td>1–2</td><td>20</td><td>State code (20 is Jharkhand)</td></tr><tr><td>3–12</td><td>AASCM5515H</td><td>PAN of the business</td></tr><tr><td>13</td><td>1</td><td>Number of registrations under this PAN in the state</td></tr><tr><td>14</td><td>Z</td><td>Fixed letter, Z by default</td></tr><tr><td>15</td><td>I</td><td>Check character to catch typing errors</td></tr></tbody></table></div><p>Because the PAN is built into it, the name on your GST application must exactly match the name on your PAN.</p>",
+        "watch": "gstin"
+      },
+      {
+        "id": "who-needs",
+        "label": "Who needs it",
+        "question": "Who needs GST registration?",
+        "topic": "who",
+        "body": "\n<p>Registration becomes compulsory in two ways: when your turnover crosses the limit, or when your business falls into a category that must register whatever its turnover. The compulsory categories include:</p>\n<ul class=\"g-list\"><li>Businesses making <strong>inter-state supplies of goods</strong></li><li><strong>Sellers on e-commerce platforms</strong> such as Amazon, Flipkart or Meesho (with limited exceptions for small service providers)</li><li><strong>E-commerce operators</strong> themselves</li><li><strong>Casual taxable persons</strong> who supply occasionally from a state where they have no fixed place of business, such as exhibitions</li><li><strong>Non-resident taxable persons</strong></li><li>Businesses that must pay tax under <strong>reverse charge</strong></li><li><strong>Input service distributors</strong> and <strong>agents</strong> supplying on behalf of a registered person</li><li>Persons required to deduct <strong>TDS</strong> or collect <strong>TCS</strong> under GST</li></ul><p class=\"inline-cta\">Not sure if this applies to you? <a href=\"#enquire\">Ask our tax team</a>, it is free.</p>",
+        "watch": "need-gst"
+      },
+      {
+        "id": "eligibility",
+        "label": "Who is eligible",
+        "question": "Who is eligible for GST registration?",
+        "topic": "who",
+        "body": "\n<p>Any person or entity carrying on a business with a valid PAN can apply, whether or not registration is compulsory for them. That includes:</p>\n<ul class=\"g-list\"><li>Individuals and sole proprietors</li><li>Hindu Undivided Families (HUFs)</li><li>Partnership firms and LLPs</li><li>Private and public limited companies</li><li>Trusts, societies and other associations</li><li>Government departments and local bodies</li></ul><p>Businesses below the turnover limit often register voluntarily so that they can claim input tax credit and sell to larger buyers who insist on GST invoices.</p>",
+        "watch": null
+      },
+      {
+        "id": "turnover-limits",
+        "label": "Turnover limits",
+        "question": "What is the turnover limit for GST registration?",
+        "topic": "who",
+        "body": "\n<p>The limit is based on your aggregate turnover across India in a financial year, including taxable, exempt and export sales.</p>\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Type of business</th><th scope=\"col\">Most states</th><th scope=\"col\">Special category states</th></tr></thead><tbody><tr><td>Supplying only goods</td><td>₹40 lakh</td><td>₹20 lakh</td></tr><tr><td>Supplying services (or goods and services)</td><td>₹20 lakh</td><td>₹10 lakh</td></tr><tr><td>Composition scheme limit, goods</td><td>₹1.5 crore</td><td>₹75 lakh</td></tr><tr><td>Composition scheme limit, services</td><td>₹50 lakh</td><td>₹50 lakh</td></tr></tbody></table></div><p>Special category states are a handful of north-eastern and hill states, and a few states have chosen the lower limit for goods. Jharkhand businesses should confirm the limit that applies before relying on it.</p><p class=\"key-fact\"><strong>Key fact:</strong> the turnover limit never applies to the compulsory categories above. An inter-state seller of goods must register from the first sale.</p>",
+        "watch": null
+      },
+      {
+        "id": "types",
+        "label": "Types of registration",
+        "question": "What are the types of GST registration?",
+        "topic": "basics",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Type</th><th scope=\"col\">Who it is for</th></tr></thead><tbody><tr><td>Regular taxpayer</td><td>Most businesses. Charge GST, claim input tax credit, file monthly or quarterly returns.</td></tr><tr><td>Composition scheme</td><td>Small businesses within the composition limits. Pay a low fixed rate, file quarterly, but cannot claim input tax credit or sell goods inter-state.</td></tr><tr><td>Casual taxable person</td><td>Businesses supplying temporarily in another state, for example at a trade fair. Valid for up to 90 days.</td></tr><tr><td>Non-resident taxable person</td><td>Foreign businesses supplying in India without a fixed place of business here.</td></tr><tr><td>Input service distributor</td><td>Offices that receive service invoices and distribute the credit to branches.</td></tr><tr><td>TDS or TCS registration</td><td>Government bodies deducting TDS, and e-commerce operators collecting TCS.</td></tr></tbody></table></div><p>Choosing between regular and composition is the decision most small businesses face. It depends on your margins, your customers and whether you buy or sell across state lines.</p>",
+        "watch": null
+      },
+      {
+        "id": "documents",
+        "label": "Documents required",
+        "question": "What documents are required for GST registration?",
+        "topic": "process",
+        "body": "\n<p>The documents depend on how your business is set up. Clear scans or photos are enough; nothing needs to be couriered.</p>\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Business type</th><th scope=\"col\">Documents</th></tr></thead><tbody><tr><td>Sole proprietor</td><td>PAN and Aadhaar of the owner, photograph, proof of business address, bank proof</td></tr><tr><td>Partnership firm</td><td>PAN of the firm, partnership deed, PAN, Aadhaar and photo of each partner, authorisation of the signing partner, address and bank proof</td></tr><tr><td>LLP</td><td>PAN of the LLP, certificate of incorporation, LLP agreement, PAN, Aadhaar and photo of designated partners, authorisation, address and bank proof</td></tr><tr><td>Private limited company</td><td>PAN of the company, certificate of incorporation, MOA and AOA, PAN, Aadhaar and photo of directors, board resolution for the signatory, address and bank proof</td></tr></tbody></table></div>\n<p><strong>Proof of business address</strong> can be a recent electricity bill, property tax receipt or municipal khata. If the premises are rented, add the rent agreement and a no-objection certificate (NOC) from the owner. A home address is accepted with the same proofs.</p>\n<p><strong>Bank proof</strong> is a cancelled cheque or the first page of the passbook or a bank statement showing the business name.</p>\n",
+        "watch": "docs"
+      },
+      {
+        "id": "how-to-apply",
+        "label": "How to apply online",
+        "question": "How do you apply for GST registration online?",
+        "topic": "process",
+        "body": "<p>The application is made on the government's GST portal, gst.gov.in, in two parts:</p><ol class=\"g-steps\"><li><strong>Part A:</strong> enter the PAN, state, email and mobile number. After verifying both with OTPs, the portal gives a Temporary Reference Number (TRN).</li><li><strong>Part B:</strong> log in with the TRN and fill in the business details, promoters, authorised signatory, place of business, goods and services (HSN and SAC codes) and bank account, and upload the documents.</li><li><strong>Verification:</strong> the authorised signatory signs the application with an electronic verification code (EVC) or a digital signature (DSC, mandatory for companies and LLPs).</li><li><strong>ARN:</strong> once submitted, the portal issues an Application Reference Number (ARN) to track the application.</li><li><strong>Aadhaar authentication:</strong> the promoters receive a link to authenticate with Aadhaar. Skipping this sends the application for physical verification.</li></ol>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "process",
+        "label": "What happens after filing",
+        "question": "What is the GST registration process after you apply?",
+        "topic": "process",
+        "body": "<ol class=\"g-steps\"><li>The application goes to a GST officer for review.</li><li>If something is missing or unclear, the officer issues a notice for clarification (form GST REG-03).</li><li>The reply, with any extra documents, must be filed within 7 working days (form GST REG-04).</li><li>In some cases the officer orders a physical visit to the place of business.</li><li>Once satisfied, the officer approves the application and the GSTIN and certificate (GST REG-06) are issued. If the reply is unsatisfactory, the application is rejected (GST REG-05).</li></ol><p class=\"key-fact\"><strong>Key fact:</strong> most delays and rejections happen at the clarification notice stage, usually because of an address proof or name mismatch.</p>",
+        "watch": null
+      },
+      {
+        "id": "cost",
+        "label": "Cost",
+        "question": "How much does GST registration cost?",
+        "topic": "cost",
+        "body": "\n<p>The government charges nothing to register for GST. There is no fee on the portal at any stage.</p>\n<p>What you may pay for is professional help. MMDAI's fee for GST registration starts at ₹1,499 plus GST and covers the eligibility check, the full application, Aadhaar authentication guidance and replies to any officer queries. Plans that add return filing for the first months are shown above.</p>\n",
+        "watch": null
+      },
+      {
+        "id": "time",
+        "label": "Time taken",
+        "question": "How long does GST registration take?",
+        "topic": "cost",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Situation</th><th scope=\"col\">Typical time</th></tr></thead><tbody><tr><td>Aadhaar authentication completed, no queries</td><td>Within 7 working days of the application</td></tr><tr><td>Officer issues a clarification notice</td><td>7 working days to reply, then up to 7 more for a decision</td></tr><tr><td>Aadhaar authentication not done, or physical verification ordered</td><td>Up to 30 days</td></tr></tbody></table></div><p>Preparation is quick when the documents are ready. Most of the waiting time is the department's review.</p>",
+        "watch": null
+      },
+      {
+        "id": "do-it-yourself",
+        "label": "Can I do it myself?",
+        "question": "Can I register for GST myself?",
+        "topic": "process",
+        "body": "\n<p>Yes. The portal is open to anyone, and many owners apply themselves. The common problems are choosing the wrong activity codes, address proofs that do not match the application, names that differ from the PAN, and missing the 7-day window to answer a notice.</p>\n<p>A rejected application means starting again, so most businesses prefer to have it prepared by someone who files them regularly.</p>\n",
+        "watch": null
+      },
+      {
+        "id": "small-business",
+        "label": "Small and new businesses",
+        "question": "Is GST registration mandatory for small or new businesses?",
+        "topic": "who",
+        "body": "\n<p>Not by default. A small business below the turnover limit does not need to register unless it falls into a compulsory category, such as selling goods to other states or selling through most e-commerce platforms.</p>\n<p>A new business must apply <strong>within 30 days</strong> of the date it becomes liable to register, for example the day its turnover crosses the limit or its first inter-state sale of goods. Many new businesses register from day one so that customers and suppliers can deal with them on GST invoices.</p>\n",
+        "watch": null
+      },
+      {
+        "id": "verification",
+        "label": "How it is verified",
+        "question": "How is a GST registration application verified?",
+        "topic": "process",
+        "body": "\n<p>Verification happens in three ways. First, the portal matches the PAN, Aadhaar and bank details against government records. Second, the promoters authenticate with an Aadhaar OTP. Third, the officer reviews the documents and may ask questions or order a physical visit.</p>\n<p>In some states, applicants flagged by the system are also asked to visit a GST Suvidha Kendra for photo and biometric verification before the application is processed.</p>\n",
+        "watch": null
+      },
+      {
+        "id": "status",
+        "label": "Check status",
+        "question": "How do you check GST registration status?",
+        "topic": "process",
+        "body": "<ol class=\"g-steps\"><li>Go to gst.gov.in.</li><li>Open <strong>Services › Registration › Track Application Status</strong>.</li><li>Choose ARN, enter the number and the captcha, and search.</li></ol><p>The status will show as pending for processing, pending for clarification, approved or rejected. If you apply through MMDAI, we track it and tell you when anything changes.</p>",
+        "watch": null
+      },
+      {
+        "id": "certificate",
+        "label": "Download certificate",
+        "question": "How do you download the GST registration certificate?",
+        "topic": "process",
+        "body": "<ol class=\"g-steps\"><li>Log in to gst.gov.in with your new GSTIN credentials.</li><li>Go to <strong>Services › User Services › View/Download Certificates</strong>.</li><li>Download the certificate (form GST REG-06) as a PDF.</li></ol><p>The certificate shows your GSTIN, legal and trade name, address, type of registration and date of liability. It is not issued in paper form.",
+        "watch": null
+      },
+      {
+        "id": "after",
+        "label": "After registration",
+        "question": "What happens after GST registration?",
+        "topic": "after",
+        "body": "\n<p>From the date of registration, the business must:</p>\n<ul class=\"g-list\"><li>Show the GSTIN on its signboard and display the certificate at the place of business</li><li>Issue GST invoices with the GSTIN on every sale</li><li>File returns on time, including nil returns in months with no sales</li><li>Keep records of sales, purchases, stock and tax paid</li></ul><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Return</th><th scope=\"col\">What it covers</th><th scope=\"col\">Due date</th></tr></thead><tbody><tr><td>GSTR-1</td><td>Details of sales</td><td>11th of the next month (13th after each quarter under QRMP)</td></tr><tr><td>GSTR-3B</td><td>Summary of sales, credit and tax paid</td><td>20th of the next month (22nd or 24th after each quarter under QRMP, by state)</td></tr><tr><td>GSTR-9</td><td>Annual return</td><td>31 December after the financial year (mandatory above ₹2 crore turnover)</td></tr></tbody></table></div><p class=\"inline-cta\">Want someone to file these for you? <a href=\"#enquire\">Ask our tax team</a>, it is free.</p>",
+        "watch": "first-30"
+      },
+      {
+        "id": "benefits",
+        "label": "Benefits",
+        "question": "What are the benefits of GST registration?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>Input tax credit:</strong> reclaim the GST paid on purchases, which lowers your costs.</li><li><strong>Bigger customers:</strong> companies and government buyers usually deal only with GST-registered suppliers.</li><li><strong>Sell anywhere:</strong> registration lets you sell goods across states and on e-commerce platforms.</li><li><strong>Credibility:</strong> a GSTIN is proof that the business is recognised by the tax department, which helps with banks and loans.</li><li><strong>Compliance:</strong> registering on time avoids penalties and interest later.</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "rejection",
+        "label": "Why applications are rejected",
+        "question": "Why are GST registration applications rejected?",
+        "topic": "after",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Reason</th><th scope=\"col\">How to avoid it</th></tr></thead><tbody><tr><td>Name on the application differs from the PAN</td><td>Copy the legal name exactly as on the PAN</td></tr><tr><td>Address proof does not match the address entered</td><td>Use a recent bill in the same name and address, and add rent agreement and NOC when renting</td></tr><tr><td>Unclear or incomplete uploads</td><td>Upload clear, complete scans of every page asked for</td></tr><tr><td>No reply to the clarification notice within 7 working days</td><td>Watch the portal and email after applying, and reply quickly</td></tr><tr><td>Wrong business activity or HSN/SAC codes</td><td>Choose codes that match what you actually sell</td></tr><tr><td>Aadhaar authentication not completed</td><td>Complete the OTP as soon as the link arrives</td></tr></tbody></table></div>",
+        "watch": "rejected"
+      },
+      {
+        "id": "penalties",
+        "label": "Penalties",
+        "question": "What is the penalty for not registering under GST?",
+        "topic": "after",
+        "body": "\n<p>A business that should be registered but is not can be charged a penalty of <strong>10% of the tax due or ₹10,000, whichever is higher</strong>. If the failure is deliberate, the penalty rises to <strong>100% of the tax due</strong>.</p>\n<p>The tax itself, with interest, also has to be paid for the period the business traded without registration. Registering on time is far cheaper.</p>\n",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for GST registration?",
+        "topic": "cost",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> Our office is on Argora-Kathal More Road, and you can call or WhatsApp the person handling your file.</li><li><strong>Checked before it is filed.</strong> We match every name and address to your PAN and proofs, the main reason applications fail.</li><li><strong>Queries handled.</strong> If the officer asks questions, we reply within the deadline.</li><li><strong>One firm for what comes next.</strong> Returns, income tax, TDS and company compliance are handled by the same team.</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Final checklist",
+        "question": "Final checklist before you apply",
+        "topic": "process",
+        "body": "<ul class=\"g-list\"><li>PAN of the business, and the legal name exactly as on it</li><li>Aadhaar linked to a working mobile number for each promoter</li><li>Photographs of the owner, partners or directors</li><li>Address proof, plus rent agreement and NOC if rented</li><li>Bank proof showing the business name</li><li>A list of what you sell, to choose the right HSN or SAC codes</li><li>A decision between the regular and composition scheme</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Is GST registration free?",
+      "Yes. The government charges no fee. You pay only a professional fee if you use a firm like MMDAI to prepare and file it."
+    ],
+    [
+      "How many days does GST registration take?",
+      "Usually within 7 working days if Aadhaar authentication is done and there are no queries, and up to 30 days if physical verification is needed."
+    ],
+    [
+      "Can I register for GST without a shop or office?",
+      "Yes. You can register at your home address with an electricity bill or property tax receipt, and an NOC if the home is not in your name."
+    ],
+    [
+      "Is a current account mandatory for GST registration?",
+      "No. A savings account in the owner's name is accepted for proprietors. Firms and companies need an account in the business name."
+    ],
+    [
+      "Is a trade licence required for GST registration?",
+      "No. GST registration does not need a trade licence, though your municipality may require one separately to run the business."
+    ],
+    [
+      "Can I have more than one GST registration?",
+      "Yes. You need one per state you operate in, and you can take separate registrations for different business verticals in the same state."
+    ],
+    [
+      "Can I switch to the composition scheme later?",
+      "Yes, by opting in at the start of a financial year, as long as you are within the limits and not making ineligible supplies."
+    ],
+    [
+      "What happens if my application is rejected?",
+      "You can apply again after fixing the reason for rejection. There is no fee to reapply."
+    ],
+    [
+      "How do I cancel or surrender GST registration?",
+      "File form GST REG-16 on the portal if the business closes or no longer needs registration, and file a final return. We handle cancellations too."
+    ],
+    [
+      "Can a cancelled GST registration be restored?",
+      "If the department cancelled it, for example for not filing returns, you can apply for revocation after filing the pending returns."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "GST return filing",
+      "text": "Monthly and quarterly returns, filed on time",
+      "href": "#"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "#"
+    },
+    {
+      "title": "TDS return filing",
+      "text": "Quarterly TDS returns and corrections",
+      "href": "#"
+    },
+    {
+      "title": "Private limited company registration",
+      "text": "Incorporate your company",
+      "href": "#"
+    },
+    {
+      "title": "Udyam registration",
+      "text": "MSME registration for small businesses",
+      "href": "#"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for GST and ITR",
+      "href": "#"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "GST return filing: due dates and late fees",
+      "meta": "8 min",
+      "href": "#"
+    },
+    {
+      "title": "GST for freelancers and consultants",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "How to cancel a GST registration",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "GST invoice format, with a free template",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "GST registration for online sellers",
+      "meta": "6 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "GST registration in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "GST registration in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "GST number for an online seller",
+      "href": "#"
+    },
+    {
+      "title": "GST registration for a home business",
+      "href": "#"
+    },
+    {
+      "title": "GST registration for a proprietorship",
+      "href": "#"
+    },
+    {
+      "title": "How to check GST application status",
+      "href": "#"
+    },
+    {
+      "title": "GST registration documents list",
+      "href": "#"
+    },
+    {
+      "title": "Composition scheme limit",
+      "href": "#"
+    },
+    {
+      "title": "GST registration for a partnership firm",
+      "href": "#"
+    },
+    {
+      "title": "Change address in GST",
+      "href": "#"
+    },
+    {
+      "title": "GSTIN search",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start your GST registration today.",
+    "text": "Tell us a little about your business. Our Ranchi tax team calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your GST registration",
+    "sub": "Your name and number. Our Ranchi tax team calls you within one working day.",
+    "business_types": [
+      [
+        "proprietor",
+        "Proprietor"
+      ],
+      [
+        "partnership",
+        "Partnership"
+      ],
+      [
+        "llp",
+        "LLP"
+      ],
+      [
+        "company",
+        "Company"
+      ],
+      [
+        "not-yet",
+        "Not set up yet"
+      ]
+    ],
+    "service_options": [
+      "GST registration",
+      "GST registration + returns",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Officer queries included",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about GST",
+    "sub": "Answers about GST registration. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

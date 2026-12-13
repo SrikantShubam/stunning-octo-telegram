@@ -1,0 +1,65 @@
+{
+  "slug": "new-service",
+  "service": "Service name",
+  "category": {"name": "Taxation", "href": "../index.html#division-taxation", "url": "https://mmdai.in/taxation/"},
+  "seo": {
+    "title": "Service Name in Ranchi: Process, Documents, Fees | MMDAI",
+    "description": "One or two sentences for Google: what the service is, who it is for, and that MMDAI does it in Ranchi.",
+    "noindex": true
+  },
+  "cta": "Start now",
+  "team": "our tax team",
+  "price": {"fee": "₹0,000", "suffix": "+ GST", "summary": "Government fee · how long it takes"},
+  "hero": {
+    "title": "Service name",
+    "title_muted": "in Ranchi, done for you.",
+    "promise": "Three short sentences. What we do. What you do. What you get at the end.",
+    "facts": [["Our fee", "₹0,000 <small>+ GST</small>"], ["Government fee", "₹0"], ["Time", "0–0 working days"], ["You will need", "The three or four main documents"]],
+    "urgency": "Optional. An honest deadline or penalty, if there is one. Delete this line if there is not."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents",
+    "group_label": "Business type",
+    "groups": [{"key": "all", "label": "Everyone", "items": ["Document one", "Document two", "Document three"]}],
+    "foot": "Photos or scans on WhatsApp are enough. Nothing to courier."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Four steps. You do one of them.",
+    "items": [["Free call", "What happens first."], ["Share documents", "What the customer sends."], ["We file", "What we do."], ["Done", "What the customer gets."]]
+  },
+  "included": {
+    "heading": "What we handle for you.",
+    "heading_muted": "One line on what is left to you.",
+    "rows": [["Item one", "What it means for the customer."], ["Item two", "What it means for the customer."]],
+    "not_included": ["Anything people might expect that is not part of the fee"],
+    "figures": [["0", "a useful number about this service"]]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "One line about government fees.",
+    "items": [
+      {"name": "Basic", "price": "₹0,000", "items": ["What is included", "What is included"], "recommended": false},
+      {"name": "With follow-up", "price": "₹0,000", "items": ["Everything in Basic", "The extra"], "recommended": true}
+    ]
+  },
+  "articles": [{"title": "A related article", "read_time": "5 min read", "href": "#"}],
+  "learn_read_text": "Articles that go further.",
+  "faqs": [["A question people ask?", "A short, direct answer."], ["Another question?", "Another answer."]],
+  "related_services": [{"title": "Another MMDAI service", "text": "One line on what it is", "href": "#"}],
+  "related_guides": [{"title": "A related guide", "meta": "5 min", "href": "#"}],
+  "popular_searches": [{"title": "service name in Jamshedpur", "href": "#"}],
+  "enquire": {"title": "Start today.", "text": "Tell us a little about your business. Our Ranchi team calls you back within one working day."},
+  "form": {
+    "title": "Start your service name",
+    "sub": "Your name and number. Our Ranchi team calls you within one working day.",
+    "business_types": [["proprietor", "Proprietor"], ["partnership", "Partnership"], ["llp", "LLP"], ["company", "Company"]],
+    "service_options": ["Service name", "Something else"],
+    "submit": "Send, and get my call back",
+    "promises": ["Nothing filed until you approve it", "Fee shown in full"],
+    "privacy": "[Your document policy]",
+    "privacy_sample": true
+  },
+  "chat": {"button": "Ask a question", "sub": "Answers about this service. A person takes over when needed.", "faq_questions": [0, 1]}
+}
