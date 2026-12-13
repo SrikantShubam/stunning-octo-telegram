@@ -412,6 +412,22 @@ address { font-style: normal; }
 .field.has-error input { border-color: #c63d3d; }
 .select { position: relative; }
 .select select { appearance: none; -webkit-appearance: none; cursor: pointer; padding-right: 56px; }
+.select select option { font-size: 15px; padding: 6px 12px; }
+
+/* Browsers that allow it (Chrome 135+) get a fully styled, compact list */
+@supports (appearance: base-select) {
+  .select select, .select select::picker(select) { appearance: base-select; }
+  .select select::picker-icon { display: none; }
+  .select select { display: flex; align-items: center; }
+  .select select::picker(select) {
+    margin-top: 6px; padding: 6px; border: 1px solid var(--line); border-radius: 14px;
+    background: var(--white); box-shadow: 0 18px 40px -18px rgba(0, 0, 0, .3);
+  }
+  .select select option { font-size: 15px; padding: 9px 12px; border-radius: 8px; }
+  .select select option::checkmark { display: none; }
+  .select select option:hover, .select select option:focus-visible { background: var(--surface); }
+  .select select option:checked { background: rgba(11, 173, 119, .12); color: var(--green-dark); font-weight: 500; }
+}
 .select::after {
   content: ""; position: absolute; right: 24px; top: 50%; width: 11px; height: 11px;
   border-right: 3px solid var(--ink); border-bottom: 3px solid var(--ink);
@@ -683,9 +699,45 @@ address { font-style: normal; }
 
 @media (max-width: 640px) {
   #contact .container { padding-inline: 10px; }
-  .contact { padding: 16px 12px 40px; gap: 36px; border-radius: 28px; }
-  .contact-form-wrap { padding: 0 8px; }
+  .contact { padding: 0 0 40px; gap: 36px; border-radius: 28px; overflow: hidden; }
+  .contact-card { border-radius: 28px 28px 0 0; }
+  .contact-form-wrap { padding: 0 20px; }
   .contact-card-body { padding: 28px 22px 32px; }
+  /* Press card: same 10px edge as contact, text lined up on one edge */
+  #press .container { padding-inline: 10px; }
+  .press-card { border-radius: 28px; }
+  .press-body { padding: 28px 22px 32px; }
+  .press-body p { margin-top: 20px; font-size: 18px; }
+  .press-body .link-arrow { margin-left: 0; padding: 28px 0 14px; align-self: stretch; justify-content: space-between; font-size: 19px; }
+
+  /* Mission card: 10px edge, tighter inner spacing */
+  #why .container { padding-inline: 10px; }
+  .mission-card { padding: 32px 22px 130px; border-radius: 28px; }
+  .mission-card h2 { font-size: 34px; line-height: 1.15; margin-bottom: 18px; }
+  .mission-card p { font-size: 17px; max-width: none; }
+  .mission-card ul { margin-top: 28px; gap: 14px; padding-left: 20px; }
+  .mission-card li { font-size: 17px; line-height: 1.4; }
+  .mission-card li::before { left: -18px; }
+  .mission-mark { width: 120px; }
+  .why-content, #why .statement-why { padding-inline: 12px; }
+
+  /* Services accordion: 10px edge; open panel never wider than the screen */
+  #services .container { padding-inline: 10px; }
+  .what-we-do { padding-inline: 12px; }
+  .acc-trigger { padding-left: 14px; padding-right: 68px; column-gap: 12px; }
+  .acc-icon { right: 14px; }
+  .acc-body { grid-template-columns: minmax(0, 1fr); padding: 4px 14px 24px; gap: 20px; }
+  .acc-body img { border-radius: 20px; }
+  .acc-body p { font-size: 16px; line-height: 1.6; margin-bottom: 20px; }
+  .acc-body .btn { width: 100%; justify-content: center; height: auto; min-height: 52px; padding: 12px 18px; font-size: 16px; white-space: normal; text-align: center; }
+
+  /* Broking partnership: 10px edge, compact text, button inside the panel */
+  #broking .container { padding-inline: 10px; }
+  #broking .container > :not(.partner-panel) { padding-inline: 12px; }
+  .partner-panel { padding: 0 18px 28px; border-radius: 28px; }
+  .partner-text { font-size: 16px; line-height: 1.6; margin-top: 24px; }
+  .partner-note { margin-top: 14px; font-size: 14px; }
+  .partner-panel .btn { margin-top: 28px; width: 100%; justify-content: center; height: 54px; padding: 0 20px; font-size: 16px; }
 }
 
 @keyframes marquee-ltr {
