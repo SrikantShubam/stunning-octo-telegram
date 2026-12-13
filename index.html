@@ -8,7 +8,7 @@
   <link rel="icon" href="assets/img/mmdai-footer-mark.png" type="image/png">
   <link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/img/hero-image.webp" as="image">
-  <link rel="stylesheet" href="css/styles.css?v=4">
+  <link rel="stylesheet" href="css/styles.css?v=12">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -84,12 +84,23 @@
       <div class="container">
         <div class="trusted">
           <h2 class="trusted-title">Trusted by different clients across industries</h2>
+          <div class="trusted-marquee">
+            <div class="trusted-track">
           <ul class="trusted-logos">
             <li><img src="assets/icons/whatsapp-logo.svg" alt="WhatsApp"></li>
             <li><img src="assets/icons/zoom-logo.svg" alt="Zoom"></li>
             <li><img src="assets/icons/canva-logo.svg" alt="Canva"></li>
             <li><img src="assets/icons/slack-logo.svg" alt="Slack"></li>
           </ul>
+          <!-- Duplicate set so the mobile marquee loops seamlessly -->
+          <ul class="trusted-logos trusted-dup" aria-hidden="true">
+            <li><img src="assets/icons/whatsapp-logo.svg" alt=""></li>
+            <li><img src="assets/icons/zoom-logo.svg" alt=""></li>
+            <li><img src="assets/icons/canva-logo.svg" alt=""></li>
+            <li><img src="assets/icons/slack-logo.svg" alt=""></li>
+          </ul>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -267,7 +278,7 @@
         <div class="partner-panel">
           <div class="partner-logos">
             <div class="partner-tile"><img src="assets/img/mmdai-partner-logo.png" alt="MMDAI" width="260" height="67"></div>
-            <div class="partner-x"><span aria-hidden="true">x</span><strong>Authorised Partner</strong></div>
+            <div class="partner-x"><span aria-hidden="true">×</span><strong>Authorised Partner</strong></div>
             <div class="partner-tile"><img class="partner-app" src="assets/img/partner-logo.webp" alt="Bajaj Broking" width="210" height="210"></div>
           </div>
           <p class="partner-text">MMDAI is an authorised partner of Bajaj Broking. We help you choose an account, prepare your documents and complete the application, and stay on hand for questions after.</p>
@@ -351,6 +362,7 @@
             </figcaption>
           </figure>
         </div>
+        <div class="t-dots" aria-label="Choose a review"></div>
       </div>
     </section>
 
@@ -498,7 +510,7 @@
           <ul class="socials">
             <li><a href="https://x.com/" target="_blank" rel="noopener" aria-label="MMDAI on X"><img src="assets/icons/x-icon.svg" alt="" width="39" height="39"></a></li>
             <li><a href="https://www.linkedin.com/company/mmd-anaalytics-india-private-limited/" target="_blank" rel="noopener" aria-label="MMDAI on LinkedIn"><img src="assets/icons/linkedin-icon.svg" alt="" width="39" height="39"></a></li>
-            <li><a href="https://www.instagram.com/mmdai.in/" target="_blank" rel="noopener" aria-label="MMDAI on Instagram"><img src="assets/icons/instagram-icon-light.svg" alt="" width="39" height="39"></a></li>
+            <li><a href="https://www.instagram.com/mmdai.in/" target="_blank" rel="noopener" aria-label="MMDAI on Instagram"><img src="assets/icons/instagram-icon-light.svg?v=2" alt="" width="39" height="39"></a></li>
           </ul>
         </div>
         <nav aria-label="Our services">
@@ -544,6 +556,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=2" defer></script>
+  <script src="js/main.js?v=3" defer></script>
 </body>
 </html>

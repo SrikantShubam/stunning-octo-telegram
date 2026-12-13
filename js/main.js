@@ -226,6 +226,50 @@
     sync();
   }
 
+  /* ---------- Reviews: one-at-a-time slider on small screens ---------- */
+  var track = document.querySelector(".testimonials");
+  var dotsWrap = document.querySelector(".t-dots");
+  if (track && dotsWrap) {
+    var cards = Array.prototype.slice.call(track.querySelectorAll(".t-card"));
+    var active = 0;
+    var tTimer = null;
+    var dots = cards.map(function (_, i) {
+      var d = document.createElement("button");
+      d.type = "button";
+      d.setAttribute("aria-label", "Show review " + (i + 1));
+      d.addEventListener("click", function () { goTo(i); restartReviews(); });
+      dotsWrap.appendChild(d);
+      return d;
+    });
+    var isSlider = function () { return track.scrollWidth > track.clientWidth + 4; };
+    var mark = function (i) {
+      active = i;
+      dots.forEach(function (d, k) { d.setAttribute("aria-current", String(k === i)); });
+    };
+    var goTo = function (i) {
+      i = (i + cards.length) % cards.length;
+      track.scrollTo({ left: cards[i].offsetLeft - track.offsetLeft, behavior: reduceMotion ? "auto" : "smooth" });
+      mark(i);
+    };
+    var restartReviews = function () {
+      clearInterval(tTimer);
+      if (!reduceMotion && isSlider()) tTimer = setInterval(function () { goTo(active + 1); }, 5000);
+    };
+    var scrollIdle = null;
+    track.addEventListener("scroll", function () {
+      clearTimeout(scrollIdle);
+      scrollIdle = setTimeout(function () {
+        var w = cards[0].getBoundingClientRect().width + 16;
+        mark(Math.round(track.scrollLeft / w));
+      }, 80);
+    }, { passive: true });
+    track.addEventListener("touchstart", function () { clearInterval(tTimer); }, { passive: true });
+    track.addEventListener("touchend", restartReviews, { passive: true });
+    window.addEventListener("resize", restartReviews);
+    mark(0);
+    restartReviews();
+  }
+
   /* ---------- Contact form ---------- */
   // TODO: wire to the consultation endpoint (functions/api/consultation.js in the
   // current site) when the backend is decided. For now it validates and confirms.
