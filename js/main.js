@@ -134,9 +134,12 @@
       current = index;
     };
 
+    // Autoplay on every screen size. Pausing only happens while a real mouse
+    // hovers or the keyboard is inside the hero, so taps never stop it.
+    var canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
     var restart = function () {
       clearInterval(timer);
-      if (!reduceMotion) timer = setInterval(function () { show(current + 1); }, DELAY);
+      timer = setInterval(function () { show(current + 1); }, DELAY);
     };
 
     tabs.forEach(function (t) {
@@ -149,9 +152,16 @@
       if (e.key === "ArrowRight") { show(current + 1); tabs[current].focus(); restart(); }
       if (e.key === "ArrowLeft") { show(current - 1); tabs[current].focus(); restart(); }
     });
-    hero.addEventListener("mouseenter", function () { clearInterval(timer); });
-    hero.addEventListener("mouseleave", restart);
-    hero.addEventListener("focusin", function () { clearInterval(timer); });
+    if (canHover) {
+      hero.addEventListener("mouseenter", function () { clearInterval(timer); });
+      hero.addEventListener("mouseleave", restart);
+    }
+    hero.addEventListener("focusin", function (e) {
+      if (e.target.matches(":focus-visible")) clearInterval(timer);
+    });
+    hero.addEventListener("focusout", function (e) {
+      if (!hero.contains(e.relatedTarget)) restart();
+    });
     restart();
   }
 
