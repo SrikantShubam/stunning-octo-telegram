@@ -20,6 +20,7 @@ Text fields may contain simple HTML (<strong>, <em>, links).
 """
 import html
 import json
+import re
 import os
 import sys
 
@@ -110,7 +111,7 @@ class Page:
             {"@type": "ListItem", "position": 2, "name": c["category"]["name"], "item": c["category"]["url"]},
             {"@type": "ListItem", "position": 3, "name": c["service"]}]}
         robots = '\n  <meta name="robots" content="noindex">' if c["seo"].get("noindex") else ""
-        note = f'\n  <p class="sample-note">{c["sample_note"]}</p>' if c.get("sample_note") else ""
+        note = ""  # no sample banner on the pages
         return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -123,6 +124,7 @@ class Page:
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../css/styles.css?v=21">
   <link rel="stylesheet" href="../css/service.css{CSS_VERSION}">
+  <link rel="stylesheet" href="../css/division.css?v=14">
   <script type="application/ld+json">{json.dumps(faq_ld, ensure_ascii=False)}</script>
   <script type="application/ld+json">{json.dumps(crumb_ld, ensure_ascii=False)}</script>
 </head>
@@ -170,7 +172,7 @@ class Page:
             return ""
         items = "".join(f"<li><strong>{a}</strong><span>{b}</span></li>" for a, b in p["items"])
         tag = SAMPLE + " " if p.get("sample") else ""
-        note = f'<p class="m-proof-note">{tag}{p["note"]}</p>' if p.get("note") else ""
+        note = ""  # sample notes are not shown; placeholders in brackets are enough
         return f'<div class="m-proof"><ul>{items}</ul>{note}</div>'
 
     def hero(self):
@@ -473,7 +475,7 @@ class Page:
             lis = "".join(f'<li><a href="{x.get("href", "#")}">{x["title"]}</a></li>' for x in searches)
             cols += f'\n      <div class="mr-col mr-wide"><p class="mr-title">Popular searches</p><ul class="mr-chips">{lis}</ul></div>'
         placeholder = any(x.get("href", "#") == "#" for x in guides + searches)
-        note = f'\n    <p class="mr-note">{SAMPLE} Link only to pages that exist. Empty pages listed here would hurt rankings.</p>' if placeholder else ""
+        note = ""
         return f'''<section class="m-related" aria-labelledby="m-related-title">
   <div class="container">
     <h2 class="visually-hidden" id="m-related-title">Keep exploring</h2>
@@ -524,7 +526,7 @@ class Page:
                f'<a class="mb-ico" href="{TEL}" aria-label="Call us">{icon("phone")}</a>'
                f'<a class="mb-ico" href="{WA}" target="_blank" rel="noopener" aria-label="WhatsApp us"><img src="../assets/icons/whatsapp-icon.svg" alt="" width="22" height="22"></a>'
                f'<a href="#enquire" class="is-primary">{self.cta} · {self.fee}</a></div>')
-        return self.head() + partial("header.html") + f'''
+        return self.head() + partial("header-mega.html" if os.path.exists(os.path.join(HERE, "partials", "header-mega.html")) else "header.html") + f'''
   <div class="read-progress" aria-hidden="true"><span></span></div>
   <main id="main">
     {self.hero()}
@@ -549,6 +551,7 @@ class Page:
 {partial("footer.html")}
   <script src="../js/main.js?v=4" defer></script>
   <script src="../js/service.js{JS_VERSION}" defer></script>
+  <script src="../js/nav.js?v=2" defer></script>
 </body>
 </html>
 '''
@@ -564,6 +567,8 @@ def build(path):
     if missing:
         raise SystemExit(f"{os.path.basename(path)}: missing {', '.join(missing)}")
     for ch in c.get("guide", {}).get("chapters", []):
+        if not re.fullmatch(r"[a-z][a-z0-9-]*", ch["id"]):
+            raise SystemExit(f'{os.path.basename(path)}: guide chapter id "{ch["id"]}" must start with a letter and use only a-z, 0-9 and -')
         if ch.get("watch") and ch["watch"] not in Page(c).media:
             raise SystemExit(f'{os.path.basename(path)}: guide chapter "{ch["id"]}" points to unknown video "{ch["watch"]}"')
     out = os.path.join(OUT, c.get("output", c["slug"] + ".html"))

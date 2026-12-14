@@ -22,7 +22,7 @@ assets/icons/       SVG icons and partner logos from MMDAI V2.zip
 css/service.css     Styles for service pages
 js/service.js       Service page behaviour: side nav, checker, guide search, form drawer, chat
 content/services/   One JSON file per service page (the words, prices, documents, FAQs, videos)
-tools/              build_services.py renders every content file through the shared service layout
+tools/              build_services.py renders every service page; build_divisions.py the services menu and division pages
 services/           Generated service pages, plus design samples and compare.html
 ```
 
@@ -41,6 +41,23 @@ Do not edit the generated `services/*.html` by hand: the next build overwrites t
 Optional parts: leave out `checker`, `video`, `reels`, `articles`, `guide`, `proof`, `chat`, `related_guides` or `popular_searches`, and that part of the page (and its side nav link) is not shown. `content/services/gst-registration.json` uses every part and is the full example.
 
 The eligibility checker is driven by `checker.rules`: the first rule whose `when` matches the visitor's answers decides the result (`yes`, `maybe` or `no`). A rule with an empty `when` is the fallback, so keep one at the end.
+
+Guide chapter ids become link targets, so they must start with a letter and use only `a-z`, `0-9` and `-`. The build stops if one does not.
+
+Service pages so far: 30, five per division, following `MMDAI Website Sitemap.md` (20 Nov 2026). All are `noindex` design samples. Proof figures, our prices, registration numbers (ARN, APMI, RIA) and the document policy are bracketed placeholders to replace. `content/divisions.json` lists each division's services in menu order, grouped under the sitemap's headings.
+
+## Services menu and division pages
+
+`python tools/build_divisions.py` builds, from `content/divisions.json` and the service files:
+
+- `services/<division>.html`: one overview page per division (taxation, business-consulting, software-web, coal-trading, financial-services, broking)
+- `services/index.html`: all services, A to Z, with a filter
+- `services/tax-calculators.html`, `investment-calculators.html`, `coal-calculators.html` (logic in `js/calculators.js`)
+- `tools/partials/header-mega.html`: the header with the services mega menu, used by every service page
+
+Run it before `build_services.py`. Styles are in `css/division.css`, menu behaviour in `js/nav.js`. Add `?menu=open&div=broking` to any page URL to open the menu on load. Services listed in a division's groups without a content file show in the menu and link to their division page until written.
+
+The legal facts in each guide were researched for December 2026, including the Income-tax Act, 2025 that applies from 1 April 2026, and the SEBI and AMFI rules for the financial and broking pages. Have the responsible lead review each page before it goes live.
 
 When `css/service.css` or `js/service.js` change, bump `CSS_VERSION` / `JS_VERSION` in `tools/build_services.py` and rebuild, so browsers load the new files.
 
