@@ -1,0 +1,839 @@
+{
+  "slug": "ecommerce-website-development",
+  "service": "E-commerce website development",
+  "category": {
+    "name": "Software and Web",
+    "href": "../index.html#division-software",
+    "url": "https://mmdai.in/software-web/"
+  },
+  "seo": {
+    "title": "Ecommerce Website Development India | MMDAI",
+    "description": "Online store development with UPI and card payments, GST invoices and shipping set-up. From ₹29,999 + GST. Ranchi office, serving businesses across India.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Get a store quote",
+  "team": "our development team",
+  "price": {
+    "fee": "From ₹29,999",
+    "suffix": "+ GST",
+    "summary": "Gateway fees extra · Store live in 3–10 weeks"
+  },
+  "hero": {
+    "title": "E-commerce website development",
+    "title_muted": "in Ranchi, ready to take orders.",
+    "promise": "We build your online store with UPI and card payments, GST invoices and shipping set-up. You own the store, the data and the logins.",
+    "facts": [
+      [
+        "Our fee",
+        "From ₹29,999 <small>+ GST</small>"
+      ],
+      [
+        "Payment gateway fees",
+        "Paid to the gateway, per transaction"
+      ],
+      [
+        "Time to launch",
+        "3–10 weeks <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "Product list, photos, bank account, PAN, GST details"
+      ]
+    ],
+    "urgency": "Payment gateway approval can take longer than the build. <strong>Start your gateway KYC in week one</strong> so it does not hold up your launch."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "Online stores launched"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Development lead name]",
+        "reviews every project, [qualification]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Which store package fits?",
+    "intro": "Three quick questions. See which package suits your store, or whether you should start smaller.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "products",
+        "legend": "1. How many products will you list?",
+        "options": [
+          [
+            "u50",
+            "Up to 50"
+          ],
+          [
+            "50-500",
+            "50 to 500"
+          ],
+          [
+            "o500",
+            "More than 500"
+          ]
+        ],
+        "summary_prefix": "products"
+      },
+      {
+        "name": "special",
+        "legend": "2. Do you need anything unusual?",
+        "options": [
+          [
+            "standard",
+            "No, a normal shop"
+          ],
+          [
+            "special",
+            "Yes: B2B pricing, subscriptions, multiple sellers or a product builder"
+          ]
+        ]
+      },
+      {
+        "name": "selling",
+        "legend": "3. How do you sell today?",
+        "options": [
+          [
+            "none",
+            "I do not sell yet"
+          ],
+          [
+            "social",
+            "WhatsApp or Instagram"
+          ],
+          [
+            "market",
+            "Amazon, Flipkart or Meesho"
+          ]
+        ],
+        "summary_prefix": "selling today"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "special": [
+            "special"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "You likely need a custom build.",
+        "text": "B2B price lists, subscriptions, multiple sellers and product builders go beyond a standard store. We price them on quote after a discovery call, and can start with a standard store if that gets you selling sooner."
+      },
+      {
+        "when": {
+          "products": [
+            "o500"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Growth or custom, depending on features.",
+        "text": "Over 500 products needs bulk upload, good search and a hosting plan that can cope. The Growth package may do it, or you may need a custom build. We decide after seeing your catalogue."
+      },
+      {
+        "when": {
+          "products": [
+            "50-500"
+          ]
+        },
+        "result": "yes",
+        "verdict": "The Growth package fits.",
+        "text": "Up to 500 products with filters, coupons, shipping integration and reports is what the Growth package covers."
+      },
+      {
+        "when": {
+          "products": [
+            "u50"
+          ],
+          "selling": [
+            "none"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Starter fits, but test demand first.",
+        "text": "If you have never sold before, try a few products through WhatsApp, Instagram or a marketplace to learn what sells. A Starter store works when you are ready, and we will say so honestly if a simpler step suits you better."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "The Starter package fits.",
+        "text": "Up to 50 products with sizes and colours, online payments, GST invoices and shipping set-up is a good first store. It works alongside a marketplace or social selling."
+      }
+    ],
+    "yes_button": "Get a store quote",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see which package fits.",
+    "note": "General guidance, not a quote. We confirm your package and price free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "How an online store gets built, from catalogue to first order",
+    "hook": "Full walkthrough",
+    "length": "13:10",
+    "image": "divisions/software-and-web.webp",
+    "heading": "Watch a store come together,",
+    "heading_muted": "from product list to first order.",
+    "kicker": "MMDAI development team · Explainer",
+    "cta_lead": "Rather have us build it?",
+    "chapters": [
+      [
+        "0:00",
+        "Before you start: what to decide"
+      ],
+      [
+        "1:40",
+        "Products, variants and photos"
+      ],
+      [
+        "4:20",
+        "Payment gateway set-up"
+      ],
+      [
+        "6:50",
+        "GST invoices and shipping"
+      ],
+      [
+        "9:30",
+        "Test orders and refunds"
+      ],
+      [
+        "11:30",
+        "Launch and first-week checks"
+      ]
+    ],
+    "ladder_text": "Every stage of building an online store."
+  },
+  "documents": {
+    "label": "What we need from you",
+    "title": "What to send, by type of seller",
+    "group_label": "Type of seller",
+    "groups": [
+      {
+        "key": "proprietor",
+        "label": "Proprietor",
+        "items": [
+          "PAN of the owner. Do not send Aadhaar to us: you enter it yourself in the gateway's KYC",
+          "Bank account name and details, ready for the gateway KYC (no need to send a cancelled cheque to us)",
+          "GSTIN, if registered, or confirmation that you are not",
+          "Product spreadsheet with prices, GST rate and HSN codes",
+          "Product photos",
+          "Logo, shipping rules and return policy"
+        ]
+      },
+      {
+        "key": "firm",
+        "label": "Firm or LLP",
+        "items": [
+          "PAN of the firm or LLP",
+          "Partnership deed or LLP agreement",
+          "ID proof of partners and the person signing",
+          "Bank account in the firm's name",
+          "GST certificate and business address proof",
+          "Product list, photos, logo and policies"
+        ]
+      },
+      {
+        "key": "company",
+        "label": "Company",
+        "items": [
+          "PAN, certificate of incorporation, MOA and AOA",
+          "ID proof of directors, and a board resolution for the signatory",
+          "Current account in the company's name",
+          "GST certificate and address proof",
+          "Product list, photos, logo and policies",
+          "Existing website or marketplace links, if any"
+        ]
+      },
+      {
+        "key": "not-yet",
+        "label": "Not set up yet",
+        "items": [
+          "What you plan to sell, and roughly how many products",
+          "Rough product photos and prices",
+          "Whether you will be a proprietor, firm or company (we can point you to our registration pages)",
+          "Logo, if you have one",
+          "Where you will ship, and the return rules you have in mind",
+          "Whether you need GST registration (we can help you check)"
+        ]
+      }
+    ],
+    "foot": "Payment gateways ask for their own set of documents. Send us what you have, and we show you what is missing. Never send passwords, OTPs or card details. We do not need them."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You approve each one.",
+    "items": [
+      [
+        "Free call and quote",
+        "We note your products, volumes and goals, and give a fixed quote."
+      ],
+      [
+        "Design and catalogue",
+        "You approve the store design. We set up categories and upload your products."
+      ],
+      [
+        "Payments, GST and shipping",
+        "We connect your gateway, set up GST invoices and link a shipping service. You complete the gateway KYC."
+      ],
+      [
+        "Test orders",
+        "We place real test orders through payment, invoice, shipping and refund."
+      ],
+      [
+        "Launch and handover",
+        "We go live and give you the logins, a training session and a short store guide."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We build the store from catalogue to first order.",
+    "heading_muted": "You complete the gateway KYC.",
+    "rows": [
+      [
+        "Store design and build",
+        "A mobile-first store in your branding, on a platform chosen to fit your catalogue and budget."
+      ],
+      [
+        "Payments",
+        "Gateway integration for UPI, cards and net banking, and cash on delivery if you want it. You open the gateway account in your name."
+      ],
+      [
+        "GST invoices and orders",
+        "Invoices with your GSTIN, HSN codes, and CGST, SGST or IGST as needed, plus order and stock tracking."
+      ],
+      [
+        "Launch and training",
+        "End-to-end test orders, a session on running the store, and the policy pages a store needs."
+      ]
+    ],
+    "not_included": [
+      "Gateway, platform and plugin fees paid to those providers",
+      "Product photography and writing descriptions for large catalogues",
+      "Ongoing marketing and ads",
+      "Legal review of your policies"
+    ],
+    "figures": [
+      [
+        "UPI",
+        "the payment method most Indian shoppers expect"
+      ],
+      [
+        "3–10",
+        "weeks to launch, depending on catalogue and approvals"
+      ],
+      [
+        "100%",
+        "of the store data and logins handed to you"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a package.",
+    "heading_muted": "Gateway fees and hosting are extra.",
+    "items": [
+      {
+        "name": "Starter store",
+        "price": "₹29,999",
+        "items": [
+          "Up to 50 products",
+          "Size and colour variants",
+          "UPI, card, net banking and cash on delivery checkout",
+          "GST invoices",
+          "Shipping set-up with a courier or aggregator account",
+          "Policy pages"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Growth store",
+        "price": "₹59,999",
+        "items": [
+          "Up to 500 products",
+          "Advanced variants, filters and coupons",
+          "Shipping aggregator integration with tracking",
+          "Abandoned cart reminders",
+          "Sales and stock reports"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Custom store",
+        "price": "On quote",
+        "items": [
+          "B2B pricing, subscriptions or multi-seller",
+          "Integrations with your systems",
+          "Discovery sprint first",
+          "Phased delivery"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "store-60",
+      "title": "An online store in 60 seconds",
+      "hook": "What you need to sell online",
+      "length": "0:58",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "own-or-market",
+      "title": "Own store or marketplace?",
+      "hook": "Pros and cons of each",
+      "length": "0:52",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "catalogue",
+      "title": "Prepare your product list",
+      "hook": "The spreadsheet that saves weeks",
+      "length": "0:50",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "gateway",
+      "title": "Opening a payment gateway account",
+      "hook": "What they ask for",
+      "length": "1:00",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "gst-inv",
+      "title": "GST invoices for your store",
+      "hook": "What every invoice shows",
+      "length": "0:55",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "cod",
+      "title": "Cash on delivery: yes or no?",
+      "hook": "Check your returns first",
+      "length": "0:45",
+      "image": "hero-image.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Marketplace or your own store: how to decide",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Opening a payment gateway account: a checklist",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "GST invoices for online sellers",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Cash on delivery: the real cost",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to photograph products with a phone",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Rules every online seller should show on the store",
+      "read_time": "6 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on selling online in India, and the complete guide.",
+  "guide": {
+    "title": "Everything about building an online store",
+    "intro": "Marketplace or own store, payment gateways, GST invoices, consumer rules, shipping, cost and what comes after launch. Tap a question to open it.",
+    "reviewed": "Reviewed by [Development lead name, role] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. Razorpay",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "build",
+        "label": "Building the store"
+      },
+      {
+        "key": "rules",
+        "label": "Payments, GST and law"
+      },
+      {
+        "key": "cost",
+        "label": "Cost and time"
+      },
+      {
+        "key": "after",
+        "label": "After launch"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "own-store",
+        "label": "Own store or marketplace",
+        "question": "Should I sell on my own store or on Amazon and Flipkart?",
+        "topic": "basics",
+        "body": "<p>A marketplace brings ready buyers, but it takes a commission, sets the rules, and owns the customer relationship. Your own store costs more to start and you must bring the visitors, but you keep the brand, the customer list and the margin.</p><p>Many sellers do both: marketplaces for reach, their own store for repeat customers and direct orders from WhatsApp, Instagram and search.</p><p class=\"inline-cta\">Unsure which route fits? <a href=\"#enquire\">Ask our development team</a>, it is free.</p>",
+        "watch": "store-60"
+      },
+      {
+        "id": "what-store-needs",
+        "label": "What an online store needs",
+        "question": "What does an online store need to work?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li>A product catalogue with clear photos, prices and descriptions</li><li>A cart and a checkout that works well on a phone</li><li>Online payment: UPI, cards, net banking and, if you want it, cash on delivery</li><li>Order management: status, invoices, cancellations, returns and refunds</li><li>Stock tracking, so you do not sell what you do not have</li><li>Shipping: rates, pincode checks and tracking</li><li>Policy pages: shipping, returns and refunds, privacy, terms, and contact details</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "platform",
+        "label": "Hosted platform or custom store",
+        "question": "Which platform should my store use?",
+        "topic": "basics",
+        "body": "<p>Hosted platforms and open-source store software cover most small and mid-sized shops. They give you a tested cart, checkout and admin panel, so the build is faster and cheaper. A fully custom store makes sense for unusual needs: very large catalogues, complex pricing, or deep links with your own systems.</p><p>The best choice depends on your product count, how often you change things and who will run the store. We recommend a platform after the first call. Ask any developer what you will pay each year in platform fees, plugins and hosting, not only the build.</p>",
+        "watch": null
+      },
+      {
+        "id": "features",
+        "label": "Features that matter",
+        "question": "Which features should I ask for?",
+        "topic": "build",
+        "body": "<ul class=\"g-list\"><li>Product variants: size, colour, weight</li><li>Search and filters that work on a phone</li><li>Coupons and free-shipping thresholds</li><li>Guest checkout, so buyers need not create an account</li><li>Abandoned cart reminders by email or WhatsApp</li><li>Customer accounts with order history</li><li>Reports: best sellers, sales by day, stock left</li></ul><p>Start with the basics and add features once orders come in. A long wishlist delays launch.</p>",
+        "watch": null
+      },
+      {
+        "id": "catalogue",
+        "label": "Product data",
+        "question": "How should I prepare my product list?",
+        "topic": "build",
+        "body": "<p>Prepare one spreadsheet with a row per product or variant. Columns: name, description, category, price, GST rate, HSN code, stock, weight, and photo file names. Clean data at the start saves days.</p><p>Good photos sell. Use a plain background, good light and the same size for every product. Photos taken on a recent phone are fine if they are sharp.</p><p class=\"inline-cta\">Need help preparing the list? <a href=\"#enquire\">Ask our development team</a>, it is free.</p>",
+        "watch": "catalogue"
+      },
+      {
+        "id": "payment-gateways",
+        "label": "Payment gateways",
+        "question": "How do online payments work?",
+        "topic": "rules",
+        "body": "<p>A payment gateway is the service that takes a customer's payment securely and sends the money to your bank account. Well-known Indian gateways include Razorpay, PhonePe Payment Gateway, Cashfree, PayU and CCAvenue. Customers pay by UPI, cards, net banking or wallets, and you receive the money, less the gateway's fee, in your bank account after a settlement period.</p><p>Fees, settlement time and features differ by gateway, and they change, so compare current terms before choosing. Pay particular attention to the fee for each payment method, the settlement period, and refund handling.</p><p class=\"key-fact\"><strong>Key fact:</strong> Your store should never store card numbers. A good gateway shows its own secure payment page or form, so card data does not pass through your server.</p>",
+        "watch": null
+      },
+      {
+        "id": "gateway-onboarding",
+        "label": "Getting a gateway account",
+        "question": "What do I need to open a payment gateway account?",
+        "topic": "rules",
+        "body": "<p>Gateways check who you are before they let you accept money. Requirements vary by gateway and business type, and you complete the process in your own name on their site. In general expect to provide:</p><ul class=\"g-list\"><li>PAN of the owner, or of the firm or company</li><li>Identity proof of the owner or directors, and Aadhaar-based or video KYC</li><li>A bank account whose name matches your business details</li><li>Proof of business, such as a GST certificate or Udyam registration, and proof of address. The exact list depends on your business type</li><li>Your website or app, with working product pages, prices and contact details</li></ul><p>Approval depends on the gateway and its banking partners, so timing varies from a few days to longer. Gateways often ask for policy pages such as shipping and refunds. Check your gateway dashboard for the current list. We can sit with you through the process, but KYC is yours to submit.</p>",
+        "watch": "gateway"
+      },
+      {
+        "id": "upi",
+        "label": "UPI and cash on delivery",
+        "question": "Should I offer UPI and cash on delivery?",
+        "topic": "rules",
+        "body": "<p>UPI is the most common way Indian shoppers pay online, so every store should offer it. Cards and net banking cover the rest.</p><p>Cash on delivery (COD) raises orders, but also raises returns and refused parcels, and you pay shipping both ways when a parcel is refused. Many sellers charge a small COD fee, or offer COD only for small orders or trusted pincodes. Decide with your own return numbers, not guesses.</p>",
+        "watch": null
+      },
+      {
+        "id": "gst-invoices",
+        "label": "GST on an online store",
+        "question": "What GST rules apply to an online store?",
+        "topic": "rules",
+        "body": "<p>If you sell goods across states, or through marketplaces, you generally must be registered for GST whatever your turnover. A store that sells only goods within its own state and stays under the limit may not need it. See our GST registration page to check.</p><p>Once registered, each order needs a proper tax invoice: your GSTIN, the invoice number and date, buyer details, HSN code, taxable value, tax rate and amount, with CGST and SGST for sales within your state and IGST for sales to another state. A good store creates these automatically. Businesses above a turnover threshold must also issue e-invoices, so check the current threshold with your accountant.</p><p class=\"inline-cta\">Want the store to produce correct GST invoices? <a href=\"#enquire\">Ask our development team</a>, it is free.</p>",
+        "watch": null
+      },
+      {
+        "id": "consumer-law",
+        "label": "Rules for online sellers",
+        "question": "What consumer rules apply to an e-commerce store?",
+        "topic": "rules",
+        "body": "<p>The Consumer Protection (E-Commerce) Rules, 2020 apply to sellers who sell online. In general terms, your store should clearly show:</p><ul class=\"g-list\"><li>Your business name, address and contact details</li><li>The name and contact details of a grievance officer, and a way to complain</li><li>The total price, including all taxes and charges, before payment</li><li>Return, refund, exchange and warranty terms</li><li>The country of origin of goods</li></ul><p>This is general information, not legal advice. Check the current rules or ask a lawyer for your case.</p>",
+        "watch": null
+      },
+      {
+        "id": "privacy",
+        "label": "Customer data and DPDP",
+        "question": "How do I handle customer data legally?",
+        "topic": "rules",
+        "body": "<p>A store collects names, phone numbers, addresses and order history. The Digital Personal Data Protection Act, 2023 applies. The DPDP Rules were notified on 13 November 2025, and most business duties start in stages, around 18 months later, about May 2027. Confirm the current position, because dates and details can change.</p><p>In practice: collect only what you need, tell customers why in plain language, ask for consent for marketing messages separately, publish a privacy policy, let customers correct or delete their data, and keep it secure. Take care before using customer numbers for WhatsApp promotions without consent.</p>",
+        "watch": null
+      },
+      {
+        "id": "whatsapp",
+        "label": "WhatsApp for orders",
+        "question": "How can WhatsApp work with my store?",
+        "topic": "build",
+        "body": "<p>Simple options are free: a chat button on every product page, and a share link for each product. For order updates sent automatically, you need the WhatsApp Business API through an approved provider. Meta charges for messages by category and you need approved templates. A small store can start with the free options and add the API once volumes justify it.</p>",
+        "watch": null
+      },
+      {
+        "id": "shipping",
+        "label": "Shipping",
+        "question": "How does shipping work?",
+        "topic": "build",
+        "body": "<p>Most small stores use a shipping aggregator that connects several courier companies. The store sends the order details, you print the label, and the courier collects it. Tracking links go to the customer.</p><p>Decide your shipping rules first: free over a certain order value, flat rate, or by weight and pincode. Also decide how you pack, who pays for returns, and how long you hold stock for an order.</p>",
+        "watch": null
+      },
+      {
+        "id": "security",
+        "label": "Security",
+        "question": "How is an online store kept secure?",
+        "topic": "rules",
+        "body": "<ul class=\"g-list\"><li>HTTPS on the whole store, not only the checkout</li><li>A payment gateway that handles card data, so you do not store it</li><li>Updates for the platform and plugins, which are the usual way stores get hacked</li><li>Admin accounts with two-step login and strong passwords</li><li>Regular backups and a tested restore</li><li>Alerts for failed logins and unusual orders</li></ul><p>Fraud also matters. Watch for orders with mismatched details and very large COD orders, and check before shipping them.</p>",
+        "watch": null
+      },
+      {
+        "id": "cost",
+        "label": "Cost",
+        "question": "How much does an e-commerce website cost?",
+        "topic": "cost",
+        "body": "<p>A basic store on a ready platform often costs about ₹30,000 to ₹60,000 to build in the Ranchi market. Larger catalogues, custom features and integrations cost more. MMDAI's packages start at ₹29,999 plus GST, shown above.</p><p>Plan for running costs as well:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Cost</th><th scope=\"col\">How often</th></tr></thead><tbody><tr><td>Store build</td><td>One time</td></tr><tr><td>Domain and hosting</td><td>Yearly</td></tr><tr><td>Platform or plugin fees</td><td>Monthly or yearly, if any</td></tr><tr><td>Payment gateway fees</td><td>A percentage of each online payment, varies by method</td></tr><tr><td>Shipping</td><td>Per order</td></tr><tr><td>Maintenance</td><td>Monthly or as needed</td></tr></tbody></table></div>",
+        "watch": null
+      },
+      {
+        "id": "timeline",
+        "label": "Timeline",
+        "question": "How long does it take to build a store?",
+        "topic": "cost",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Store size</th><th scope=\"col\">Typical time</th></tr></thead><tbody><tr><td>Up to 50 products, standard features</td><td>3–5 weeks</td></tr><tr><td>Up to 500 products, shipping and coupons</td><td>6–10 weeks</td></tr><tr><td>Custom features</td><td>Agreed after discovery</td></tr></tbody></table></div><p>Product data, photos and payment gateway approval often set the pace. Start the gateway KYC early.</p>",
+        "watch": null
+      },
+      {
+        "id": "ownership",
+        "label": "Who owns the store",
+        "question": "Who owns my store, data and code?",
+        "topic": "rules",
+        "body": "<p>Under the Indian Copyright Act, 1957, a developer who is not your employee generally keeps the copyright unless a written agreement assigns it. Put it in the contract: you should own the store design and your customer and order data, and hold the admin logins, domain and hosting.</p><p>If the store runs on a hosted platform, you subscribe to it in your own name. Third-party themes and plugins carry their own licences. This is general information, not legal advice.</p><p><strong>At MMDAI:</strong> On full payment we assign copyright in the code we write for you, in writing. Third-party and open-source parts keep their own licences. Your customer and order data stay yours.</p>",
+        "watch": null
+      },
+      {
+        "id": "launch-grow",
+        "label": "Launch and growth",
+        "question": "What happens after the store goes live?",
+        "topic": "after",
+        "body": "<p>We test the whole path with real payments before launch: browse, add to cart, pay, receive an invoice, ship, and refund. After launch, the work is bringing buyers: Google search, Google Merchant listings, Instagram, WhatsApp, and email to past customers.</p><p>Review your numbers weekly in the first months: visitors, add-to-cart rate, orders and abandoned carts. Fix the page where buyers drop off.</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Final checklist",
+        "question": "Final checklist before you start",
+        "topic": "after",
+        "body": "<ul class=\"g-list\"><li>GST status and GSTIN, if you have one</li><li>Bank account in your business name</li><li>Product spreadsheet and photos</li><li>Shipping and return rules</li><li>Documents for the payment gateway</li><li>Logo, brand colours and contact details</li><li>A person who approves changes and handles orders</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "How much does an online store cost?",
+      "Our Starter store is ₹29,999 plus GST for up to 50 products, and the Growth store is ₹59,999 for up to 500. Gateway fees, domain and hosting are extra."
+    ],
+    [
+      "How long does it take?",
+      "About 3–5 weeks for a Starter store and 6–10 for a Growth store, once products, photos and gateway approval are ready."
+    ],
+    [
+      "Which payment gateway should I use?",
+      "Razorpay, PhonePe, Cashfree, PayU and CCAvenue are all used in India. Fees and settlement terms differ and change, so we compare current terms with you."
+    ],
+    [
+      "Do I need GST to sell online?",
+      "If you sell goods to other states or through marketplaces, generally yes. We can help you check, and our taxation team can register you."
+    ],
+    [
+      "Can the store make GST invoices?",
+      "Yes. Each order gets a tax invoice with your GSTIN, HSN code and the right CGST, SGST or IGST."
+    ],
+    [
+      "Can I offer cash on delivery?",
+      "Yes. We can set it up, with an optional COD fee. Look at your return rates before offering it on every order."
+    ],
+    [
+      "Will I own the store and its data?",
+      "Yes. The domain, hosting or platform subscription and customer data are in your name. On full payment we assign copyright in the code we write for you, in writing. Third-party and open-source parts keep their own licences. Ownership is written into the agreement."
+    ],
+    [
+      "Can I manage products and orders myself?",
+      "Yes. We train you on the admin panel, and a maintenance plan is available if you want us to do it."
+    ],
+    [
+      "Can I connect WhatsApp?",
+      "Yes. A chat button is free. Automated order messages use the WhatsApp Business API through a provider, which is paid."
+    ],
+    [
+      "Does the store comply with data protection law?",
+      "We build in a privacy policy, consent for marketing and secure handling of data, in line with the DPDP Act. For legal advice, consult a lawyer."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Business website development",
+      "text": "Brochure sites that bring enquiries",
+      "href": "business-website-development.html"
+    },
+    {
+      "title": "Website maintenance and support",
+      "text": "Updates, backups and fixes every month",
+      "href": "website-maintenance-and-support.html"
+    },
+    {
+      "title": "Web application development",
+      "text": "Logins, dashboards and workflows",
+      "href": "web-application-development.html"
+    },
+    {
+      "title": "GST registration",
+      "text": "Needed to sell across states",
+      "href": "gst-registration-improved.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Monthly returns for your store sales",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for GST and ITR",
+      "href": "bookkeeping-and-accounting.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Opening a Razorpay or PhonePe account",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Product data template for your store",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "GST for online sellers",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Shipping options for small stores",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Return and refund policy: what to write",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Online store development in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "E-commerce website in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Shopping website cost in India",
+      "href": "#"
+    },
+    {
+      "title": "Sell online from Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Website with Razorpay",
+      "href": "#"
+    },
+    {
+      "title": "UPI payment on website",
+      "href": "#"
+    },
+    {
+      "title": "E-commerce for a small shop",
+      "href": "#"
+    },
+    {
+      "title": "Store with GST invoice",
+      "href": "#"
+    },
+    {
+      "title": "Online store in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "Own store vs marketplace",
+      "href": "#"
+    },
+    {
+      "title": "WhatsApp ordering website",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start your online store today.",
+    "text": "Tell us what you sell. Our Ranchi development team calls you back within one working day."
+  },
+  "form": {
+    "title": "Get your store quote",
+    "sub": "Your name and number. Our development team calls you within one working day.",
+    "business_types": [
+      [
+        "proprietor",
+        "Proprietor"
+      ],
+      [
+        "firm",
+        "Firm or LLP"
+      ],
+      [
+        "company",
+        "Company"
+      ],
+      [
+        "not-yet",
+        "Not set up yet"
+      ]
+    ],
+    "service_options": [
+      "Starter store",
+      "Growth store",
+      "Custom store",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Fixed quote before we start",
+      "You own the store and data; copyright assigned on full payment",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your business files and credentials, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about online stores",
+    "sub": "Answers about e-commerce websites. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      2,
+      3,
+      6
+    ]
+  }
+}

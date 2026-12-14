@@ -1,0 +1,843 @@
+{
+  "service": "Coal logistics coordination",
+  "seo": {
+    "title": "Coal Transport and Dispatch, Jharkhand | MMDAI",
+    "description": "Coal movement from mine or siding to your plant by road or rail, with e-way bills, weighbridge records and tracking. Jharkhand desk, across India.",
+    "noindex": true
+  },
+  "cta": "Request a quote",
+  "hero": {
+    "title": "Coal logistics coordination",
+    "title_muted": "from loading point to your gate.",
+    "promise": "For plants that need coal moved, whether you buy it from us or elsewhere. We plan the movement, arrange the transport, keep the paperwork in order and tell you where each lot is.",
+    "facts": [
+      [
+        "Our price",
+        "On quote <small>per tonne, by route</small>"
+      ],
+      [
+        "Modes",
+        "Road and rail <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "Time to quote",
+        "1 working day <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "Loading point, delivery address, quantity, schedule"
+      ]
+    ],
+    "urgency": "Coal over <strong>₹50,000</strong> in value needs an e-way bill to move. The seller or the transporter makes it, so check who will before the truck is loaded."
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Road, rail or both?",
+    "intro": "Three quick questions. See what mode and plan fit your coal movement.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "qty",
+        "legend": "1. How much moves at a time?",
+        "options": [
+          [
+            "trucks",
+            "A few truckloads"
+          ],
+          [
+            "many",
+            "Many trucks a day"
+          ],
+          [
+            "rake",
+            "A full rake"
+          ]
+        ],
+        "summary_prefix": "per dispatch"
+      },
+      {
+        "name": "siding",
+        "legend": "2. Do you have a rail siding?",
+        "options": [
+          [
+            "own",
+            "Yes, at my plant"
+          ],
+          [
+            "near",
+            "A railway station or goods shed nearby"
+          ],
+          [
+            "none",
+            "No"
+          ]
+        ],
+        "summary_prefix": "rail access"
+      },
+      {
+        "name": "coal",
+        "legend": "3. Whose coal is being moved?",
+        "options": [
+          [
+            "ours",
+            "Coal bought from MMDAI"
+          ],
+          [
+            "yours",
+            "Coal I bought elsewhere"
+          ]
+        ],
+        "summary_prefix": "coal"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "qty": [
+            "rake"
+          ],
+          "siding": [
+            "none"
+          ]
+        },
+        "result": "no",
+        "verdict": "A full rake needs a siding or goods shed.",
+        "text": "A rake cannot be unloaded without rail access. Consider road from the nearest railhead, or part loads. We check which stations can handle coal near you."
+      },
+      {
+        "when": {
+          "qty": [
+            "rake"
+          ],
+          "siding": [
+            "own"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, plan a rake movement.",
+        "text": "We plan booking, loading, transit and unloading with you, and the records at each step."
+      },
+      {
+        "when": {
+          "qty": [
+            "rake"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Possible, through a nearby goods shed.",
+        "text": "Whether a rake can be received depends on the station. We check it, and plan the road link from the station to your plant."
+      },
+      {
+        "when": {
+          "coal": [
+            "yours"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, we can coordinate movement of your coal.",
+        "text": "Tell us the loading point, quantity and your supplier's lifting rules. [Coordination-only terms]"
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "Yes, road movement fits.",
+        "text": "We arrange trucks, e-way bills and weighbridge slips, and share the status of each lot."
+      }
+    ],
+    "yes_button": "Request a quote",
+    "other_button": "Talk to the coal desk",
+    "wait": "Answer all three to see what applies to you.",
+    "note": "General guidance, not a commitment to move your coal. Routes and rates are confirmed on the quote."
+  },
+  "video": {
+    "key": "logistics-explained",
+    "title": "How a coal dispatch is coordinated, truck by truck",
+    "hook": "Full explainer",
+    "length": "10:15",
+    "image": "divisions/coal-trading.webp",
+    "heading": "Watch a dispatch from loading to gate,",
+    "heading_muted": "with every slip and bill it needs.",
+    "cta_lead": "Need coal moved?",
+    "chapters": [
+      [
+        "0:00",
+        "Road or rail: how to choose"
+      ],
+      [
+        "1:30",
+        "Loading, weighbridge and the challan"
+      ],
+      [
+        "3:30",
+        "The e-way bill step by step"
+      ],
+      [
+        "5:30",
+        "Tracking a lot in transit"
+      ],
+      [
+        "7:15",
+        "Unloading, gate weight and sampling"
+      ],
+      [
+        "9:00",
+        "Records for invoices and disputes"
+      ]
+    ],
+    "ladder_text": "Each document and check, from loading point to your gate.",
+    "kicker": "MMDAI coal trading desk · Explainer"
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "What a buyer provides",
+    "group_label": "Buyer type",
+    "groups": [
+      {
+        "key": "power",
+        "label": "Power or captive plant",
+        "items": [
+          "GSTIN and PAN",
+          "Delivery address and gate timings",
+          "Weighbridge capacity and unloading arrangement",
+          "Siding details, if a rake",
+          "Contact for gate and stores"
+        ]
+      },
+      {
+        "key": "sponge-steel",
+        "label": "Sponge iron or steel",
+        "items": [
+          "GSTIN and PAN",
+          "Delivery address, gate timings and yard details",
+          "Weighbridge capacity",
+          "Siding details, if a rake",
+          "Coal specification the lot must match"
+        ]
+      },
+      {
+        "key": "cement",
+        "label": "Cement",
+        "items": [
+          "GSTIN and PAN",
+          "Delivery address and siding details",
+          "Weighbridge capacity",
+          "Gate rules and vehicle entry permissions"
+        ]
+      },
+      {
+        "key": "brick",
+        "label": "Brick kiln",
+        "items": [
+          "GSTIN and PAN",
+          "Delivery address and road access for heavy trucks",
+          "Whether a weighbridge is nearby",
+          "Unloading arrangement"
+        ]
+      },
+      {
+        "key": "other",
+        "label": "Other buyer",
+        "items": [
+          "GSTIN and PAN",
+          "Delivery address and gate timings",
+          "Quantity and schedule",
+          "Unloading arrangement"
+        ]
+      }
+    ],
+    "foot": "For coal bought elsewhere, add the supplier's delivery order or lifting permission. Photos or scans on WhatsApp are enough."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps from order to gate.",
+    "items": [
+      [
+        "Share the movement",
+        "Loading point, delivery address, quantity and schedule."
+      ],
+      [
+        "We plan the route",
+        "Road, rail or both, with transit time and cost."
+      ],
+      [
+        "Loading and papers",
+        "Trucks are loaded, weighed and sent with a tax invoice, e-way bill and challan."
+      ],
+      [
+        "Tracking",
+        "You get the status of each lot. [Tracking method]"
+      ],
+      [
+        "Gate and records",
+        "Weight is taken at your gate. We file the slips for billing and disputes."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "Movement planned, papers in order.",
+    "heading_muted": "You know where the lot is.",
+    "rows": [
+      [
+        "Route and mode planning",
+        "We compare road and rail on cost, time and your site, and plan loading to match your unloading capacity."
+      ],
+      [
+        "Transport arrangement",
+        "We arrange transporters for the route [Transport arrangement model] and brief them on weighbridge and gate rules. Each lot comes with [Origin documents per lot: for example the mine or siding challan and delivery order]."
+      ],
+      [
+        "Paperwork",
+        "Tax invoice, e-way bill, challan and weighbridge slips are prepared for each lot."
+      ],
+      [
+        "Tracking and records",
+        "Status updates from loading to unloading [Tracking method], and the slips kept for billing and disputes."
+      ]
+    ],
+    "not_included": [
+      "Unloading, stacking and yard handling at your site",
+      "Demurrage or wharfage caused by delay at your siding",
+      "Insurance, unless added on the quote"
+    ],
+    "figures": [
+      [
+        "₹50,000",
+        "consignment value above which an e-way bill is needed"
+      ],
+      [
+        "200 km",
+        "one day of e-way bill validity per 200 km or part"
+      ],
+      [
+        "3,500–4,000 t",
+        "size of a typical coal rake, depending on wagons"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick how we help.",
+    "heading_muted": "Freight is quoted per tonne by route.",
+    "items": [
+      {
+        "name": "Road dispatch coordination",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "Trucks arranged by route",
+          "E-way bill and slips",
+          "Lot status updates"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Delivered coal with logistics",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "Coal and freight in one delivered price",
+          "Weighbridge records",
+          "Quality checks as agreed"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Rake planning",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "Rail booking plan. [Who books the rake: us or you]",
+          "Siding and unloading plan",
+          "Demurrage watch"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "logi-60",
+      "title": "Coal logistics in 60 seconds",
+      "hook": "Mine to gate, step by step",
+      "length": "0:55",
+      "image": "divisions/coal-trading.webp"
+    },
+    {
+      "key": "road-rail",
+      "title": "Road or rail?",
+      "hook": "What changes with volume",
+      "length": "0:58",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "eway",
+      "title": "E-way bill for coal",
+      "hook": "Value, validity and vehicle changes",
+      "length": "0:50",
+      "image": "divisions/coal-trading.webp"
+    },
+    {
+      "key": "slips",
+      "title": "Four slips to keep",
+      "hook": "Challan, weighbridge, invoice, e-way bill",
+      "length": "0:55",
+      "image": "hero-image.webp"
+    },
+    {
+      "key": "demurrage",
+      "title": "Demurrage explained",
+      "hook": "Why a late rake costs money",
+      "length": "0:45",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "monsoon",
+      "title": "Coal in the monsoon",
+      "hook": "Roads, wet coal and delays",
+      "length": "1:00",
+      "image": "divisions/taxation.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "E-way bill for coal: a short guide",
+      "read_time": "4 min read",
+      "href": "#"
+    },
+    {
+      "title": "Rake or road: how to choose",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "What to check at your weighbridge",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Transit loss and how to agree it",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Demurrage and wharfage in plain words",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Moving coal in the monsoon",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on movement, e-way bills and weighbridges, and the complete guide.",
+  "guide": {
+    "title": "Everything about moving coal",
+    "intro": "How coal moves by road and rail, the papers it needs, how weight and moisture are settled, and how to plan a dispatch. Tap a question to open it.",
+    "search_placeholder": "Search the guide, e.g. e-way bill",
+    "topics": [
+      {
+        "key": "modes",
+        "label": "Road and rail"
+      },
+      {
+        "key": "papers",
+        "label": "Paperwork"
+      },
+      {
+        "key": "weight",
+        "label": "Weight and losses"
+      },
+      {
+        "key": "plan",
+        "label": "Planning a dispatch"
+      },
+      {
+        "key": "tax",
+        "label": "Tax and payment"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-coordination",
+        "label": "What logistics coordination means",
+        "question": "What does coal logistics coordination include?",
+        "topic": "modes",
+        "body": "<p>It means planning the movement of coal from the loading point to your gate, arranging the transport, keeping the paperwork in order, and keeping you informed.</p><p>It does not mean we own the trucks or wagons. We coordinate transporters and the railway process, and keep the plan and the records. [Liability terms for the plan and records]. [Transport arrangement model]</p>",
+        "watch": "logistics-explained"
+      },
+      {
+        "id": "road-vs-rail",
+        "label": "Road or rail",
+        "question": "Should coal go by road or rail?",
+        "topic": "modes",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\"></th><th scope=\"col\">Road</th><th scope=\"col\">Rail</th></tr></thead><tbody><tr><td>Best for</td><td>Short distance, smaller lots</td><td>Long distance, large steady volume</td></tr><tr><td>Lot size</td><td>Tens of tonnes per truck</td><td>A rake of about 3,500–4,000 tonnes, depending on wagons</td></tr><tr><td>Needs</td><td>Road access, weighbridge</td><td>Siding or goods shed, rail booking</td></tr><tr><td>Main risks</td><td>Monsoon roads, breakdowns, overloading</td><td>Allotment delays, demurrage</td></tr><tr><td>Flexibility</td><td>High</td><td>Lower</td></tr></tbody></table></div>",
+        "watch": "road-rail"
+      },
+      {
+        "id": "road-detail",
+        "label": "Moving coal by road",
+        "question": "How does road movement work?",
+        "topic": "modes",
+        "body": "<ol class=\"g-steps\"><li>The truck reports to the loading point and is weighed empty</li><li>Coal is loaded and the truck is weighed again</li><li>A challan, tax invoice and e-way bill travel with it</li><li>The truck is covered to reduce dust and loss</li><li>At your gate, it is weighed again and unloaded</li></ol><p>Overloading is penalised in many states, and loading limits are enforced on public roads. Weigh before leaving.</p>",
+        "watch": null
+      },
+      {
+        "id": "rail-detail",
+        "label": "Moving coal by rail",
+        "question": "How does rail movement work?",
+        "topic": "modes",
+        "body": "<p>Coal moves in rakes of open wagons. The consignor books through the railway's freight system, wagons are placed at the siding, loaded and weighed, and a railway receipt (RR) is issued. The rake runs to your siding or goods shed, where it is unloaded within the free time.</p><p>Plan loading and unloading together. A rake held beyond the free time attracts demurrage, and goods left too long at a station attracts wharfage.</p>",
+        "watch": "demurrage"
+      },
+      {
+        "id": "rake-needs",
+        "label": "Receiving a rake",
+        "question": "What do I need to receive a rake?",
+        "topic": "modes",
+        "body": "<ul class=\"g-list\"><li>A siding or access to a goods shed that handles coal</li><li>Rail booking and a freight account with the railway</li><li>Unloading capacity: labour or machines, so the rake clears within free time</li><li>A weighbridge, or the railway's weight, with a way to resolve differences</li><li>A yard with storage for the lot</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "eway-bill",
+        "label": "E-way bill",
+        "question": "Do I need an e-way bill to move coal?",
+        "topic": "papers",
+        "body": "<p>Yes, when the value of the consignment is above ₹50,000. It is generated on the e-way bill portal. Part A holds the invoice details and Part B the vehicle number. Validity is one day for every 200 km or part of it, and it can be extended in a short window around expiry.</p><p>The seller or the transporter normally generates it. If the truck changes, Part B is updated. Businesses above the notified turnover limit also need an e-invoice first. Penalty for moving without one can include a fine and detention of the vehicle.</p><p class=\"key-fact\"><strong>Key fact:</strong> check who generates the e-way bill before loading. A truck without one at the gate can be held.</p><p>Movement to another state needs an interstate e-way bill, and the sale carries IGST.</p>",
+        "watch": "eway"
+      },
+      {
+        "id": "documents-move",
+        "label": "Papers that travel with coal",
+        "question": "What documents travel with a coal truck?",
+        "topic": "papers",
+        "body": "<ul class=\"g-list\"><li>GST tax invoice with the HSN code (2701 for coal)</li><li>E-way bill</li><li>Challan or delivery order from the supplier</li><li>Weighbridge slip at loading</li><li>Lorry receipt from the transporter</li><li>For rail: the railway receipt (RR)</li></ul>",
+        "watch": "slips"
+      },
+      {
+        "id": "records",
+        "label": "Keeping records",
+        "question": "What records should I keep?",
+        "topic": "papers",
+        "body": "<p>Keep, for each lot: invoice, e-way bill, challan, both weighbridge slips, the lorry or railway receipt, the sealed samples and any test report. Matching them is how a weight or quality dispute is settled.</p><p>Records also support input tax credit claims and the audit trail for tax. Keep them as long as your tax adviser says, usually several years.</p>",
+        "watch": null
+      },
+      {
+        "id": "weighbridge",
+        "label": "Weighbridge",
+        "question": "What should I check at the weighbridge?",
+        "topic": "weight",
+        "body": "<ul class=\"g-list\"><li>It is verified and stamped under the Legal Metrology rules</li><li>Weigh empty and loaded, on the same bridge where possible</li><li>Weights are recorded on a printed slip with date, vehicle number and time</li><li>The same vehicle is weighed at both ends</li><li>Slips from loading and gate are compared lot by lot</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "transit-loss",
+        "label": "Transit loss",
+        "question": "How much coal is lost in transit?",
+        "topic": "weight",
+        "body": "<p>Some loss is normal, from dust, spillage and drying. There can be gains if coal takes up rain. The contract should say which weight is paid for and what allowance applies.</p><p>Cover loads, avoid overloading and use a known route to keep losses down. Theft is possible on long hauls, which is why tracking and seals help.</p>",
+        "watch": null
+      },
+      {
+        "id": "moisture-dispute",
+        "label": "Weight and moisture disputes",
+        "question": "Why do weight and moisture disputes happen?",
+        "topic": "weight",
+        "body": "<p>Coal can be weighed wet at the gate after rain that fell after loading. The buyer then pays for water. Or the buyer's sample is taken from a wet top layer and shows more moisture than the seller's.</p><p>Settle this in the order: where weight is taken, how samples are drawn and sealed, which lab is final, and what discount applies to extra moisture. See our testing page.</p><p class=\"inline-cta\">Want these terms written into your order? <a href=\"#enquire\">Request a quote</a>, it is free.</p><p>Remedy terms for the order: [Claim window: claims within __ days of delivery]. [Lab appointment policy: you name the lab, or we appoint one jointly]. [Who pays the lab]. [Sample split: three parts, buyer, seller and a sealed referee sample]. [Weight paid for: loading or gate weighbridge].</p>",
+        "watch": null
+      },
+      {
+        "id": "tracking",
+        "label": "Tracking",
+        "question": "How is a coal lot tracked?",
+        "topic": "plan",
+        "body": "<p>Tracking can be as simple as the driver's phone location and calls at set points, or as detailed as a GPS unit on each truck. For rail, the railway's freight tracking shows where the rake is.</p><p>We tell you which method applies on each route. [Tracking method] Do not expect live tracking from a vendor who has not stated that it provides it.</p>",
+        "watch": null
+      },
+      {
+        "id": "monsoon",
+        "label": "Monsoon planning",
+        "question": "How does the monsoon affect coal movement?",
+        "topic": "plan",
+        "body": "<p>Heavy rain slows loading at mines and sidings, damages haul roads and raises coal moisture. Plan higher stock before the monsoon, store coal on a firm, drained base and cover it where possible.</p><p>Add buffer days to the schedule and agree who bears delay caused by rain.</p>",
+        "watch": null
+      },
+      {
+        "id": "plan-dispatch",
+        "label": "Planning a dispatch",
+        "question": "How do I plan a coal dispatch?",
+        "topic": "plan",
+        "body": "<ol class=\"g-steps\"><li>Fix quantity, grade and delivery date</li><li>Check your gate, weighbridge and unloading capacity</li><li>Choose the mode and route</li><li>Confirm who generates the e-way bill</li><li>Agree sampling, weighing and tracking</li><li>Confirm payment and the release of the lot</li></ol>",
+        "watch": null
+      },
+      {
+        "id": "cost-factors",
+        "label": "What drives freight cost",
+        "question": "What decides the freight cost of coal?",
+        "topic": "plan",
+        "body": "<ul class=\"g-list\"><li>Distance and route</li><li>Mode: road or rail</li><li>Lot size and loading time</li><li>Fuel and toll costs</li><li>Season and availability of trucks or wagons</li><li>Waiting time at loading or unloading</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "gst-freight",
+        "label": "GST on coal and freight",
+        "question": "What is the GST rate on coal?",
+        "topic": "tax",
+        "body": "<p>Coal (HSN 2701) was taxed at 5% GST plus a compensation cess of ₹400 a tonne. The 56th GST Council raised GST on coal to <strong>18%</strong> and removed the cess, from <strong>22 September 2025</strong>. The Ministry of Coal says the tax burden is now uniform across grades.</p><p class=\"key-fact\"><strong>Key fact:</strong> any old quote or contract that mentions the ₹400 cess is out of date. A registered buyer can claim the 18% GST as input tax credit if the coal is used for taxable business.</p><p>GST on freight is separate and depends on the service. Sales to another state carry IGST instead of CGST and SGST. Confirm rates with your tax adviser before signing a long-term contract.</p>",
+        "watch": null
+      },
+      {
+        "id": "tcs-coal",
+        "label": "TCS on coal",
+        "question": "Is tax collected at source on coal sales?",
+        "topic": "tax",
+        "body": "<p>Section 394 of the Income-tax Act, 2025 requires the seller to collect tax at source (TCS) on the sale of coal, lignite and iron ore: <strong>2%</strong> from 1 April 2026 (earlier 1%). It is shown on the invoice and the buyer can claim it as a credit against income tax.</p><p>No TCS is collected when a buyer who uses the coal for manufacturing, processing or generating power, and not for trading, gives the prescribed end-use declaration. [Declaration form and conditions: confirm against the current Income-tax Rules]</p><p class=\"key-fact\"><strong>Key fact:</strong> our quote shows TCS as 2%, or nil where your declaration is on file.</p>",
+        "watch": null
+      },
+      {
+        "id": "payment",
+        "label": "Payment terms",
+        "question": "How is logistics paid for?",
+        "topic": "tax",
+        "body": "<p>If freight is part of a delivered price, it is paid with the coal. If it is quoted separately, we state the rate per tonne, who pays the transporter and when. Terms are written on the quote: [Payment terms].</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why coordinate coal logistics with MMDAI?",
+        "topic": "tax",
+        "body": "<ul class=\"g-list\"><li><strong>One desk.</strong> Sourcing, quality and movement are coordinated by the same team.</li><li><strong>Papers in order.</strong> Invoice, e-way bill and slips on every lot.</li><li><strong>You know where the lot is.</strong> [Tracking method]</li><li><strong>Limits stated up front.</strong> We say when rail or a route cannot be done.</li></ul><p>We do not own mines, washeries, depots, wagons or trucks. We source from [named suppliers] and coordinate transporters and the railway process.</p>",
+        "watch": null
+      }
+    ],
+    "reviewed": "Reviewed by [Coal trading lead name, role] · Updated 13 Dec 2026"
+  },
+  "faqs": [
+    [
+      "Do you own trucks or wagons?",
+      "We do not own mines, washeries, depots, wagons or trucks. We source from [named suppliers] and coordinate transporters and the railway process. The quote names the supplier and transport arrangement for your lot."
+    ],
+    [
+      "Can you move coal I bought elsewhere?",
+      "Yes, [coordination-only terms]. Send the loading point, quantity and your supplier's lifting rules."
+    ],
+    [
+      "Who generates the e-way bill?",
+      "The seller or the transporter. The quote says which."
+    ],
+    [
+      "Can you track each truck?",
+      "[Tracking method.] We say clearly what tracking is available on your route."
+    ],
+    [
+      "Who pays for demurrage?",
+      "The party responsible for the delay, as set in the order. It is best to agree this before loading."
+    ],
+    [
+      "How is the weight settled?",
+      "By weighbridge slips at loading and at your gate, as the order states. [Weight paid for: loading or gate weighbridge]."
+    ],
+    [
+      "What is the freight rate per tonne?",
+      "It depends on route, mode and lot size. We quote per route."
+    ],
+    [
+      "Do you deliver in Jamshedpur, Dhanbad and Bokaro?",
+      "Yes, [delivery areas]. Tell us your site and we quote the route."
+    ],
+    [
+      "Do you supply outside Jharkhand?",
+      "[Supply outside Jharkhand: states and modes covered, road or rail to your siding]. Sales to another state carry IGST instead of CGST and SGST, and the movement needs an interstate e-way bill. Tell us your state and plant, and we quote the route."
+    ]
+  ],
+  "enquire": {
+    "title": "Plan your coal movement.",
+    "text": "Tell us the loading point, delivery address and quantity. Our coal trading desk calls you back within one working day."
+  },
+  "form": {
+    "title": "Request a logistics quote",
+    "sub": "Your name and number. Our coal trading desk calls you within one working day.",
+    "business_types": [
+      [
+        "power",
+        "Power or captive plant"
+      ],
+      [
+        "sponge-steel",
+        "Sponge iron or steel"
+      ],
+      [
+        "cement",
+        "Cement"
+      ],
+      [
+        "brick",
+        "Brick kiln"
+      ],
+      [
+        "other",
+        "Other buyer"
+      ]
+    ],
+    "service_options": [
+      "Road dispatch coordination",
+      "Delivered coal with logistics",
+      "Rake planning",
+      "Not sure yet"
+    ],
+    "promises": [
+      "No obligation to buy",
+      "Quote shows price, taxes and delivery terms",
+      "Specification agreed in writing"
+    ],
+    "privacy": "[Your document policy: who sees your GSTIN, PAN and plant details, and when they are deleted]",
+    "privacy_sample": true,
+    "submit": "Send, and get my quote"
+  },
+  "chat": {
+    "button": "Ask about coal logistics",
+    "sub": "Answers about coal movement. A person takes over when needed.",
+    "faq_questions": [
+      1,
+      2,
+      3,
+      5
+    ]
+  },
+  "slug": "coal-logistics-and-dispatch",
+  "category": {
+    "name": "Coal Trading",
+    "href": "../index.html#division-coal",
+    "url": "https://mmdai.in/coal-trading/"
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "team": "our coal trading desk",
+  "price": {
+    "fee": "On quote",
+    "suffix": "",
+    "summary": "Freight quoted per tonne by route · Quote in 1 working day [Sample]"
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "Coal dispatches coordinated"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Coal trading lead name]",
+        "reviews every quote, [role and qualification]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "related_services": [
+    {
+      "title": "Industrial coal supply",
+      "text": "Range of grades for steel, cement and manufacturing",
+      "href": "industrial-coal-supply.html"
+    },
+    {
+      "title": "Thermal coal supply",
+      "text": "Coal for power generation and industrial heating",
+      "href": "thermal-coal-supply.html"
+    },
+    {
+      "title": "Bulk coal supply",
+      "text": "Volume supply for continuous operations",
+      "href": "bulk-coal-supply.html"
+    },
+    {
+      "title": "Coal sourcing by grade and specification",
+      "text": "Sourcing tuned to your GCV, ash and moisture limits",
+      "href": "coal-sourcing-and-quality-testing.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Claim input tax credit on coal purchases",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Books for a high-volume buying business",
+      "href": "bookkeeping-and-accounting.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "E-way bill for coal",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "Rail rake or road: choosing a mode",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Weighbridge and moisture disputes",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "GST and TCS on coal in 2026",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "How to check a coal consignment on delivery",
+      "meta": "6 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Coal transport Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "Coal transport in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Coal transport Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Coal rake booking Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Coal logistics Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "Coal e-way bill",
+      "href": "#"
+    },
+    {
+      "title": "Coal truck transport rates",
+      "href": "#"
+    },
+    {
+      "title": "Coal rake loading",
+      "href": "#"
+    },
+    {
+      "title": "Coal weighbridge slip",
+      "href": "#"
+    },
+    {
+      "title": "Coal dispatch tracking",
+      "href": "#"
+    },
+    {
+      "title": "Coal transporter Jharkhand",
+      "href": "#"
+    }
+  ]
+}

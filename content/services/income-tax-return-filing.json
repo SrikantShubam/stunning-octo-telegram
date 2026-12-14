@@ -1,0 +1,893 @@
+{
+  "slug": "income-tax-return-filing",
+  "service": "Income tax return filing",
+  "category": {
+    "name": "Taxation",
+    "href": "../index.html#division-taxation",
+    "url": "https://mmdai.in/taxation/"
+  },
+  "seo": {
+    "title": "Income Tax Return (ITR) Filing | Ranchi, India | MMDAI",
+    "description": "File your income tax return online from anywhere in India. Form and regime check, AIS match, belated and updated returns, by MMDAI's Ranchi tax office.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "File my return",
+  "team": "our tax team",
+  "price": {
+    "fee": "₹999",
+    "suffix": "+ GST",
+    "summary": "Late fee ₹5,000 (₹1,000 up to ₹5 lakh income) if past the due date · filed in 1–3 working days"
+  },
+  "hero": {
+    "title": "Income tax return filing",
+    "title_muted": "in Ranchi, done for you.",
+    "promise": "We pick the right form and regime, match your income to AIS and Form 26AS, and file your ITR. You check it and e-verify.",
+    "facts": [
+      [
+        "Our fee",
+        "From ₹999 <small>+ GST</small>"
+      ],
+      [
+        "Government fee",
+        "Nil if filed by the due date. After it: ₹5,000 late fee (₹1,000 if income is up to ₹5 lakh)"
+      ],
+      [
+        "Time to file",
+        "1–3 working days after documents <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "PAN, Aadhaar, Form 16 or income details, bank account"
+      ]
+    ],
+    "urgency": "Not filed for FY 2025-26 yet? The last date for a belated return is <strong>31 December 2026</strong>. A late fee of ₹5,000 (₹1,000 if income is up to ₹5 lakh) and 1% monthly interest on unpaid tax apply, and the old regime is no longer open to you. After 31 December, only an updated return with extra tax is possible."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "income tax returns filed"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[CA name]",
+        "checks every return, ICAI no. [000000]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Do you need to file?",
+    "intro": "Three quick questions. See whether filing is compulsory for you and which form usually fits.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "income",
+        "legend": "1. Where does your income come from?",
+        "options": [
+          [
+            "salary",
+            "Salary, pension or interest"
+          ],
+          [
+            "capital",
+            "Also sold shares, funds or property"
+          ],
+          [
+            "business",
+            "Business, profession or freelancing"
+          ]
+        ]
+      },
+      {
+        "name": "total",
+        "legend": "2. Total income in the year, before deductions",
+        "options": [
+          [
+            "u4",
+            "Under ₹4 lakh"
+          ],
+          [
+            "4-12",
+            "₹4 to 12 lakh"
+          ],
+          [
+            "o12",
+            "Over ₹12 lakh"
+          ]
+        ]
+      },
+      {
+        "name": "tds",
+        "legend": "3. Was any tax deducted from your income (TDS)?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "No"
+          ]
+        ],
+        "summary_prefix": "tax deducted"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "income": [
+            "business"
+          ],
+          "total": [
+            "4-12",
+            "o12"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, you must file.",
+        "text": "Your income is above the basic exemption limit. Use ITR-4 if you declare income under the presumptive scheme, or ITR-3 if you keep full books or have capital gains beyond the ITR-4 limits."
+      },
+      {
+        "when": {
+          "income": [
+            "capital"
+          ],
+          "total": [
+            "4-12",
+            "o12"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, you must file.",
+        "text": "Your income is above the basic exemption limit. Capital gains usually mean ITR-2. ITR-1 works only if your sole gain is long-term gain on listed shares or equity funds up to ₹1.25 lakh."
+      },
+      {
+        "when": {
+          "income": [
+            "salary"
+          ],
+          "total": [
+            "o12"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, you must file.",
+        "text": "Your income is above the basic exemption limit. ITR-1 fits most salaried people with income up to ₹50 lakh. Above that, or with foreign assets, use ITR-2."
+      },
+      {
+        "when": {
+          "income": [
+            "salary"
+          ],
+          "total": [
+            "4-12"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, you must file, even if no tax is due.",
+        "text": "The rebate may bring your tax to nil under the new regime, but filing depends on income before the rebate. Your income is above ₹4 lakh, so a return is compulsory. ITR-1 usually fits."
+      },
+      {
+        "when": {
+          "tds": [
+            "yes"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Not compulsory, but worth filing.",
+        "text": "Your income is below the limit, so the tax deducted is probably due back to you. The only way to get it refunded is to file a return."
+      },
+      {
+        "when": {
+          "income": [
+            "business"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Probably not compulsory, but check.",
+        "text": "Filing is still compulsory if business turnover is over ₹60 lakh or professional receipts over ₹10 lakh. File on time anyway if you made a loss, so that you can carry it forward."
+      },
+      {
+        "when": {},
+        "result": "no",
+        "verdict": "Probably not compulsory.",
+        "text": "You are under the limit for the new regime. Filing is still compulsory if you have foreign assets, deposits of ₹50 lakh or more in savings accounts, or foreign travel spend over ₹2 lakh. Under the old regime the limit is ₹2.5 lakh."
+      }
+    ],
+    "yes_button": "File my return",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies to you.",
+    "note": "General guidance based on the income tax law, not tax advice. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Filing your ITR on the portal, step by step",
+    "hook": "Full walkthrough",
+    "length": "14:20",
+    "image": "intro-image.webp",
+    "heading": "Watch a whole return being filed,",
+    "heading_muted": "from AIS to e-verification.",
+    "kicker": "MMDAI tax team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "Before you start: what to keep ready"
+      ],
+      [
+        "1:20",
+        "Logging in and downloading AIS and Form 26AS"
+      ],
+      [
+        "3:40",
+        "Choosing the form and the tax regime"
+      ],
+      [
+        "6:15",
+        "Checking the pre-filled income and adding what is missing"
+      ],
+      [
+        "9:30",
+        "Deductions, tax paid and the final computation"
+      ],
+      [
+        "12:10",
+        "Submitting and e-verifying with Aadhaar OTP"
+      ]
+    ],
+    "ladder_text": "Every step on the e-filing portal, from AIS to e-verification."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents for your type of income",
+    "group_label": "Your income",
+    "groups": [
+      {
+        "key": "salaried",
+        "label": "Salaried",
+        "items": [
+          "PAN and Aadhaar (linked to each other)",
+          "Form 16 from each employer in the year",
+          "Bank account details, and interest certificates for savings and FDs",
+          "Rent receipts and landlord's PAN, if claiming HRA (old regime)",
+          "Proofs of 80C, 80D and home loan interest, if using the old regime",
+          "Login for the e-filing portal, or we help you create one"
+        ]
+      },
+      {
+        "key": "investor",
+        "label": "Capital gains",
+        "items": [
+          "Everything in the salaried list that applies",
+          "Capital gains statement from your broker or CAMS/KFintech",
+          "Sale deed and purchase deed, for property",
+          "Bills for improvement of the property, if any",
+          "Proof of reinvestment, if claiming an exemption",
+          "Details of any foreign shares or accounts"
+        ]
+      },
+      {
+        "key": "professional",
+        "label": "Professional",
+        "items": [
+          "PAN, Aadhaar and bank statements for the year",
+          "Invoices or a list of receipts from clients",
+          "Form 16A or TDS details from clients",
+          "Main expenses, if not using the presumptive scheme",
+          "GST returns, if registered",
+          "Investment and insurance proofs, for the old regime"
+        ]
+      },
+      {
+        "key": "business",
+        "label": "Business or firm",
+        "items": [
+          "PAN of the business, and of the partners or directors",
+          "Profit and loss account and balance sheet, or sales and purchase registers",
+          "Bank statements for every business account",
+          "GST returns for the year",
+          "TDS and TCS certificates, and advance tax challans",
+          "Tax audit report, if your turnover needs one"
+        ]
+      }
+    ],
+    "foot": "Photos, PDFs or downloads on WhatsApp are enough. Nothing to courier."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Free call",
+        "We check what you earned, which form fits and which regime saves more."
+      ],
+      [
+        "Share documents",
+        "Send Form 16, statements and proofs on WhatsApp or email."
+      ],
+      [
+        "We prepare the return",
+        "We match your income to AIS and Form 26AS and compute the tax."
+      ],
+      [
+        "You approve",
+        "You see the computation, the tax or refund, and approve before filing."
+      ],
+      [
+        "File and e-verify",
+        "We file, you e-verify with an Aadhaar OTP, and you get the acknowledgement."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We handle it from documents to acknowledgement.",
+    "heading_muted": "You approve and e-verify.",
+    "rows": [
+      [
+        "Form and regime check",
+        "We choose the right ITR form and compare the old and new regimes on your actual figures before anything is filed."
+      ],
+      [
+        "AIS and Form 26AS match",
+        "Every salary, interest, dividend and sale the department already knows about is matched to your return, the main cause of notices."
+      ],
+      [
+        "Complete return",
+        "Income, deductions, tax paid and bank account for the refund, filled and checked by our team. You get the computation sheet."
+      ],
+      [
+        "Follow-up after filing",
+        "We track the processing, read the intimation under section 143(1) with you, and chase the refund if it is delayed."
+      ]
+    ],
+    "not_included": [
+      "Replies to scrutiny or reassessment notices (quoted separately)",
+      "Tax audit and audited accounts for businesses above the audit limit",
+      "Advance tax planning through the year (available on the business plan)"
+    ],
+    "figures": [
+      [
+        "31 Dec",
+        "last date for a belated return for FY 2025-26"
+      ],
+      [
+        "₹12 lakh",
+        "income with no tax under the new regime, after the rebate (not on capital gains taxed at special rates)"
+      ],
+      [
+        "48 months",
+        "window for an updated return, with extra tax"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "If you are past the due date, the late fee goes to the government.",
+    "items": [
+      {
+        "name": "Salary and pension",
+        "price": "₹999",
+        "items": [
+          "ITR-1 or ITR-2 for salary, pension, interest and up to two houses",
+          "Old vs new regime comparison",
+          "AIS and Form 26AS matched"
+        ],
+        "recommended": true,
+        "suffix": "+ GST"
+      },
+      {
+        "name": "Capital gains or multiple incomes",
+        "price": "₹2,499",
+        "items": [
+          "Everything in Salary and pension",
+          "Shares, mutual funds, property or foreign income",
+          "Losses carried forward correctly"
+        ],
+        "recommended": false,
+        "suffix": "+ GST"
+      },
+      {
+        "name": "Business or profession",
+        "price": "₹3,999",
+        "items": [
+          "ITR-3 or ITR-4, presumptive or with accounts",
+          "Profit and loss and balance sheet prepared",
+          "Advance tax reminders for the next year"
+        ],
+        "recommended": false,
+        "suffix": "+ GST"
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "itr-60",
+      "title": "ITR in 60 seconds",
+      "hook": "What a return is and why it matters",
+      "length": "0:58",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "which-form",
+      "title": "Which ITR form is yours?",
+      "hook": "ITR-1, 2, 3 or 4 in one minute",
+      "length": "0:52",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "regime",
+      "title": "Old or new regime?",
+      "hook": "A quick way to compare",
+      "length": "1:05",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "ais",
+      "title": "Read your AIS",
+      "hook": "What the department already knows",
+      "length": "0:50",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "refund",
+      "title": "Where is my refund?",
+      "hook": "Why refunds get stuck",
+      "length": "0:45",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "notice",
+      "title": "Got a tax notice?",
+      "hook": "What the common ones mean",
+      "length": "1:00",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Old or new tax regime: a worked example for a ₹15 lakh salary",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "The Income-tax Act, 2025: what changes for your return",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "AIS and Form 26AS: how to read them before you file",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Presumptive taxation for shops and freelancers",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Capital gains on shares and mutual funds, in plain words",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Missed the deadline? Belated, revised and updated returns",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on regimes, capital gains and the new Act, and the complete guide.",
+  "guide": {
+    "title": "Everything about income tax return filing",
+    "intro": "Who must file, which form, which regime, the due dates, the documents and what happens after. Tap a question to open it.",
+    "reviewed": "Reviewed by [Tax lead name, qualification] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. refund",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "forms",
+        "label": "Forms and regimes"
+      },
+      {
+        "key": "dates",
+        "label": "Due dates and late filing"
+      },
+      {
+        "key": "process",
+        "label": "Documents and process"
+      },
+      {
+        "key": "after",
+        "label": "Refunds and notices"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-itr",
+        "label": "What is an ITR?",
+        "question": "What is an income tax return?",
+        "topic": "basics",
+        "body": "<p>An income tax return (ITR) is the form in which you report your income for a year to the Income Tax Department, along with the deductions you claim and the tax already paid. It is filed online on the e-filing portal, incometax.gov.in.</p><p>The return works out your final tax. If more tax was deducted or paid than you owe, you get a refund. If less, you pay the balance with interest before filing.</p><p class=\"key-fact\"><strong>Key fact:</strong> filing is free on the portal. What you pay a firm like MMDAI for is choosing the right form and regime, getting the figures right, and dealing with any questions afterwards.</p>",
+        "watch": "itr-60"
+      },
+      {
+        "id": "who-must-file",
+        "label": "Who must file",
+        "question": "Who must file an income tax return?",
+        "topic": "basics",
+        "body": "<p>You must file if your total income before deductions is more than the basic exemption limit: ₹4 lakh under the new regime, and ₹2.5 lakh under the old regime (₹3 lakh at age 60, ₹5 lakh at 80). This applies even if the rebate brings your tax to nil.</p><p>You must also file, whatever your income, if any of these apply:</p><ul class=\"g-list\"><li>Deposits of ₹1 crore or more in current accounts, or ₹50 lakh or more in savings accounts, in the year</li><li>Spending over ₹2 lakh on foreign travel, or over ₹1 lakh on electricity</li><li>Business turnover over ₹60 lakh, or professional receipts over ₹10 lakh</li><li>TDS and TCS of ₹25,000 or more (₹50,000 for senior citizens)</li><li>Any foreign asset or foreign income, as a resident</li></ul><p>Firms, LLPs and companies must file every year, even with no income or a loss.</p><p class=\"inline-cta\">Unsure whether you must file? <a href=\"#enquire\">Send us your Form 16 or income details</a> and we will say.</p>",
+        "watch": null
+      },
+      {
+        "id": "new-act",
+        "label": "The Income-tax Act, 2025",
+        "question": "What does the Income-tax Act, 2025 change?",
+        "topic": "basics",
+        "body": "<p>The Income-tax Act, 2025 replaced the Income-tax Act, 1961 from 1 April 2026. It rewrites the law in simpler language and renumbers almost every section, but the tax rates, slabs and most rules stay the same.</p><ul class=\"g-list\"><li><strong>Returns for FY 2025-26 (assessment year 2026-27) are still filed under the 1961 Act</strong>, even though they are filed after 1 April 2026. The old section numbers, such as 80C, 139(4) and 234F, still apply to them.</li><li>Income earned from 1 April 2026 falls under the new Act. Its first return is for <strong>tax year 2026-27</strong>, filed in 2027.</li><li>Section numbers change. For example, all types of return now sit in section 263, and the late filing fee is in section 428.</li><li>Some form numbers change too. Form 16 becomes Form 130 and Form 26AS becomes Form 168.</li></ul><p>Notices, appeals and assessments for years before April 2026 continue under the old Act.</p>",
+        "watch": null
+      },
+      {
+        "id": "tax-year",
+        "label": "Tax year and assessment year",
+        "question": "What is the difference between financial year, assessment year and tax year?",
+        "topic": "basics",
+        "body": "<p>Under the 1961 Act, income was earned in a <strong>financial year</strong> (FY) and taxed in the following <strong>assessment year</strong> (AY). Income earned from April 2025 to March 2026 is FY 2025-26, and its return is for AY 2026-27.</p><p>The 2025 Act drops this pair and uses a single <strong>tax year</strong>: the year in which the income is earned. Income earned from April 2026 to March 2027 is tax year 2026-27, and its return is filed in 2027.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Income earned</th><th scope=\"col\">Called</th><th scope=\"col\">Law that applies</th></tr></thead><tbody><tr><td>Apr 2025 – Mar 2026</td><td>FY 2025-26, AY 2026-27</td><td>Income-tax Act, 1961</td></tr><tr><td>Apr 2026 – Mar 2027</td><td>Tax year 2026-27</td><td>Income-tax Act, 2025</td></tr></tbody></table></div><p>Watch the labels: \"AY 2026-27\" and \"tax year 2026-27\" are different years.</p>",
+        "watch": null
+      },
+      {
+        "id": "which-form",
+        "label": "Which ITR form",
+        "question": "Which ITR form should I file?",
+        "topic": "forms",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Form</th><th scope=\"col\">Who it is for</th></tr></thead><tbody><tr><td>ITR-1 (Sahaj)</td><td>Resident individuals with income up to ₹50 lakh from salary or pension, up to two house properties, interest and other sources, and long-term gains on listed shares or equity funds up to ₹1.25 lakh</td></tr><tr><td>ITR-2</td><td>Individuals and HUFs without business income: capital gains above the ITR-1 limit, income over ₹50 lakh, foreign assets, or directors and unlisted shareholders</td></tr><tr><td>ITR-3</td><td>Individuals and HUFs with business or professional income, including partners in a firm</td></tr><tr><td>ITR-4 (Sugam)</td><td>Residents (individuals, HUFs, firms other than LLPs) with income up to ₹50 lakh who use the presumptive scheme</td></tr><tr><td>ITR-5</td><td>Firms, LLPs, associations and bodies of individuals</td></tr><tr><td>ITR-6</td><td>Companies</td></tr><tr><td>ITR-7</td><td>Trusts, political parties and institutions filing under the exemption sections</td></tr></tbody></table></div><p>The wrong form makes the return defective, and the department asks you to file again. Capital losses to carry forward always need ITR-2 or ITR-3.</p>",
+        "watch": "which-form"
+      },
+      {
+        "id": "regime",
+        "label": "Old vs new regime",
+        "question": "Old or new tax regime: which is better?",
+        "topic": "forms",
+        "body": "<p>The new regime is the default. It has lower rates but allows few deductions. The old regime has higher rates but keeps deductions such as 80C, 80D, HRA and home loan interest. Rates for FY 2025-26:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Income</th><th scope=\"col\">New regime</th><th scope=\"col\">Old regime (under 60)</th></tr></thead><tbody><tr><td>Up to ₹2.5 lakh</td><td>Nil</td><td>Nil</td></tr><tr><td>₹2.5–4 lakh</td><td>Nil</td><td>5%</td></tr><tr><td>₹4–5 lakh</td><td>5%</td><td>5%</td></tr><tr><td>₹5–8 lakh</td><td>5%</td><td>20%</td></tr><tr><td>₹8–10 lakh</td><td>10%</td><td>20%</td></tr><tr><td>₹10–12 lakh</td><td>10%</td><td>30%</td></tr><tr><td>₹12–16 lakh</td><td>15%</td><td>30%</td></tr><tr><td>₹16–20 lakh</td><td>20%</td><td>30%</td></tr><tr><td>₹20–24 lakh</td><td>25%</td><td>30%</td></tr><tr><td>Above ₹24 lakh</td><td>30%</td><td>30%</td></tr></tbody></table></div><p>Under the new regime, the rebate makes income up to ₹12 lakh tax-free (the rebate does not apply to capital gains taxed at special rates), and the ₹75,000 standard deduction takes that to ₹12.75 lakh for salaried people. Under the old regime the rebate covers income up to ₹5 lakh, and the standard deduction is ₹50,000. Cess of 4% is added on top of the tax in both. Budget 2026 kept these slabs for tax year 2026-27.</p><p class=\"key-fact\"><strong>Key fact:</strong> the old regime usually pays only when your deductions are large, typically a home loan plus full 80C and HRA. We compare both on your figures.</p>",
+        "watch": "regime"
+      },
+      {
+        "id": "switching",
+        "label": "Switching regimes",
+        "question": "Can I switch between the old and new regime?",
+        "topic": "forms",
+        "body": "<p>If you have no business or professional income, you can choose each year in your return. But the old regime can only be chosen in a return filed by the original due date. A belated return is taxed under the new regime.</p><p>If you have business or professional income, you choose the old regime by filing Form 10-IEA before the due date. You can switch back to the old regime only once in your lifetime after leaving it, so the choice needs more care.</p><p>Telling your employer which regime to use only decides the TDS through the year. You can still choose differently in your return.</p>",
+        "watch": null
+      },
+      {
+        "id": "presumptive",
+        "label": "Presumptive taxation",
+        "question": "What is presumptive taxation for small businesses and professionals?",
+        "topic": "forms",
+        "body": "<p>The presumptive scheme lets small businesses and professionals declare a fixed share of their turnover as profit, without keeping detailed books or getting an audit. The return is filed in ITR-4.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Section</th><th scope=\"col\">Who</th><th scope=\"col\">Turnover limit</th><th scope=\"col\">Profit declared</th></tr></thead><tbody><tr><td>44AD</td><td>Traders, shops, contractors and other small businesses</td><td>₹2 crore, or ₹3 crore if cash receipts are within 5%</td><td>At least 8% of turnover, or 6% of receipts by bank, UPI or cheque</td></tr><tr><td>44ADA</td><td>Doctors, lawyers, CAs, engineers, architects, consultants and similar professionals</td><td>₹50 lakh, or ₹75 lakh if cash receipts are within 5%</td><td>At least 50% of gross receipts</td></tr><tr><td>44AE</td><td>Transporters with up to 10 goods vehicles</td><td>No turnover limit</td><td>A fixed amount per vehicle per month</td></tr></tbody></table></div><p>A business that leaves section 44AD after using it cannot return to it for the next five years, and may need an audit if its profit is below 8% or 6%. Advance tax under the scheme is paid in one instalment by 15 March.</p>",
+        "watch": null
+      },
+      {
+        "id": "capital-gains",
+        "label": "Capital gains basics",
+        "question": "How are capital gains taxed?",
+        "topic": "forms",
+        "body": "<p>A capital gain is the profit on selling an asset such as shares, mutual funds, gold or property. The tax depends on what you sold and how long you held it.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Asset</th><th scope=\"col\">Short term</th><th scope=\"col\">Long term</th></tr></thead><tbody><tr><td>Listed shares and equity mutual funds</td><td>Held 12 months or less: 20%</td><td>Held over 12 months: 12.5% on gains above ₹1.25 lakh a year</td></tr><tr><td>Property, gold, unlisted shares</td><td>Held 24 months or less: slab rate</td><td>Held over 24 months: 12.5% without indexation</td></tr><tr><td>Debt mutual funds bought from April 2023</td><td colspan=\"2\">Slab rate, whatever the holding period</td></tr></tbody></table></div><p>For land or buildings bought before 23 July 2024, resident individuals and HUFs can choose 20% with indexation instead of 12.5% without, whichever is lower. Gains on a house can be saved by buying another house (section 54) or certain bonds (section 54EC), within time limits.</p><p>Capital losses can be set off and carried forward for eight years, but only if the return is filed by the due date.</p>",
+        "watch": null
+      },
+      {
+        "id": "due-dates",
+        "label": "Due dates",
+        "question": "What are the ITR due dates?",
+        "topic": "dates",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Who</th><th scope=\"col\">FY 2025-26 (filed in 2026)</th><th scope=\"col\">Tax year 2026-27 (filed in 2027)</th></tr></thead><tbody><tr><td>Salaried people, pensioners and others without business income (ITR-1, ITR-2)</td><td>31 July 2026</td><td>31 July 2027</td></tr><tr><td>Business and professional income, no audit (ITR-3, ITR-4), and partners of such firms</td><td>31 August 2026</td><td>31 August 2027</td></tr><tr><td>Businesses needing a tax audit, companies</td><td>31 October 2026, extended to 21 November 2026</td><td>31 October 2027</td></tr><tr><td>Belated return</td><td>31 December 2026</td><td>31 December 2027</td></tr><tr><td>Revised return</td><td>31 March 2027</td><td>31 March 2028</td></tr></tbody></table></div><p>The 31 August date for non-audit business cases and the 31 March date for revised returns were brought in by Budget 2026. The government sometimes extends due dates, so check the e-filing portal close to the deadline.</p>",
+        "watch": null
+      },
+      {
+        "id": "late-filing",
+        "label": "Late fee and interest",
+        "question": "What happens if I file my return late?",
+        "topic": "dates",
+        "body": "<ul class=\"g-list\"><li><strong>Late fee:</strong> ₹5,000, or ₹1,000 if your total income is up to ₹5 lakh (section 234F of the old Act, section 428 of the new Act). There is no fee if your income is below the exemption limit.</li><li><strong>Interest:</strong> 1% a month on unpaid tax from the due date until you pay (section 234A), on top of interest for short advance tax.</li><li><strong>Losses:</strong> business and capital losses cannot be carried forward from a late return. Only house property loss can.</li><li><strong>Regime:</strong> you lose the option to choose the old regime if you have no business income.</li><li><strong>Refund:</strong> no interest is paid on the refund for the delay you caused.</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "belated-revised",
+        "label": "Belated and revised returns",
+        "question": "What are belated and revised returns?",
+        "topic": "dates",
+        "body": "<p>A <strong>belated return</strong> is a return filed after the due date. For FY 2025-26 it can be filed until <strong>31 December 2026</strong>, or before the assessment is completed if that is earlier, with the late fee.</p><p>A <strong>revised return</strong> corrects a return already filed, for example to add missed interest or fix a deduction. For FY 2025-26 it can be filed until <strong>31 March 2027</strong>. Budget 2026 extended this window from nine to twelve months, but a revised return filed after 31 December carries a fee of ₹1,000 or ₹5,000 depending on income. You can revise more than once.</p><p class=\"key-fact\"><strong>Key fact:</strong> belated and revised returns for FY 2024-25 and earlier can no longer be filed. For those years, only an updated return is possible.</p>",
+        "watch": null
+      },
+      {
+        "id": "updated-return",
+        "label": "Updated return (ITR-U)",
+        "question": "What is an updated return (ITR-U)?",
+        "topic": "dates",
+        "body": "<p>An updated return lets you report income you missed, or file a return you never filed, after the belated and revised windows have closed. It can be filed within 48 months from the end of the assessment year. For FY 2025-26, that is until 31 March 2031.</p><p>You pay extra tax on top of the tax and interest due:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Filed within</th><th scope=\"col\">Extra tax</th></tr></thead><tbody><tr><td>12 months</td><td>25% of the tax and interest</td></tr><tr><td>24 months</td><td>50%</td></tr><tr><td>36 months</td><td>60%</td></tr><tr><td>48 months</td><td>70%</td></tr></tbody></table></div><p>An updated return cannot lower your tax, raise a refund or increase a loss, and only one is allowed per year. It cannot be filed once a search or certain proceedings have begun for that year.</p>",
+        "watch": null
+      },
+      {
+        "id": "documents",
+        "label": "Form 16, 26AS and AIS",
+        "question": "What are Form 16, Form 26AS and AIS?",
+        "topic": "process",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Document</th><th scope=\"col\">What it shows</th><th scope=\"col\">Where to get it</th></tr></thead><tbody><tr><td>Form 16</td><td>Your salary, the deductions your employer allowed and the TDS deducted</td><td>From your employer, by 15 June each year</td></tr><tr><td>Form 16A</td><td>TDS on other payments, such as FD interest or professional fees</td><td>From the bank or client who deducted it</td></tr><tr><td>Form 26AS</td><td>All TDS, TCS, advance tax and self-assessment tax credited against your PAN</td><td>E-filing portal, through TRACES</td></tr><tr><td>AIS</td><td>The Annual Information Statement: salary, interest, dividends, share and property sales, rent and more reported by banks and others</td><td>E-filing portal, under Services</td></tr><tr><td>TIS</td><td>A short summary of the AIS, used to pre-fill your return</td><td>E-filing portal, with the AIS</td></tr></tbody></table></div><p>The department compares your return with AIS and 26AS. If an entry in AIS is wrong, you can give feedback on it on the portal before filing. From tax year 2026-27, Form 16 is renamed Form 130 and Form 26AS is renamed Form 168.</p>",
+        "watch": "ais"
+      },
+      {
+        "id": "how-to-file",
+        "label": "How to file online",
+        "question": "How do you file an ITR online?",
+        "topic": "process",
+        "body": "<ol class=\"g-steps\"><li>Log in to incometax.gov.in with your PAN and password, or through net banking.</li><li>Download AIS and Form 26AS and check them against your own records.</li><li>Go to <strong>e-File › Income Tax Returns › File Income Tax Return</strong>, choose the year and the form.</li><li>Choose the regime, then check the pre-filled income and add what is missing: interest, capital gains, other income.</li><li>Enter deductions (old regime) and check the tax paid. Pay any balance tax online before submitting.</li><li>Choose the bank account for the refund, preview and submit.</li><li>E-verify with an Aadhaar OTP, net banking or a bank EVC.</li></ol>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "e-verify",
+        "label": "E-verification",
+        "question": "Why must a return be verified, and by when?",
+        "topic": "process",
+        "body": "<p>A return is not complete until it is verified. You must verify within <strong>30 days</strong> of filing. Most people do it online with an Aadhaar OTP, net banking or an EVC from a pre-validated bank account. You can also post a signed ITR-V to the CPC in Bengaluru.</p><p>If you verify after 30 days, the return is treated as filed on the date of verification, so the late fee may apply. A return never verified is treated as not filed. Companies, and businesses under tax audit, must verify with a digital signature.</p>",
+        "watch": null
+      },
+      {
+        "id": "cost",
+        "label": "Cost",
+        "question": "How much does it cost to file an ITR?",
+        "topic": "process",
+        "body": "<p>The government charges nothing to file a return on time. A late fee applies only if you file after the due date.</p><p>MMDAI's fee starts at ₹999 plus GST for a salary or pension return, ₹2,499 for capital gains or several sources of income, and ₹3,999 for business or professional income. Each covers the form and regime check, the AIS match, filing and follow-up on processing. Returns for firms and companies, and audit cases, are quoted after a look at the accounts.</p>",
+        "watch": null
+      },
+      {
+        "id": "do-it-yourself",
+        "label": "Can I do it myself?",
+        "question": "Can I file my ITR myself?",
+        "topic": "process",
+        "body": "<p>Yes. Salaried people with one employer and simple savings often file ITR-1 themselves, as most figures are pre-filled.</p><p>The common problems are choosing the wrong form, missing interest or a share sale shown in AIS, claiming old-regime deductions in the new regime, a refund to an account that is not pre-validated, and forgetting to e-verify. Each can lead to a notice, a demand or a stuck refund. Capital gains, business income and losses are where professional help usually pays for itself.</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Final checklist",
+        "question": "Final checklist before you file",
+        "topic": "process",
+        "body": "<ul class=\"g-list\"><li>PAN linked to Aadhaar, and a working login on the e-filing portal</li><li>Form 16 from every employer in the year</li><li>AIS and Form 26AS downloaded and checked</li><li>Interest on savings and FDs, including what was not taxed at source</li><li>Capital gains statements for shares, funds and property</li><li>Proofs for deductions, if you choose the old regime</li><li>A bank account pre-validated on the portal for the refund</li><li>Any balance tax paid before you submit</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "refund",
+        "label": "Refunds",
+        "question": "How do income tax refunds work?",
+        "topic": "after",
+        "body": "<p>If the tax deducted or paid is more than the tax you owe, the extra is refunded to your bank account once the return is processed. Simple returns are often processed within a few weeks of e-verification.</p><p>Refunds are commonly delayed because:</p><ul class=\"g-list\"><li>The bank account is not pre-validated, or the name does not match the PAN</li><li>The PAN is inoperative because it is not linked to Aadhaar</li><li>An old tax demand is outstanding, and the refund is adjusted against it after notice</li><li>The return has a mismatch with AIS and is held for review</li></ul><p>Interest is paid on refunds, generally at 0.5% a month. Check the status on the e-filing portal under <strong>e-File › Income Tax Returns › View Filed Returns</strong>.</p>",
+        "watch": "refund"
+      },
+      {
+        "id": "notices",
+        "label": "Notices",
+        "question": "What do income tax notices mean?",
+        "topic": "after",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Notice (1961 Act)</th><th scope=\"col\">What it means</th></tr></thead><tbody><tr><td>143(1) intimation</td><td>Your return has been processed. It shows any refund, demand or adjustment. Most are routine.</td></tr><tr><td>139(9) defective return</td><td>Something is wrong or missing, such as the wrong form. Reply within 15 days, or the return is treated as invalid.</td></tr><tr><td>143(2) scrutiny</td><td>Your return has been picked for detailed checking. Documents are asked for online.</td></tr><tr><td>148A / 148 reassessment</td><td>The department believes income escaped tax in an earlier year.</td></tr><tr><td>245 adjustment</td><td>The department proposes to adjust your refund against an old demand.</td></tr></tbody></table></div><p>Under the 2025 Act the section numbers change, but the kinds of notice are similar. Notices are sent by email and appear on the portal. Always check that a notice is genuine with its Document Identification Number before replying, and never miss the reply date.</p>",
+        "watch": "notice"
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI to file your ITR?",
+        "topic": "after",
+        "body": "<ul class=\"g-list\"><li><strong>Both regimes compared.</strong> We work out your tax both ways on your figures and tell you which is lower.</li><li><strong>AIS and Form 26AS matched.</strong> Every entry is checked against your return before filing, the main reason for notices.</li><li><strong>Late? We say so up front.</strong> We tell you the late fee and interest before you pay anything.</li><li><strong>One person to call.</strong> Our office is on Argora-Kathal More Road, Ranchi, and we file for clients across India.</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Is it compulsory to file ITR if my income is below ₹12 lakh?",
+      "Only if your income before the rebate is above ₹4 lakh under the new regime (₹2.5 lakh under the old regime), or one of the other conditions in the guide applies. The ₹12 lakh figure is where the tax becomes nil, not where filing stops being compulsory."
+    ],
+    [
+      "Can I still file my return for FY 2025-26?",
+      "Yes, as a belated return until 31 December 2026, with a late fee. After that, only an updated return with extra tax is possible."
+    ],
+    [
+      "Which ITR form is for salaried people?",
+      "ITR-1 for most, if income is up to ₹50 lakh and there are no capital gains beyond ₹1.25 lakh of long-term gain on listed shares or funds. Otherwise ITR-2."
+    ],
+    [
+      "Do I need Form 16 to file my return?",
+      "It helps, but it is not essential. Your salary and TDS can be taken from payslips, Form 26AS and AIS if your employer has not issued Form 16."
+    ],
+    [
+      "How long does an income tax refund take?",
+      "Often a few weeks after e-verification for simple returns. Delays usually come from an unvalidated bank account, an inoperative PAN or a mismatch with AIS."
+    ],
+    [
+      "Can I change from the new regime to the old regime?",
+      "Yes, if you have no business income, by choosing it in a return filed by the due date. With business income, you file Form 10-IEA, and switching back is limited."
+    ],
+    [
+      "Do freelancers have to file ITR-3?",
+      "Not always. Freelancers with receipts up to ₹75 lakh, mostly received by bank or UPI, can use the presumptive scheme under section 44ADA and file ITR-4."
+    ],
+    [
+      "Does the new Income-tax Act change my return for FY 2025-26?",
+      "No. Returns for FY 2025-26 are filed under the 1961 Act. The 2025 Act applies to income earned from 1 April 2026, with the first returns due in 2027."
+    ],
+    [
+      "What if I made a mistake in my filed return?",
+      "File a revised return. For FY 2025-26 you can do so until 31 March 2027, with a fee if filed after 31 December 2026."
+    ],
+    [
+      "Do senior citizens need to file a return?",
+      "Those aged 75 or more with only pension and interest from the same bank can be exempt if the bank deducts the tax. Others follow the normal rules."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "TDS return filing",
+      "text": "Quarterly TDS returns and corrections",
+      "href": "tds-return-filing.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for GST and ITR",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Monthly and quarterly returns, filed on time",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "GST registration",
+      "text": "Register your business for GST",
+      "href": "gst-registration-improved.html"
+    },
+    {
+      "title": "Udyam registration",
+      "text": "MSME registration for small businesses",
+      "href": "udyam-registration.html"
+    },
+    {
+      "title": "Private limited company registration",
+      "text": "Incorporate your company",
+      "href": "private-limited-company-registration.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Old vs new tax regime: how to compare",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Income-tax Act, 2025: what changes for you",
+      "meta": "8 min",
+      "href": "#"
+    },
+    {
+      "title": "Capital gains on shares and mutual funds",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "How to reply to an income tax notice",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Presumptive taxation under 44AD and 44ADA",
+      "meta": "6 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "ITR filing in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "ITR filing in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "CA for ITR filing in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "ITR filing for salaried employees",
+      "href": "#"
+    },
+    {
+      "title": "ITR for freelancers",
+      "href": "#"
+    },
+    {
+      "title": "Belated return last date",
+      "href": "#"
+    },
+    {
+      "title": "Income tax refund status",
+      "href": "#"
+    },
+    {
+      "title": "Which ITR form to file",
+      "href": "#"
+    },
+    {
+      "title": "Old vs new tax regime",
+      "href": "#"
+    },
+    {
+      "title": "ITR for a partnership firm",
+      "href": "#"
+    },
+    {
+      "title": "How to download AIS",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "File your income tax return today.",
+    "text": "Tell us a little about your income. Our Ranchi tax team calls you back within one working day."
+  },
+  "form": {
+    "title": "File your income tax return",
+    "sub": "Your name and number. Our Ranchi tax team calls you within one working day.",
+    "business_types": [
+      [
+        "salaried",
+        "Salaried or pensioner"
+      ],
+      [
+        "professional",
+        "Professional or freelancer"
+      ],
+      [
+        "business",
+        "Business owner"
+      ],
+      [
+        "firm",
+        "Firm, LLP or company"
+      ],
+      [
+        "other",
+        "Other"
+      ]
+    ],
+    "service_options": [
+      "ITR filing for this year",
+      "Belated, revised or updated return",
+      "Reply to a tax notice",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Both regimes compared",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your PAN, Form 16 and bank details, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about ITR",
+    "sub": "Answers about income tax returns. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      4
+    ]
+  }
+}

@@ -1,0 +1,854 @@
+{
+  "slug": "llp-registration",
+  "service": "LLP registration",
+  "category": {
+    "name": "Business Consulting",
+    "href": "../index.html#division-consulting",
+    "url": "https://mmdai.in/business-consulting/"
+  },
+  "seo": {
+    "title": "LLP Registration in India: Fees, Documents | MMDAI",
+    "description": "Register an LLP online from anywhere in India. MMDAI's Ranchi team files FiLLiP, drafts your LLP agreement and files Form 3. See fees and documents.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Start LLP registration",
+  "team": "our company law team",
+  "price": {
+    "fee": "₹9,999",
+    "suffix": "+ GST",
+    "summary": "Incorporation, LLP agreement and Form 3 · Govt fee and stamp duty extra · 10–15 working days (₹6,999 for incorporation only)"
+  },
+  "hero": {
+    "title": "LLP registration",
+    "title_muted": "in Ranchi, done for you.",
+    "promise": "We choose the name, file the incorporation and draft your LLP agreement. You get the certificate with your LLPIN.",
+    "facts": [
+      [
+        "Our fee",
+        "₹9,999 + GST <small>(₹6,999 incorporation only)</small>"
+      ],
+      [
+        "Government fee",
+        "By contribution, at cost. Typical [₹__ all-in]"
+      ],
+      [
+        "Time to certificate",
+        "10–15 working days <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "PAN, ID and address proof of two partners"
+      ]
+    ],
+    "urgency": "The LLP agreement must be filed in Form 3 within 30 days of incorporation. Our ₹9,999 plan drafts and files it. The ₹6,999 plan is incorporation only."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "LLPs registered"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Company secretary name]",
+        "checks every filing, [qualification and membership no.]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Is an LLP right for you?",
+    "intro": "Three quick questions. See whether an LLP fits, or whether another structure suits you better.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "team",
+        "legend": "1. How many people will own the business?",
+        "options": [
+          [
+            "solo",
+            "Just me"
+          ],
+          [
+            "two",
+            "Two"
+          ],
+          [
+            "more",
+            "Three or more"
+          ]
+        ]
+      },
+      {
+        "name": "funding",
+        "legend": "2. Will you raise money from investors for shares?",
+        "options": [
+          [
+            "investors",
+            "Yes, angels or venture funds"
+          ],
+          [
+            "self",
+            "No, we fund it ourselves or with loans"
+          ],
+          [
+            "unsure",
+            "Not sure"
+          ]
+        ],
+        "summary_prefix": "investors"
+      },
+      {
+        "name": "scale",
+        "legend": "3. Expected turnover in the first year",
+        "options": [
+          [
+            "u40",
+            "Up to ₹40 lakh"
+          ],
+          [
+            "o40",
+            "Over ₹40 lakh"
+          ]
+        ],
+        "summary_prefix": "turnover"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "team": [
+            "solo"
+          ]
+        },
+        "result": "no",
+        "verdict": "An LLP needs at least two partners.",
+        "text": "One person cannot form an LLP. A one person company or a private company with two directors suits a single founder, and a proprietorship is the simplest start."
+      },
+      {
+        "when": {
+          "funding": [
+            "investors"
+          ]
+        },
+        "result": "no",
+        "verdict": "A private limited company fits better.",
+        "text": "An LLP cannot issue shares, and most angels and venture funds invest only in companies. If you will take equity funding, incorporate as a private company."
+      },
+      {
+        "when": {
+          "funding": [
+            "unsure"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "An LLP may fit, but decide on funding first.",
+        "text": "An LLP works well for a business funded by its partners and bank loans. If you might sell shares later, converting is possible but adds cost. We compare both on a free call."
+      },
+      {
+        "when": {
+          "scale": [
+            "o40"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, an LLP can fit.",
+        "text": "With turnover above ₹40 lakh, the LLP's accounts need an audit by a chartered accountant. Plan for that cost. Everything else works as for a smaller LLP."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "Yes, an LLP fits.",
+        "text": "Two or more partners, no outside share capital and a small first year is the usual LLP case. Your liability is limited to your contribution, and compliance is lighter than for a company."
+      }
+    ],
+    "yes_button": "Start LLP registration",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what fits.",
+    "note": "General guidance based on the LLP Act, 2008, not legal advice. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "LLP registration on the MCA portal, step by step",
+    "hook": "Full walkthrough",
+    "length": "13:10",
+    "image": "intro-image.webp",
+    "heading": "Watch the whole registration,",
+    "heading_muted": "from name to certificate.",
+    "kicker": "MMDAI company law team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "Before you start: what to keep ready"
+      ],
+      [
+        "1:20",
+        "Digital signatures and DPIN for partners"
+      ],
+      [
+        "3:15",
+        "Choosing and reserving the LLP name"
+      ],
+      [
+        "5:00",
+        "Filling in the FiLLiP form"
+      ],
+      [
+        "8:30",
+        "Paying the fee and signing"
+      ],
+      [
+        "10:15",
+        "LLP agreement and Form 3 within 30 days"
+      ]
+    ],
+    "ladder_text": "Every step on the MCA portal, from name to certificate."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "What we need from you",
+    "group_label": "Your situation",
+    "groups": [
+      {
+        "key": "indian",
+        "label": "Indian partners",
+        "items": [
+          "PAN card of each partner",
+          "Aadhaar or passport, driving licence or voter ID as ID proof",
+          "Proof of residence: a recent bank statement, electricity or phone bill, in the partner's name",
+          "Photograph and a working mobile number and email for each designated partner",
+          "Names you would like, in order of preference, and the business activity",
+          "Each partner's contribution and share of profit"
+        ]
+      },
+      {
+        "key": "foreign",
+        "label": "Foreign or NRI partner",
+        "items": [
+          "Passport, notarised or apostilled as required for the country",
+          "Proof of residence abroad, such as a bank statement or utility bill",
+          "Photograph, email and phone number",
+          "At least one designated partner must be resident in India",
+          "We confirm foreign investment rules for your activity before filing"
+        ]
+      },
+      {
+        "key": "office",
+        "label": "Registered office",
+        "items": [
+          "Proof of the address: a recent electricity or water bill, or a property tax receipt",
+          "If owned: ownership document or sale deed copy",
+          "If rented: rent agreement and a no-objection letter from the owner",
+          "A home address is accepted with the same proofs"
+        ]
+      },
+      {
+        "key": "convert",
+        "label": "Converting a firm or company",
+        "items": [
+          "Partnership deed, PAN and registration details of the firm, or the company's incorporation papers",
+          "Latest financial statements and a list of assets and liabilities",
+          "Consent of all partners, or a shareholders' resolution",
+          "No-objection from creditors and secured lenders, where required",
+          "Tax and GST registration numbers of the existing business"
+        ]
+      }
+    ],
+    "foot": "Photos or scans on WhatsApp are enough. We arrange the digital signatures with you by video call."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Six steps. You approve each one.",
+    "items": [
+      [
+        "Free call",
+        "We confirm an LLP is the right structure and agree the partners, contributions and activity."
+      ],
+      [
+        "Share documents",
+        "Send PAN, ID, address proof and photographs on WhatsApp or email."
+      ],
+      [
+        "Digital signatures and name",
+        "We arrange a digital signature for each designated partner and reserve the name."
+      ],
+      [
+        "We file FiLLiP",
+        "We file the incorporation form on the MCA portal, and each designated partner signs it."
+      ],
+      [
+        "Certificate and PAN",
+        "The Registrar issues the certificate with your LLPIN. PAN and TAN follow."
+      ],
+      [
+        "LLP agreement",
+        "We draft the agreement, stamp it and file Form 3 within 30 days."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We handle it from name to filed agreement.",
+    "heading_muted": "You sign and approve.",
+    "rows": [
+      [
+        "Structure check",
+        "We confirm an LLP suits your plans against a private company or partnership, and set partners, designated partners and contributions."
+      ],
+      [
+        "Name and incorporation",
+        "We check the name against existing companies and trademarks, reserve it, and file the incorporation form on the MCA portal."
+      ],
+      [
+        "LLP agreement",
+        "In the ₹9,999 plan: we draft an agreement that covers profit sharing, powers, exits and disputes, get it stamped and file Form 3 on time."
+      ],
+      [
+        "First steps",
+        "You get your certificate, PAN and TAN, plus a checklist for the bank account, GST and the first annual filings."
+      ]
+    ],
+    "not_included": [
+      "The LLP agreement and Form 3 (not in the ₹6,999 incorporation-only plan)",
+      "Stamp duty on the LLP agreement and the government filing fee (paid at actual cost)",
+      "Bank account opening, GST registration and trade licence (separate services)",
+      "Annual filings after the first year, unless you choose the plan with them"
+    ],
+    "figures": [
+      [
+        "2",
+        "partners needed at the least, and two must be designated partners"
+      ],
+      [
+        "30 days",
+        "to file the LLP agreement after incorporation"
+      ],
+      [
+        "₹0",
+        "minimum contribution required by law"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "Government fee and stamp duty are paid at actual cost.",
+    "items": [
+      {
+        "name": "Incorporation only",
+        "price": "₹6,999",
+        "items": [
+          "Name, DSC for two partners and DPIN",
+          "LLP registration on FiLLiP",
+          "PAN and TAN, certificate with LLPIN"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Incorporation + LLP agreement and Form 3",
+        "price": "₹9,999",
+        "items": [
+          "Everything in Incorporation",
+          "Custom LLP agreement and stamping help",
+          "Form 3 filed within 30 days"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Incorporation + first-year filings",
+        "price": "₹15,999",
+        "items": [
+          "Everything in the LLP agreement plan",
+          "Form 11 and Form 8 for year one",
+          "Income tax return for a small LLP"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "llp-60",
+      "title": "LLP in 60 seconds",
+      "hook": "What an LLP is and who it suits",
+      "length": "0:58",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "llp-vs-pvt",
+      "title": "LLP or private company?",
+      "hook": "Three differences that matter",
+      "length": "0:55",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "dp",
+      "title": "Designated partners",
+      "hook": "Who they are and what they sign",
+      "length": "0:47",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "llp-agreement",
+      "title": "The LLP agreement",
+      "hook": "Five clauses never to skip",
+      "length": "1:02",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "form-3",
+      "title": "Form 3 in 30 days",
+      "hook": "The filing people forget",
+      "length": "0:41",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "llp-yearly",
+      "title": "Your LLP's two yearly forms",
+      "hook": "Form 11 and Form 8 in plain words",
+      "length": "0:52",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "LLP or partnership firm: which one for a family business?",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "LLP or private limited company: how to choose",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "What goes into a good LLP agreement",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Form 11 and Form 8: LLP annual filings explained",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Converting a partnership firm into an LLP",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Taxes on an LLP, and on a partner's share of profit",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on LLP agreements and annual filings, and the complete guide.",
+  "guide": {
+    "title": "Everything about LLP registration",
+    "intro": "What an LLP is, how it compares with a company, the documents, the steps, the costs and what comes after. Tap a question to open it.",
+    "reviewed": "Reviewed by [Company secretary name, qualification] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. Form 3",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "choose",
+        "label": "LLP or other structure"
+      },
+      {
+        "key": "process",
+        "label": "Documents and process"
+      },
+      {
+        "key": "cost",
+        "label": "Cost and time"
+      },
+      {
+        "key": "after",
+        "label": "After registration"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-llp",
+        "label": "What is an LLP?",
+        "question": "What is a limited liability partnership?",
+        "topic": "basics",
+        "body": "<p>A limited liability partnership (LLP) is a business structure under the Limited Liability Partnership Act, 2008. It is a separate legal entity. It can own property, sign contracts and sue or be sued in its own name.</p><p>Partners share profits as set out in their LLP agreement. Each partner's liability is limited to the contribution they agreed to make. If the LLP cannot pay its debts, partners' personal assets are not touched, apart from cases of fraud or a partner's own wrongful acts.</p><p>An LLP is registered with the Registrar of Companies through the Ministry of Corporate Affairs and gets an LLPIN, its identification number.</p>",
+        "watch": "llp-60"
+      },
+      {
+        "id": "who-can-form",
+        "label": "Who can form an LLP",
+        "question": "Who can form an LLP, and how many partners are needed?",
+        "topic": "basics",
+        "body": "<p>At least two partners are needed, and there is no upper limit. Partners can be individuals or companies. Foreign nationals and NRIs can be partners, subject to the foreign investment rules for the business activity.</p><p>Every LLP needs at least two <strong>designated partners</strong>, who must be individuals. At least one of them must be resident in India, meaning they stayed in India for at least 120 days in the previous year.</p>",
+        "watch": null
+      },
+      {
+        "id": "designated",
+        "label": "Designated partners",
+        "question": "What is a designated partner?",
+        "topic": "basics",
+        "body": "<p>A designated partner is a partner who takes on the LLP's legal duties. They sign the filings, make sure the accounts are kept and returns are filed, and answer to the Registrar if something is missed.</p><p>Each designated partner needs a DPIN (Designated Partner Identification Number) and a digital signature. A partner who is not designated has no such duties, but can still take part in the business as the agreement says.</p>",
+        "watch": "dp"
+      },
+      {
+        "id": "benefits",
+        "label": "Benefits",
+        "question": "What are the benefits of an LLP?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>Limited liability:</strong> your personal assets are safe from the LLP's debts.</li><li><strong>Lighter compliance:</strong> no board meetings, no AGM, and fewer annual forms than a company.</li><li><strong>No minimum capital:</strong> the law sets no minimum contribution.</li><li><strong>Flexibility:</strong> partners decide how to share profits and run the business in the agreement.</li><li><strong>Credibility:</strong> an LLP is registered with the government and has a public record.</li><li><strong>Continuity:</strong> the LLP carries on when a partner leaves or dies.</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "vs-partnership",
+        "label": "LLP vs partnership",
+        "question": "How is an LLP different from a partnership firm?",
+        "topic": "choose",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Partnership firm</th><th scope=\"col\">LLP</th></tr></thead><tbody><tr><td>Legal status</td><td>Not a separate entity from the partners</td><td>Separate legal entity</td></tr><tr><td>Liability</td><td>Partners are personally liable without limit</td><td>Limited to the agreed contribution</td></tr><tr><td>Registration</td><td>Optional, with the Registrar of Firms</td><td>Compulsory, with the Registrar of Companies</td></tr><tr><td>Compliance</td><td>Almost none, apart from tax</td><td>Annual Form 11 and Form 8, plus tax return</td></tr><tr><td>Cost to start</td><td>Low</td><td>Higher, because of the government fee, stamp duty and filings</td></tr></tbody></table></div><p>A partnership suits a small family business with little risk. An LLP suits one that signs large contracts, borrows or takes in outside partners.</p>",
+        "watch": null
+      },
+      {
+        "id": "vs-company",
+        "label": "LLP vs private company",
+        "question": "How is an LLP different from a private limited company?",
+        "topic": "choose",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">LLP</th><th scope=\"col\">Private limited company</th></tr></thead><tbody><tr><td>Owners</td><td>Partners</td><td>Shareholders, run by directors</td></tr><tr><td>Raising equity</td><td>Cannot issue shares, so hard for venture funding</td><td>Can issue shares to investors</td></tr><tr><td>Minimum people</td><td>2 partners</td><td>2 directors and 2 shareholders (1 for a one person company)</td></tr><tr><td>Meetings</td><td>None required by law</td><td>Board meetings and an AGM every year</td></tr><tr><td>Annual forms</td><td>Form 11 and Form 8</td><td>AOC-4, MGT-7 and several more</td></tr><tr><td>Audit</td><td>Only above ₹40 lakh turnover or ₹25 lakh contribution</td><td>Every year, whatever the size</td></tr></tbody></table></div><p>An LLP costs less to run. A company is the better choice when you plan to raise equity, grant stock options or scale fast.</p><p class=\"inline-cta\">Torn between the two? <a href=\"#enquire\">Ask our company law team</a>, it is free.</p>",
+        "watch": "llp-vs-pvt"
+      },
+      {
+        "id": "which-structure",
+        "label": "Pvt Ltd, LLP or OPC: which fits?",
+        "question": "Private limited company, LLP or OPC: which fits me?",
+        "topic": "choose",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Private limited</th><th scope=\"col\">LLP</th><th scope=\"col\">OPC</th></tr></thead><tbody><tr><td>Owners</td><td>2 or more shareholders</td><td>2 or more partners</td><td>1 person, an Indian citizen resident in India</td></tr><tr><td>Investors or employee shares (ESOPs)</td><td>Yes</td><td>No</td><td>No, convert to a company first</td></tr><tr><td>Yearly audit</td><td>Always</td><td>Only above ₹40 lakh turnover or ₹25 lakh contribution</td><td>Always</td></tr><tr><td>Yearly filings</td><td>Heaviest: AGM, AOC-4, MGT-7</td><td>Lightest: Form 11 and Form 8</td><td>Medium: AOC-4 and MGT-7A, no AGM</td></tr><tr><td>Our fee, plus GST</td><td>From ₹6,999</td><td>From ₹9,999 with agreement and Form 3 (₹6,999 incorporation only)</td><td>From ₹7,499</td></tr><tr><td>Typical all-in with government fees</td><td>[₹__ all-in]</td><td>[₹__ all-in]</td><td>[₹__ all-in]</td></tr></tbody></table></div><p><strong>The tiebreaker:</strong> if you plan to raise investor money or give employees shares (ESOPs), choose a private limited company. Two or more partners funding the business themselves usually suit an LLP. A solo founder with no investors suits an OPC, or a proprietorship if turnover will stay small.</p><p>Read the full pages: <a href=\"private-limited-company-registration.html\">private limited company registration</a>, <a href=\"llp-registration.html\">LLP registration</a> and <a href=\"opc-registration.html\">OPC registration</a>.</p><p class=\"inline-cta\">Still unsure? <a href=\"#enquire\">Ask our company law team</a>, it is free.</p>"
+      },
+      {
+        "id": "who-suits",
+        "label": "Who it suits",
+        "question": "Which businesses are best suited to an LLP?",
+        "topic": "choose",
+        "body": "<p>LLPs are common among professional firms such as chartered accountants, company secretaries, lawyers and architects, subject to the rules of their own institutes. They also suit consulting firms, trading and service businesses owned by two or more partners, and family businesses that want limited liability.</p><p>They are a poor fit for businesses that plan to raise venture capital, or that want to list on a stock exchange. Those need a company.</p>",
+        "watch": null
+      },
+      {
+        "id": "documents",
+        "label": "Documents required",
+        "question": "What documents are required for LLP registration?",
+        "topic": "process",
+        "body": "<p>Each designated partner needs PAN, an ID proof and an address proof, with a photograph. The ID proof can be Aadhaar, a passport, a driving licence or a voter ID. The address proof can be a recent bank statement or utility bill, not older than two months. For the registered office, send an electricity bill or property tax receipt, with a rent agreement and no-objection letter if the premises are rented.</p><p>Foreign partners need a passport, and the documents are notarised or apostilled depending on the country.</p>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "process",
+        "label": "The registration process",
+        "question": "How is an LLP registered online?",
+        "topic": "process",
+        "body": "<ol class=\"g-steps\"><li><strong>Digital signatures:</strong> each designated partner gets a Class 3 digital signature certificate (DSC).</li><li><strong>Name:</strong> the name is reserved through the RUN-LLP service, or proposed within the incorporation form. The name must end in \"LLP\".</li><li><strong>Incorporation:</strong> the FiLLiP form (Form for Incorporation of LLP) is filed on the MCA portal. It captures the partners, contributions, registered office and business activity. New partners get a DPIN as part of it.</li><li><strong>Fee and signing:</strong> the filing fee is paid, and each designated partner signs the form with their DSC.</li><li><strong>Certificate:</strong> the Registrar examines the form and issues the certificate of incorporation with the LLPIN. PAN and TAN can be applied for in the same form.</li><li><strong>Agreement:</strong> the LLP agreement is signed and filed in Form 3 within 30 days of incorporation.</li></ol><p>The portal is mca.gov.in. Applications can be returned for correction, usually over a name or an address proof.</p>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "name",
+        "label": "Choosing the name",
+        "question": "How do you choose and reserve an LLP name?",
+        "topic": "process",
+        "body": "<p>The name must end in \"LLP\" or \"Limited Liability Partnership\". It cannot be identical or too similar to an existing company, LLP or registered trademark, and cannot suggest a link with a government body or use restricted words.</p><p>You can propose up to two names inside FiLLiP, or reserve one first with RUN-LLP. Reserved names are held for a limited period, so file soon after approval.</p><p>Check the trademark register too. A name cleared by the Registrar can still infringe someone's trademark.</p>",
+        "watch": null
+      },
+      {
+        "id": "agreement",
+        "label": "The LLP agreement",
+        "question": "What is an LLP agreement and why does it matter?",
+        "topic": "process",
+        "body": "<p>The LLP agreement is the contract between the partners, and between the partners and the LLP. It must be filed in Form 3 within <strong>30 days</strong> of incorporation. The incorporation documents themselves are not enough.</p><p>A good agreement covers each partner's contribution and profit share, who the designated partners are, decision-making and powers, remuneration and interest on capital, how partners join and leave, and how disputes are settled.</p><p>Without a written agreement, the model rules in the LLP Act apply. These give equal profit share and equal rights, which rarely suits partners who put in unequal money or effort.</p>",
+        "watch": "llp-agreement"
+      },
+      {
+        "id": "stamp-duty",
+        "label": "Stamp duty",
+        "question": "How much stamp duty is payable on an LLP agreement?",
+        "topic": "cost",
+        "body": "<p>Stamp duty on the LLP agreement is set by each state, and the rate or the slab depends on the contribution or the type of agreement. We confirm the Jharkhand amount for your agreement before it is signed, and show it in your quote.</p><p>Stamp duty is paid on top of our fee and the government filing fee, and is charged at actual cost.</p>",
+        "watch": null
+      },
+      {
+        "id": "fees",
+        "label": "Government fees",
+        "question": "What government fees apply to LLP registration?",
+        "topic": "cost",
+        "body": "<p>The government fee for incorporation depends on the partners' total contribution, in slabs, and is paid on the MCA portal. It starts at a few hundred rupees for small contributions and rises with larger ones. Form 3 has its own, smaller fee, which also depends on the contribution.</p><p>The current slab table is on mca.gov.in. We tell you the exact figure for your contribution in your quote.</p>",
+        "watch": null
+      },
+      {
+        "id": "cost-time",
+        "label": "Cost and time",
+        "question": "How much does LLP registration cost and how long does it take?",
+        "topic": "cost",
+        "body": "<p>MMDAI's fee starts at ₹6,999 plus GST for incorporation, and ₹9,999 with the LLP agreement. The government fee and stamp duty are extra, at actual cost. Plans that add the first year's filings are shown above.</p><p>With documents ready, the name and digital signatures take a few working days, and the Registrar often issues the certificate within about a week of a clean filing. A typical all-in total with government fee and stamp duty is [₹__ all-in]. Allow two to three weeks from start to a filed agreement.</p>",
+        "watch": null
+      },
+      {
+        "id": "after",
+        "label": "After registration",
+        "question": "What happens after the LLP is registered?",
+        "topic": "after",
+        "body": "<ul class=\"g-list\"><li>File the LLP agreement in Form 3 within 30 days</li><li>Open a bank account in the LLP's name, using the certificate and PAN</li><li>Register for GST if your turnover or activity needs it</li><li>Get a trade licence or other local permits if your activity needs them</li><li>Keep books of account and prepare a statement of accounts and solvency each year</li><li>File the annual forms on time</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "annual",
+        "label": "Annual filings",
+        "question": "Which forms must an LLP file every year?",
+        "topic": "after",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Form</th><th scope=\"col\">What it is</th><th scope=\"col\">Due date</th></tr></thead><tbody><tr><td>Form 11</td><td>Annual return: partners and contribution details</td><td>30 May</td></tr><tr><td>Form 8</td><td>Statement of account and solvency</td><td>30 October</td></tr><tr><td>ITR-5</td><td>Income tax return of the LLP</td><td>31 July, or 31 October if audited</td></tr></tbody></table></div><p>An LLP must get its accounts audited if its contribution exceeds ₹25 lakh or its turnover exceeds ₹40 lakh. Late filing of Form 11 or Form 8 attracts an additional fee that grows with the delay, and the fee is charged separately for each form. Check the dates in the year of filing, as extensions are sometimes announced.</p>",
+        "watch": "llp-yearly"
+      },
+      {
+        "id": "late-fees",
+        "label": "Late fees",
+        "question": "What happens if an LLP misses its filings?",
+        "topic": "after",
+        "body": "<p>Late filing of Form 11 or Form 8 carries an additional fee, counted for each day or band of delay and charged per form. The fee can quickly exceed the cost of filing on time.</p><p>The LLP and its designated partners can also face penalties under the LLP Act, and the Registrar can strike off an LLP that stays inactive and does not file. If you have missed years, tell us. We prepare the filings and work out the late fee for you.</p>",
+        "watch": null
+      },
+      {
+        "id": "tax",
+        "label": "Tax",
+        "question": "How is an LLP taxed?",
+        "topic": "after",
+        "body": "<p>An LLP is taxed at a flat rate of 30% on its profit, plus surcharge and cess where they apply. It does not pay tax on distributing profit, and a partner's share of profit is not taxed again in their hands. Interest and salary paid to partners can be deducted, within the limits the Income-tax law sets.</p><p>We check the limits on interest and salary to partners when we take on your annual filings.</p>",
+        "watch": null
+      },
+      {
+        "id": "conversion",
+        "label": "Conversion",
+        "question": "Can a partnership firm or company convert into an LLP?",
+        "topic": "choose",
+        "body": "<p>Yes. A registered partnership firm, a private company or an unlisted public company can convert to an LLP by filing a conversion application on the MCA portal. The LLP takes over the assets, liabilities and business, with no break.</p><p>A company needs consent of its shareholders and creditors, and must meet the conditions of the LLP Act, including that all its shareholders become partners. Converting the other way, from an LLP to a company, is possible too, but is a separate process.</p><p class=\"inline-cta\">Thinking of converting? <a href=\"#enquire\">Ask our company law team</a>, it is free.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for LLP registration?",
+        "topic": "cost",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> Our office is on Argora-Kathal More Road, and you can call or WhatsApp the person handling your file.</li><li><strong>Checked before it is filed.</strong> Our company secretary reviews the name, the partners' details and the agreement.</li><li><strong>Fees shown in full.</strong> Our fee, the government fee and stamp duty are listed separately before you pay.</li><li><strong>One firm for what comes next.</strong> GST, bookkeeping and annual filings are handled by the same team.</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Final checklist",
+        "question": "Final checklist before you apply",
+        "topic": "process",
+        "body": "<ul class=\"g-list\"><li>At least two partners who agree on contribution and profit share</li><li>At least two designated partners, one of them resident in India</li><li>PAN, ID, address proof and photograph of each partner</li><li>Two or three name options, checked on the trademark register</li><li>Registered office address, with proof and rent papers if rented</li><li>A clear business activity</li><li>Time to sign the form and the LLP agreement</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "How many partners are needed for an LLP?",
+      "At least two. There is no maximum. At least two must be designated partners, and one of them must be resident in India."
+    ],
+    [
+      "Is there a minimum capital for an LLP?",
+      "No. The law sets no minimum contribution. The government fee rises with the total contribution."
+    ],
+    [
+      "How long does LLP registration take?",
+      "Usually 10–15 working days once documents and digital signatures are ready. Form 3 for the LLP agreement follows within 30 days of incorporation."
+    ],
+    [
+      "Can an NRI or foreigner become a partner?",
+      "Yes, as long as the business activity is open to foreign investment, and one designated partner is resident in India."
+    ],
+    [
+      "Can I register an LLP at a home address?",
+      "Yes. Use an electricity bill or property tax receipt, with a no-objection letter from the owner if the home is not in your name."
+    ],
+    [
+      "Is an LLP audit compulsory?",
+      "Only if the contribution exceeds ₹25 lakh or the turnover exceeds ₹40 lakh in a year."
+    ],
+    [
+      "Can an LLP raise venture capital?",
+      "Not by issuing shares. Most investors want shares in a company, so an LLP planning to raise equity usually converts later or starts as a company."
+    ],
+    [
+      "Can a partner leave the LLP?",
+      "Yes. The partner gives notice as set in the agreement, and the LLP files a notice of the change within 30 days."
+    ],
+    [
+      "Can one person start an LLP?",
+      "No. An LLP needs at least two partners. A one person company suits a single founder."
+    ],
+    [
+      "What if we do not file Form 11 or Form 8?",
+      "An additional fee is charged for every form and every period of delay, and the LLP can be struck off. File on time, or ask us to catch up."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Private limited company registration",
+      "text": "Incorporate your company",
+      "href": "private-limited-company-registration.html"
+    },
+    {
+      "title": "Annual compliance for companies",
+      "text": "ROC filings, audit and meetings each year",
+      "href": "annual-company-compliance.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Monthly and quarterly GST returns",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "Udyam registration",
+      "text": "MSME registration for small businesses",
+      "href": "udyam-registration.html"
+    },
+    {
+      "title": "GST registration",
+      "text": "Get a GSTIN for your LLP",
+      "href": "gst-registration-improved.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for Form 8",
+      "href": "bookkeeping-and-accounting.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "LLP annual filing: Form 11 and Form 8",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "LLP agreement: clauses to include",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "LLP or private limited company?",
+      "meta": "8 min",
+      "href": "#"
+    },
+    {
+      "title": "How to close or strike off an LLP",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Adding or removing a partner in an LLP",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "LLP registration in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "LLP registration in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "LLP registration in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "LLP registration fees",
+      "href": "#"
+    },
+    {
+      "title": "LLP registration documents",
+      "href": "#"
+    },
+    {
+      "title": "LLP vs partnership firm",
+      "href": "#"
+    },
+    {
+      "title": "LLP vs private limited company",
+      "href": "#"
+    },
+    {
+      "title": "LLP agreement format",
+      "href": "#"
+    },
+    {
+      "title": "Form 3 LLP",
+      "href": "#"
+    },
+    {
+      "title": "Form 11 LLP",
+      "href": "#"
+    },
+    {
+      "title": "Convert partnership to LLP",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start your LLP registration today.",
+    "text": "Tell us a little about your business. Our Ranchi company law team calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your LLP registration",
+    "sub": "Your name and number. Our Ranchi company law team calls you within one working day.",
+    "business_types": [
+      [
+        "new",
+        "New business, two or more partners"
+      ],
+      [
+        "partnership",
+        "Existing partnership firm"
+      ],
+      [
+        "company",
+        "Private company converting to LLP"
+      ],
+      [
+        "not-sure",
+        "Not sure which structure"
+      ]
+    ],
+    "service_options": [
+      "LLP registration",
+      "LLP registration + agreement",
+      "LLP + first-year filings",
+      "Convert a firm or company",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Government fee shown separately",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about LLPs",
+    "sub": "Answers about LLP registration. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      5
+    ]
+  }
+}

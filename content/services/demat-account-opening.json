@@ -1,0 +1,808 @@
+{
+  "slug": "demat-account-opening",
+  "service": "Demat account opening",
+  "category": {
+    "name": "Broking",
+    "href": "../index.html#division-broking",
+    "url": "https://mmdai.in/broking/"
+  },
+  "seo": {
+    "title": "Demat Account Opening Online in India | MMDAI",
+    "description": "Open a demat account online with Bajaj Broking. MMDAI, its authorised partner, helps with documents, KYC and nominee from Ranchi, for clients across India.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Start my application",
+  "team": "our broking desk",
+  "price": {
+    "fee": "₹0",
+    "suffix": "from MMDAI",
+    "summary": "Charges by Bajaj Broking: [As per Bajaj Broking's tariff]"
+  },
+  "hero": {
+    "title": "Demat account opening",
+    "title_muted": "in Ranchi, with help at every step.",
+    "promise": "Your account is opened with Bajaj Broking. We help you choose it, prepare your documents, complete the application and answer questions after.",
+    "facts": [
+      [
+        "Our fee",
+        "₹0 <small>from MMDAI</small>"
+      ],
+      [
+        "Broker charges",
+        "[As per Bajaj Broking's tariff]"
+      ],
+      [
+        "Time to finish",
+        "1–3 working days <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "PAN, Aadhaar, bank proof, signature, photo"
+      ]
+    ],
+    "urgency": "Nothing is opened until you e-sign. Pay only into Bajaj Broking's own bank account, never to MMDAI or its staff."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "accounts and applications we have helped with"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Name]",
+        "reviews every file, [qualification and registration no.]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Which account is right for you?",
+    "intro": "Three quick questions. See which account and documents apply.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "holder",
+        "legend": "1. Who will hold the account?",
+        "options": [
+          [
+            "self",
+            "Me, a resident adult"
+          ],
+          [
+            "nri",
+            "An NRI"
+          ],
+          [
+            "minor",
+            "A minor"
+          ],
+          [
+            "entity",
+            "A HUF or company"
+          ]
+        ]
+      },
+      {
+        "name": "existing",
+        "legend": "2. Do you already have a demat account?",
+        "options": [
+          [
+            "no",
+            "No"
+          ],
+          [
+            "yes",
+            "Yes, with another broker"
+          ]
+        ],
+        "summary_prefix": "existing demat"
+      },
+      {
+        "name": "use",
+        "legend": "3. What will you mainly do?",
+        "options": [
+          [
+            "hold",
+            "Hold investments"
+          ],
+          [
+            "trade",
+            "Buy and sell often"
+          ],
+          [
+            "unsure",
+            "Not sure yet"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "holder": [
+            "nri"
+          ]
+        },
+        "result": "yes",
+        "verdict": "You need an NRI demat account.",
+        "text": "It needs an NRE or NRO bank account and extra documents. Trading also needs the RBI permission route. We take you through each step."
+      },
+      {
+        "when": {
+          "holder": [
+            "minor"
+          ]
+        },
+        "result": "yes",
+        "verdict": "A minor's demat account fits.",
+        "text": "A guardian opens it. It holds securities only, and trading in it is not allowed. It becomes a normal account when the minor turns 18 and completes KYC."
+      },
+      {
+        "when": {
+          "holder": [
+            "entity"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Documents depend on the entity.",
+        "text": "A HUF, company or firm needs its constitutional papers and authorised signatories. Tell us the type and we list exactly what is needed."
+      },
+      {
+        "when": {
+          "existing": [
+            "yes"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "You may only need a transfer.",
+        "text": "You can hold more than one demat account. If you want to use Bajaj Broking for your holdings, you can open a new account and move them across. We explain both routes."
+      },
+      {
+        "when": {
+          "use": [
+            "hold"
+          ]
+        },
+        "result": "yes",
+        "verdict": "A demat account fits, and a basic one may do.",
+        "text": "If you hold only one demat account and your holdings stay within the SEBI limit of ₹10 lakh, ask about the Basic Services Demat Account. Fees are [As per Bajaj Broking's tariff]."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "A demat and trading account together fit.",
+        "text": "Most people who buy and sell open both. We confirm which segments you need and the documents for each."
+      }
+    ],
+    "yes_button": "Start my application",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies to you.",
+    "note": "General guidance, not investment advice. We do not recommend any security. Investments in securities market are subject to market risks, read all the related documents carefully before investing."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Opening a demat account online, step by step",
+    "hook": "Full walkthrough",
+    "length": "9:20",
+    "image": "divisions/broking.webp",
+    "heading": "Watch the whole opening,",
+    "heading_muted": "from KYC to your first login.",
+    "kicker": "MMDAI broking desk · Tutorial",
+    "cta_lead": "Rather have us guide you?",
+    "chapters": [
+      [
+        "0:00",
+        "What to keep ready"
+      ],
+      [
+        "1:10",
+        "PAN, Aadhaar and e-KYC"
+      ],
+      [
+        "3:00",
+        "Bank account link and income details"
+      ],
+      [
+        "4:45",
+        "Nominee and the optional DDPI"
+      ],
+      [
+        "6:30",
+        "e-Sign and review"
+      ],
+      [
+        "8:00",
+        "Account live: first login"
+      ]
+    ],
+    "ladder_text": "Every step of opening a demat account with Bajaj Broking."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents for your type of account",
+    "group_label": "Applicant",
+    "groups": [
+      {
+        "key": "resident",
+        "label": "Resident individual",
+        "items": [
+          "PAN card, linked to Aadhaar",
+          "Aadhaar, with a mobile number linked to it",
+          "Bank proof: cancelled cheque or bank statement",
+          "Signature on white paper",
+          "Recent photograph or a live selfie",
+          "Income proof, only if you want derivatives"
+        ]
+      },
+      {
+        "key": "nri",
+        "label": "NRI",
+        "items": [
+          "PAN card and passport",
+          "Overseas address proof and Indian address proof",
+          "Visa, OCI or PIO card",
+          "NRE or NRO bank account proof",
+          "Photograph and signature",
+          "RBI permission route details for trading"
+        ]
+      },
+      {
+        "key": "minor",
+        "label": "Minor",
+        "items": [
+          "PAN and birth certificate of the minor",
+          "PAN, Aadhaar and photo of the guardian",
+          "Proof of the guardian's relationship",
+          "Bank proof of the guardian or minor",
+          "Signature of the guardian"
+        ]
+      },
+      {
+        "key": "entity",
+        "label": "HUF or company",
+        "items": [
+          "PAN of the HUF or company",
+          "Constitutional papers: HUF declaration, or certificate of incorporation, MOA and AOA",
+          "Board resolution or Karta's authority",
+          "PAN, Aadhaar and photo of each signatory",
+          "Bank proof in the entity's name"
+        ]
+      }
+    ],
+    "foot": "Photos or scans on WhatsApp are enough. Aadhaar e-KYC works for most resident individuals. Nothing to courier."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Free call",
+        "We confirm which account suits you and which documents apply."
+      ],
+      [
+        "Share documents",
+        "Send PAN, Aadhaar and bank proof on WhatsApp or email."
+      ],
+      [
+        "Apply with Bajaj Broking",
+        "We take you through the application on Bajaj Broking's site. The account is opened with Bajaj Broking."
+      ],
+      [
+        "e-KYC and e-Sign",
+        "You verify with an Aadhaar OTP. We never ask for your OTP."
+      ],
+      [
+        "Account live",
+        "Bajaj Broking activates it and sends your login. We stay for your questions."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We guide you from choice to login.",
+    "heading_muted": "Bajaj Broking opens and holds your account.",
+    "rows": [
+      [
+        "Account choice",
+        "We explain demat, trading, BSDA and DDPI in plain words so that you pick what fits. We do not suggest what to buy."
+      ],
+      [
+        "Documents checked",
+        "We check that names, PAN and bank details match before you apply."
+      ],
+      [
+        "Help with the application",
+        "We take you through each screen. You enter your own OTPs and passwords."
+      ],
+      [
+        "Questions afterwards",
+        "Nominee, address and bank changes and KYC issues go to the same desk. See KYC and support."
+      ]
+    ],
+    "not_included": [
+      "Opening the account: Bajaj Broking does this and is answerable for it",
+      "Executing trades or holding your funds: Bajaj Broking does this",
+      "Stock tips, IPO picks or promises of returns: we give none",
+      "Accepting money or securities in MMDAI's name: not allowed"
+    ],
+    "figures": [
+      [
+        "₹0",
+        "charged by MMDAI for this help"
+      ],
+      [
+        "₹10 lakh",
+        "holdings limit for a Basic Services Demat Account"
+      ],
+      [
+        "3",
+        "nominees allowed per account"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "What our help costs.",
+    "heading_muted": "Nothing. Broker charges are Bajaj Broking's.",
+    "items": [
+      {
+        "name": "What we do for you",
+        "price": "₹0",
+        "suffix": "from MMDAI",
+        "items": [
+          "Which account and segments fit you, in plain words",
+          "Documents checked before you apply",
+          "A sit-down through the application, by phone, WhatsApp or in Ranchi",
+          "Nominee, DDPI and BSDA explained, and support after the account is live",
+          "Accounts for family members, a minor, an NRI or a HUF, with one checklist"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "what-is-demat",
+      "title": "Demat in 60 seconds",
+      "hook": "Where your shares actually live",
+      "length": "0:58",
+      "image": "divisions/broking.webp"
+    },
+    {
+      "key": "demat-vs-trading",
+      "title": "Demat or trading account?",
+      "hook": "Two accounts, two jobs",
+      "length": "0:50",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "docs",
+      "title": "The documents list",
+      "hook": "What to keep ready",
+      "length": "0:45",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "nominee",
+      "title": "Why add a nominee",
+      "hook": "And what the 2026 rule changed",
+      "length": "0:55",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "bsda",
+      "title": "What is a BSDA?",
+      "hook": "The low-cost basic demat account",
+      "length": "0:48",
+      "image": "intro-image.webp"
+    },
+    {
+      "key": "ddpi",
+      "title": "DDPI, in plain words",
+      "hook": "What you are agreeing to, and why it is optional",
+      "length": "1:00",
+      "image": "hero-image.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Demat account for a first-time investor: what to ask",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "BSDA or regular demat: which fits small holdings?",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "The new nomination rules, in plain words",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "DDPI or eDIS: how do you sell shares?",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Is your KYC valid? How to check on the KRA site",
+      "read_time": "4 min read",
+      "href": "#"
+    },
+    {
+      "title": "How safe is a demat account?",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on accounts and KYC, and the complete guide.",
+  "guide": {
+    "title": "Everything about opening a demat account",
+    "intro": "What a demat account is, the KYC and documents, nominee, BSDA and DDPI rules, and the cost. Tap a question to open it.",
+    "reviewed": "Reviewed by [Compliance officer name, qualification] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. nominee",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "process",
+        "label": "KYC and process"
+      },
+      {
+        "key": "rules",
+        "label": "Rules to know"
+      },
+      {
+        "key": "cost",
+        "label": "Cost and after"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-demat",
+        "label": "What is a demat account?",
+        "question": "What is a demat account?",
+        "topic": "basics",
+        "body": "<p>A demat (dematerialised) account holds your shares, bonds, ETFs and other securities in electronic form, the way a bank account holds money. Nothing is on paper. It replaced physical share certificates.</p><p>Your holdings are recorded with a depository, either CDSL or NSDL. A depository participant (DP), such as a broker or bank, opens your account and acts for you in the depository's system. The account has a 16-digit number, called the BO ID or client ID.</p>",
+        "watch": "what-is-demat"
+      },
+      {
+        "id": "demat-vs-trading",
+        "label": "Demat vs trading account",
+        "question": "What is the difference between a demat account and a trading account?",
+        "topic": "basics",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\"></th><th scope=\"col\">Demat account</th><th scope=\"col\">Trading account</th></tr></thead><tbody><tr><td>What it does</td><td>Holds your securities</td><td>Lets you place buy and sell orders on an exchange</td></tr><tr><td>Held with</td><td>A depository participant, linked to CDSL or NSDL</td><td>A stockbroker, a member of NSE or BSE</td></tr><tr><td>What moves</td><td>Shares move in and out after a trade settles</td><td>No holdings are kept here</td></tr><tr><td>Linked to</td><td>Your trading account and your bank account</td><td>Your demat and bank account</td></tr></tbody></table></div><p>To buy and sell shares you need both, plus a bank account. Brokers usually open all three together. See <a href=\"trading-account-opening.html\">Trading account opening</a>.</p>",
+        "watch": "demat-vs-trading"
+      },
+      {
+        "id": "who-opens",
+        "label": "Who does what",
+        "question": "Who opens my account and holds my money, MMDAI or Bajaj Broking?",
+        "topic": "basics",
+        "body": "<p>Bajaj Broking opens your demat account, is your depository participant and holds your records and funds. MMDAI does neither, and we never hold your money or shares. Pay only into Bajaj Broking's own bank account.</p><p><strong>Check us.</strong> Bajaj Broking Ltd, SEBI Reg. [INZ000000000], DP ID [IN-DP-000-0000], [CDSL/NSDL]. MMDAI is an Authorised Person of Bajaj Broking, NSE registration AP3054006333, which you can look up on the exchange website.</p><p>MMDAI is paid by Bajaj Broking for introducing and servicing clients. You pay MMDAI nothing.</p>",
+        "watch": null
+      },
+      {
+        "id": "do-you-need",
+        "label": "Do I need one?",
+        "question": "Do I need a demat account?",
+        "topic": "basics",
+        "body": "<p>You need one to hold shares, ETFs, bonds, government securities, sovereign gold bonds in demat form and to receive shares allotted in an IPO. You also need one to hold some mutual fund units in demat form, though most investors keep mutual funds in a folio instead.</p><p>If you only invest in mutual funds through a folio, or only buy insurance and fixed deposits, you do not need one.</p>",
+        "watch": null
+      },
+      {
+        "id": "who-can",
+        "label": "Who can open one",
+        "question": "Who can open a demat account?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>Resident individuals</strong> aged 18 or above, with a PAN</li><li><strong>Minors</strong>, through a parent or legal guardian. The account is held in the minor's name, and trading in it is not allowed</li><li><strong>NRIs</strong>, with an NRE or NRO bank account and extra documents</li><li><strong>HUFs, companies, firms and trusts</strong>, with their constitutional papers and authorised signatories</li></ul><p>One person can hold more than one demat account, including with different brokers. A joint account can have up to three holders.</p>",
+        "watch": null
+      },
+      {
+        "id": "kyc",
+        "label": "KYC explained",
+        "question": "What is KYC and why is it needed?",
+        "topic": "process",
+        "body": "<p>KYC (Know Your Customer) is the identity check every investor must pass once. SEBI requires it before any demat or trading account is opened. Your details are stored with a SEBI-registered KYC Registration Agency (KRA), so you do not repeat the full process with each intermediary.</p><p>The core details are your name, PAN, address, date of birth, mobile number, email ID, bank account and income range. The PAN must be linked to Aadhaar. A PAN that is not linked becomes inoperative, and an account tied to it can be restricted.</p><p class=\"key-fact\"><strong>Key fact:</strong> SEBI's eased KYC framework takes effect from 24 December 2026. For example, it lets a broker accept a mobile number already verified through Aadhaar at the KRA. Your KYC status is shown on the KRA site, and we check it for you.</p>",
+        "watch": "docs"
+      },
+      {
+        "id": "documents",
+        "label": "Documents required",
+        "question": "What documents are required to open a demat account?",
+        "topic": "process",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Applicant</th><th scope=\"col\">Documents</th></tr></thead><tbody><tr><td>Resident individual</td><td>PAN, Aadhaar (or another proof of address), bank proof, signature, photograph, income proof only if you want derivatives</td></tr><tr><td>NRI</td><td>PAN, passport, overseas and Indian address proof, visa or OCI/PIO card, NRE or NRO bank proof, and the RBI permission route for trading</td></tr><tr><td>Minor</td><td>PAN and birth proof of the minor, PAN, Aadhaar and photo of the guardian, proof of relationship</td></tr><tr><td>HUF or company</td><td>PAN of the entity, constitutional documents, board resolution or HUF declaration, KYC of the signatories, bank proof</td></tr></tbody></table></div><p>Clear scans or phone photos are enough. Most resident individuals finish with Aadhaar e-KYC online and sign with an Aadhaar OTP.</p>",
+        "watch": "docs"
+      },
+      {
+        "id": "how-to-open",
+        "label": "How to open online",
+        "question": "How do I open a demat account online?",
+        "topic": "process",
+        "body": "<ol class=\"g-steps\"><li><strong>Start the application</strong> with your mobile number, email ID and PAN.</li><li><strong>Verify your identity</strong> with Aadhaar through DigiLocker or an OTP, plus a selfie.</li><li><strong>Add your bank account.</strong> Bajaj Broking checks it with a small test credit or a link through UPI.</li><li><strong>Fill in your details:</strong> income range, occupation, nominee choice and segments.</li><li><strong>e-Sign</strong> the application with an Aadhaar OTP.</li><li><strong>Get your login</strong> once Bajaj Broking approves it, and the BO ID is sent to you.</li></ol><p>MMDAI sits with you through these steps by phone, WhatsApp or in our Ranchi office. We do not enter your OTP or password for you.</p>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "time-after",
+        "label": "After you apply",
+        "question": "What happens after I apply, and how long does it take?",
+        "topic": "process",
+        "body": "<p>Bajaj Broking reviews the application, checks it against the KRA and the depository, and activates the account. This is usually one to three working days when the documents are clear. Delays come from a mismatched name or a blurred document.</p><p>You then receive the account number and login details by email and SMS, and the welcome pack with your terms and conditions. Fund the trading account only by paying into Bajaj Broking's own bank account.</p>",
+        "watch": null
+      },
+      {
+        "id": "nominee",
+        "label": "Nominee rules",
+        "question": "Do I have to add a nominee?",
+        "topic": "rules",
+        "body": "<p>A nominee is the person who can claim your holdings if you die. SEBI first allowed up to 10 nominees from 1 March 2025. A SEBI circular dated 29 May 2026 replaced that. From 1 September 2026:</p><ul class=\"g-list\"><li>You can name up to <strong>three</strong> nominees, with a percentage share for each</li><li>For a <strong>single-holder</strong> account opened on or after 1 September 2026, you must either add a nominee or submit an opt-out declaration</li><li>For a <strong>joint account</strong>, a nominee is optional and all holders must agree to any change</li><li>Existing accounts get reminders. The nominee must be added by you, not by a power of attorney holder</li></ul><p>Without a nominee, your family may need a succession certificate or other legal papers to claim the shares. We explain the options and you choose. Confirm any later change on the SEBI website.</p>",
+        "watch": "nominee"
+      },
+      {
+        "id": "bsda",
+        "label": "BSDA",
+        "question": "What is a Basic Services Demat Account (BSDA)?",
+        "topic": "rules",
+        "body": "<p>A BSDA is a low-cost demat account for small investors. SEBI allows it for individuals who hold only one demat account (across all depositories) and whose securities, of all kinds counted together, are worth up to ₹10 lakh (the limit was raised from ₹2 lakh on 1 September 2024). Under SEBI's slabs, there is no annual maintenance charge up to ₹4 lakh of holdings, and a fixed charge of ₹100 a year from ₹4 lakh to ₹10 lakh.</p><p>Above ₹10 lakh the account is converted to a regular account. A person can hold only one BSDA. Whether Bajaj Broking offers the BSDA, and at what charges, is [As per Bajaj Broking's tariff]. SEBI has made small changes to the value test since, for example excluding some delisted and zero-coupon securities, so ask us for the current rule.</p>",
+        "watch": "bsda"
+      },
+      {
+        "id": "ddpi",
+        "label": "DDPI and POA",
+        "question": "What is DDPI, and is it compulsory?",
+        "topic": "rules",
+        "body": "<p>A Demat Debit and Pledge Instruction (DDPI) lets your broker use your demat account for four things: moving shares out to settle your sale trades, pledging them for margin, mutual fund transactions in demat form, and tendering shares in open offers. It cannot be used for anything else. It replaced the blanket power of attorney (POA) for new accounts in 2022.</p><p>It is optional. A broker may not make it a condition of opening your account or of giving you service. Without it, you authorise each sale with an electronic delivery instruction (eDIS): you approve the sale with an OTP and your TPIN, on CDSL or NSDL's site. You can revoke a DDPI at any time.</p>",
+        "watch": "ddpi"
+      },
+      {
+        "id": "freeze",
+        "label": "Freezes and KYC",
+        "question": "Why can a demat account be frozen?",
+        "topic": "rules",
+        "body": "<p>A depository participant may freeze (block) a demat account when KYC details are missing or fail checks against the KRA, when the PAN is not linked to Aadhaar, when your mobile or email is not verified, or after a court or regulatory order. A freeze can stop debits only, or both debits and credits. The account stays yours.</p><p>To lift it, fix the missing detail, update the KRA record and ask the DP to unfreeze. This often takes a couple of working days. Our <a href=\"account-kyc-support.html\">KYC and support</a> service handles this.</p><p class=\"key-fact\"><strong>Key fact:</strong> a freeze for a KYC gap is lifted once the missing detail is accepted. It does not mean you lose your shares.</p>",
+        "watch": null
+      },
+      {
+        "id": "charges",
+        "label": "Account charges",
+        "question": "What does a demat account cost?",
+        "topic": "cost",
+        "body": "<p>Charges for the account are set by Bajaj Broking and the depository: usually an account opening fee, an annual maintenance charge (AMC), a charge on each sale (DP charge) and, for some services, charges for pledge, transfer and statements. Their amounts are [As per Bajaj Broking's tariff]. They change from time to time, so read the current tariff before you sign.</p><p>MMDAI charges you nothing for helping to open the account. Government taxes and exchange charges are covered under <a href=\"trading-account-opening.html\">Trading account opening</a>.</p>",
+        "watch": null
+      },
+      {
+        "id": "safe-money",
+        "label": "Paying safely",
+        "question": "How do I pay, and what will MMDAI never do?",
+        "topic": "basics",
+        "body": "<p>An authorised person cannot accept money or securities in its own name. All payments for your account go only to Bajaj Broking's own bank account, from a bank account in your name. Never send money to an MMDAI staff member, a personal UPI ID or a third party.</p><p>MMDAI will also never:</p><ul class=\"g-list\"><li>Give stock tips, call recommendations or IPO recommendations</li><li>Promise or guarantee returns of any kind</li><li>Ask for your login password, OTP or UPI PIN</li><li>Operate your account for you without your instruction</li></ul><p>If anyone claiming to represent us asks you to break these rules, stop and tell us.</p><p>Investments in securities market are subject to market risks, read all the related documents carefully before investing.</p>",
+        "watch": null
+      },
+      {
+        "id": "close-transfer",
+        "label": "Closing and moving",
+        "question": "Can I close or move a demat account later?",
+        "topic": "cost",
+        "body": "<p>Yes. You can transfer your holdings to another demat account, or close the account after moving or selling everything. A closure needs a request form, a zero balance and no unpaid charges. Moving holdings uses a delivery instruction slip or the depository's online facility. Our <a href=\"account-kyc-support.html\">KYC and support</a> service guides both.</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Final checklist",
+        "question": "Final checklist before you apply",
+        "topic": "process",
+        "body": "<ul class=\"g-list\"><li>PAN, linked to Aadhaar</li><li>Mobile number linked to Aadhaar, with the phone in hand for OTPs</li><li>A working email ID</li><li>Bank account in your own name, with IFSC</li><li>Signature on paper, plus a photograph</li><li>A decision on the nominee, or an opt-out</li><li>A decision on DDPI: sign it or use eDIS for each sale</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Does MMDAI open the account?",
+      "No. MMDAI is an authorised partner (Authorised Person, NSE registration AP3054006333) of Bajaj Broking. The account is opened with Bajaj Broking, which executes your trades and holds your funds. MMDAI helps you choose, prepare and apply, and answers your questions afterwards."
+    ],
+    [
+      "How long does it take to open a demat account?",
+      "Usually one to three working days after a complete application. A mismatched name or unclear document slows it down."
+    ],
+    [
+      "Is there a fee to open one?",
+      "Bajaj Broking sets the account charges. See [As per Bajaj Broking's tariff]. MMDAI charges nothing for its help."
+    ],
+    [
+      "Do I need a trading account as well?",
+      "To buy and sell on the exchange, yes. A demat account only holds the securities. Both are usually opened together."
+    ],
+    [
+      "Can I open a demat account without a bank account?",
+      "No. A bank account in your name is needed for KYC and to receive dividends and sale proceeds."
+    ],
+    [
+      "Is a nominee compulsory?",
+      "For a new single-holder account, you must add a nominee or file an opt-out declaration. For joint accounts it is optional."
+    ],
+    [
+      "Must I sign a DDPI?",
+      "No. It is optional. Without it you approve each sale with an electronic instruction, eDIS."
+    ],
+    [
+      "Can I pay MMDAI or its staff to put money in my account?",
+      "No. An authorised person cannot accept money or securities. Pay only to Bajaj Broking's own bank account."
+    ],
+    [
+      "Can you tell me which shares to buy?",
+      "No. We do not give tips or recommendations. Investments in securities market are subject to market risks, read all the related documents carefully before investing."
+    ],
+    [
+      "Can an NRI or a minor open an account?",
+      "Yes. An NRI needs extra papers and bank accounts, and a minor's account is operated by a guardian. See the documents above."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Trading account opening",
+      "text": "The account you use to place orders",
+      "href": "trading-account-opening.html"
+    },
+    {
+      "title": "Dematerialisation of physical shares",
+      "text": "Convert paper certificates into demat form",
+      "href": "dematerialisation-of-shares.html"
+    },
+    {
+      "title": "Futures and options activation",
+      "text": "Add the derivatives segment to your account",
+      "href": "futures-and-options-activation.html"
+    },
+    {
+      "title": "Account KYC and support",
+      "text": "KYC updates, nominee changes, transfers and closure",
+      "href": "account-kyc-support.html"
+    },
+    {
+      "title": "Mutual fund investment",
+      "text": "Direct and regular plans, explained and set up",
+      "href": "mutual-fund-investment.html"
+    },
+    {
+      "title": "SIP investment",
+      "text": "Start and manage monthly SIPs",
+      "href": "sip-investment.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Demat vs trading account",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "Nominee rules from September 2026",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "BSDA: who qualifies",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "DDPI and eDIS explained",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "How to read your demat statement",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Demat account in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Demat account in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Demat account in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "Demat account for a minor",
+      "href": "#"
+    },
+    {
+      "title": "NRI demat account",
+      "href": "#"
+    },
+    {
+      "title": "Basic demat account BSDA",
+      "href": "#"
+    },
+    {
+      "title": "Demat account documents list",
+      "href": "#"
+    },
+    {
+      "title": "Nominee in demat account",
+      "href": "#"
+    },
+    {
+      "title": "How to check demat KYC status",
+      "href": "#"
+    },
+    {
+      "title": "Demat vs trading account",
+      "href": "#"
+    },
+    {
+      "title": "Demat account charges",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start your demat account today.",
+    "text": "Tell us a little about yourself. Our Ranchi broking desk calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your demat account",
+    "sub": "Your name and number. Our Ranchi broking desk calls you within one working day.",
+    "business_label": "Who is applying?",
+    "business_types": [
+      [
+        "resident",
+        "Resident individual"
+      ],
+      [
+        "nri",
+        "NRI"
+      ],
+      [
+        "minor",
+        "Minor"
+      ],
+      [
+        "entity",
+        "HUF or company"
+      ],
+      [
+        "unsure",
+        "Not sure"
+      ]
+    ],
+    "service_options": [
+      "Demat account",
+      "Demat and trading account",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing opened until you sign",
+      "No fee taken by MMDAI",
+      "Charges shown by Bajaj Broking up front"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about demat",
+    "sub": "Answers about demat accounts. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

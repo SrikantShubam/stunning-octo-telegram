@@ -1,0 +1,794 @@
+{
+  "slug": "futures-and-options-activation",
+  "service": "Futures and options activation",
+  "category": {
+    "name": "Broking",
+    "href": "../index.html#division-broking",
+    "url": "https://mmdai.in/broking/"
+  },
+  "seo": {
+    "title": "F&O Activation on Trading Account in India | MMDAI",
+    "description": "Get F&O activated on your Bajaj Broking trading account. MMDAI, its authorised partner, helps with income proof and explains the risks. Ranchi, India-wide.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Prepare my request",
+  "team": "our broking desk",
+  "price": {
+    "fee": "₹0",
+    "suffix": "from MMDAI",
+    "summary": "Charges by Bajaj Broking: [As per Bajaj Broking's tariff]"
+  },
+  "hero": {
+    "title": "Futures and options activation",
+    "title_muted": "with the risks in plain view.",
+    "promise": "We help you prepare the request and the income proof. Bajaj Broking decides, activates and executes your trades. Most individual F&O traders lose money.",
+    "facts": [
+      [
+        "Our fee",
+        "₹0 <small>from MMDAI</small>"
+      ],
+      [
+        "Broker charges",
+        "[As per Bajaj Broking's tariff]"
+      ],
+      [
+        "Time to finish",
+        "1–2 working days <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "Trading account, income proof, signed risk disclosure"
+      ]
+    ],
+    "urgency": "SEBI's FY26 study found that about 88% of individual F&O traders made a net loss. Read the risk document before you apply."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "accounts and applications we have helped with"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Name]",
+        "reviews every file, [qualification and registration no.]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Can your account be set up for F&O?",
+    "intro": "Three quick questions. See what Bajaj Broking is likely to ask for.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "proof",
+        "legend": "1. What income proof do you have?",
+        "options": [
+          [
+            "tax",
+            "ITR or Form 16"
+          ],
+          [
+            "bank",
+            "Salary slips or six-month bank statement"
+          ],
+          [
+            "holding",
+            "Demat holdings or a net worth certificate"
+          ],
+          [
+            "none",
+            "None of these"
+          ]
+        ]
+      },
+      {
+        "name": "account",
+        "legend": "2. Do you have a trading account with Bajaj Broking?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "No"
+          ]
+        ],
+        "summary_prefix": "trading account"
+      },
+      {
+        "name": "who",
+        "legend": "3. Who is applying?",
+        "options": [
+          [
+            "self",
+            "A resident individual"
+          ],
+          [
+            "nri",
+            "An NRI"
+          ],
+          [
+            "entity",
+            "A HUF, firm or company"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "proof": [
+            "none"
+          ]
+        },
+        "result": "no",
+        "verdict": "Not yet.",
+        "text": "F&O needs proof of income or net worth. Collect one of the documents on this page first. You can still trade in the equity segment without it."
+      },
+      {
+        "when": {
+          "who": [
+            "nri"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "NRI rules differ.",
+        "text": "Derivatives access for NRIs depends on the RBI route and the account type. We check what applies before you apply."
+      },
+      {
+        "when": {
+          "who": [
+            "entity"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Entity rules differ.",
+        "text": "A HUF, firm or company needs authority for derivatives and its own financial proof. We list what is needed."
+      },
+      {
+        "when": {
+          "account": [
+            "no"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Open a trading account first.",
+        "text": "F&O is added to a trading account. We open the account and ask for the derivatives segment in the same application."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "You can ask for F&O to be activated.",
+        "text": "Bajaj Broking decides after its own checks. Read the risk disclosure document first. Most individual F&O traders lose money."
+      }
+    ],
+    "yes_button": "Prepare my request",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies to you.",
+    "note": "General guidance, not investment advice. Activation is Bajaj Broking's decision. Investments in securities market are subject to market risks, read all the related documents carefully before investing."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Activating F&O on your account, step by step",
+    "hook": "Full walkthrough",
+    "length": "8:45",
+    "image": "divisions/broking.webp",
+    "heading": "Watch the whole activation,",
+    "heading_muted": "from income proof to the segment going live.",
+    "kicker": "MMDAI broking desk · Tutorial",
+    "cta_lead": "Rather have us guide you?",
+    "chapters": [
+      [
+        "0:00",
+        "Before you ask: read the risk document"
+      ],
+      [
+        "1:10",
+        "Which income proof is accepted"
+      ],
+      [
+        "3:00",
+        "Submitting the request"
+      ],
+      [
+        "4:40",
+        "What happens at Bajaj Broking"
+      ],
+      [
+        "6:10",
+        "Margin and what it means"
+      ],
+      [
+        "7:30",
+        "Keeping records for tax"
+      ]
+    ],
+    "ladder_text": "Every step of adding the derivatives segment to a trading account."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents for your profile",
+    "group_label": "Applicant",
+    "groups": [
+      {
+        "key": "salaried",
+        "label": "Salaried",
+        "items": [
+          "A KYC-complete trading account",
+          "Latest salary slips or Form 16",
+          "Bank statement, last six months",
+          "Signature on the risk disclosure declaration"
+        ]
+      },
+      {
+        "key": "business",
+        "label": "Self-employed or business",
+        "items": [
+          "A KYC-complete trading account",
+          "Latest ITR acknowledgement with computation",
+          "Bank statement, last six months",
+          "Signature on the risk disclosure declaration"
+        ]
+      },
+      {
+        "key": "investor",
+        "label": "Investor",
+        "items": [
+          "A KYC-complete trading account",
+          "Demat holding statement, or a CA net worth certificate",
+          "Bank statement, last six months",
+          "Signature on the risk disclosure declaration"
+        ]
+      },
+      {
+        "key": "entity",
+        "label": "HUF or company",
+        "items": [
+          "Entity PAN and constitutional documents",
+          "Authority for derivatives trading",
+          "Latest audited financials or ITR",
+          "Bank statement in the entity's name",
+          "KYC of signatories"
+        ]
+      },
+      {
+        "key": "nri",
+        "label": "NRI",
+        "items": [
+          "Trading account with the right RBI route",
+          "Income or net worth proof",
+          "NRE or NRO bank statement",
+          "We confirm which contracts you may use"
+        ]
+      }
+    ],
+    "foot": "Send proof only through Bajaj Broking's form or to us on the number you have verified. Photos or scans on WhatsApp are enough for review."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Read the risk",
+        "We go through SEBI's findings and the broker's risk disclosure with you."
+      ],
+      [
+        "Share income proof",
+        "Send one accepted document."
+      ],
+      [
+        "Request filed",
+        "We help you submit it with Bajaj Broking."
+      ],
+      [
+        "e-Sign",
+        "You sign the declaration with an Aadhaar OTP."
+      ],
+      [
+        "Bajaj Broking decides",
+        "It may ask for more. We follow up and tell you the result."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We prepare the request.",
+    "heading_muted": "Bajaj Broking decides and executes.",
+    "rows": [
+      [
+        "Risk explained",
+        "We tell you what the SEBI studies show and what the segment involves. We do not tell you whether to trade."
+      ],
+      [
+        "Proof checked",
+        "We check that your proof is recent, in your name and accepted before it is submitted."
+      ],
+      [
+        "Request filed",
+        "We take you through the form. You sign it with your own OTP."
+      ],
+      [
+        "Follow-up",
+        "We chase the request with Bajaj Broking and answer your questions after."
+      ]
+    ],
+    "not_included": [
+      "Activating the segment, or executing trades: Bajaj Broking does this",
+      "Tips, recommendations, or promised returns: we give none",
+      "Holding margin or accepting money in MMDAI's name: not allowed",
+      "Tax return filing (a separate service)"
+    ],
+    "figures": [
+      [
+        "~88%",
+        "of individual F&O traders had a net loss in FY26 (SEBI)"
+      ],
+      [
+        "about ₹1.17 lakh",
+        "average net loss per individual trader in FY26 (SEBI)"
+      ],
+      [
+        "₹91,685 crore",
+        "net loss of all individual F&O traders in FY26 (SEBI)"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "What our help costs.",
+    "heading_muted": "Nothing. Broker charges are Bajaj Broking's.",
+    "items": [
+      {
+        "name": "What we do for you",
+        "price": "₹0",
+        "suffix": "from MMDAI",
+        "items": [
+          "Which income proof to use, and how the segment works in plain words",
+          "Request and proof checked before filing",
+          "Margin and charges explained",
+          "Follow-up with Bajaj Broking, and help with records for your tax return"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "fno-60",
+      "title": "F&O in 60 seconds",
+      "hook": "Futures, options and what is at risk",
+      "length": "0:58",
+      "image": "divisions/broking.webp"
+    },
+    {
+      "key": "loss-data",
+      "title": "What SEBI's studies show",
+      "hook": "Most individual F&O traders lose money",
+      "length": "0:55",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "income-proof",
+      "title": "Income proof for F&O",
+      "hook": "Which documents work",
+      "length": "0:50",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "rules-2024",
+      "title": "The 2024–25 SEBI changes",
+      "hook": "Bigger contracts, one weekly expiry, upfront premium",
+      "length": "1:05",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "margin",
+      "title": "Margin, in plain words",
+      "hook": "Why the money must be there first",
+      "length": "0:52",
+      "image": "intro-image.webp"
+    },
+    {
+      "key": "tax",
+      "title": "F&O and your tax return",
+      "hook": "It is business income",
+      "length": "0:48",
+      "image": "hero-image.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "What SEBI's F&O studies say, and what they do not",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Options for beginners: calls, puts and premium",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "How margin works, with an example",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "The 2026 STT change: what it adds to a trade",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Filing ITR-3 for F&O income",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to spot an F&O tip scam",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on risk, rules and tax, and the complete guide.",
+  "guide": {
+    "title": "Everything about F&O activation",
+    "intro": "What F&O is, the risks, what is needed to activate it, the SEBI rule changes, margin, charges and tax. Tap a question to open it.",
+    "reviewed": "Reviewed by [Compliance officer name, qualification] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. margin",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics and risk"
+      },
+      {
+        "key": "process",
+        "label": "Requirements and process"
+      },
+      {
+        "key": "rules",
+        "label": "SEBI rules and margin"
+      },
+      {
+        "key": "cost",
+        "label": "Charges and tax"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is",
+        "label": "What are futures and options?",
+        "question": "What are futures and options?",
+        "topic": "basics",
+        "body": "<p>Futures and options (F&O) are derivative contracts. Their value comes from an underlying asset such as an index or a stock. A <strong>future</strong> is an agreement to buy or sell at a set price on a set date. An <strong>option</strong> gives the buyer the right, not the duty, to buy (a call) or sell (a put) at a set price, in return for a premium.</p><p>Both are traded on an exchange, in fixed lot sizes, and expire on set dates. They are used to hedge existing holdings and also to take a view on prices. They carry more risk than buying shares.</p>",
+        "watch": "fno-60"
+      },
+      {
+        "id": "risk",
+        "label": "The risk",
+        "question": "How risky is F&O trading?",
+        "topic": "basics",
+        "body": "<p>SEBI's studies show that most individual traders lose money in futures and options. For FY 2024–25, about 91% of individual traders made a net loss, and for FY 2025–26 about 88% (87.7%) did, with net losses of ₹91,685 crore. SEBI also found that transaction costs pushed about 4.4 lakh traders who made a gross profit into a net loss.</p><p>Losses can be larger than the money you first put in. Selling options and holding futures can lose more than the margin. Option buyers can lose the whole premium quickly, as options lose value as expiry nears.</p><p class=\"key-fact\"><strong>Key fact:</strong> MMDAI gives no tips and no promise of returns. We explain how the segment works and what is needed. You decide on your own, after reading the risk disclosure document.</p><p>Investments in securities market are subject to market risks, read all the related documents carefully before investing.</p>",
+        "watch": "loss-data"
+      },
+      {
+        "id": "who-opens",
+        "label": "Who does what",
+        "question": "Who opens my account and holds my money, MMDAI or Bajaj Broking?",
+        "topic": "basics",
+        "body": "<p>Bajaj Broking decides whether to activate F&O, executes your trades and holds your margin. MMDAI does neither, and we never hold your money or shares. Pay only into Bajaj Broking's own bank account.</p><p><strong>Check us.</strong> Bajaj Broking Ltd, SEBI Reg. [INZ000000000], DP ID [IN-DP-000-0000], [CDSL/NSDL]. MMDAI is an Authorised Person of Bajaj Broking, NSE registration AP3054006333, which you can look up on the exchange website.</p><p>MMDAI is paid by Bajaj Broking for introducing and servicing clients. You pay MMDAI nothing.</p>",
+        "watch": null
+      },
+      {
+        "id": "what-activation",
+        "label": "What activation means",
+        "question": "What does 'activating F&O' mean?",
+        "topic": "basics",
+        "body": "<p>A new trading account starts with the equity segment. F&O is a separate segment that the broker must switch on after checking that you meet its conditions. This needs a request, income proof and your signature on the derivatives risk disclosure.</p><p>Bajaj Broking decides whether to activate the segment, based on its own checks and SEBI and exchange rules. MMDAI prepares your request and tells you what is likely to be asked. We cannot activate it, and we cannot promise that it will be approved.</p>",
+        "watch": null
+      },
+      {
+        "id": "eligibility",
+        "label": "Eligibility",
+        "question": "Who can get F&O activated?",
+        "topic": "process",
+        "body": "<p>The basic conditions are a KYC-complete trading account, a PAN linked to Aadhaar, a bank account in your name, and proof of income or net worth. You must also be an adult. Brokers may check your trading experience and ask you to confirm that you understand the risk.</p><p>NRIs, HUFs, firms and companies have extra rules or documents, and not every entity can use every contract. Ask us before you apply.</p>",
+        "watch": "income-proof"
+      },
+      {
+        "id": "income-proof",
+        "label": "Income proof",
+        "question": "Which income proof is accepted for F&O?",
+        "topic": "process",
+        "body": "<p>Brokers usually accept one of these. Bajaj Broking's exact list and age limits are in its form:</p><ul class=\"g-list\"><li>Income tax return acknowledgement, with computation</li><li>Form 16 or salary slips (latest six months)</li><li>Bank statement for the last six months, showing a healthy balance</li><li>Demat holding statement (a recent snapshot)</li><li>Net worth certificate from a chartered accountant</li><li>Form 26AS, Annual Information Statement or a similar government record</li></ul><p>A statement of holdings or a bank statement is sent only to Bajaj Broking. Do not send it to a person's personal email.</p>",
+        "watch": "income-proof"
+      },
+      {
+        "id": "how-to",
+        "label": "How to apply",
+        "question": "How do I apply for F&O activation?",
+        "topic": "process",
+        "body": "<ol class=\"g-steps\"><li><strong>Read the risk disclosure document</strong> for derivatives in full, and the broker's terms.</li><li><strong>Gather one income proof</strong> from the list above.</li><li><strong>Submit the request</strong> through Bajaj Broking's app or form, with the proof attached. We take you through it.</li><li><strong>e-Sign</strong> the declaration with an Aadhaar OTP.</li><li><strong>Wait for Bajaj Broking's decision.</strong> It may ask for more proof. Once on, F&O shows in your account.</li></ol><p>It often takes one to two working days after a complete request.</p>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "rules-2024",
+        "label": "SEBI 2024–25 changes",
+        "question": "What changed in F&O rules in 2024–25?",
+        "topic": "rules",
+        "body": "<p>SEBI announced six measures on 1 October 2024 to curb speculation. Key points:</p><ul class=\"g-list\"><li><strong>Larger contracts:</strong> the minimum contract value for new index derivatives was set at ₹15 lakh at introduction (the range had been ₹5–10 lakh), from 20 November 2024</li><li><strong>One weekly expiry:</strong> each exchange may offer weekly expiries on only one benchmark index. NSE kept Nifty</li><li><strong>Upfront premium:</strong> option buyers must pay the full premium at the time of the trade, from 1 February 2025</li><li><strong>Expiry day:</strong> no calendar-spread margin benefit on expiry day, and extra margin on short options contracts on expiry day</li><li><strong>Intraday monitoring</strong> of position limits for index options</li></ul><p>NSE later revised lot sizes, for example Nifty to 65 and Bank Nifty to 30, from December 2025 and January 2026. Contract sizes and dates can change again, so check the exchange's notice.</p>",
+        "watch": "rules-2024"
+      },
+      {
+        "id": "margin",
+        "label": "Margin",
+        "question": "How does margin work in F&O?",
+        "topic": "rules",
+        "body": "<p>Margin is the money or collateral you must hold to open and keep a position. For futures and option sellers it is set by the exchange and made of SPAN margin (for the risk of price moves) and exposure margin. Option buyers pay the premium instead.</p><p>The broker must collect margin upfront, and report it to the exchange. You cannot take a position first and pay later. Margin changes with volatility, and a fall in prices can create a margin shortfall, with penalties.</p><p>Margin you hold is shown on your trading account, held by Bajaj Broking, never by MMDAI.</p>",
+        "watch": "margin"
+      },
+      {
+        "id": "pledge",
+        "label": "Pledge",
+        "question": "Can I use my shares as margin?",
+        "topic": "rules",
+        "body": "<p>Yes, with a margin pledge. Your demat holdings stay in your name but are marked as security with the broker, and the broker applies a haircut (a discount) to their value. You approve each pledge with an OTP. It needs a pledge facility with Bajaj Broking.</p><p>A pledge is not a sale. If margin falls short, the broker can sell pledged shares. Details are in your form and the tariff: [As per Bajaj Broking's tariff].</p>",
+        "watch": null
+      },
+      {
+        "id": "charges",
+        "label": "Charges",
+        "question": "What are the charges on F&O trades?",
+        "topic": "cost",
+        "body": "<p>Brokerage and account fees are [As per Bajaj Broking's tariff]. Statutory and exchange charges apply to every trade:</p><ul class=\"g-list\"><li><strong>STT:</strong> from 1 April 2026, 0.05% on the sale of futures (it was 0.02%), and 0.15% on the premium of options sold (it was 0.1%)</li><li><strong>Stamp duty</strong> on buys</li><li><strong>Exchange transaction charges</strong> and the <strong>SEBI turnover fee</strong></li><li><strong>GST at 18%</strong> on brokerage and exchange charges</li></ul><p>The Budget raised the STT, which raises the cost of each trade. The contract note shows the exact amounts.</p>",
+        "watch": "tax"
+      },
+      {
+        "id": "tax",
+        "label": "Tax",
+        "question": "How is F&O income taxed?",
+        "topic": "cost",
+        "body": "<p>Profits and losses from F&O are treated as non-speculative business income. They are not capital gains. You report them in ITR-3, with a profit and loss account, not ITR-1.</p><p>If your turnover or profit crosses the limits in the Income Tax Act, a tax audit may be needed. Losses can be set off against other business income and carried forward for eight years if you file the return on time. Turnover for F&O is the total of absolute profits and losses, not the contract value. Our <a href=\"income-tax-return-filing.html\">Income tax return filing</a> team can help.</p>",
+        "watch": "tax"
+      },
+      {
+        "id": "record",
+        "label": "Records",
+        "question": "What records should I keep?",
+        "topic": "cost",
+        "body": "<ul class=\"g-list\"><li>Contract notes for every trading day</li><li>The yearly profit and loss and the ledger statement from Bajaj Broking</li><li>The tax statement for the year, which the broker issues</li><li>Bank statements for the money in and out</li></ul><p>These will be needed for your tax return and for any dispute.</p>",
+        "watch": null
+      },
+      {
+        "id": "tips",
+        "label": "No tips",
+        "question": "Will MMDAI tell me what to trade?",
+        "topic": "rules",
+        "body": "<p>No. An authorised person must not give tips or recommendations, run a trading group for profit or promise returns. If anyone, in our name or not, offers a sure tip, assured returns or a paid advisory group, it is not from us.</p><p>To get investment advice, see a SEBI-registered investment adviser or research analyst. Check their registration on SEBI's website.</p><p>Investments in securities market are subject to market risks, read all the related documents carefully before investing.</p>",
+        "watch": null
+      },
+      {
+        "id": "deactivate",
+        "label": "Deactivation",
+        "question": "Can I turn F&O off?",
+        "topic": "process",
+        "body": "<p>Yes. You can ask Bajaj Broking to deactivate the segment at any time, after closing or squaring off any open positions. You can ask for it again later, with fresh proof if the old one is stale.</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Final checklist",
+        "question": "Final checklist before you apply",
+        "topic": "process",
+        "body": "<ul class=\"g-list\"><li>A KYC-complete trading account with Bajaj Broking</li><li>One accepted income proof, recent and in your name</li><li>The risk disclosure document, read in full</li><li>A clear understanding that you can lose more than you put in</li><li>A bank account in your name for margin</li><li>No money to be sent to anyone other than Bajaj Broking</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Does MMDAI activate F&O?",
+      "No. MMDAI is an authorised partner (Authorised Person, NSE registration AP3054006333) of Bajaj Broking. Bajaj Broking decides and activates it, and executes your trades. MMDAI prepares your request and helps with documents."
+    ],
+    [
+      "Do most F&O traders make money?",
+      "No. SEBI's studies show that most individual traders lose money in futures and options. For FY 2024–25, about 91% of individual traders made a net loss, and for FY 2025–26 about 88% (87.7%) did, with net losses of ₹91,685 crore."
+    ],
+    [
+      "What income proof is needed?",
+      "One of: ITR, Form 16 or salary slips, a six-month bank statement, a demat holding statement or a CA net worth certificate. Bajaj Broking's form has the exact list."
+    ],
+    [
+      "How long does activation take?",
+      "Often one to two working days after a complete request. Bajaj Broking may ask for more proof."
+    ],
+    [
+      "Can you tell me what to trade?",
+      "No. We give no tips or recommendations and promise no returns. Investments in securities market are subject to market risks, read all the related documents carefully before investing."
+    ],
+    [
+      "Can I send my margin money to you?",
+      "No. An authorised person cannot accept money or securities. Pay only into Bajaj Broking's own bank account."
+    ],
+    [
+      "What changed in F&O rules recently?",
+      "SEBI raised contract sizes, limited weekly expiries to one index per exchange, made option buyers pay premium upfront and, from 1 April 2026, STT was raised. See the guide."
+    ],
+    [
+      "Is F&O income taxable as capital gains?",
+      "No. It is non-speculative business income, filed in ITR-3."
+    ],
+    [
+      "Can an NRI trade F&O?",
+      "It depends on the RBI route and rules. Ask us before you apply."
+    ],
+    [
+      "Is there a fee for the activation?",
+      "Bajaj Broking sets its charges: [As per Bajaj Broking's tariff]. MMDAI charges nothing for its help."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Demat account opening",
+      "text": "Open the account that holds your shares",
+      "href": "demat-account-opening.html"
+    },
+    {
+      "title": "Trading account opening",
+      "text": "The account you use to place orders",
+      "href": "trading-account-opening.html"
+    },
+    {
+      "title": "Dematerialisation of physical shares",
+      "text": "Convert paper certificates into demat form",
+      "href": "dematerialisation-of-shares.html"
+    },
+    {
+      "title": "Account KYC and support",
+      "text": "KYC updates, nominee changes, transfers and closure",
+      "href": "account-kyc-support.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "Mutual fund investment",
+      "text": "Direct and regular plans, explained and set up",
+      "href": "mutual-fund-investment.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Income proof for F&O: what works",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "SEBI's F&O rule changes, one by one",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "STT rates on futures and options",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "F&O and tax audit",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Margin pledge explained",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "F&O activation in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "F&O account in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Derivatives trading in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "F&O in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "Income proof for F&O",
+      "href": "#"
+    },
+    {
+      "title": "F&O margin",
+      "href": "#"
+    },
+    {
+      "title": "F&O lot sizes",
+      "href": "#"
+    },
+    {
+      "title": "F&O STT charges",
+      "href": "#"
+    },
+    {
+      "title": "ITR-3 for F&O",
+      "href": "#"
+    },
+    {
+      "title": "SEBI F&O study",
+      "href": "#"
+    },
+    {
+      "title": "F&O account for NRI",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Prepare your F&O request.",
+    "text": "Tell us a little about yourself. Our Ranchi broking desk calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your F&O request",
+    "sub": "Your name and number. Our Ranchi broking desk calls you within one working day.",
+    "business_label": "Your profile",
+    "business_types": [
+      [
+        "salaried",
+        "Salaried"
+      ],
+      [
+        "business",
+        "Self-employed or business"
+      ],
+      [
+        "investor",
+        "Investor"
+      ],
+      [
+        "entity",
+        "HUF or company"
+      ],
+      [
+        "nri",
+        "NRI"
+      ]
+    ],
+    "service_options": [
+      "F&O activation",
+      "Trading account and F&O",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing opened until you sign",
+      "No fee taken by MMDAI",
+      "Charges shown by Bajaj Broking up front"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about F&O",
+    "sub": "Answers about F&O activation. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

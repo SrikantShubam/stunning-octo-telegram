@@ -1,0 +1,858 @@
+{
+  "slug": "web-application-development",
+  "service": "Web application development",
+  "category": {
+    "name": "Software and Web",
+    "href": "../index.html#division-software",
+    "url": "https://mmdai.in/software-web/"
+  },
+  "seo": {
+    "title": "Web Application Development in Ranchi, India | MMDAI",
+    "description": "Customer portals, dashboards, booking and tracking software. Paid discovery first, then a fixed price for phase one. Ranchi office, serving all India.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Book a discovery call",
+  "team": "our development team",
+  "price": {
+    "fee": "Discovery from ₹15,000",
+    "suffix": "+ GST",
+    "summary": "Build priced after discovery · Discovery 1–3 weeks, first release 6–12 weeks after"
+  },
+  "hero": {
+    "title": "Web application development",
+    "title_muted": "in Ranchi, for software your customers or staff log into.",
+    "promise": "We study your process, write a clear scope and build your portal, dashboard, booking system or tracking tool in phases. You see working software every few weeks.",
+    "facts": [
+      [
+        "Discovery",
+        "From ₹15,000 <small>+ GST</small>"
+      ],
+      [
+        "Build",
+        "Fixed price for phase one, after discovery"
+      ],
+      [
+        "Time to first release",
+        "Discovery 1–3 weeks, then first release in 6–12 weeks <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "A clear problem, sample forms, a decision maker"
+      ]
+    ],
+    "urgency": "Not sure you need to build at all? <strong>We tell you if a ready-made tool will do</strong>, even if that means no project."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "Applications delivered"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Development lead name]",
+        "reviews every project, [qualification]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Do you need a web application?",
+    "intro": "Three quick questions. See whether to build, buy a tool, or start with a discovery.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "tool",
+        "legend": "1. Does a ready-made tool already do most of what you need?",
+        "options": [
+          [
+            "mostly",
+            "Yes, mostly"
+          ],
+          [
+            "partly",
+            "Partly"
+          ],
+          [
+            "no",
+            "No, I have looked"
+          ],
+          [
+            "unsure",
+            "I have not looked"
+          ]
+        ],
+        "summary_prefix": "ready-made tool"
+      },
+      {
+        "name": "kind",
+        "legend": "2. What is it for?",
+        "options": [
+          [
+            "internal",
+            "My own team"
+          ],
+          [
+            "customers",
+            "Customers or partners"
+          ],
+          [
+            "product",
+            "A product I will sell"
+          ]
+        ]
+      },
+      {
+        "name": "scope",
+        "legend": "3. How clear is your scope?",
+        "options": [
+          [
+            "clear",
+            "I know the features and users"
+          ],
+          [
+            "rough",
+            "A rough idea"
+          ],
+          [
+            "none",
+            "Just a problem so far"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "tool": [
+            "mostly"
+          ]
+        },
+        "result": "no",
+        "verdict": "Probably do not build yet.",
+        "text": "If a ready-made tool covers most of it, use it first. It is cheaper and someone else maintains it. If gaps remain, we can add a small integration instead of a full build."
+      },
+      {
+        "when": {
+          "tool": [
+            "unsure"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Check for a ready-made tool first.",
+        "text": "A short discovery call can tell you whether a ready-made tool fits. We will say so if it does."
+      },
+      {
+        "when": {
+          "scope": [
+            "none"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Start with discovery.",
+        "text": "With only a problem and no scope, a short paid discovery gives you a written plan and price. You can take it to any developer."
+      },
+      {
+        "when": {
+          "tool": [
+            "partly"
+          ],
+          "scope": [
+            "rough"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Discovery, then decide.",
+        "text": "A partly fitting tool and a rough scope are a good case for discovery. It shows whether to customise a tool, connect tools, or build."
+      },
+      {
+        "when": {
+          "kind": [
+            "product"
+          ]
+        },
+        "result": "yes",
+        "verdict": "An MVP is the right start.",
+        "text": "For a product you will sell, build a small version, learn from real users, then grow it. We scope and build the MVP."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "A web application is a good fit.",
+        "text": "Nothing ready-made fits and your scope is clear enough to price. We confirm the scope on a call and give a quote."
+      }
+    ],
+    "yes_button": "Book a discovery call",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what fits.",
+    "note": "General guidance, not a quote. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "How a web application project runs, start to finish",
+    "hook": "Full walkthrough",
+    "length": "14:30",
+    "image": "divisions/software-and-web.webp",
+    "heading": "Watch a project run,",
+    "heading_muted": "from first call to launch.",
+    "kicker": "MMDAI development team · Explainer",
+    "cta_lead": "Rather have us build it?",
+    "chapters": [
+      [
+        "0:00",
+        "Before you start: the problem and the users"
+      ],
+      [
+        "2:10",
+        "Discovery and prototype"
+      ],
+      [
+        "5:00",
+        "Building in phases"
+      ],
+      [
+        "8:20",
+        "Testing with your team"
+      ],
+      [
+        "10:40",
+        "Launch and training"
+      ],
+      [
+        "12:30",
+        "Support and improvements"
+      ]
+    ],
+    "ladder_text": "Every stage of a web application project."
+  },
+  "documents": {
+    "label": "What we need from you",
+    "title": "What to share, by project type",
+    "group_label": "Project type",
+    "groups": [
+      {
+        "key": "internal",
+        "label": "Internal tool",
+        "items": [
+          "A description of the current process",
+          "Sample forms, sheets and reports in use now",
+          "List of staff who will use it and their roles",
+          "Your current software and tools",
+          "Problems you want to fix, in order of priority",
+          "Name of the person who decides and the person who tests"
+        ]
+      },
+      {
+        "key": "portal",
+        "label": "Customer portal",
+        "items": [
+          "What customers should see and do",
+          "Sample statements, invoices or orders",
+          "Customer data to import, in Excel or CSV",
+          "Branding: logo and colours",
+          "Payment, WhatsApp or SMS needs",
+          "Support process for customers"
+        ]
+      },
+      {
+        "key": "mvp",
+        "label": "Startup MVP",
+        "items": [
+          "Idea summary and target users",
+          "Competitor or reference products",
+          "Must-have features for the first release",
+          "Any sketches, wireframes or designs",
+          "Budget range and launch date",
+          "Plans for payments and user data"
+        ]
+      }
+    ],
+    "foot": "Rough notes, photos of forms and screenshots are enough. Discovery turns them into a clear scope."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. Each one has your approval.",
+    "items": [
+      [
+        "Free call",
+        "We hear who needs to log in and what they must be able to do, and say whether a build is the right answer."
+      ],
+      [
+        "Discovery and scope",
+        "We interview your users, map the process, sketch the screens and user roles, and write a scope with a price."
+      ],
+      [
+        "Build in phases",
+        "We build the portal or tool and release it in small steps. You see working software every few weeks."
+      ],
+      [
+        "Test and approve",
+        "Your team tests with real tasks, such as logging in, entering data and running a report. We fix what you find."
+      ],
+      [
+        "Launch and support",
+        "We go live, train your team and hand over the code, logins and documents."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We scope it, build it and hand it over.",
+    "heading_muted": "You decide the priorities.",
+    "rows": [
+      [
+        "Discovery and scope",
+        "Interviews, process map, prototype and a written scope you can take elsewhere."
+      ],
+      [
+        "Design and build",
+        "A usable interface, a secure database, user roles, reports and the integrations in the agreed scope."
+      ],
+      [
+        "Testing and training",
+        "Our testing, your acceptance testing, and a training session for your team."
+      ],
+      [
+        "Handover",
+        "Source code, database, documentation and logins, with the hosting account in your name."
+      ]
+    ],
+    "not_included": [
+      "Third-party subscriptions and hosting fees, paid to those providers",
+      "Data entry and cleaning of old records",
+      "Features outside the agreed scope (priced as changes)",
+      "Monthly maintenance (see the maintenance plans)"
+    ],
+    "figures": [
+      [
+        "₹15,000",
+        "starting price of discovery, credited against the build"
+      ],
+      [
+        "6–12",
+        "weeks to a first usable release, after 1–3 weeks of discovery"
+      ],
+      [
+        "100%",
+        "of the code, database and logins handed over, with copyright assigned on full payment"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a way to start.",
+    "heading_muted": "The build is priced after discovery.",
+    "items": [
+      {
+        "name": "Discovery and prototype",
+        "price": "₹15,000",
+        "items": [
+          "Process mapping",
+          "Screen sketches or clickable prototype",
+          "Written scope",
+          "Phased plan and price"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "MVP build",
+        "price": "From ₹1,50,000",
+        "items": [
+          "Core features and user roles",
+          "Admin dashboard",
+          "Testing and training",
+          "Code and documents handed over",
+          "1 month of support"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Full system",
+        "price": "On quote",
+        "items": [
+          "Delivered in phases",
+          "Integrations with your systems",
+          "Reports and dashboards",
+          "Support plan"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "app-60",
+      "title": "A web app in 60 seconds",
+      "hook": "What it is and who needs one",
+      "length": "0:58",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "app-or-not",
+      "title": "Website or web app?",
+      "hook": "How to tell which you need",
+      "length": "0:50",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "discovery",
+      "title": "What happens in discovery",
+      "hook": "Scope before code",
+      "length": "0:55",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "cost-reel",
+      "title": "What drives the cost",
+      "hook": "Features, roles and integrations",
+      "length": "1:00",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "brief-reel",
+      "title": "How to brief a developer",
+      "hook": "Describe the problem first",
+      "length": "0:48",
+      "image": "intro-image.webp"
+    },
+    {
+      "key": "own-code",
+      "title": "Who owns the code?",
+      "hook": "Put it in the contract",
+      "length": "0:45",
+      "image": "hero-image.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Website or web application: which do you need?",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "What is an MVP, and what should it include?",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to write a requirements brief",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "User roles and permissions in plain words",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Questions to ask before hiring a software developer",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Spreadsheet to software: when to make the jump",
+      "read_time": "6 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on planning software, and the complete guide.",
+  "guide": {
+    "title": "Everything about web application development",
+    "intro": "Web app or website, discovery and MVP, cost, security, data protection, ownership and what comes after launch. Tap a question to open it.",
+    "reviewed": "Reviewed by [Development lead name, role] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. MVP",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "plan",
+        "label": "Planning"
+      },
+      {
+        "key": "build",
+        "label": "Building it"
+      },
+      {
+        "key": "cost",
+        "label": "Cost and time"
+      },
+      {
+        "key": "rules",
+        "label": "Security and law"
+      },
+      {
+        "key": "after",
+        "label": "After launch"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is",
+        "label": "What is a web application?",
+        "question": "What is a web application?",
+        "topic": "basics",
+        "body": "<p>A web application is software you use in a browser: you log in, enter or view data, and the system does work for you. Examples are a customer portal, a booking system, a dispatch tracker, a quotation tool, an admin dashboard or a members' area.</p><p>Unlike a brochure website, a web app has users with accounts, a database behind it, and rules about who can see and change what.</p><p class=\"inline-cta\">Have an idea and not sure it needs an app? <a href=\"#enquire\">Ask our development team</a>, it is free.</p>",
+        "watch": "app-60"
+      },
+      {
+        "id": "vs-website",
+        "label": "Web app or website",
+        "question": "What is the difference between a website and a web application?",
+        "topic": "basics",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\"></th><th scope=\"col\">Business website</th><th scope=\"col\">Web application</th></tr></thead><tbody><tr><td>Main job</td><td>Inform and bring enquiries</td><td>Do a task or run a process</td></tr><tr><td>Users</td><td>Anyone who visits</td><td>People with accounts and roles</td></tr><tr><td>Data</td><td>Mostly fixed pages</td><td>Stored, changed and reported on</td></tr><tr><td>Build time</td><td>Weeks</td><td>Weeks to months</td></tr><tr><td>Typical cost</td><td>Lower</td><td>Higher, depends on features</td></tr></tbody></table></div><p>If you only need pages and an enquiry form, choose our business website page. If customers or staff must log in, you need an application.</p>",
+        "watch": null
+      },
+      {
+        "id": "existing-first",
+        "label": "Try ready-made tools first",
+        "question": "Do I really need custom software, or does a ready-made tool do it?",
+        "topic": "basics",
+        "body": "<p>Often a ready-made tool does the job: a spreadsheet, a form, an accounting package, a CRM or a booking service. It is cheaper and quicker, and someone else maintains it.</p><p>Build custom when no tool fits your process, when you need to join several systems, when you would pay a large per-user fee, or when the software is part of what you sell. We will tell you if a ready-made tool suits you better.</p><p class=\"key-fact\"><strong>Key fact:</strong> A good developer starts by asking whether you need to build anything at all.</p><p>If what you need is automation, an integration between tools you already use, a CRM or a mobile app, see our <a href=\"custom-software-development.html\">custom software development</a> page.</p>",
+        "watch": null
+      },
+      {
+        "id": "examples",
+        "label": "What we build",
+        "question": "What kinds of web applications do you build?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>Customer portals:</strong> orders, invoices, statements and requests in one place</li><li><strong>Admin dashboards:</strong> reports and controls for your team</li><li><strong>Workflow tools:</strong> approvals, dispatch, job tracking, inventory</li><li><strong>Booking and scheduling</strong> systems</li><li><strong>Membership and directory</strong> sites, with paid events or content</li><li><strong>Dispatch and delivery tracking:</strong> trucks, loads, weights and delivery status, with customers seeing only their own consignments</li></ul><p>[Case study] Placeholder for an anonymised example project and its outcome.</p>",
+        "watch": null
+      },
+      {
+        "id": "mvp",
+        "label": "Start with an MVP",
+        "question": "What is an MVP and should I start with one?",
+        "topic": "plan",
+        "body": "<p>An MVP, or minimum viable product, is the smallest working version that real users can try. It has the few features that matter most and leaves out the rest.</p><p>Starting small cuts the cost and risk. You learn what users actually do, then spend the next budget on what proves useful. It suits startups and any team unsure about the full scope. For a well-defined internal process, a fuller first release may be fine.</p>",
+        "watch": null
+      },
+      {
+        "id": "discovery",
+        "label": "Discovery first",
+        "question": "What happens in discovery?",
+        "topic": "plan",
+        "body": "<ol class=\"g-steps\"><li>We talk to the people who will use the system and the person who pays for it.</li><li>We map the process as it works today and where it breaks.</li><li>We list features and sort them into must-have, later and never.</li><li>We sketch screens or a clickable prototype for you to react to.</li><li>You receive a written scope, a plan in phases, and a fixed price or a clear estimate.</li></ol><p>Discovery is a paid, short step, from ₹15,000 in our plans. You can take the written scope to any developer. If you go ahead with us, we credit it against the build.</p>",
+        "watch": "discovery"
+      },
+      {
+        "id": "roles",
+        "label": "Users and roles",
+        "question": "What are user roles and why do they matter?",
+        "topic": "build",
+        "body": "<p>A role decides what a person can see and do. A typical system has an owner or admin, managers, staff, and customers or partners. A customer should see only their own orders. A clerk may enter data but not delete it.</p><p>List your roles early and write down what each can do. This is one of the main things that sets the size and price of a project.</p>",
+        "watch": null
+      },
+      {
+        "id": "tech",
+        "label": "Technology choices",
+        "question": "How do I judge the technology a developer chooses?",
+        "topic": "build",
+        "body": "<p>You do not need to know the tools. Ask three questions: why this choice for my project, will another developer be able to maintain it, and are the tools widely used and supported? Be careful with obscure or closed tools that leave you tied to one vendor.</p><p>Ask for the choices in writing, with the licences and any paid services the system depends on.</p>",
+        "watch": null
+      },
+      {
+        "id": "cost",
+        "label": "Cost",
+        "question": "How much does a web application cost?",
+        "topic": "cost",
+        "body": "<p>Web applications are priced by the work involved, so there is no standard price. As a rough guide, a focused first version commonly lands between about ₹1.5 lakh and ₹5 lakh, and larger systems cost more. A small tool or a dashboard on existing data can cost less. The only reliable number is a quote after discovery.</p><p>Treat very low quotes with care. Ask what is left out: testing, security, backups, documentation and handover.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Budget band</th><th scope=\"col\">What it usually buys</th></tr></thead><tbody><tr><td>Under ₹50,000</td><td>A small tool, or a prototype</td></tr><tr><td>₹50,000–2 lakh</td><td>A focused tool with a few screens and roles</td></tr><tr><td>₹2–5 lakh</td><td>An MVP or a portal with several roles and integrations</td></tr><tr><td>Above ₹5 lakh</td><td>A larger system, built in phases</td></tr></tbody></table></div><p>These bands are indicative, not quotes.</p>",
+        "watch": "cost-reel"
+      },
+      {
+        "id": "cost-drivers",
+        "label": "What drives the price",
+        "question": "What makes a web application cost more?",
+        "topic": "cost",
+        "body": "<ul class=\"g-list\"><li>Number of screens and features</li><li>Number of user roles and permission rules</li><li>Integrations: payments, WhatsApp, accounting, SMS and email, government portals</li><li>Reports, exports and dashboards</li><li>Data to import from old systems</li><li>Performance needs, such as many users at once</li><li>Design effort, and how polished the interface must be</li></ul><p>Cutting scope is the most effective way to cut cost. Moving a feature to phase two usually saves more than negotiating the rate.</p>",
+        "watch": null
+      },
+      {
+        "id": "timeline",
+        "label": "Timeline",
+        "question": "How long does it take to build a web application?",
+        "topic": "cost",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Stage</th><th scope=\"col\">Typical time</th></tr></thead><tbody><tr><td>Discovery and prototype</td><td>1–3 weeks</td></tr><tr><td>MVP build</td><td>6–12 weeks</td></tr><tr><td>Fuller system, in phases</td><td>3–6 months</td></tr></tbody></table></div><p>These are typical, and your scope decides the real number. Delays most often come from changing requirements and slow feedback. We ship in phases, so you see working software every few weeks.</p>",
+        "watch": null
+      },
+      {
+        "id": "testing",
+        "label": "Testing and approval",
+        "question": "How is the application tested before launch?",
+        "topic": "build",
+        "body": "<p>We test each feature as it is built, then test the whole system with realistic data. Then you test it, which is called user acceptance testing. You and your staff run the real tasks and report problems. We fix them and re-test before launch.</p><p>Insist on a written list of what 'done' means for each feature. It prevents arguments later.</p>",
+        "watch": null
+      },
+      {
+        "id": "hosting",
+        "label": "Hosting and uptime",
+        "question": "Where will the application run?",
+        "topic": "build",
+        "body": "<p>A web application runs on a server in a data centre, usually cloud hosting. The hosting account should be in your name. Ask about backups, how quickly you can restore, how the system is monitored, and what happens if traffic grows.</p><p>MMDAI also offers managed hosting and maintenance if you prefer one team to look after it.</p>",
+        "watch": null
+      },
+      {
+        "id": "security",
+        "label": "Security",
+        "question": "How is a web application kept secure?",
+        "topic": "rules",
+        "body": "<ul class=\"g-list\"><li>Secure login, with hashed passwords and two-step login for admins</li><li>Role-based access, so users reach only their own data</li><li>Checks on all input, to stop common attacks such as SQL injection and cross-site scripting, listed in the OWASP Top 10</li><li>HTTPS everywhere, and encrypted backups</li><li>An audit log of who changed what</li><li>Prompt updates to all components, and a plan for incidents</li></ul><p>Some organisations must report cyber incidents to CERT-In within six hours under its 2022 directions. Ask whether yours is covered.</p>",
+        "watch": null
+      },
+      {
+        "id": "privacy",
+        "label": "Privacy law (DPDP)",
+        "question": "How does India's data protection law affect my application?",
+        "topic": "rules",
+        "body": "<p>If your application stores personal data about customers, staff or members, the Digital Personal Data Protection Act, 2023 applies. The DPDP Rules were notified on 13 November 2025, with most business duties starting in stages, around 18 months later, about May 2027. Details can change, so confirm the current position.</p><p>Design choices help: collect only the data you need, record consent, let people see, correct and delete their data, set retention periods, protect data with access controls, and plan how you would detect and report a breach. Add these at the start. They cost more to retrofit.</p><p>This is general information, not legal advice.</p>",
+        "watch": null
+      },
+      {
+        "id": "integrations",
+        "label": "Payments and integrations",
+        "question": "What can the application connect to?",
+        "topic": "build",
+        "body": "<ul class=\"g-list\"><li>Payment gateways such as Razorpay, PhonePe or Cashfree for UPI, cards and net banking</li><li>GST-compliant invoices, with HSN codes and CGST, SGST or IGST</li><li>WhatsApp: a chat link is free, and automated messages use the WhatsApp Business API through a provider</li><li>SMS and email for OTPs and alerts</li><li>Accounting packages, spreadsheets and your other systems, through APIs</li></ul><p>Each integration adds work and sometimes running fees. List them in your brief.</p>",
+        "watch": null
+      },
+      {
+        "id": "ownership",
+        "label": "Who owns the code",
+        "question": "Who owns the code and data?",
+        "topic": "rules",
+        "body": "<p>Under the Indian Copyright Act, 1957, a developer who is not your employee generally keeps the copyright unless a written agreement assigns it to you. The assignment must be in writing, and where it is silent on duration or territory, the law assumes five years and India.</p><p>Ask your agreement to say that you own the code on payment, that you receive the source code, the database and documentation, and that the code sits in a repository you control. Third-party and open-source components keep their own licences. This is general information, not legal advice.</p><p><strong>At MMDAI:</strong> On full payment we assign copyright in the code we write for you, in writing. Third-party and open-source parts keep their own licences.</p>",
+        "watch": null
+      },
+      {
+        "id": "brief",
+        "label": "How to brief a developer",
+        "question": "How do I brief a developer for a web application?",
+        "topic": "plan",
+        "body": "<ol class=\"g-steps\"><li>Describe the problem, not the solution. Who struggles today, and with what?</li><li>List the users and what each must be able to do.</li><li>Describe the current process, with sample forms or spreadsheets.</li><li>Name the systems it must connect to.</li><li>Give a budget range and a date that matters.</li><li>Say who decides, and who will test.</li></ol><p>Share any screenshots, sample reports and files. It speeds up the first quote.</p>",
+        "watch": "brief-reel"
+      },
+      {
+        "id": "after",
+        "label": "After launch",
+        "question": "What happens after the application goes live?",
+        "topic": "after",
+        "body": "<p>Software needs looking after. Components need security updates, users find things to improve, and the business changes. Plan for monthly maintenance and a budget for improvements.</p><p>We hand over documentation, logins and the source code, train your team, and can provide support under a monthly plan. See our website maintenance and support page.</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Final checklist",
+        "question": "Final checklist before you start",
+        "topic": "after",
+        "body": "<ul class=\"g-list\"><li>The problem, in one paragraph</li><li>A list of users and roles</li><li>Sample forms, reports and spreadsheets</li><li>Systems it must connect to</li><li>Budget range and target date</li><li>One person who decides, and one who tests</li><li>Whether ready-made software could do the job</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "How much does a web application cost?",
+      "It depends on the scope. A focused first version commonly falls in the ₹1.5–5 lakh range, and discovery starts at ₹15,000 and is credited against the build. After discovery we give a fixed price for phase one and a clear estimate for later phases."
+    ],
+    [
+      "How long does it take?",
+      "About 1–3 weeks for discovery, then 6–12 weeks to a first release. Larger systems are built in phases over a few months."
+    ],
+    [
+      "Do I need discovery?",
+      "If your scope is unclear, yes. If you already have a detailed scope, we can review it and may skip it. Discovery gives you a plan you can use anywhere."
+    ],
+    [
+      "What is an MVP?",
+      "The smallest working version that real users can try. It lets you learn before spending on the full product."
+    ],
+    [
+      "Will I own the code?",
+      "On full payment we assign copyright in the code we write for you, in writing. Third-party and open-source parts keep their own licences. We also give you the source code, database and documentation."
+    ],
+    [
+      "Can my customers log in and see only their own orders or data?",
+      "Yes. That is what user roles are for. Each customer sees their own records, and your staff see what their role allows. We agree the roles in discovery."
+    ],
+    [
+      "Can you build a dispatch or delivery tracking tool?",
+      "Yes. A typical example is a coal or materials trader who wants each truck, load, weight and delivery status in one place, with customers seeing only their own consignments. Example scope: [Case study placeholder: dispatch tracker, ₹[__] to ₹[__], [__] weeks]."
+    ],
+    [
+      "Who hosts it?",
+      "It can run on cloud hosting in your name. MMDAI also offers managed hosting and maintenance."
+    ],
+    [
+      "What about security and data protection?",
+      "We use secure login, role-based access and encrypted backups, and design for the DPDP Act. For legal advice, consult a lawyer."
+    ],
+    [
+      "Will it work on phones?",
+      "Yes. We build it to work in a phone browser. If you need an app from the Play Store or App Store, or automation and integrations between your systems, see our custom software page."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Custom software development",
+      "text": "Automation, integrations, CRMs and mobile apps",
+      "href": "custom-software-development.html"
+    },
+    {
+      "title": "Business website development",
+      "text": "Brochure sites that bring enquiries",
+      "href": "business-website-development.html"
+    },
+    {
+      "title": "E-commerce website development",
+      "text": "Sell products online with payments",
+      "href": "ecommerce-website-development.html"
+    },
+    {
+      "title": "Website maintenance and support",
+      "text": "Updates, backups and fixes every month",
+      "href": "website-maintenance-and-support.html"
+    },
+    {
+      "title": "Private limited company registration",
+      "text": "Incorporate your startup",
+      "href": "private-limited-company-registration.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for GST and ITR",
+      "href": "bookkeeping-and-accounting.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "How to write a software brief",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "MVP checklist for founders",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Portal vs spreadsheet: when to switch",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Software contracts: what to include",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Security checklist for web applications",
+      "meta": "7 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Web application development in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Customer portal development",
+      "href": "#"
+    },
+    {
+      "title": "Dashboard development",
+      "href": "#"
+    },
+    {
+      "title": "Software company in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Web app developer in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "MVP development",
+      "href": "#"
+    },
+    {
+      "title": "Web app cost in India",
+      "href": "#"
+    },
+    {
+      "title": "Startup app development Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Booking system development",
+      "href": "#"
+    },
+    {
+      "title": "Admin panel development",
+      "href": "#"
+    },
+    {
+      "title": "Web app in Bokaro",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start with a discovery call.",
+    "text": "Tell us what you want to build. Our Ranchi development team calls you back within one working day."
+  },
+  "form": {
+    "title": "Book a discovery call",
+    "sub": "Your name and number. Our development team calls you within one working day.",
+    "business_types": [
+      [
+        "startup",
+        "Startup"
+      ],
+      [
+        "sme",
+        "Small or medium business"
+      ],
+      [
+        "corporate",
+        "Larger company"
+      ],
+      [
+        "individual",
+        "Individual"
+      ],
+      [
+        "not-yet",
+        "Idea stage"
+      ]
+    ],
+    "service_options": [
+      "Discovery and prototype",
+      "MVP build",
+      "Full system",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Written scope you can keep",
+      "Copyright assigned to you on full payment",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your business files and credentials, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about web apps",
+    "sub": "Answers about web application development. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      4
+    ]
+  }
+}

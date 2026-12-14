@@ -1,0 +1,853 @@
+{
+  "slug": "portfolio-management-services",
+  "service": "Portfolio management services (PMS)",
+  "category": {
+    "name": "Financial Services",
+    "href": "../index.html#division-financial",
+    "url": "https://mmdai.in/financial-services/"
+  },
+  "seo": {
+    "title": "PMS Access for Eligible Investors in India | MMDAI",
+    "description": "Understand portfolio management services, eligibility and fees. MMDAI is a distributor and does not manage portfolios. Ranchi office, for eligible clients.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Book a call",
+  "team": "our financial services team",
+  "price": {
+    "fee": "No separate fee",
+    "suffix": "",
+    "summary": "Any distribution fee is paid by the manager out of its charges, which you bear. Shown in writing."
+  },
+  "hero": {
+    "title": "Portfolio management services",
+    "title_muted": "explained, with access to registered managers.",
+    "promise": "MMDAI does not manage portfolios. We give access to SEBI-registered portfolio managers, explain how their service works and help you apply. The manager is responsible for the portfolio.",
+    "facts": [
+      [
+        "Our fee",
+        "No separate fee <small>any distribution fee shown in writing</small>"
+      ],
+      [
+        "Minimum investment",
+        "₹50 lakh, unless exempt"
+      ],
+      [
+        "Onboarding time",
+        "1–3 weeks <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "KYC, bank proof, demat account, agreement"
+      ]
+    ],
+    "urgency": "PMS carries market risk and returns are not assured. The minimum is ₹50 lakh unless you are an accredited investor. A direct route with no distributor is also available."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "PMS applications supported"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Lead name]",
+        "reviews every client file, [qualification], [AMFI ARN-000000]"
+      ]
+    ],
+    "note": "Replace with your real figures and registrations.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Do you meet the PMS minimum?",
+    "intro": "Three quick questions to see whether PMS or another route is open to you. This is not advice on whether to invest.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "amount",
+        "legend": "1. How much would you put into PMS or another portfolio service?",
+        "options": [
+          [
+            "u10",
+            "Under ₹10 lakh"
+          ],
+          [
+            "10-50",
+            "₹10 to 50 lakh"
+          ],
+          [
+            "50-100",
+            "₹50 lakh to 1 crore"
+          ],
+          [
+            "o100",
+            "Over ₹1 crore"
+          ]
+        ],
+        "summary_prefix": "amount"
+      },
+      {
+        "name": "accredited",
+        "legend": "2. Do you hold an accredited investor certificate?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "No"
+          ],
+          [
+            "unsure",
+            "Not sure"
+          ]
+        ],
+        "summary_prefix": "accredited investor"
+      },
+      {
+        "name": "horizon",
+        "legend": "3. How long could the money stay invested?",
+        "options": [
+          [
+            "u3",
+            "Under 3 years"
+          ],
+          [
+            "3-5",
+            "3 to 5 years"
+          ],
+          [
+            "o5",
+            "Over 5 years"
+          ]
+        ],
+        "summary_prefix": "time frame"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "accredited": [
+            "yes"
+          ]
+        },
+        "result": "yes",
+        "verdict": "An accreditation may exempt you from the minimum.",
+        "text": "Managers decide how to apply the exemption. Book a call and we go through your certificate and the options. We do not recommend a manager."
+      },
+      {
+        "when": {
+          "amount": [
+            "u10"
+          ]
+        },
+        "result": "no",
+        "verdict": "Below the PMS minimum.",
+        "text": "The PMS minimum is ₹50 lakh unless you are an accredited investor. Mutual funds are open at smaller amounts, and our team can explain them. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+      },
+      {
+        "when": {
+          "amount": [
+            "10-50"
+          ],
+          "accredited": [
+            "unsure"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "You may qualify as accredited.",
+        "text": "The criteria are set by SEBI and the accreditation agencies. We explain how it works, and you check your own status."
+      },
+      {
+        "when": {
+          "amount": [
+            "10-50"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Below ₹50 lakh, PMS is not open without an exemption.",
+        "text": "At ₹10 to 50 lakh, PMS is generally not open unless you hold an accredited investor certificate. Mutual funds are another route we can explain, and so are SIFs, a mutual fund product with a ₹10 lakh minimum. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+      },
+      {
+        "when": {
+          "horizon": [
+            "u3"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Talk about the time frame first.",
+        "text": "PMS strategies are generally built for longer periods, and fees and exit charges can weigh on a short one. A call helps you see whether this fits."
+      },
+      {
+        "result": "yes",
+        "verdict": "You meet the PMS minimum on amount.",
+        "text": "Book a call. We explain the manager types, fees, the direct route and how our role works. We do not recommend a manager.",
+        "when": {}
+      }
+    ],
+    "yes_button": "Book a call",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies.",
+    "note": "General information, not investment advice. We do not recommend managers or products."
+  },
+  "video": {
+    "key": "pms-explained",
+    "title": "PMS explained: how it works and who it is for",
+    "hook": "Full explainer",
+    "length": "10:15",
+    "image": "divisions/financial-services.webp",
+    "heading": "Understand PMS,",
+    "heading_muted": "before you decide anything.",
+    "kicker": "MMDAI financial services team · Explainer",
+    "cta_lead": "Want to talk through your options?",
+    "chapters": [
+      [
+        "0:00",
+        "What PMS is, and MMDAI's role"
+      ],
+      [
+        "1:50",
+        "The ₹50 lakh minimum and accreditation"
+      ],
+      [
+        "3:40",
+        "Discretionary, non-discretionary and advisory"
+      ],
+      [
+        "5:30",
+        "Fees and the direct route"
+      ],
+      [
+        "7:20",
+        "Tax and reports"
+      ],
+      [
+        "9:00",
+        "Risks and exit"
+      ]
+    ],
+    "ladder_text": "How PMS works, who it is for and what it costs."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents by investor type",
+    "group_label": "Investor type",
+    "groups": [
+      {
+        "key": "resident",
+        "label": "Resident individual",
+        "items": [
+          "PAN, Aadhaar and photograph",
+          "Bank account proof in your name",
+          "Demat account details (or help to open one)",
+          "Proof of the source of funds, if the manager asks",
+          "Accreditation certificate, if you use the exemption"
+        ]
+      },
+      {
+        "key": "nri",
+        "label": "NRI",
+        "items": [
+          "PAN, passport and overseas address proof",
+          "NRE or NRO account with PIS permission",
+          "Demat account linked to the PIS account",
+          "FATCA and tax-residency details"
+        ]
+      },
+      {
+        "key": "huf",
+        "label": "HUF",
+        "items": [
+          "PAN of the HUF",
+          "HUF declaration and KYC of the Karta",
+          "Bank account in the HUF's name",
+          "Demat account in the HUF's name"
+        ]
+      },
+      {
+        "key": "company-trust",
+        "label": "Company, LLP or trust",
+        "items": [
+          "PAN and incorporation or trust papers",
+          "Board resolution or trustees' resolution authorising the investment",
+          "KYC of signatories and beneficial owners",
+          "Bank and demat accounts in the entity's name"
+        ]
+      }
+    ],
+    "foot": "Photos or scans are enough to begin. The manager may ask for originals."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. Nothing is signed without your approval.",
+    "items": [
+      [
+        "Free call",
+        "Your goal, amount and time frame, and whether you meet the minimum."
+      ],
+      [
+        "Understand PMS",
+        "We explain types, fees and risks, and give you the disclosure documents of managers you ask about."
+      ],
+      [
+        "Choose",
+        "You choose a manager, through us or directly."
+      ],
+      [
+        "Paperwork",
+        "KYC, agreement and account opening, with our help."
+      ],
+      [
+        "Funding and reports",
+        "You transfer funds. The manager invests and sends reports."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "Access and explanation, handled.",
+    "heading_muted": "The manager manages. You decide.",
+    "rows": [
+      [
+        "Eligibility check",
+        "We check the minimum, accreditation and your account set-up."
+      ],
+      [
+        "Plain-English explanation",
+        "Types, fees, tax, reports, risks and exit."
+      ],
+      [
+        "Access to managers",
+        "Disclosure documents and meetings with SEBI-registered portfolio managers you ask about."
+      ],
+      [
+        "Paperwork support",
+        "KYC, agreement and account opening, including a demat account with Bajaj Broking, through our broking desk."
+      ]
+    ],
+    "not_included": [
+      "Managing your portfolio (the portfolio manager does this)",
+      "Recommending a manager, or promising returns",
+      "Fee-based investment advice (needs a SEBI Registered Investment Adviser)",
+      "Tax filing"
+    ],
+    "figures": [
+      [
+        "₹50 lakh",
+        "SEBI's PMS minimum per client, unless exempt"
+      ],
+      [
+        "₹10 lakh",
+        "SIF minimum per investor (a mutual fund product)"
+      ],
+      [
+        "3",
+        "types of PMS: discretionary, non-discretionary, advisory"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick how to start.",
+    "heading_muted": "No separate fee. Any distribution fee is paid by the manager out of its charges, which you bear, and is shown in writing.",
+    "items": [
+      {
+        "name": "Eligibility check",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Minimum and accreditation check",
+          "Explanation of PMS and our role",
+          "Direct route compared"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Guided application",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Everything in Eligibility check",
+          "Disclosure documents of managers you ask about",
+          "KYC, agreement and account help",
+          "Distribution fee shown in writing"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Review of an existing PMS",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Reading your reports and fee statements",
+          "Explanation of charges and tax effect",
+          "Exit process explained"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "pms-60",
+      "title": "PMS in 60 seconds",
+      "hook": "What it is and what it is not",
+      "length": "0:58",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "min-sizes",
+      "title": "₹50 lakh, ₹1 crore, ₹10 lakh",
+      "hook": "The minimums for PMS, AIF and SIF",
+      "length": "0:55",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "pms-types",
+      "title": "Three kinds of PMS",
+      "hook": "Discretionary, non-discretionary, advisory",
+      "length": "0:50",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "pms-fees",
+      "title": "Reading a PMS fee table",
+      "hook": "Management, performance and other charges",
+      "length": "1:05",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "direct-route",
+      "title": "Direct or through a distributor",
+      "hook": "What SEBI requires managers to offer",
+      "length": "0:45",
+      "image": "divisions/broking.webp"
+    },
+    {
+      "key": "pms-steps",
+      "title": "Your PMS application",
+      "hook": "From call to first report",
+      "length": "0:52",
+      "image": "intro-image.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "PMS or mutual fund: how to compare",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "The PMS disclosure document: what to read first",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "PMS fees explained",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "How a PMS is taxed",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Accredited investors: what they get",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Specialised investment funds (SIF): the basics",
+      "read_time": "6 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on fees, tax and reading a disclosure document, and the complete guide.",
+  "guide": {
+    "title": "Everything about portfolio management services",
+    "intro": "What PMS is, MMDAI's role, eligibility, fees, tax and risks. Tap a question to open it. PMS carries market risk and no return is assured.",
+    "reviewed": "Reviewed by [Lead name, qualification, registration] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. minimum",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics and our role"
+      },
+      {
+        "key": "eligibility",
+        "label": "Eligibility"
+      },
+      {
+        "key": "how",
+        "label": "How PMS works"
+      },
+      {
+        "key": "costs",
+        "label": "Fees and tax"
+      },
+      {
+        "key": "process",
+        "label": "Process and risks"
+      },
+      {
+        "key": "risk",
+        "label": "Risks"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-pms",
+        "label": "What is PMS?",
+        "question": "What is a portfolio management service (PMS)?",
+        "topic": "basics",
+        "body": "<p>A portfolio management service (PMS) is a service in which a SEBI-registered portfolio manager invests money for you in securities, mainly listed shares and bonds, under a written agreement. The securities are bought in an account in your name and you own them directly.</p><p>It differs from a mutual fund, where many investors pool money into one scheme and hold units. In a PMS, your portfolio is yours, and it can differ from another client's even with the same manager.</p><p class=\"key-fact\"><strong>Key fact:</strong> PMS carries market risk, and no return is promised or assured. Past performance does not indicate future results.</p>",
+        "watch": "pms-60"
+      },
+      {
+        "id": "role",
+        "label": "MMDAI's role",
+        "question": "What is MMDAI's role in PMS?",
+        "topic": "basics",
+        "body": "<p><strong>MMDAI does not run PMS.</strong> The portfolio manager, a separate SEBI-registered company, manages the portfolio and is responsible for it. We are an introducer and distributor: we help you understand how PMS works, check whether you are eligible, and help you with the application and paperwork for a manager you choose. We offer only the portfolio managers we are empanelled with, not every manager in the market.</p><p>A distributor of PMS must be registered with the Association of Portfolio Managers in India (APMI) and hold the NISM Series XXI-A certificate. Our registrations: [APMI registration no.], [NISM Series XXI-A certificate no.]. We may earn a distribution fee from the portfolio manager, paid out of the charges you bear, and we tell you its amount in writing before you sign.</p><p>You can also apply to a portfolio manager directly, with no distributor. SEBI requires portfolio managers to offer this. We tell you what the difference in cost is.</p>",
+        "watch": null
+      },
+      {
+        "id": "minimum",
+        "label": "Minimum investment",
+        "question": "What is the minimum for PMS?",
+        "topic": "eligibility",
+        "body": "<p>SEBI's minimum for a PMS client is <strong>₹50 lakh</strong>. It applies to the amount you give a manager, in cash, securities or both. Accredited investors can be exempt from the minimum, subject to the manager's own terms.</p><p>SEBI notified the Portfolio Managers Regulations, 2026 in October 2026. They take effect from 1 April 2027, and the 2020 regulations apply until then. We check the text in force on the day you apply.</p><p class=\"key-fact\"><strong>Key fact:</strong> Many managers set a higher minimum than SEBI's. We tell you each manager's minimum before you decide.</p>",
+        "watch": "min-sizes"
+      },
+      {
+        "id": "accredited",
+        "label": "Accredited investors",
+        "question": "Who is an accredited investor?",
+        "topic": "eligibility",
+        "body": "<p>An accredited investor is an individual, HUF, trust, company or other body that meets SEBI's income, net-worth or other criteria and holds a certificate from an accreditation agency. The agency checks your papers and issues the certificate, which is valid for a set period.</p><p>In November 2026 SEBI revised the accredited investor framework, including accreditation by the fund manager in some cases. The criteria and amounts change, so we check the current ones with you and do not rely on a figure on this page.</p>",
+        "watch": null
+      },
+      {
+        "id": "types",
+        "label": "Types of PMS",
+        "question": "What are discretionary, non-discretionary and advisory PMS?",
+        "topic": "how",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Type</th><th scope=\"col\">Who decides</th><th scope=\"col\">What you do</th></tr></thead><tbody><tr><td>Discretionary</td><td>The manager decides and acts on your behalf, within your agreement</td><td>Give the mandate and review the reports</td></tr><tr><td>Non-discretionary</td><td>The manager suggests, and you approve each decision</td><td>Approve or reject every trade</td></tr><tr><td>Advisory</td><td>The manager advises, and you carry out the trades</td><td>Place the orders yourself</td></tr></tbody></table></div><p>SEBI sets different rules for each type. The type you choose affects how much time the service asks of you.</p>",
+        "watch": null
+      },
+      {
+        "id": "pms-vs-mf",
+        "label": "PMS or mutual fund",
+        "question": "How is PMS different from a mutual fund?",
+        "topic": "how",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">PMS</th><th scope=\"col\">Mutual fund</th></tr></thead><tbody><tr><td>Ownership</td><td>Securities in your own demat account</td><td>Units in a scheme</td></tr><tr><td>Minimum</td><td>₹50 lakh per client, unless exempt</td><td>Often small</td></tr><tr><td>Customisation</td><td>The manager can differ between clients</td><td>One portfolio for all investors</td></tr><tr><td>Tax</td><td>Capital gains arise on the portfolio's trades and are reported by you</td><td>Gains arise when you sell units</td></tr><tr><td>Disclosure</td><td>Portfolio reports from the manager</td><td>Daily NAV and monthly portfolios</td></tr></tbody></table></div><p>Neither is better by definition. The right choice depends on the amount, your needs and your comfort with the risks.</p>",
+        "watch": null
+      },
+      {
+        "id": "fees",
+        "label": "Fees",
+        "question": "What fees does a PMS charge?",
+        "topic": "costs",
+        "body": "<p>Fee structures differ by manager. The common ones are:</p><ul class=\"g-list\"><li><strong>Management fee:</strong> a percentage of the portfolio, charged yearly.</li><li><strong>Performance fee:</strong> a share of gains above a hurdle, if the agreement has one.</li><li><strong>Fixed fee:</strong> an amount that does not depend on the result.</li><li><strong>Other charges:</strong> brokerage, custody, depository and audit costs, passed through to you.</li><li><strong>Exit charge:</strong> a charge if you withdraw within a stated period.</li></ul><p>The agreement must state all charges. Read the disclosure document before you sign. Fees reduce your net result.</p>",
+        "watch": null
+      },
+      {
+        "id": "direct",
+        "label": "Direct onboarding",
+        "question": "Can I invest in a PMS without a distributor?",
+        "topic": "costs",
+        "body": "<p>Yes. SEBI requires every portfolio manager to offer direct onboarding with no distribution fee charged. A distribution arrangement can cost you more in fees unless the manager charges the same in both routes, so we compare both for you.</p><p>What a distributor offers is help with choosing, the paperwork and follow-up. You decide whether that is worth it.</p><p>We offer only the portfolio managers we are empanelled with, not every manager in the market.</p>",
+        "watch": null
+      },
+      {
+        "id": "docs",
+        "label": "Documents",
+        "question": "What documents do I need?",
+        "topic": "process",
+        "body": "<p>PMS onboarding needs more than a mutual fund folio because it opens trading and depository accounts for you.</p><ul class=\"g-list\"><li>KYC (PAN, Aadhaar, photo)</li><li>A bank account in your name</li><li>A demat account (we can help with this, with Bajaj Broking, through our broking desk) or the manager's custodian account</li><li>Signed portfolio management agreement and disclosure document</li><li>FATCA and risk profile forms</li><li>For NRIs: NRE or NRO PIS account details; for companies or trusts: constitution papers and a resolution</li><li>Accreditation certificate, if you use the exemption</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "process",
+        "label": "The process",
+        "question": "How do I start?",
+        "topic": "process",
+        "body": "<ol class=\"g-steps\"><li>Free call. We check your goal, amount and time frame, and whether you meet the minimum or an exemption.</li><li>We explain how PMS works and give you the disclosure documents of managers you choose to look at.</li><li>You decide on a manager. Nothing is signed before you approve it.</li><li>We help you complete KYC, the agreement and the account opening.</li><li>You transfer cash or securities, and the manager invests under the agreement.</li></ol><p>The manager sends you regular reports and statements.</p>",
+        "watch": "pms-steps"
+      },
+      {
+        "id": "tax",
+        "label": "Tax",
+        "question": "How is a PMS taxed?",
+        "topic": "costs",
+        "body": "<p>Because the securities are in your name, gains and dividends are yours to report. For listed shares, the current rates for resident individuals are 20% on short-term gains (12 months or less) and 12.5% on long-term gains above ₹1.25 lakh in a year. Debt and other securities follow their own rules.</p><p>The manager's tax statement helps you file your return. Fees are treated according to the Income-tax Act, 2025. Confirm with your chartered accountant before acting.</p><p class=\"inline-cta\">Need help reporting capital gains from a PMS? <a href=\"#enquire\">Talk to our financial services team</a>, it is free.</p>",
+        "watch": null
+      },
+      {
+        "id": "risk",
+        "label": "Risks",
+        "question": "What are the risks of PMS?",
+        "topic": "risk",
+        "body": "<ul class=\"g-list\"><li>Your portfolio can lose value. Concentrated portfolios can fall more.</li><li>Past performance does not indicate future results, and SEBI restricts how managers present it.</li><li>Portfolios can hold less liquid securities, and selling can take time.</li><li>Fees apply whether or not the portfolio gains.</li><li>The manager's judgement can be wrong.</li></ul><p>SEBI requires the manager to give a disclosure document. Read it, along with the agreement.</p>",
+        "watch": null
+      },
+      {
+        "id": "suitability",
+        "label": "Is it right for me?",
+        "question": "Who is PMS meant for?",
+        "topic": "risk",
+        "body": "<p>PMS is meant for investors who meet the ₹50 lakh minimum or an exemption, can accept the risk of loss, and have a time frame long enough for the strategy. It is not for money you may need at short notice.</p><p>We do not tell you that PMS suits you. We help you see what it involves, so you or your adviser can decide.</p>",
+        "watch": null
+      },
+      {
+        "id": "reports",
+        "label": "Reports",
+        "question": "What reports will I get?",
+        "topic": "process",
+        "body": "<p>You receive statements from the manager and, for a PMS held in your demat account, from your depository. SEBI requires periodic reports on holdings, transactions, fees and performance in a standard format. Review them each quarter and ask the manager about anything unclear.</p>",
+        "watch": null
+      },
+      {
+        "id": "exit",
+        "label": "Exit",
+        "question": "How do I leave a PMS?",
+        "topic": "process",
+        "body": "<p>The agreement says how. You give notice, and the manager can sell holdings or transfer the securities to your account. An exit charge may apply within the early period.</p><p>Selling the holdings can create tax, so ask about the effect before you exit.</p>",
+        "watch": null
+      },
+      {
+        "id": "sif",
+        "label": "SIF and others",
+        "question": "What other options are there between mutual funds and PMS?",
+        "topic": "how",
+        "body": "<p>SEBI introduced specialised investment funds (SIFs) in 2025. They are mutual fund products for investors who want strategies with more flexibility than regular schemes. The minimum is ₹10 lakh per investor per PAN, counted across a fund house's SIF strategies.</p><p>SIFs come with risks of their own, so read the scheme documents. Ask us about them on a call.</p><p class=\"key-fact\"><strong>Key fact:</strong> Mutual fund investments are subject to market risks, read all scheme related documents carefully.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI to access PMS?",
+        "topic": "process",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> Our office is on Argora-Kathal More Road.</li><li><strong>We state our role plainly.</strong> We are a distributor, not the manager.</li><li><strong>Commission disclosed in writing.</strong> And the direct route shown.</li><li><strong>No promise of returns, and no pressure to buy.</strong></li><li><strong>Account opening help.</strong> Demat accounts with Bajaj Broking, through our broking desk.</li></ul><p>Registrations: [APMI registration no.], [NISM Series XXI-A certificate no.]. PMS distribution is subject to SEBI and APMI rules. We offer only the portfolio managers we are empanelled with.</p><p>MMDAI is not a SEBI Registered Investment Adviser. For advice on your own plan, consult one. We will never ask you to move provident or pension money, or sell you insurance or an annuity.</p><p>If you have a complaint, write to us first. You can also file it on SEBI's SCORES portal (scores.sebi.gov.in).</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Checklist",
+        "question": "Final checklist before you apply",
+        "topic": "process",
+        "body": "<ul class=\"g-list\"><li>A clear goal and time frame</li><li>At least ₹50 lakh to invest, or an accreditation certificate</li><li>Money you will not need at short notice</li><li>KYC and a bank account in your name</li><li>A demat account, or willingness to open one</li><li>Time to read the disclosure document, the agreement and the fee schedule</li><li>Your tax adviser's view on the tax effect</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Does MMDAI manage my portfolio?",
+      "No. A SEBI-registered portfolio manager does. We give access, explain and help with paperwork."
+    ],
+    [
+      "What is the minimum for PMS?",
+      "₹50 lakh per client under SEBI's rules, unless you are an accredited investor and the manager applies the exemption. Managers can set a higher minimum."
+    ],
+    [
+      "Do I pay you?",
+      "No separate fee. Any distribution fee is paid by the portfolio manager out of its charges, which you bear. We show it in writing before you sign."
+    ],
+    [
+      "Is a direct route available?",
+      "Yes. SEBI requires managers to offer direct onboarding with no distributor."
+    ],
+    [
+      "Is a return assured?",
+      "No. PMS carries market risk, and past performance does not indicate future results."
+    ],
+    [
+      "Can an NRI use PMS?",
+      "Yes, through an NRE or NRO account with PIS permission and a linked demat account. Managers have their own rules."
+    ],
+    [
+      "Do I need a demat account?",
+      "Usually yes, in your name, or the manager's custodian account. We can help you open one."
+    ],
+    [
+      "Is PMS taxed differently from mutual funds?",
+      "The securities are yours, so capital gains arise on the manager's trades and you report them. See the tax chapter."
+    ],
+    [
+      "Can I withdraw part of my money?",
+      "Usually yes, within the agreement. Partial withdrawals may still need to leave the minimum balance, and exit charges may apply."
+    ],
+    [
+      "What is an accredited investor?",
+      "A person or body that meets SEBI's criteria and holds an accreditation certificate. It can exempt you from some minimums."
+    ],
+    [
+      "What if I have a complaint?",
+      "If you have a complaint, write to us first. You can also file it on SEBI's SCORES portal (scores.sebi.gov.in). MMDAI is not a SEBI Registered Investment Adviser. For advice on your own plan, consult one."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Mutual fund investment",
+      "text": "Open a folio and start investing, with KYC handled",
+      "href": "mutual-fund-investment.html"
+    },
+    {
+      "title": "SIP investment",
+      "text": "Invest a fixed amount every month",
+      "href": "sip-investment.html"
+    },
+    {
+      "title": "Alternative investment funds (AIF)",
+      "text": "Learn how AIFs work and whether you are eligible",
+      "href": "alternative-investment-funds.html"
+    },
+    {
+      "title": "Retirement planning",
+      "text": "Understand EPF, PPF, NPS and mutual funds, and set up accounts",
+      "href": "retirement-planning.html"
+    },
+    {
+      "title": "Demat account opening",
+      "text": "Hold shares and bonds in your name",
+      "href": "demat-account-opening.html"
+    },
+    {
+      "title": "Trading account opening",
+      "text": "Trade on NSE and BSE with Bajaj Broking, through our broking desk",
+      "href": "trading-account-opening.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "PMS vs mutual fund",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Reading a PMS fee table",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Accredited investor accreditation",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Tax on PMS gains",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "SIF: the basics",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "PMS in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "PMS minimum investment",
+      "href": "#"
+    },
+    {
+      "title": "PMS vs mutual fund",
+      "href": "#"
+    },
+    {
+      "title": "PMS in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "PMS in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "PMS in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "Discretionary PMS meaning",
+      "href": "#"
+    },
+    {
+      "title": "PMS distributor APMI",
+      "href": "#"
+    },
+    {
+      "title": "PMS for NRI",
+      "href": "#"
+    },
+    {
+      "title": "PMS fees",
+      "href": "#"
+    },
+    {
+      "title": "Accredited investor India",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start with a free call.",
+    "text": "Tell us a little about your amount and goal. Our Ranchi financial services team calls you back within one working day."
+  },
+  "form": {
+    "title": "Book a PMS call",
+    "sub": "Your name and number. Our Ranchi financial services team calls you within one working day.",
+    "business_types": [
+      [
+        "resident",
+        "Resident individual"
+      ],
+      [
+        "nri",
+        "NRI"
+      ],
+      [
+        "huf",
+        "HUF"
+      ],
+      [
+        "company-trust",
+        "Company, LLP or trust"
+      ],
+      [
+        "not-sure",
+        "Not sure yet"
+      ]
+    ],
+    "service_options": [
+      "Eligibility check",
+      "Guided application",
+      "Review of an existing PMS",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing signed until you approve it",
+      "Any distribution fee shown in writing",
+      "No manager is pushed"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about PMS",
+    "sub": "Answers about PMS basics and our role. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      4
+    ]
+  }
+}

@@ -1,0 +1,826 @@
+{
+  "slug": "sip-investment",
+  "service": "SIP investment",
+  "category": {
+    "name": "Financial Services",
+    "href": "../index.html#division-financial",
+    "url": "https://mmdai.in/financial-services/"
+  },
+  "seo": {
+    "title": "SIP Set-up and Mutual Fund SIP in Ranchi | MMDAI",
+    "description": "Learn how a SIP works and get it set up: KYC, bank mandate and nominee handled by our Ranchi team, for clients across India. Subject to market risks.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Book a call",
+  "team": "our financial services team",
+  "price": {
+    "fee": "No separate fee",
+    "suffix": "",
+    "summary": "Our commission is built into regular-plan costs, which you pay. Shown in writing."
+  },
+  "hero": {
+    "title": "SIP investment",
+    "title_muted": "in Ranchi, set up properly.",
+    "promise": "We explain how a SIP works, complete your KYC and set up the bank mandate and nominee. You choose the scheme and the amount. We do not promise returns.",
+    "facts": [
+      [
+        "Our fee",
+        "No separate fee <small>commission shown in writing</small>"
+      ],
+      [
+        "Set-up time",
+        "1–3 working days <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "Minimum SIP",
+        "Varies by scheme; the scheme document states it"
+      ],
+      [
+        "You will need",
+        "PAN, Aadhaar, bank proof, nominee details"
+      ]
+    ],
+    "urgency": "Mutual fund investments are subject to market risks, read all scheme related documents carefully. A SIP does not guarantee a return. You can stop it at any time, with the notice the fund house requires."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "SIPs set up"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Lead name]",
+        "reviews every client file, [qualification], [AMFI ARN-000000]"
+      ]
+    ],
+    "note": "Replace with your real figures and registrations.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Is your set-up ready for a SIP?",
+    "intro": "Three quick questions about your readiness. This tells you what to sort out first. It is not advice on what to buy.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "income",
+        "legend": "1. How does your income arrive?",
+        "options": [
+          [
+            "regular",
+            "Regular, same date each month"
+          ],
+          [
+            "irregular",
+            "Irregular, such as a business or commission"
+          ]
+        ]
+      },
+      {
+        "name": "reserve",
+        "legend": "2. Do you have an emergency fund of about six months of expenses?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "partly",
+            "Partly"
+          ],
+          [
+            "no",
+            "No"
+          ]
+        ],
+        "summary_prefix": "emergency fund"
+      },
+      {
+        "name": "cover",
+        "legend": "3. Is your health and life cover in place, if people depend on you?",
+        "options": [
+          [
+            "yes",
+            "Yes, or nobody depends on me"
+          ],
+          [
+            "no",
+            "No"
+          ]
+        ],
+        "summary_prefix": "insurance cover"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "reserve": [
+            "no"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Sort the emergency fund first.",
+        "text": "A common planning order is to keep an emergency fund in a safe, easy-to-reach place before investing. The decision is yours, and we explain how a SIP works either way."
+      },
+      {
+        "when": {
+          "cover": [
+            "no"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Look at insurance first.",
+        "text": "If people depend on your income, health and term life cover usually come before investing. Book a call and we explain the options."
+      },
+      {
+        "when": {
+          "income": [
+            "irregular"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Irregular income: choose the amount and date with care.",
+        "text": "Choose an amount you can pay even in a slow month, and a date after your usual receipts. You can pause or change a SIP when needed."
+      },
+      {
+        "when": {
+          "reserve": [
+            "partly"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Your emergency fund is partly built.",
+        "text": "Many people start with an amount that does not touch their emergency money. We set up the mandate and nominee."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "Nothing here needs sorting first.",
+        "text": "On the call we check your KYC, explain the categories, costs and risks, and set up the mandate. You choose the scheme, and nothing is filed until you approve it."
+      }
+    ],
+    "yes_button": "Book a call",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see where you stand.",
+    "note": "General information, not investment advice. We do not recommend schemes. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+  },
+  "video": {
+    "key": "sip-setup",
+    "title": "Setting up a SIP, step by step",
+    "hook": "Full walkthrough",
+    "length": "9:30",
+    "image": "divisions/financial-services.webp",
+    "heading": "Watch a SIP being set up,",
+    "heading_muted": "from KYC to first debit.",
+    "kicker": "MMDAI financial services team · Tutorial",
+    "cta_lead": "Want us to set it up with you?",
+    "chapters": [
+      [
+        "0:00",
+        "What a SIP is, and what it is not"
+      ],
+      [
+        "1:40",
+        "KYC and the bank mandate"
+      ],
+      [
+        "3:30",
+        "Choosing the date and the amount"
+      ],
+      [
+        "5:10",
+        "Step-up, pause and stop"
+      ],
+      [
+        "6:50",
+        "STP and SWP in short"
+      ],
+      [
+        "8:20",
+        "Reading your statement"
+      ]
+    ],
+    "ladder_text": "From the first instruction to the first statement."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents by investor type",
+    "group_label": "Investor type",
+    "groups": [
+      {
+        "key": "resident",
+        "label": "Resident individual",
+        "items": [
+          "PAN card",
+          "Aadhaar, with the linked mobile number",
+          "Cancelled cheque or bank statement for the auto-debit",
+          "Passport-size photograph",
+          "Nominee details"
+        ]
+      },
+      {
+        "key": "nri",
+        "label": "NRI",
+        "items": [
+          "PAN card and passport",
+          "Overseas and Indian address proofs",
+          "NRE or NRO account proof for the mandate",
+          "FATCA and tax-residency declaration",
+          "Nominee details"
+        ]
+      },
+      {
+        "key": "minor",
+        "label": "Minor",
+        "items": [
+          "Child's birth certificate and PAN",
+          "Guardian's PAN, Aadhaar and KYC",
+          "Bank proof for the mandate",
+          "Nominee details, if any"
+        ]
+      },
+      {
+        "key": "huf-company",
+        "label": "HUF or company",
+        "items": [
+          "PAN of the HUF or company",
+          "Constitution papers and authority letter or resolution",
+          "KYC of the Karta or authorised signatories",
+          "Bank proof in the entity's name"
+        ]
+      }
+    ],
+    "foot": "Scans or photos are enough to begin."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You choose each one.",
+    "items": [
+      [
+        "Free call",
+        "We understand your goal, time frame and monthly budget."
+      ],
+      [
+        "KYC check",
+        "We check your KYC status and finish it if needed."
+      ],
+      [
+        "Explanation",
+        "We explain categories, costs and the risk-o-meter. You read the scheme documents."
+      ],
+      [
+        "Application and mandate",
+        "You choose the scheme, amount and date. We help with the forms and the bank mandate."
+      ],
+      [
+        "First debit and statements",
+        "The first instalment is debited. You get statements from the fund house."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "Set-up and support, handled.",
+    "heading_muted": "The choice stays with you.",
+    "rows": [
+      [
+        "KYC and folio",
+        "Check, complete and open the folio."
+      ],
+      [
+        "Mandate and nominee",
+        "Bank mandate, SIP date, amount and nominee set up correctly."
+      ],
+      [
+        "Plain-English explanation",
+        "SIP, step-up, STP and SWP, costs, tax and the risk-o-meter. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+      ],
+      [
+        "Changes and service",
+        "Help to pause, change, stop or restart a SIP, and with statements."
+      ]
+    ],
+    "not_included": [
+      "Naming or recommending a scheme to buy",
+      "Fee-based investment advice (needs a SEBI Registered Investment Adviser)",
+      "Tax filing (see our income tax return filing service)"
+    ],
+    "figures": [
+      [
+        "₹0",
+        "separate fee to you; our commission is built into regular-plan costs"
+      ],
+      [
+        "Any time",
+        "you can stop a SIP; the notice period varies by fund house, so check before the next debit"
+      ],
+      [
+        "12 months",
+        "holding period that separates short and long term for equity funds"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick how to start.",
+    "heading_muted": "No separate fee. Our commission is built into regular-plan costs, which you pay, and is shown in writing.",
+    "items": [
+      {
+        "name": "SIP set-up",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "KYC check",
+          "Folio and mandate",
+          "Nominee set-up"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "SIP with explanation",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Everything in SIP set-up",
+          "Plain-English session on costs, tax and risk",
+          "Commission shown in writing"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "STP or SWP set-up",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Set-up of a transfer or withdrawal plan",
+          "Explanation of exit load and tax effects",
+          "Review of an existing SIP"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "sip-60",
+      "title": "SIP in 60 seconds",
+      "hook": "What it is and what it is not",
+      "length": "0:58",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "sip-date",
+      "title": "Choosing your SIP date",
+      "hook": "Why the date matters less than you think",
+      "length": "0:45",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "stepup",
+      "title": "Step-up SIP explained",
+      "hook": "Raise the amount as your income grows",
+      "length": "0:52",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "stp-swp",
+      "title": "STP and SWP",
+      "hook": "Moving and withdrawing, in plain words",
+      "length": "1:05",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "riskometer",
+      "title": "Reading the risk-o-meter",
+      "hook": "Six levels, in plain words",
+      "length": "0:50",
+      "image": "intro-image.webp"
+    },
+    {
+      "key": "failed-debit",
+      "title": "A failed SIP debit",
+      "hook": "What happens and what to do",
+      "length": "0:40",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Step-up SIP: how it works",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "STP and SWP: when people use them",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "How SIP gains are taxed, lot by lot",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "What to do when a SIP debit fails",
+      "read_time": "4 min read",
+      "href": "#"
+    },
+    {
+      "title": "Emergency fund first: how much and where",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "SIP in a child's name: the rules",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on step-up, STP, SWP and tax, and the complete guide.",
+  "guide": {
+    "title": "Everything about SIP investing",
+    "intro": "What a SIP is, how to set one up, the features, costs, tax and risks. Tap a question to open it. Mutual fund investments are subject to market risks, read all scheme related documents carefully.",
+    "reviewed": "Reviewed by [Lead name, qualification, registration] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. auto-debit",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics and risk"
+      },
+      {
+        "key": "start",
+        "label": "Starting a SIP"
+      },
+      {
+        "key": "features",
+        "label": "Step-up, STP, SWP"
+      },
+      {
+        "key": "costs",
+        "label": "Costs and tax"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-sip",
+        "label": "What is a SIP?",
+        "question": "What is a SIP?",
+        "topic": "basics",
+        "body": "<p>A systematic investment plan (SIP) is a way to invest in a mutual fund scheme by putting in a fixed amount at a fixed interval, usually every month. The amount is taken from your bank account on a date you choose and used to buy units at that day's NAV.</p><p>A SIP is a method of investing, not a product. The scheme you invest in decides the risk. A SIP does not guarantee a gain and does not protect against loss.</p><p class=\"key-fact\"><strong>Key fact:</strong> Mutual fund investments are subject to market risks, read all scheme related documents carefully.</p>",
+        "watch": "sip-60"
+      },
+      {
+        "id": "how-works",
+        "label": "How a SIP works",
+        "question": "How does a SIP work month by month?",
+        "topic": "basics",
+        "body": "<ol class=\"g-steps\"><li>You choose a scheme, an amount, a date and a period (or no end date).</li><li>You give a one-time instruction to your bank to allow the fund house to debit that amount.</li><li>On each SIP date, the amount is debited and units are allotted at the NAV of that day.</li><li>Because the NAV changes, the same amount buys more units when the price is lower and fewer when it is higher.</li><li>You get a statement, and you can pause, change or stop the SIP.</li></ol><p>Buying at different prices over time is called rupee-cost averaging. It smooths the price you pay. It does not remove market risk.</p>",
+        "watch": null
+      },
+      {
+        "id": "sip-vs-lump",
+        "label": "SIP or lump sum",
+        "question": "Should I choose a SIP or a lump sum?",
+        "topic": "basics",
+        "body": "<p>A SIP suits people who invest out of monthly income. A lump sum suits people who have a larger amount available at once, such as a bonus or a sale of property.</p><p>A lump sum is fully exposed to the market from day one. A SIP builds your exposure over time. Neither is better in every case. We explain the difference so you can pick what suits your cash flow and comfort with loss. We do not tell you which scheme to buy.</p>",
+        "watch": null
+      },
+      {
+        "id": "amount",
+        "label": "How much",
+        "question": "How much can I start a SIP with?",
+        "topic": "start",
+        "body": "<p>The minimum differs by scheme and fund house. Many schemes allow a SIP from a small monthly amount, and the scheme document states the minimum amount and the minimum number of instalments.</p><p>Pick an amount that you can pay every month without touching your emergency money. A SIP you have to stop after two months helps nobody.</p>",
+        "watch": null
+      },
+      {
+        "id": "start",
+        "label": "How to start",
+        "question": "How do I start a SIP through MMDAI?",
+        "topic": "start",
+        "body": "<ol class=\"g-steps\"><li>Book a free call. We understand your goal, time frame and comfort with loss.</li><li>We check your KYC and complete it if needed.</li><li>We explain the categories, costs, the risk-o-meter and the scheme documents. You choose.</li><li>We help you fill the application and the bank mandate.</li><li>The first instalment is debited, and later ones follow on your SIP date.</li></ol><p>Nothing is submitted until you approve it.</p>",
+        "watch": "sip-setup"
+      },
+      {
+        "id": "kyc",
+        "label": "KYC",
+        "question": "Do I need KYC for a SIP?",
+        "topic": "start",
+        "body": "<p>Yes. A SIP is a mutual fund investment, so the same KYC applies. If your KYC is validated on the KRA records, it works across fund houses. KYC rules change from time to time. We confirm the position that applies on the day you apply.</p><p>See our <a href=\"mutual-fund-investment.html\">mutual fund investment</a> page for the full KYC steps.</p>",
+        "watch": null
+      },
+      {
+        "id": "mandate",
+        "label": "Auto-debit",
+        "question": "How does the monthly auto-debit work?",
+        "topic": "start",
+        "body": "<p>You give your bank a one-time mandate that lets the fund house debit a fixed amount up to a limit. Common routes are the eNACH mandate, a debit mandate through net banking and UPI AutoPay.</p><p>Keep enough balance in the account on the SIP date. If the debit fails, the instalment is missed, and your bank may charge a penalty. After a few consecutive failures, a fund house may cancel the SIP.</p>",
+        "watch": null
+      },
+      {
+        "id": "date",
+        "label": "SIP date",
+        "question": "Which date should I choose?",
+        "topic": "start",
+        "body": "<p>Choose a date soon after your income arrives, so the money is there. Avoid the 29th to 31st, since some months are shorter. If the date is a holiday, the debit and purchase happen on the next business day.</p><p>The date does not change the risk. Choosing a date by guessing the market is not something we recommend.</p>",
+        "watch": null
+      },
+      {
+        "id": "step-up",
+        "label": "Step-up SIP",
+        "question": "What is a step-up SIP?",
+        "topic": "features",
+        "body": "<p>A step-up (or top-up) SIP raises your instalment by a fixed amount or percentage at regular intervals, such as once a year. People use it to match their investment with a rising income.</p><p>It is a setting on the SIP, not a different product. The same risks apply to the scheme. Check that your bank mandate limit is high enough for the increased amount.</p>",
+        "watch": null
+      },
+      {
+        "id": "flexible",
+        "label": "Pause, change or stop",
+        "question": "Can I pause, change or stop a SIP?",
+        "topic": "features",
+        "body": "<p>Yes. You can usually stop a SIP at any time by giving the fund house or your distributor a request within its notice period, which varies by fund house, before the next debit. Many fund houses also let you pause a SIP for a few months.</p><p>Units you have already bought stay with you. You can redeem them separately, subject to exit load and tax.</p>",
+        "watch": null
+      },
+      {
+        "id": "stp",
+        "label": "STP",
+        "question": "What is a systematic transfer plan (STP)?",
+        "topic": "features",
+        "body": "<p>An STP moves a fixed amount at set intervals from one scheme to another within the same fund house. For example, a person with a lump sum in a debt scheme may move a part into an equity scheme in stages.</p><p>Every transfer is a redemption from the first scheme and a purchase in the second. Exit load and tax can apply on each transfer.</p>",
+        "watch": "stp-swp"
+      },
+      {
+        "id": "swp",
+        "label": "SWP",
+        "question": "What is a systematic withdrawal plan (SWP)?",
+        "topic": "features",
+        "body": "<p>An SWP pays you a fixed amount at set intervals out of units you hold. People use it for regular income, for example in retirement.</p><p>Each payment is a redemption of units, so the taxable part is the gain in the units sold, not the whole payment. If withdrawals are larger than the gains, the invested amount falls over time. The payments are not guaranteed.</p>",
+        "watch": null
+      },
+      {
+        "id": "costs",
+        "label": "Costs",
+        "question": "Is there a cost to run a SIP?",
+        "topic": "costs",
+        "body": "<ul class=\"g-list\"><li><strong>Expense ratio:</strong> charged inside the scheme every day. Direct plans cost less than regular plans.</li><li><strong>Exit load:</strong> may apply if you redeem units within the stated period. Each SIP instalment has its own period.</li><li><strong>Our fee:</strong> no separate fee. As a mutual fund distributor, we earn a commission from the fund house on regular plans. It is built into the plan's expense ratio, so you bear it, and we show the amount in writing. Direct plans carry no commission.</li><li><strong>Bank charges:</strong> if a debit fails.</li></ul><p>Fee-based advice needs a SEBI Registered Investment Adviser and is not part of this service.</p>",
+        "watch": null
+      },
+      {
+        "id": "tax",
+        "label": "Tax on SIPs",
+        "question": "How are SIP gains taxed?",
+        "topic": "costs",
+        "body": "<p>Each SIP instalment is treated as a separate purchase with its own purchase date. When you sell units, the earliest units are sold first, and each lot is taxed according to how long it was held.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Fund type</th><th scope=\"col\">Holding period of the lot</th><th scope=\"col\">Tax for a resident individual, FY 2026–27</th></tr></thead><tbody><tr><td>Equity-oriented</td><td>12 months or less</td><td>20% short-term capital gains</td></tr><tr><td>Equity-oriented</td><td>More than 12 months</td><td>12.5% on gains above ₹1.25 lakh a year</td></tr><tr><td>Debt-oriented (bought on or after 1 April 2023)</td><td>Any</td><td>At your slab rate</td></tr></tbody></table></div><p>These rates carry over to the Income-tax Act, 2025, which took effect on 1 April 2026. Confirm with your chartered accountant.</p>",
+        "watch": null
+      },
+      {
+        "id": "risk",
+        "label": "Risks",
+        "question": "What are the risks of a SIP?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li>Unit value can fall below what you invested.</li><li>Equity schemes can swing sharply. Debt schemes have interest-rate and credit risk.</li><li>A SIP does not guarantee a gain. It does not assure a return over any period.</li><li>Stopping at a low point can turn a fall on paper into a real loss.</li><li>Check the risk-o-meter and read the scheme documents.</li></ul><p>Past performance does not indicate future results.</p>",
+        "watch": "riskometer"
+      },
+      {
+        "id": "nomination",
+        "label": "Nomination",
+        "question": "Do I need a nominee for my SIP folio?",
+        "topic": "start",
+        "body": "<p>SEBI rules say a single-holder folio opened on or after 1 September 2026 needs a nominee unless you formally opt out in the way the fund house allows. We recommend naming one. It makes it easier for your family to claim the units.</p><p>A nominee is a trustee for the legal heirs, and the law of succession decides who owns the units.</p>",
+        "watch": null
+      },
+      {
+        "id": "documents",
+        "label": "Documents",
+        "question": "What documents do I need for a SIP?",
+        "topic": "start",
+        "body": "<p>The same as any mutual fund folio, plus a cancelled cheque or bank statement for the auto-debit mandate. For NRI, minor and HUF or company documents, see our <a href=\"mutual-fund-investment.html\">mutual fund investment</a> page.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for a SIP?",
+        "topic": "costs",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> Our office is on Argora-Kathal More Road.</li><li><strong>No separate fee.</strong> Our commission is built into regular-plan costs, which you pay. We show it in writing.</li><li><strong>We explain. You choose.</strong> We do not name a scheme to buy or promise a result.</li><li><strong>Set-up handled.</strong> KYC, folio, mandate and nominee.</li></ul><p>Registrations: [AMFI ARN-000000], [NISM Series V-A certificate no.]. We offer only the fund houses we are empanelled with, not every fund house or scheme in the market.</p><p>MMDAI is not a SEBI Registered Investment Adviser. For advice on your own plan, consult one. We will never ask you to move provident or pension money, or sell you insurance or an annuity.</p><p>If you have a complaint, write to us first. You can also file it on SEBI's SCORES portal (scores.sebi.gov.in).</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Checklist",
+        "question": "Final checklist before you start a SIP",
+        "topic": "start",
+        "body": "<ul class=\"g-list\"><li>Validated KYC, or time to complete it</li><li>A bank account with net banking or UPI AutoPay</li><li>An amount you can pay every month</li><li>Six months of expenses set aside separately, as a common guide</li><li>Health and term cover, if others depend on you</li><li>The scheme documents and the risk-o-meter of the scheme you consider</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Is a SIP safe?",
+      "A SIP is a way of investing, not a safe product. Risk depends on the scheme. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+    ],
+    [
+      "What happens if I miss a SIP instalment?",
+      "That month's purchase does not happen. Your bank may charge a fee. After a few consecutive failures, a fund house may cancel the SIP."
+    ],
+    [
+      "Can I stop a SIP any time?",
+      "Yes, with a request to the fund house or your distributor within the notice period the fund house states, before the next debit date. Your units stay with you."
+    ],
+    [
+      "Do I pay you anything?",
+      "No separate fee. Our commission is built into regular-plan costs, which you pay. We show the amount in writing. Direct plans carry no commission; you can buy them from the fund house yourself."
+    ],
+    [
+      "Can I run more than one SIP?",
+      "Yes, in the same or different schemes, as long as each has its own mandate limit and enough bank balance."
+    ],
+    [
+      "Is there a lock-in on a SIP?",
+      "Not in most schemes. Tax-saving (ELSS) schemes have a three-year lock-in for each instalment. Check the scheme document."
+    ],
+    [
+      "Which date is best for a SIP?",
+      "No date is best. Pick one soon after your income arrives."
+    ],
+    [
+      "Do I need a demat account for a SIP?",
+      "No. Units are held in a folio with the fund house."
+    ],
+    [
+      "Can I start a SIP for my child?",
+      "Yes, in the child's name with a guardian, using the guardian's KYC and bank account."
+    ],
+    [
+      "What is a step-up SIP?",
+      "A step-up SIP raises your instalment by a fixed amount or percentage at regular intervals. It is a setting on the SIP, not a different product, and the same risks apply."
+    ],
+    [
+      "What if I have a complaint?",
+      "If you have a complaint, write to us first. You can also file it on SEBI's SCORES portal (scores.sebi.gov.in). MMDAI is not a SEBI Registered Investment Adviser. For advice on your own plan, consult one."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Retirement planning",
+      "text": "Understand EPF, PPF, NPS and mutual funds, and set up accounts",
+      "href": "retirement-planning.html"
+    },
+    {
+      "title": "Alternative investment funds (AIF)",
+      "text": "Learn how AIFs work and whether you are eligible",
+      "href": "alternative-investment-funds.html"
+    },
+    {
+      "title": "Portfolio management services (PMS)",
+      "text": "Access to SEBI-registered portfolio managers for eligible investors",
+      "href": "portfolio-management-services.html"
+    },
+    {
+      "title": "Demat account opening",
+      "text": "Hold shares and bonds in your name",
+      "href": "demat-account-opening.html"
+    },
+    {
+      "title": "Trading account opening",
+      "text": "Trade on NSE and BSE through our Broking division",
+      "href": "trading-account-opening.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Step-up SIP, with an example",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "SIP vs lump sum: how to think about it",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "How SWP is taxed",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Direct vs regular plan",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Mutual fund KYC explained",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "SIP investment in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "SIP in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "SIP in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "SIP in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "Step-up SIP",
+      "href": "#"
+    },
+    {
+      "title": "SIP auto-debit failed",
+      "href": "#"
+    },
+    {
+      "title": "STP vs SIP",
+      "href": "#"
+    },
+    {
+      "title": "SWP monthly income",
+      "href": "#"
+    },
+    {
+      "title": "SIP for NRI",
+      "href": "#"
+    },
+    {
+      "title": "SIP in child's name",
+      "href": "#"
+    },
+    {
+      "title": "SIP date meaning",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start with a free call.",
+    "text": "Tell us a little about yourself. Our Ranchi financial services team calls you back within one working day. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+  },
+  "form": {
+    "title": "Book a SIP call",
+    "sub": "Your name and number. Our Ranchi financial services team calls you within one working day.",
+    "business_types": [
+      [
+        "resident",
+        "Resident individual"
+      ],
+      [
+        "nri",
+        "NRI"
+      ],
+      [
+        "minor",
+        "Minor (through a guardian)"
+      ],
+      [
+        "huf-company",
+        "HUF or company"
+      ],
+      [
+        "not-sure",
+        "Not sure yet"
+      ]
+    ],
+    "service_options": [
+      "SIP set-up",
+      "SIP with explanation",
+      "STP or SWP set-up",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Commission disclosed in writing",
+      "No scheme is pushed"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about SIPs",
+    "sub": "Answers about how SIPs work. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

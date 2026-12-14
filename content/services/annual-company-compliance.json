@@ -1,0 +1,825 @@
+{
+  "slug": "annual-company-compliance",
+  "service": "Annual compliance for companies",
+  "category": {
+    "name": "Business Consulting",
+    "href": "../index.html#division-consulting",
+    "url": "https://mmdai.in/business-consulting/"
+  },
+  "seo": {
+    "title": "Annual Compliance for Companies in India | MMDAI",
+    "description": "ROC filings, AGM papers and audit coordination for companies across India, handled by MMDAI's Ranchi company law team. Plans by size, clear fees.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Start my compliance",
+  "team": "our company law team",
+  "price": {
+    "fee": "From ₹9,999",
+    "suffix": "a year + GST",
+    "summary": "Plans by company size · Government fee and audit fee extra"
+  },
+  "hero": {
+    "title": "Annual compliance for companies",
+    "title_muted": "in Ranchi, on time every year.",
+    "promise": "We prepare your meeting papers and accounts, coordinate the audit and file every ROC form. You sign, and get a receipt for each filing.",
+    "facts": [
+      [
+        "Our fee",
+        "From ₹9,999 <small>a year + GST</small>"
+      ],
+      [
+        "Government fee",
+        "By share capital, extra at cost"
+      ],
+      [
+        "Time to prepare",
+        "2–3 weeks from your records <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "Bank statements, books and director details"
+      ]
+    ],
+    "urgency": "For a March 2026 year end with the AGM on 30 September 2026, AOC-4 was due about 30 October and MGT-7 about 29 November, so both may be late now. The late fee is ₹100 a day per form, with no upper limit. Three years of missed filings can disqualify directors."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "Company filings completed"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Company secretary name]",
+        "checks every filing, [qualification and membership no.]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Which compliance plan fits your company?",
+    "intro": "Three quick questions. See which plan suits your private company and whether you have catching up to do.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "activity",
+        "legend": "1. What has the company done this year?",
+        "options": [
+          [
+            "active",
+            "Traded or earned income"
+          ],
+          [
+            "nil",
+            "No business yet, or no income"
+          ]
+        ]
+      },
+      {
+        "name": "turnover",
+        "legend": "2. Turnover in the last financial year",
+        "options": [
+          [
+            "u1",
+            "Under ₹1 crore"
+          ],
+          [
+            "1-5",
+            "₹1 to 5 crore"
+          ],
+          [
+            "o5",
+            "Over ₹5 crore"
+          ]
+        ],
+        "summary_prefix": "turnover"
+      },
+      {
+        "name": "missed",
+        "legend": "3. Has the company missed any ROC filings in earlier years?",
+        "options": [
+          [
+            "no",
+            "No, all filed"
+          ],
+          [
+            "yes",
+            "Yes, or I am not sure"
+          ]
+        ],
+        "summary_prefix": "earlier filings"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "missed": [
+            "yes"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Start with a catch-up review.",
+        "text": "Late fees on ROC filings run daily with no upper limit, and directors can be disqualified after three years of missed financial statements or returns. We check the MCA record first, then quote the catch-up and the yearly plan together."
+      },
+      {
+        "when": {
+          "activity": [
+            "nil"
+          ]
+        },
+        "result": "yes",
+        "verdict": "The Nil-activity plan fits.",
+        "text": "A company with no business still files its financial statements, annual return and auditor appointment. It also files an income tax return. The cost is lower, but the duty is the same."
+      },
+      {
+        "when": {
+          "turnover": [
+            "u1"
+          ]
+        },
+        "result": "yes",
+        "verdict": "The Active company plan fits.",
+        "text": "Most companies at this size are small companies in law (paid-up capital up to ₹10 crore and turnover up to ₹100 crore). They get shorter forms, fewer board meetings and lower penalties. That relief continues at higher turnover too."
+      },
+      {
+        "when": {
+          "turnover": [
+            "1-5"
+          ]
+        },
+        "result": "yes",
+        "verdict": "The Growing company plan fits.",
+        "text": "At ₹1 to 5 crore of turnover, you have more transactions, more questions from the auditor and often GST and TDS to match. The Growing plan includes those checks. You are also likely to count as a small company in law, so the small-company relief applies."
+      },
+      {
+        "when": {},
+        "result": "maybe",
+        "verdict": "We quote this one separately.",
+        "text": "Above ₹5 crore of turnover, the work depends on your books, audit scope and any group structure. Tell us the details and we send a fixed quote."
+      }
+    ],
+    "yes_button": "Start with this plan",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what fits.",
+    "note": "General guidance based on the Companies Act, 2013, not legal advice. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "A company's year of ROC compliance, step by step",
+    "hook": "Full walkthrough",
+    "length": "15:30",
+    "image": "intro-image.webp",
+    "heading": "Watch the whole year,",
+    "heading_muted": "from board meeting to annual return.",
+    "kicker": "MMDAI company law team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "The compliance calendar at a glance"
+      ],
+      [
+        "1:40",
+        "Board meetings and the AGM"
+      ],
+      [
+        "4:00",
+        "Financial statements and the audit"
+      ],
+      [
+        "6:45",
+        "Filing AOC-4 on the MCA portal"
+      ],
+      [
+        "9:30",
+        "Filing MGT-7 or MGT-7A"
+      ],
+      [
+        "12:20",
+        "DPT-3, MSME-1 and director KYC"
+      ]
+    ],
+    "ladder_text": "Every filing in a private company's year, with the forms and dates."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "What we need from you",
+    "group_label": "Your company",
+    "groups": [
+      {
+        "key": "every",
+        "label": "Every company",
+        "items": [
+          "Certificate of incorporation, MOA and AOA",
+          "CIN, PAN and the MCA portal login, or authority for us to work on it",
+          "Digital signatures of the directors",
+          "List of directors and shareholders, with shareholding",
+          "Minutes of earlier meetings and the statutory registers, if kept",
+          "Bank statements for the whole financial year"
+        ]
+      },
+      {
+        "key": "active",
+        "label": "Company with business",
+        "items": [
+          "Sales and purchase records, or access to your accounting software",
+          "GST returns and TDS returns filed during the year",
+          "Fixed asset list and loan statements",
+          "Details of related-party dealings and director loans",
+          "Previous year's audited financial statements"
+        ]
+      },
+      {
+        "key": "nil",
+        "label": "Company with no activity",
+        "items": [
+          "Bank statements, even with no transactions",
+          "Proof that no business was carried out",
+          "Previous year's financial statements",
+          "Any expenses paid by directors on the company's behalf"
+        ]
+      },
+      {
+        "key": "loans",
+        "label": "Company with loans or deposits",
+        "items": [
+          "Details of loans taken from directors, relatives or others",
+          "Declarations that the money is not out of borrowed funds, where needed",
+          "Loan agreements and interest records",
+          "Bank loan sanction letters and repayment schedules"
+        ]
+      }
+    ],
+    "foot": "Photos or scans on WhatsApp are enough. We tell you which items apply to your company after the first call."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Free review call",
+        "We check your company's MCA record, past filings and size, and tell you what is due."
+      ],
+      [
+        "Share records",
+        "Send your bank statements, books and director details on WhatsApp or email."
+      ],
+      [
+        "We prepare the papers",
+        "We draft board minutes, the AGM notice and the financial statements, and coordinate the audit."
+      ],
+      [
+        "You sign",
+        "Directors sign the accounts and the minutes with digital signatures."
+      ],
+      [
+        "We file and confirm",
+        "We file AOC-4, the annual return and the other forms, and send you each receipt."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We handle it from the first meeting to the last filing.",
+    "heading_muted": "You sign what we prepare.",
+    "rows": [
+      [
+        "Meetings and minutes",
+        "We draft notices, board minutes and AGM papers, and set a calendar that meets the law for your company's size."
+      ],
+      [
+        "Accounts and audit support",
+        "We prepare the financial statements from your books, and coordinate the statutory auditor's questions."
+      ],
+      [
+        "ROC filings",
+        "We file AOC-4, MGT-7 or MGT-7A, ADT-1, DPT-3, MSME-1 and director KYC where they apply."
+      ],
+      [
+        "Reminders and records",
+        "You get a due-date calendar, a receipt for every filing and a list of what the company must do next year."
+      ]
+    ],
+    "not_included": [
+      "Statutory auditor's fee (the auditor is independent, and is paid separately)",
+      "Late fees and penalties already due from earlier years (charged at actual cost)",
+      "GST, TDS and income tax returns, unless you choose a plan that adds them"
+    ],
+    "figures": [
+      [
+        "30 Sep",
+        "usual last date to hold the AGM for a March year end"
+      ],
+      [
+        "₹100",
+        "late fee per day on each late ROC form, with no upper limit"
+      ],
+      [
+        "3 years",
+        "of missed filings can lead to director disqualification"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "Choose by your company's size.",
+    "items": [
+      {
+        "name": "Nil-activity company",
+        "price": "₹9,999 a year",
+        "items": [
+          "Board and AGM papers",
+          "AOC-4, MGT-7A and ADT-1",
+          "Nil income tax return"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Active company, turnover under ₹1 crore",
+        "price": "₹17,999 a year",
+        "items": [
+          "Everything in Nil-activity",
+          "Financial statements from your books",
+          "Income tax return and audit coordination",
+          "DPT-3, MSME-1 and director KYC where they apply"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Growing company, ₹1–5 crore",
+        "price": "₹29,999 a year",
+        "items": [
+          "Everything in the Small company plan",
+          "Quarterly review of books against GST and TDS",
+          "Half-yearly compliance call"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "compliance-60",
+      "title": "Company compliance in 60 seconds",
+      "hook": "The yearly list in one go",
+      "length": "0:58",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "agm",
+      "title": "Your AGM, simplified",
+      "hook": "What happens, and by when",
+      "length": "0:51",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "aoc4-mgt7",
+      "title": "AOC-4 and MGT-7",
+      "hook": "The two forms every company files",
+      "length": "1:03",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "late-fees",
+      "title": "The cost of filing late",
+      "hook": "Why ₹100 a day adds up",
+      "length": "0:47",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "small-company",
+      "title": "Are you a small company?",
+      "hook": "The ₹10 crore and ₹100 crore tests",
+      "length": "0:55",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "dir3",
+      "title": "Director KYC every three years",
+      "hook": "What changed in 2026",
+      "length": "0:42",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "The annual compliance calendar for a private company",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "Small company: what the new ₹10 crore and ₹100 crore limits change",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "What to do when you have missed ROC filings",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Striking off an inactive company",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "DPT-3 and director loans: what you must report",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "AOC-4 and MGT-7: a plain-English walkthrough",
+      "read_time": "7 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on the yearly calendar and catching up, and the complete guide.",
+  "guide": {
+    "title": "Everything about annual compliance for companies",
+    "intro": "The meetings, accounts and filings a private company needs each year, the relief for small companies, and the cost of filing late. Tap a question to open it.",
+    "reviewed": "Reviewed by [Company secretary name, qualification] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. AOC-4",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "filings",
+        "label": "The yearly filings"
+      },
+      {
+        "key": "size",
+        "label": "Company size and relief"
+      },
+      {
+        "key": "late",
+        "label": "Late filing and penalties"
+      },
+      {
+        "key": "cost",
+        "label": "Cost and plans"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is",
+        "label": "What is annual compliance?",
+        "question": "What does annual compliance mean for a company?",
+        "topic": "basics",
+        "body": "<p>Annual compliance is the set of meetings, accounts and filings that every company in India must complete each year. They are required by the Companies Act, 2013 and filed with the Registrar of Companies through the MCA portal, mca.gov.in.</p><p>A company must do this whatever its size, and even if it has no business or income. It is separate from tax compliance (income tax, GST and TDS), which has its own dates.</p>",
+        "watch": "compliance-60"
+      },
+      {
+        "id": "who",
+        "label": "Who must comply",
+        "question": "Which companies must follow annual compliance?",
+        "topic": "basics",
+        "body": "<p>Every company registered under the Companies Act, whether private, public or one person company, active or dormant. A company that has not started business still has to file. Only a company that has been struck off, or has successfully applied for dormant status, has different duties.</p><p>LLPs follow a separate, shorter set of filings, covered on our LLP registration page.</p>",
+        "watch": null
+      },
+      {
+        "id": "calendar",
+        "label": "The yearly calendar",
+        "question": "What are the main dates in a company's year?",
+        "topic": "filings",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Item</th><th scope=\"col\">What it is</th><th scope=\"col\">Due</th></tr></thead><tbody><tr><td>Board meetings</td><td>At least four a year, no more than 120 days apart</td><td>Through the year</td></tr><tr><td>AGM</td><td>Annual general meeting of shareholders</td><td>By 30 September, for a March year end</td></tr><tr><td>ADT-1</td><td>Notice of the auditor's appointment</td><td>Within 15 days of the appointment</td></tr><tr><td>AOC-4</td><td>Financial statements</td><td>Within 30 days of the AGM</td></tr><tr><td>MGT-7 or MGT-7A</td><td>Annual return</td><td>Within 60 days of the AGM</td></tr><tr><td>DPT-3</td><td>Return of deposits and money not treated as deposits</td><td>By 30 June</td></tr><tr><td>MSME-1</td><td>Half-yearly return of dues to micro and small suppliers</td><td>30 April and 31 October</td></tr><tr><td>DIR-3 KYC</td><td>Director KYC</td><td>Once every three financial years</td></tr><tr><td>ITR-6</td><td>Company's income tax return</td><td>31 October for an audited company</td></tr></tbody></table></div><p>Dates can be extended by the Ministry of Corporate Affairs in some years. We check the notices each year.</p>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "board-meetings",
+        "label": "Board meetings",
+        "question": "How many board meetings must a private company hold?",
+        "topic": "filings",
+        "body": "<p>A private company must hold at least <strong>four</strong> board meetings each year, with no more than 120 days between two meetings. The first board meeting must be held within 30 days of incorporation.</p><p>A <strong>small company</strong>, a one person company and a dormant company need only <strong>one meeting in each half of the calendar year</strong>, with at least 90 days between them. A company with a single director does not need board meetings, but records decisions in writing.</p><p>Meetings can be held by video call. Each needs a notice, an agenda and signed minutes.</p>",
+        "watch": null
+      },
+      {
+        "id": "agm",
+        "label": "The AGM",
+        "question": "What is the AGM and when must it be held?",
+        "topic": "filings",
+        "body": "<p>The annual general meeting is where shareholders approve the financial statements, appoint or reappoint the auditor and, where needed, approve directors and dividends. A company holds its AGM within six months of the financial year end, which is <strong>30 September</strong> for a March year end. The first AGM can be held within nine months of the first year end.</p><p>The gap between two AGMs cannot exceed 15 months. The Registrar may allow an extension of up to three months in some cases, on application and fee.</p><p>A private company can hold the AGM at shorter notice if every member agrees in writing. The AGM itself must still be held, except for a one person company.</p>",
+        "watch": "agm"
+      },
+      {
+        "id": "audit",
+        "label": "Audit and the auditor",
+        "question": "Does every private company need an audit?",
+        "topic": "filings",
+        "body": "<p>Yes. Every company must have its accounts audited by a chartered accountant each year, however small. The first auditor is appointed by the board within 30 days of incorporation. After that, the shareholders appoint an auditor at the AGM, usually for five years.</p><p>The company files Form ADT-1 within 15 days of each appointment. The auditor is independent, so the audit fee is separate from our compliance fee.</p>",
+        "watch": null
+      },
+      {
+        "id": "aoc4",
+        "label": "AOC-4",
+        "question": "What is Form AOC-4?",
+        "topic": "filings",
+        "body": "<p>AOC-4 is the form for filing the company's financial statements with the Registrar. It carries the balance sheet, the profit and loss account, the auditor's report, the directors' report and, for larger companies, the cash flow statement. The financial statements are filed in XBRL where the rules need it.</p><p>It must be filed within <strong>30 days of the AGM</strong>. It is a public record, so anyone can buy a copy from the MCA portal.</p>",
+        "watch": "aoc4-mgt7"
+      },
+      {
+        "id": "mgt7",
+        "label": "MGT-7 and MGT-7A",
+        "question": "What is the annual return, MGT-7 or MGT-7A?",
+        "topic": "filings",
+        "body": "<p>The annual return lists the company's directors, shareholders, share capital, meetings and charges at the year end. A normal company files <strong>MGT-7</strong>. A small company and a one person company file the shorter <strong>MGT-7A</strong>.</p><p>It must be filed within <strong>60 days of the AGM</strong>. Companies above certain size limits also need a certificate from a practising company secretary. Small companies do not.</p>",
+        "watch": "aoc4-mgt7"
+      },
+      {
+        "id": "dir3",
+        "label": "Director KYC",
+        "question": "How often must directors file DIR-3 KYC?",
+        "topic": "filings",
+        "body": "<p>Under changes notified by the MCA on 31 December 2025, a director now files DIR-3 KYC <strong>once every three financial years</strong>, with the new rule applying from 31 March 2026. This replaces the earlier yearly filing. A single web form is now used.</p><p>A director must also report changes in their details, such as mobile number, email or address, within 30 days of the change. Check the portal for your own next date, as it depends on when you last filed.</p><p>A director whose DIN is deactivated for missing KYC cannot sign filings, so this one matters.</p>",
+        "watch": "dir3"
+      },
+      {
+        "id": "dpt3",
+        "label": "DPT-3",
+        "question": "What is Form DPT-3 and does every company file it?",
+        "topic": "filings",
+        "body": "<p>DPT-3 is the return of deposits. A company files it by <strong>30 June</strong> each year, showing money it received that is not treated as a deposit, such as loans from directors, and outstanding loans as on 31 March. A company that has received no such money does not usually need to report any deposits, but should check.</p><p>Many small companies have director loans, so DPT-3 is among the most commonly missed forms.</p>",
+        "watch": null
+      },
+      {
+        "id": "msme1",
+        "label": "MSME-1",
+        "question": "What is Form MSME-1?",
+        "topic": "filings",
+        "body": "<p>MSME-1 is a half-yearly return for companies that owe money to micro or small suppliers for more than 45 days. It shows the amount and the reason for delay. It is due on <strong>30 April</strong> for October to March and on <strong>31 October</strong> for April to September.</p><p>A company that owes nothing beyond 45 days to micro and small suppliers does not file it. The 45-day limit comes from the MSME Development Act, 2006.</p>",
+        "watch": null
+      },
+      {
+        "id": "inc20a",
+        "label": "INC-20A",
+        "question": "What is INC-20A and when is it needed?",
+        "topic": "filings",
+        "body": "<p>INC-20A is the declaration of commencement of business. A new company must file it within <strong>180 days of incorporation</strong>, once every subscriber has paid for their shares. It is filed once, not every year.</p><p>A company that does not file can be fined, and the Registrar can start action to strike it off.</p>",
+        "watch": null
+      },
+      {
+        "id": "small-company",
+        "label": "Small company",
+        "question": "What is a small company, and what relief does it get?",
+        "topic": "size",
+        "body": "<p>A private company is a small company if its paid-up capital is up to <strong>₹10 crore</strong> and its turnover is up to <strong>₹100 crore</strong>. The limits were raised from ₹4 crore and ₹40 crore from 1 December 2025. The tests use the figures at the end of the previous financial year. A holding company, a subsidiary and a section 8 company are not small companies.</p><p>The relief is real:</p><ul class=\"g-list\"><li>Only two board meetings a year, instead of four</li><li>A cash flow statement is not required</li><li>The short annual return, MGT-7A</li><li>The annual return can be signed by one director if the company has no company secretary</li><li>Lower penalties on the company and its officers, capped at half the usual amount or ₹2 lakh, whichever is lower</li></ul><p>The AGM, the audit and the filing dates do not change.</p>",
+        "watch": "small-company"
+      },
+      {
+        "id": "late-fees",
+        "label": "Late fees",
+        "question": "What happens if a company files late?",
+        "topic": "late",
+        "body": "<p>Late filing of most ROC forms carries an additional fee of <strong>₹100 for every day of delay</strong>, with no upper limit. A form filed a year late costs more than ₹36,000 in extra fees, for each form. Some filings have a different fee structure, so we confirm it for each form.</p><p>The Registrar can also impose penalties under the Companies Act on the company and each officer in default. The penalty on the company for a late annual return is ₹10,000, plus ₹100 for every day, up to ₹2 lakh. Small companies pay lower amounts.</p>",
+        "watch": "late-fees"
+      },
+      {
+        "id": "disqualification",
+        "label": "Director disqualification",
+        "question": "Can directors be disqualified for missing filings?",
+        "topic": "late",
+        "body": "<p>Yes. A director of a company that has not filed its financial statements or annual returns for <strong>three continuous financial years</strong> is disqualified from being a director for five years. The DIN is deactivated, and the director cannot be appointed in any company during this time.</p><p>The Registrar can also strike the company's name off the register for not filing. If you have missed years, filing the pending returns, with the late fees, before the Registrar acts avoids this.</p><p class=\"inline-cta\">Missed several years? <a href=\"#enquire\">Ask our company law team</a>, it is free.</p>",
+        "watch": null
+      },
+      {
+        "id": "missed",
+        "label": "Catching up",
+        "question": "How do you catch up on missed ROC filings?",
+        "topic": "late",
+        "body": "<ol class=\"g-steps\"><li>We check the company's master data and filing history on the MCA portal.</li><li>We list each missing form, the year and the late fee.</li><li>We prepare the missing financial statements and annual returns, oldest year first.</li><li>The company holds the AGM or passes the resolution for each year, and the auditor signs.</li><li>We file the forms, pay the fees and get each receipt.</li></ol><p>The MCA's one-time Companies Compliance Facilitation Scheme, 2026 (CCFS-2026), which cut additional fees, has closed [confirm closing date]. Late fees now apply in full unless a new scheme is announced. We tell you if one opens.</p>",
+        "watch": null
+      },
+      {
+        "id": "not-doing",
+        "label": "No business",
+        "question": "Does a company with no business still need to file?",
+        "topic": "late",
+        "body": "<p>Yes. A company with no income or activity still holds meetings, has its accounts audited, files AOC-4 and the annual return, and files an income tax return. The forms are simple, and the cost is lower.</p><p>If the company will never trade, you can close it by applying to strike it off, or ask the Registrar to mark it dormant. Both have conditions, and we help with the application.</p>",
+        "watch": null
+      },
+      {
+        "id": "cost",
+        "label": "Cost",
+        "question": "How much does annual compliance cost?",
+        "topic": "cost",
+        "body": "<p>MMDAI's fee depends on the size of the company. Plans start at ₹9,999 a year for a nil-activity company and ₹17,999 for an active company with turnover under ₹1 crore. They are shown above, plus GST.</p><p>The auditor's fee, the government filing fees and any late fees are extra. Government fees for AOC-4 and MGT-7 depend on the company's share capital, and we show them in your quote.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for company compliance?",
+        "topic": "cost",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> Our office is on Argora-Kathal More Road, and you can call or WhatsApp the person handling your file.</li><li><strong>Checked before it is filed.</strong> Our company secretary reviews every filing.</li><li><strong>A calendar you can see.</strong> You get the due dates for the year, with a reminder before each one.</li><li><strong>One firm for the full picture.</strong> Books, GST, TDS and income tax are handled by the same team.</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Which ROC forms must a private company file every year?",
+      "At least AOC-4 for the financial statements and MGT-7 or MGT-7A for the annual return. Many also file ADT-1, DPT-3, MSME-1 and director KYC, depending on the facts."
+    ],
+    [
+      "Do I need to file if my company has no business?",
+      "Yes. Every company files its accounts, annual return and income tax return, even with no income."
+    ],
+    [
+      "What is the last date for the AGM?",
+      "30 September for a March year end. The first AGM can be held within nine months of the first year end."
+    ],
+    [
+      "What is the late fee on ROC forms?",
+      "₹100 for every day of delay, with no upper limit, for most forms."
+    ],
+    [
+      "How often must directors file DIR-3 KYC?",
+      "Once every three financial years from 31 March 2026, plus a report within 30 days of any change in their details."
+    ],
+    [
+      "Can the same person be director and shareholder?",
+      "Yes. Most small companies are run this way. The roles are separate in law, and each has its own duties."
+    ],
+    [
+      "Do I need a company secretary?",
+      "Not for a small private company. A company secretary is required for companies above certain paid-up capital limits, and can sign off on filings for you."
+    ],
+    [
+      "Can I file the forms myself?",
+      "Yes. The MCA portal is open to directors. Most owners use us because of the audit, the meeting papers and the risk of a missed date."
+    ],
+    [
+      "What if the auditor has not signed?",
+      "The company cannot file AOC-4 until the auditor signs, so appoint the auditor and share records early."
+    ],
+    [
+      "Can the company be struck off if I stop trading?",
+      "Yes, on application, if it has no assets, liabilities or activity. All pending filings must be completed first."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for audit",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR-6 for companies, and returns for directors",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "Private limited company registration",
+      "text": "Incorporate your company",
+      "href": "private-limited-company-registration.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Monthly and quarterly returns, filed on time",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "TDS return filing",
+      "text": "Quarterly TDS returns and corrections",
+      "href": "tds-return-filing.html"
+    },
+    {
+      "title": "LLP registration",
+      "text": "A lighter structure for partners",
+      "href": "llp-registration.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "ROC compliance calendar 2026–27",
+      "meta": "8 min",
+      "href": "#"
+    },
+    {
+      "title": "What is a small company? New limits explained",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "AOC-4 filing: documents and steps",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "MGT-7A for small companies",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "How to revive a struck-off company",
+      "meta": "7 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Company annual compliance in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "ROC filing in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Company compliance in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "ROC filing in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "AOC-4 due date",
+      "href": "#"
+    },
+    {
+      "title": "MGT-7 due date",
+      "href": "#"
+    },
+    {
+      "title": "ROC late filing fees",
+      "href": "#"
+    },
+    {
+      "title": "Private limited company compliance list",
+      "href": "#"
+    },
+    {
+      "title": "DIR-3 KYC due date",
+      "href": "#"
+    },
+    {
+      "title": "Small company definition",
+      "href": "#"
+    },
+    {
+      "title": "ADT-1 filing",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start your company compliance today.",
+    "text": "Tell us a little about your company. Our Ranchi company law team calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your company compliance",
+    "sub": "Your name and number. Our Ranchi company law team calls you within one working day.",
+    "business_types": [
+      [
+        "small",
+        "Active company, turnover under ₹1 crore"
+      ],
+      [
+        "growing",
+        "Company with turnover of ₹1–5 crore"
+      ],
+      [
+        "nil",
+        "Company with no business yet"
+      ],
+      [
+        "opc",
+        "One person company"
+      ],
+      [
+        "behind",
+        "Behind on filings"
+      ]
+    ],
+    "service_options": [
+      "Annual compliance plan",
+      "Catch-up on missed filings",
+      "A single filing",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Late fees shown before you pay",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about compliance",
+    "sub": "Answers about company compliance. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      3,
+      4
+    ]
+  }
+}

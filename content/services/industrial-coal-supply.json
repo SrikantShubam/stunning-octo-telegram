@@ -1,0 +1,888 @@
+{
+  "service": "Industrial coal supply",
+  "seo": {
+    "title": "Industrial Coal Supplier in Jharkhand, India | MMDAI",
+    "description": "Per-tonne coal quotes for sponge iron, steel, cement and brick plants. See supply modes, grades, GST and TCS. Jharkhand coal desk, supplying across India.",
+    "noindex": true
+  },
+  "cta": "Request a quote",
+  "hero": {
+    "title": "Industrial coal supply",
+    "title_muted": "coordinated from Jharkhand.",
+    "promise": "For sponge iron, steel, cement and brick plants buying by the truck, as a one-off or a monthly order. Tell us your grade, size and monthly need. We arrange the coal, the quality checks and the dispatch, and quote one delivered price per tonne. If a lot fails the agreed test, the order states the remedy, with claims within [__] days.",
+    "facts": [
+      [
+        "Our price",
+        "On quote <small>per tonne</small>"
+      ],
+      [
+        "Minimum order",
+        "[Minimum order]"
+      ],
+      [
+        "Time to quote",
+        "1 working day <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "GSTIN, PAN, plant address, coal specification"
+      ]
+    ],
+    "urgency": "GST on coal is <strong>18%</strong> with no compensation cess. TCS is <strong>2%</strong> unless you give an end-use declaration. Every quote shows both separately."
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Which supply mode fits you?",
+    "intro": "Three quick questions. See whether a spot order or a contract suits how you buy coal.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "use",
+        "legend": "1. What will the coal be used for?",
+        "options": [
+          [
+            "plant",
+            "Fuel or process in my own plant"
+          ],
+          [
+            "resale",
+            "Resale to others"
+          ]
+        ],
+        "summary_prefix": "use"
+      },
+      {
+        "name": "volume",
+        "legend": "2. How much do you need?",
+        "options": [
+          [
+            "once",
+            "A few truckloads, one time"
+          ],
+          [
+            "regular",
+            "Regular supply, truck by truck"
+          ],
+          [
+            "large",
+            "Large, regular, rake-sized loads"
+          ]
+        ],
+        "summary_prefix": "need"
+      },
+      {
+        "name": "spec",
+        "legend": "3. Do you have a written coal specification?",
+        "options": [
+          [
+            "yes",
+            "Yes: GCV, ash, moisture, size"
+          ],
+          [
+            "no",
+            "Not yet"
+          ]
+        ],
+        "summary_prefix": "specification"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "use": [
+            "resale"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Possible, but we need more detail.",
+        "text": "Our standard supply is to end users who burn or process the coal. Tell us your buyers and volumes and our trading desk will say whether we can quote. [Resale policy]"
+      },
+      {
+        "when": {
+          "volume": [
+            "large"
+          ]
+        },
+        "result": "yes",
+        "verdict": "A monthly or long-term contract fits.",
+        "text": "At this scale, a contract with a fixed grade, size and delivery plan protects you from price swings and short supply. Rail movement is planned alongside it."
+      },
+      {
+        "when": {
+          "volume": [
+            "once"
+          ],
+          "spec": [
+            "yes"
+          ]
+        },
+        "result": "yes",
+        "verdict": "A spot order fits.",
+        "text": "Send the specification and delivery place. We quote a per-tonne price valid for a stated period. No contract is needed."
+      },
+      {
+        "when": {
+          "volume": [
+            "once"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "A spot order, after we set the specification.",
+        "text": "Tell us what the coal feeds, such as a boiler, kiln or furnace. We suggest a grade and size range, and a lab test of your current coal helps."
+      },
+      {
+        "when": {
+          "spec": [
+            "yes"
+          ]
+        },
+        "result": "yes",
+        "verdict": "A monthly contract fits.",
+        "text": "With regular needs and a fixed specification, a monthly contract gives steady supply with a price reviewed each month."
+      },
+      {
+        "when": {},
+        "result": "maybe",
+        "verdict": "Start with a spot order, then move to a contract.",
+        "text": "Try a spot order while we agree your specification. Once the coal performs, a monthly contract is the next step."
+      }
+    ],
+    "yes_button": "Request a quote",
+    "other_button": "Talk to the coal desk",
+    "wait": "Answer all three to see which supply mode fits.",
+    "note": "General guidance, not a commitment to supply. Prices, grades and availability are confirmed on the quote."
+  },
+  "video": {
+    "key": "supply-explained",
+    "title": "How an industrial coal order works, from quote to delivery",
+    "hook": "Full explainer",
+    "length": "10:20",
+    "image": "divisions/coal-trading.webp",
+    "heading": "Watch how an order runs,",
+    "heading_muted": "from specification to weighbridge slip.",
+    "cta_lead": "Ready to ask for a price?",
+    "chapters": [
+      [
+        "0:00",
+        "What a coal quote contains"
+      ],
+      [
+        "1:30",
+        "Grade, size and moisture: what to specify"
+      ],
+      [
+        "3:40",
+        "Spot order, monthly and long-term contracts"
+      ],
+      [
+        "5:50",
+        "Quality checks before dispatch"
+      ],
+      [
+        "7:30",
+        "Dispatch, e-way bill and weighbridge"
+      ],
+      [
+        "9:00",
+        "Invoice, GST and payment"
+      ]
+    ],
+    "ladder_text": "Every step of a coal order, from specification to payment.",
+    "kicker": "MMDAI coal trading desk · Explainer"
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "What a buyer provides",
+    "group_label": "Buyer type",
+    "groups": [
+      {
+        "key": "power",
+        "label": "Power or captive plant",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly or seasonal coal consumption in tonnes",
+          "Required GCV, ash, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "Boiler type and design coal (GCV, ash) from the plant",
+          "Any licence or consent for the plant, as required",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      },
+      {
+        "key": "sponge-steel",
+        "label": "Sponge iron or steel",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly or seasonal coal consumption in tonnes",
+          "Required GCV, ash, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "Kiln or furnace type and the size range your feed needs",
+          "Ash and fixed carbon limits, and sulphur limit",
+          "Pollution board consent, if the supplier asks",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      },
+      {
+        "key": "brick",
+        "label": "Brick kiln",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly or seasonal coal consumption in tonnes",
+          "Required GCV, ash, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "Kiln type and expected season consumption",
+          "Pollution board consent for the kiln, if applicable",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      },
+      {
+        "key": "cement",
+        "label": "Cement",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly or seasonal coal consumption in tonnes",
+          "Required GCV, ash, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "Kiln or captive power use of the coal",
+          "Grade, ash and size limits from the plant",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      },
+      {
+        "key": "other",
+        "label": "Other manufacturer",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly or seasonal coal consumption in tonnes",
+          "Required GCV, ash, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "What the coal fuels: boiler, dryer, furnace or other",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      }
+    ],
+    "foot": "A lab report of the coal you use today is the best specification. Photos or scans on WhatsApp are enough."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps from enquiry to delivery.",
+    "items": [
+      [
+        "Share your need",
+        "Send the grade or GCV, size, quantity and delivery place."
+      ],
+      [
+        "We quote",
+        "You get a per-tonne price with taxes, delivery terms and how long it holds."
+      ],
+      [
+        "Agree the specification",
+        "Limits for GCV, ash, moisture and size are written into the order, with how the coal will be tested."
+      ],
+      [
+        "We arrange and dispatch",
+        "Coal is lined up, checked, loaded and moved with an e-way bill and weighbridge slips."
+      ],
+      [
+        "Delivery and billing",
+        "You receive the coal, check it against the specification, and pay as agreed."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "One desk for the coal, the checks and the truck.",
+    "heading_muted": "You deal with one person.",
+    "rows": [
+      [
+        "Specification help",
+        "We turn what your plant needs into a written GCV, ash, moisture and size specification a supplier can meet."
+      ],
+      [
+        "Sourcing from [Sourcing regions]",
+        "We arrange coal of the agreed grade from suppliers we have checked [Supplier checking process] in [Sourcing regions] and keep you informed on availability. Each lot comes with [Origin documents per lot: for example the mine or siding challan and delivery order]."
+      ],
+      [
+        "Quality checks",
+        "Sampling and testing are agreed up front, so that a disagreement is settled by a test and not by argument."
+      ],
+      [
+        "Dispatch and paperwork",
+        "Loading, e-way bills, weighbridge slips and tax invoices are handled by the desk."
+      ]
+    ],
+    "not_included": [
+      "Coal from CIL or SCCL e-auctions bought in your own name (we can guide you, but registration is yours)",
+      "Unloading, stacking and yard handling at your plant",
+      "Plant licences and pollution board consents"
+    ],
+    "figures": [
+      [
+        "18%",
+        "GST on coal since 22 September 2025"
+      ],
+      [
+        "₹0",
+        "compensation cess now, after it was removed"
+      ],
+      [
+        "17",
+        "GCV grades, G1 to G17, for non-coking coal"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a supply mode.",
+    "heading_muted": "Every price is quoted per tonne.",
+    "items": [
+      {
+        "name": "Spot order",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "One-time order",
+          "Price valid for a stated period",
+          "Specification agreed on the quote"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Monthly contract",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "Fixed monthly quantity",
+          "Price reviewed each month",
+          "Quality checks on every lot"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Long-term contract",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "6–12 months or more",
+          "Price formula agreed up front",
+          "Rail planning for rake-sized loads"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "coal-60",
+      "title": "Coal in 60 seconds",
+      "hook": "Thermal, coking and why it matters",
+      "length": "0:58",
+      "image": "divisions/coal-trading.webp"
+    },
+    {
+      "key": "grades",
+      "title": "Reading a coal grade",
+      "hook": "G1 to G17 in plain words",
+      "length": "0:50",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "spec",
+      "title": "Writing a coal spec",
+      "hook": "The four numbers to ask for",
+      "length": "0:55",
+      "image": "divisions/coal-trading.webp"
+    },
+    {
+      "key": "quote",
+      "title": "Reading a coal quote",
+      "hook": "What the per-tonne price includes",
+      "length": "0:45",
+      "image": "hero-image.webp"
+    },
+    {
+      "key": "tax",
+      "title": "Coal tax in 2026",
+      "hook": "18% GST and no cess",
+      "length": "0:40",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "moisture",
+      "title": "Why wet coal costs you",
+      "hook": "Moisture and weighbridge slips",
+      "length": "1:00",
+      "image": "divisions/taxation.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Coal grades G1 to G17: which one do you actually need?",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Spot order or contract: how to choose",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "How CIL e-auctions work for a small buyer",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "What changed in coal GST in September 2025",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Washed, sized or ROM: the cost per unit of heat",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "E-way bill for coal: a short guide",
+      "read_time": "4 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on grades, tax and how coal is sold, and the complete guide.",
+  "guide": {
+    "title": "Everything about buying industrial coal",
+    "intro": "What the grades mean, how coal is sold in India, how it is taxed, and what a buyer needs to provide. Tap a question to open it.",
+    "search_placeholder": "Search the guide, e.g. GCV",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Coal basics"
+      },
+      {
+        "key": "spec",
+        "label": "Quality and size"
+      },
+      {
+        "key": "buy",
+        "label": "How coal is sold"
+      },
+      {
+        "key": "tax",
+        "label": "Tax and payment"
+      },
+      {
+        "key": "order",
+        "label": "Ordering from us"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-industrial-coal",
+        "label": "What is industrial coal?",
+        "question": "What is industrial coal?",
+        "topic": "basics",
+        "body": "<p>Industrial coal is coal bought to burn or process in a plant, not for homes. The main users are power and captive power plants, sponge iron and steel makers, cement works, brick kilns, paper, textile and chemical units that raise steam.</p><p>Most of it is <strong>non-coking (thermal) coal</strong>, burnt for heat. <strong>Coking coal</strong> is a separate, scarcer grade used to make coke for blast furnaces.</p>",
+        "watch": "supply-explained"
+      },
+      {
+        "id": "coal-types",
+        "label": "Types of coal",
+        "question": "What are the main types of coal used in industry?",
+        "topic": "basics",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Type</th><th scope=\"col\">Used for</th></tr></thead><tbody><tr><td>Non-coking (thermal) coal</td><td>Boilers, kilns, power, sponge iron, cement</td></tr><tr><td>Coking coal</td><td>Making coke for steel blast furnaces</td></tr><tr><td>Semi-coking / weakly coking coal</td><td>Some coke making, blended with other coals</td></tr><tr><td>Lignite</td><td>Low-grade fuel, mostly near the mine, for power and boilers</td></tr><tr><td>Imported coal</td><td>Plants near ports, or that need a particular quality</td></tr></tbody></table></div><p>Which type you need depends on the furnace, boiler or kiln. If you are unsure, tell us what the coal feeds and we help narrow it down.</p>",
+        "watch": "coal-60"
+      },
+      {
+        "id": "gcv-grades",
+        "label": "Coal grades and GCV bands",
+        "question": "What do coal grades G1 to G17 mean?",
+        "topic": "spec",
+        "body": "<p>Coal India and Singareni grade non-coking coal into 17 bands, G1 to G17, by gross calorific value (GCV). A grade is a band, so lots of the same grade can differ in ash, moisture and heat, and a lot can test a band lower than declared. Write your limit as a tested GCV number. The full G1 to G17 table is on our <a href=\"coal-sourcing-and-quality-testing.html\">coal sourcing and testing page</a>.</p>",
+        "watch": "grades"
+      },
+      {
+        "id": "proximate",
+        "label": "Proximate analysis",
+        "question": "What are ash, moisture, volatile matter and fixed carbon?",
+        "topic": "spec",
+        "body": "<p>A proximate analysis reports moisture, ash, volatile matter and fixed carbon, with GCV and sulphur beside it. Always ask which basis the figures use (as received, air-dried or equilibrated), because the same coal reads differently on each. The full explanation is on our <a href=\"coal-sourcing-and-quality-testing.html\">coal sourcing and testing page</a>.</p>",
+        "watch": "spec"
+      },
+      {
+        "id": "sizes",
+        "label": "Coal sizes",
+        "question": "What sizes does coal come in?",
+        "topic": "spec",
+        "body": "<p>A coal size is a range, such as 0 to 50 mm, with a limit for oversize and fines. Write the range your feeder, kiln or boiler needs, not a single number. Size labels and an example are on our <a href=\"coal-sourcing-and-quality-testing.html\">coal sourcing and testing page</a>.</p>",
+        "watch": null
+      },
+      {
+        "id": "rom-washed",
+        "label": "ROM, washed and sized coal",
+        "question": "ROM, washed or sized coal: what is the difference?",
+        "topic": "spec",
+        "body": "<p>ROM coal is unwashed, washed coal has stone and shale removed, and sized coal is screened to a range. Washed coal costs more per tonne but can cost less per unit of heat. Ask for the test report, not just the word 'washed'. More on our <a href=\"coal-sourcing-and-quality-testing.html\">coal sourcing and testing page</a>.</p>",
+        "watch": null
+      },
+      {
+        "id": "write-spec",
+        "label": "Writing a specification",
+        "question": "How do I write a coal specification?",
+        "topic": "spec",
+        "body": "<p>A good specification has seven lines. Fill them from your plant's design or a lab report of the coal that works today:</p><ol class=\"g-steps\"><li>Minimum GCV, in kcal/kg, and the basis it is measured on</li><li>Maximum ash, in %</li><li>Maximum total moisture, in %</li><li>Size range and the limit for oversize and fines</li><li>Maximum sulphur, if your process needs one</li><li>How the coal will be sampled and which lab tests it</li><li>What happens if a lot fails: reject, discount or replace</li></ol><p class=\"key-fact\"><strong>Key fact:</strong> a specification that says only 'G10 coal' leaves too much open. Grades are bands, and coal at the bottom of a band behaves differently from coal at the top.</p>",
+        "watch": "spec"
+      },
+      {
+        "id": "how-sold",
+        "label": "How coal is sold in India",
+        "question": "How is coal sold in India?",
+        "topic": "buy",
+        "body": "<p>Coal in India is sold through fuel supply agreements and linkages, CIL and SCCL e-auctions, linkage auctions for non-regulated sectors, private and captive mines, and imports. The CoalSETU window, approved by the Cabinet on 12 December 2025, opens linkage auctions to any domestic buyer for own use, washing or export. Traders are excluded and resale is not allowed. Plants without enough linkage buy the balance from suppliers. The full list is on our <a href=\"coal-sourcing-and-quality-testing.html\">coal sourcing and testing page</a>.</p>",
+        "watch": null
+      },
+      {
+        "id": "eauction",
+        "label": "CIL and SCCL e-auctions",
+        "question": "How do CIL and SCCL e-auctions work?",
+        "topic": "buy",
+        "body": "<p>Coal India and Singareni sell part of their output through online e-auctions. Bidders register on the auction portal, pay earnest money, bid for lots at a mine or siding, and pay before the delivery order is issued. The buyer then arranges loading and transport.</p><p>There are several windows: spot auctions for immediate need, and forward auctions for coal delivered over months. Eligibility and rules differ by window, so read the current notice before you bid.</p><p>An e-auction suits a buyer that can manage registration, deposits, lifting and transport. A supplier is useful when you want delivered coal, smaller lots, or a price and quantity fixed for a month.</p><p class=\"inline-cta\">Prefer delivered coal? <a href=\"#enquire\">Request a quote</a>, it is free.</p>",
+        "watch": null
+      },
+      {
+        "id": "who-can-buy",
+        "label": "Who can buy and from where",
+        "question": "Can any plant buy coal directly from CIL?",
+        "topic": "buy",
+        "body": "<p>Not by simply asking. Coal from CIL goes mainly to holders of fuel supply agreements and linkages, and to registered bidders in e-auctions. Sectors outside the regulated ones, such as sponge iron, cement and steel, can bid for linkages in auctions. The CoalSETU window, approved by the Cabinet on 12 December 2025, opens linkage auctions to any domestic buyer for own use, washing or export.</p><p>Traders are excluded from that window and resale is not allowed. So a small plant with no linkage usually buys through e-auctions or from a supplier.</p><p class=\"key-fact\"><strong>Key fact:</strong> rules for these schemes change often. Check the current Ministry of Coal and CIL notices, or ask us what applies to your sector.</p>",
+        "watch": null
+      },
+      {
+        "id": "supply-modes",
+        "label": "Spot, monthly and long-term supply",
+        "question": "Spot order, monthly contract or long-term contract?",
+        "topic": "buy",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Mode</th><th scope=\"col\">Best when</th><th scope=\"col\">Trade-off</th></tr></thead><tbody><tr><td>Spot order</td><td>One-time or irregular need</td><td>Price follows the market on the day</td></tr><tr><td>Monthly contract</td><td>Steady use, a known specification</td><td>Price is reviewed each month, quantity is committed</td></tr><tr><td>Long-term contract</td><td>Large regular use, rakes</td><td>Price formula agreed up front, longer commitment</td></tr></tbody></table></div><p>Many buyers start with a spot order to test the coal, then move to a monthly contract.</p>",
+        "watch": "supply-explained"
+      },
+      {
+        "id": "imported-vs-domestic",
+        "label": "Imported or domestic",
+        "question": "Imported or domestic coal?",
+        "topic": "buy",
+        "body": "<p>Domestic coal is cheaper to move for plants in eastern India and is not exposed to exchange rates. Imported coal is useful where a specific quality, such as higher GCV or lower ash, is needed or domestic supply is short.</p><p>Imported coal adds customs duty, port and inland transport costs, and depends on the rupee and global prices. We quote domestic coal first. For imported coal, ask for a separate quote. [Imported coal availability]</p>",
+        "watch": null
+      },
+      {
+        "id": "gst-coal",
+        "label": "GST on coal",
+        "question": "What is the GST rate on coal in 2026?",
+        "topic": "tax",
+        "body": "<p>Coal (HSN 2701) was taxed at 5% GST plus a compensation cess of ₹400 a tonne. The 56th GST Council raised GST on coal to <strong>18%</strong> and removed the cess, from <strong>22 September 2025</strong>. The Ministry of Coal says the tax burden is now uniform across grades.</p><p class=\"key-fact\"><strong>Key fact:</strong> any old quote or contract that mentions the ₹400 cess is out of date. A registered buyer can claim the 18% GST as input tax credit if the coal is used for taxable business.</p><p>GST on freight is separate and depends on the service. Sales to another state carry IGST instead of CGST and SGST. Confirm rates with your tax adviser before signing a long-term contract.</p>",
+        "watch": "tax"
+      },
+      {
+        "id": "tcs-coal",
+        "label": "TCS on coal",
+        "question": "Is tax collected at source on coal sales?",
+        "topic": "tax",
+        "body": "<p>Section 394 of the Income-tax Act, 2025 requires the seller to collect tax at source (TCS) on the sale of coal, lignite and iron ore: <strong>2%</strong> from 1 April 2026 (earlier 1%). It is shown on the invoice and the buyer can claim it as a credit against income tax.</p><p>No TCS is collected when a buyer who uses the coal for manufacturing, processing or generating power, and not for trading, gives the prescribed end-use declaration. [Declaration form and conditions: confirm against the current Income-tax Rules]</p><p class=\"key-fact\"><strong>Key fact:</strong> our quote shows TCS as 2%, or nil where your declaration is on file.</p>",
+        "watch": null
+      },
+      {
+        "id": "price-factors",
+        "label": "What sets the price",
+        "question": "What decides the price of a tonne of coal?",
+        "topic": "tax",
+        "body": "<ul class=\"g-list\"><li><strong>Grade and GCV:</strong> more heat costs more per tonne</li><li><strong>Source:</strong> mine or siding, and whether the coal is washed or sized</li><li><strong>Size:</strong> sized coal costs more than ROM</li><li><strong>Transport:</strong> distance, mode, and whether the price is at the mine or delivered</li><li><strong>Taxes:</strong> 18% GST, plus TCS where applicable</li><li><strong>Market and season:</strong> auction prices move with demand</li></ul><p>Compare quotes per unit of heat (₹ per 1,000 kcal), not only per tonne, and check whether freight and tax are included.</p>",
+        "watch": null
+      },
+      {
+        "id": "payment-terms",
+        "label": "Payment terms",
+        "question": "What are the payment terms for coal?",
+        "topic": "tax",
+        "body": "<p>Coal is usually paid for in advance or against dispatch, because CIL and SCCL themselves take payment before delivery. Credit is given only to buyers with a track record, and is agreed in writing.</p><p>Our terms are set on each quote: [Payment terms]. Ask for them in writing, including who bears the cost of a lot that fails the test.</p>",
+        "watch": null
+      },
+      {
+        "id": "buyer-docs",
+        "label": "What a buyer provides",
+        "question": "What do I need to provide to buy coal?",
+        "topic": "order",
+        "body": "<ul class=\"g-list\"><li>GSTIN and PAN of the buying entity</li><li>Plant address and nearest railway station</li><li>Monthly consumption and delivery mode</li><li>Specification, or a lab report of your current coal</li><li>Any licence or consent your plant needs</li><li>Declaration of end use for TCS, where applicable</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "quality-checks",
+        "label": "Quality and disputes",
+        "question": "What if the coal does not match the specification?",
+        "topic": "order",
+        "body": "<p>Agree the test before the order. Usual practice is a sample drawn at loading or unloading, divided in three, one for each party and one sealed for an independent lab. The lab's report decides.</p><p>If the report shows the coal outside the limits, the order states the remedy: a price discount, rejection or replacement. Weighbridge slips from both ends settle weight disputes.</p><p class=\"inline-cta\">Want this written into your order? <a href=\"#enquire\">Request a quote</a>, it is free.</p><p>Remedy terms for the order: [Claim window: claims within __ days of delivery]. [Lab appointment policy: you name the lab, or we appoint one jointly]. [Who pays the lab]. [Sample split: three parts, buyer, seller and a sealed referee sample]. [Weight paid for: loading or gate weighbridge].</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why buy coal through MMDAI?",
+        "topic": "order",
+        "body": "<ul class=\"g-list\"><li><strong>A desk in Jharkhand you can call.</strong> Sourcing, checks and dispatch are coordinated by one team.</li><li><strong>Specification first.</strong> We agree the numbers before we agree the price.</li><li><strong>Clear paperwork.</strong> GST invoice, e-way bill and weighbridge slips on every lot.</li><li><strong>Stated availability.</strong> We tell you what we can supply from [Sourcing regions] and what we cannot.</li></ul><p>We do not own mines, washeries, depots, wagons or trucks. We source from [named suppliers] and coordinate transporters and the railway process.</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Checklist before you request a quote",
+        "question": "What should I have ready before I ask for a quote?",
+        "topic": "order",
+        "body": "<ul class=\"g-list\"><li>Your plant address and delivery mode</li><li>Monthly or one-time quantity in tonnes</li><li>Required GCV or grade, ash, moisture and size</li><li>GSTIN and PAN</li><li>Payment terms you can accept</li><li>How soon you need the first lot</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "sponge-brick",
+        "label": "Sponge iron and brick kiln buyers",
+        "question": "What should a sponge iron plant or brick kiln ask for?",
+        "topic": "spec",
+        "body": "<p>A sponge iron kiln needs sized coal with low ash and limits on sulphur and reactivity, so write those as numbers. A brick kiln often burns a lower grade or slack, so set a moisture and size limit and a minimum truck lot ([Minimum truck lot]).</p><p>Whatever you burn, write the tested GCV limit, not only a grade. A lot sold as one grade can test a band lower when it is sampled independently.</p>",
+        "watch": null
+      }
+    ],
+    "reviewed": "Reviewed by [Coal trading lead name, role] · Updated 13 Dec 2026"
+  },
+  "faqs": [
+    [
+      "Do you own coal mines, depots or rakes?",
+      "We do not own mines, washeries, depots, wagons or trucks. We source from [named suppliers] and coordinate transporters and the railway process. The quote names the supplier and transport arrangement for your lot."
+    ],
+    [
+      "What is the minimum order?",
+      "[Minimum order]. For a single truck lot the minimum is [Minimum truck lot]. Tell us your quantity and we say whether we can serve it."
+    ],
+    [
+      "How fast do I get a quote?",
+      "Usually within 1 working day [Sample] if you send grade or GCV, size, quantity and delivery place."
+    ],
+    [
+      "Is the price per tonne inclusive of GST?",
+      "The quote shows the price, 18% GST and any TCS separately, so you can compare it clearly."
+    ],
+    [
+      "Is the ₹400 per tonne cess still charged?",
+      "No. The GST compensation cess on coal was removed from 22 September 2025, when GST on coal became 18%."
+    ],
+    [
+      "Can you supply to Jamshedpur, Dhanbad or Bokaro?",
+      "Yes, [delivery areas] by road. We quote freight with the coal."
+    ],
+    [
+      "Can I claim GST input credit on coal?",
+      "If the coal is used for taxable business, yes. You need a tax invoice with our GSTIN and the correct HSN code."
+    ],
+    [
+      "How is the quality checked?",
+      "By sampling and testing as agreed in the order, including an independent lab where you ask for it."
+    ],
+    [
+      "Do you supply coking coal?",
+      "[Coking coal availability.] Ask, and we confirm on the quote."
+    ],
+    [
+      "Can I pay on credit?",
+      "Credit is considered for regular buyers after a trial. Terms are written on the quote."
+    ],
+    [
+      "Do you supply outside Jharkhand?",
+      "[Supply outside Jharkhand: states and modes covered, road or rail to your siding]. Sales to another state carry IGST instead of CGST and SGST, and the movement needs an interstate e-way bill. Tell us your state and plant, and we quote the route."
+    ]
+  ],
+  "enquire": {
+    "title": "Request a coal quote.",
+    "text": "Tell us your grade, size and quantity. Our coal trading desk calls you back within one working day."
+  },
+  "form": {
+    "title": "Request a coal quote",
+    "sub": "Your name and number. Our coal trading desk calls you within one working day.",
+    "business_types": [
+      [
+        "power",
+        "Power or captive plant"
+      ],
+      [
+        "sponge-steel",
+        "Sponge iron or steel"
+      ],
+      [
+        "brick",
+        "Brick kiln"
+      ],
+      [
+        "cement",
+        "Cement"
+      ],
+      [
+        "other",
+        "Other manufacturer"
+      ],
+      [
+        "not-sure",
+        "Not sure"
+      ]
+    ],
+    "service_options": [
+      "Spot order",
+      "Monthly contract",
+      "Long-term contract",
+      "Not sure yet"
+    ],
+    "promises": [
+      "No obligation to buy",
+      "Quote shows price, taxes and delivery terms",
+      "Specification agreed in writing"
+    ],
+    "privacy": "[Your document policy: who sees your GSTIN, PAN and plant details, and when they are deleted]",
+    "privacy_sample": true,
+    "submit": "Send, and get my quote"
+  },
+  "chat": {
+    "button": "Ask about coal supply",
+    "sub": "Answers about coal supply. A person takes over when needed.",
+    "faq_questions": [
+      2,
+      3,
+      5,
+      10
+    ]
+  },
+  "slug": "industrial-coal-supply",
+  "category": {
+    "name": "Coal Trading",
+    "href": "../index.html#division-coal",
+    "url": "https://mmdai.in/coal-trading/"
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "team": "our coal trading desk",
+  "price": {
+    "fee": "On quote",
+    "suffix": "",
+    "summary": "Priced per tonne · Quote in 1 working day [Sample]"
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "Coal supply orders arranged"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Coal trading lead name]",
+        "reviews every quote, [role and qualification]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "related_services": [
+    {
+      "title": "Thermal coal supply",
+      "text": "Coal for power generation and industrial heating",
+      "href": "thermal-coal-supply.html"
+    },
+    {
+      "title": "Bulk coal supply",
+      "text": "Volume supply for continuous operations",
+      "href": "bulk-coal-supply.html"
+    },
+    {
+      "title": "Coal sourcing by grade and specification",
+      "text": "Sourcing tuned to your GCV, ash and moisture limits",
+      "href": "coal-sourcing-and-quality-testing.html"
+    },
+    {
+      "title": "Coal logistics coordination",
+      "text": "Movement, tracking and documentation",
+      "href": "coal-logistics-and-dispatch.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Claim input tax credit on coal purchases",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Books for a high-volume buying business",
+      "href": "bookkeeping-and-accounting.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Coal grades and GCV bands explained",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Proximate analysis: ash, moisture, volatile matter",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "GST and TCS on coal in 2026",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Spot or contract: choosing a supply mode",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "How to check a coal consignment on delivery",
+      "meta": "6 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Coal supplier in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Coal supplier in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Coal supplier in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Coal supplier in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "Industrial coal price per tonne",
+      "href": "#"
+    },
+    {
+      "title": "Non-coking coal for boilers",
+      "href": "#"
+    },
+    {
+      "title": "Coal GST rate",
+      "href": "#"
+    },
+    {
+      "title": "Coal trading company in Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "Steam coal for factories",
+      "href": "#"
+    },
+    {
+      "title": "How to buy coal for a factory",
+      "href": "#"
+    }
+  ]
+}

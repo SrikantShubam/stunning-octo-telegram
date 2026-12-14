@@ -1,0 +1,1148 @@
+{
+  "_note": "Order and grouping of divisions and their services, used by the services menu and the division pages. Service slugs refer to content/services/<slug>.json. Groups follow MMDAI Website Sitemap.md (20 Nov 2026).",
+  "divisions": [
+    {
+      "slug": "taxation",
+      "name": "Taxation",
+      "anchor": "division-taxation",
+      "image": "divisions/taxation.webp",
+      "tagline": "Income tax, GST and TDS, filed right and on time.",
+      "intro": "ITR filing for salaried individuals, professionals and businesses, GST registration and monthly returns, and TDS compliance, prepared and filed by our tax team in Ranchi.",
+      "team": "our tax team",
+      "groups": [
+        {
+          "label": "GST",
+          "services": [
+            "gst-registration",
+            "gst-return-filing",
+            "gst-reconciliation",
+            "gst-notices",
+            "gst-amendment",
+            "gst-cancellation-revocation"
+          ]
+        },
+        {
+          "label": "Income tax",
+          "services": [
+            "income-tax-return-filing",
+            "salaried-itr-filing",
+            "business-itr-filing",
+            "company-income-tax-filing",
+            "tax-planning",
+            "income-tax-notices"
+          ]
+        },
+        {
+          "label": "TDS and TCS",
+          "services": [
+            "tds-return-filing",
+            "tcs-return-filing",
+            "tds-tcs-corrections"
+          ]
+        }
+      ],
+      "needs": [
+        [
+          "I am starting a business and may need GST",
+          "gst-registration"
+        ],
+        [
+          "I have a GSTIN and need monthly returns filed",
+          "gst-return-filing"
+        ],
+        [
+          "I need to file my income tax return",
+          "income-tax-return-filing"
+        ],
+        [
+          "I pay salaries, rent or contractors",
+          "tds-return-filing"
+        ],
+        [
+          "I need my books kept every month",
+          "bookkeeping-and-accounting"
+        ]
+      ],
+      "also": [
+        "bookkeeping-and-accounting",
+        "private-limited-company-registration"
+      ],
+      "instagram": {
+        "enabled": true,
+        "handle": "@mmdai.in",
+        "url": "https://www.instagram.com/mmdai.in/",
+        "title": "Taxation in a minute",
+        "text": "Short reels on taxation for businesses and families across India. New ones every week.",
+        "reels": [
+          {
+            "title": "GST in 60 seconds",
+            "sub": "What GST is and who pays it",
+            "image": "divisions/taxation.webp",
+            "url": "https://www.instagram.com/mmdai.in/"
+          },
+          {
+            "title": "Your ITR, step by step",
+            "sub": "From Form 16 to e-verify",
+            "image": "reel-thumbnail-2.webp",
+            "url": "https://www.instagram.com/mmdai.in/"
+          },
+          {
+            "title": "TDS on rent and contractors",
+            "sub": "When you must deduct",
+            "image": "divisions/business-consulting.webp",
+            "url": "https://www.instagram.com/mmdai.in/"
+          },
+          {
+            "title": "Five GST mistakes",
+            "sub": "And how to avoid the notices",
+            "image": "divisions/financial-services.webp",
+            "url": "https://www.instagram.com/mmdai.in/"
+          },
+          {
+            "title": "Belated ITR before 31 December",
+            "sub": "What the late fee is",
+            "image": "hero-image.webp",
+            "url": "https://www.instagram.com/mmdai.in/"
+          },
+          {
+            "title": "GSTR-1 or GSTR-3B?",
+            "sub": "Which return does what",
+            "image": "divisions/taxation.webp",
+            "url": "https://www.instagram.com/mmdai.in/"
+          },
+          {
+            "title": "Form 16, read in a minute",
+            "sub": "What each part means",
+            "image": "contact-portrait.webp",
+            "url": "https://www.instagram.com/mmdai.in/"
+          },
+          {
+            "title": "Advance tax dates",
+            "sub": "Who pays and when",
+            "image": "divisions/financial-services.webp",
+            "url": "https://www.instagram.com/mmdai.in/"
+          }
+        ]
+      },
+      "blog": {
+        "enabled": true,
+        "title": "From the blog",
+        "max": 6
+      },
+      "seo": {
+        "title": "Tax Consultant for ITR, GST and TDS Filing in India | MMDAI",
+        "description": "ITR filing, GST registration and returns, and TDS returns for individuals and businesses across India. Fixed fees, deadline reminders, office in Ranchi.",
+        "h1": "Tax consultant for ITR, GST and TDS.",
+        "sub": "Across India."
+      },
+      "audiences": [
+        {
+          "who": "Salaried",
+          "need": "File your ITR, claim refunds, handle Form 16 and capital gains.",
+          "slug": "income-tax-return-filing",
+          "image": "contact-portrait.webp"
+        },
+        {
+          "who": "Shop or trader",
+          "need": "Get a GSTIN, then monthly GSTR-1 and 3B filed on time.",
+          "slug": "gst-return-filing",
+          "image": "hero-image.webp"
+        },
+        {
+          "who": "Doctor, lawyer or consultant",
+          "need": "Professional income, presumptive tax and advance tax.",
+          "slug": "income-tax-return-filing",
+          "image": "reel-thumbnail-2.webp"
+        },
+        {
+          "who": "Employer",
+          "need": "TDS on salary, rent and contractors, with quarterly returns.",
+          "slug": "tds-return-filing",
+          "image": "divisions/business-consulting.webp"
+        },
+        {
+          "who": "Starting a business",
+          "need": "Find out if you need GST and register in about a week.",
+          "slug": "gst-registration",
+          "image": "divisions/financial-services.webp"
+        }
+      ],
+      "deadlines": [
+        {
+          "date": "2026-12-31",
+          "label": "Last date for belated or revised ITR, FY 2025-26",
+          "slug": "income-tax-return-filing"
+        },
+        {
+          "date": "2027-01-07",
+          "label": "TDS and TCS deposit for December",
+          "slug": "tds-return-filing"
+        },
+        {
+          "date": "2027-01-11",
+          "label": "GSTR-1 for December (monthly filers)",
+          "slug": "gst-return-filing"
+        },
+        {
+          "date": "2027-01-20",
+          "label": "GSTR-3B for December (monthly filers)",
+          "slug": "gst-return-filing"
+        },
+        {
+          "date": "2027-01-31",
+          "label": "TDS return for October to December",
+          "slug": "tds-return-filing"
+        }
+      ],
+      "local": {
+        "areas": [
+          "Ranchi",
+          "Jamshedpur",
+          "Dhanbad",
+          "Bokaro",
+          "Hazaribagh",
+          "Deoghar",
+          "Ramgarh"
+        ],
+        "maps": "https://www.google.com/maps/search/?api=1&query=MMDAI+Argora+Kathal+More+Road+Ranchi",
+        "text": "Send documents on WhatsApp or email. Every filing is done online, and you approve it before it goes."
+      },
+      "search_faqs": [
+        [
+          "How much does ITR filing cost?",
+          "Our ITR filing starts at a fixed fee shown on the <a href=\"income-tax-return-filing.html\">ITR page</a>. You see the full fee in writing before we start."
+        ],
+        [
+          "I missed the ITR due date. Can I still file?",
+          "Yes. A belated return for FY 2025-26 can be filed until 31 December 2026, with a late fee of up to ₹5,000. See <a href=\"income-tax-return-filing.html\">ITR filing</a>."
+        ],
+        [
+          "Can you file for me if I am not in Ranchi?",
+          "Yes. Clients across India share documents on WhatsApp or email, and every filing is done online. You are also welcome at our Ranchi office."
+        ],
+        [
+          "Do I need GST registration for my business?",
+          "Usually once turnover crosses ₹40 lakh for goods or ₹20 lakh for services, and earlier for some businesses, such as inter-state sellers. The <a href=\"gst-registration-improved.html\">GST registration page</a> has a quick check."
+        ]
+      ],
+      "cases": [
+        {
+          "slug": "income-tax-return-filing",
+          "problem": "AIS shows income you never reported",
+          "fix": "Interest, dividends or a share sale appear in your AIS but not in your return. We match AIS and Form 26AS to your records, include what is correct, and file feedback on entries that are wrong."
+        },
+        {
+          "slug": "gst-return-filing",
+          "problem": "Input tax credit missing from GSTR-2B",
+          "fix": "A supplier did not file GSTR-1, so your credit is stuck. We reconcile your purchase register with GSTR-2B, list the missing invoices, chase the suppliers and claim the credit before the time limit."
+        },
+        {
+          "slug": "tds-return-filing",
+          "problem": "A TDS default notice on TRACES",
+          "fix": "Short deduction, a wrong PAN or a late return shows up as a demand. We download the justification report, file a correction statement and work out any interest due."
+        }
+      ],
+      "calculators": [
+        {
+          "id": "income-tax",
+          "title": "Income tax: new vs old regime",
+          "text": "See which regime costs you less this year.",
+          "icon": "₹"
+        },
+        {
+          "id": "gst",
+          "title": "GST calculator",
+          "text": "Add or remove GST, with the CGST, SGST and IGST split.",
+          "icon": "%"
+        }
+      ],
+      "deadlines_title": "Tax deadlines",
+      "team_line": "Meet the people who file your returns."
+    },
+    {
+      "slug": "business-consulting",
+      "name": "Business Consulting",
+      "anchor": "division-consulting",
+      "image": "divisions/business-consulting.webp",
+      "tagline": "Start the right structure and stay compliant.",
+      "intro": "Company incorporation, registrations and licences, and the compliance work that keeps a new business ready to operate.",
+      "team": "our company law team",
+      "groups": [
+        {
+          "label": "Business setup and registrations",
+          "services": [
+            "private-limited-company-registration",
+            "llp-registration",
+            "opc-registration",
+            "udyam-registration",
+            "partnership-registration",
+            "sole-proprietorship",
+            "startup-india-recognition"
+          ]
+        },
+        {
+          "label": "Accounting and compliance",
+          "services": [
+            "bookkeeping-and-accounting",
+            "annual-company-compliance",
+            "llp-annual-filing",
+            "audit-preparation",
+            "payroll-outsourcing"
+          ]
+        }
+      ],
+      "needs": [
+        [
+          "I want to register a company with partners or investors",
+          "private-limited-company-registration"
+        ],
+        [
+          "I want limited liability with simple compliance",
+          "llp-registration"
+        ],
+        [
+          "I am a solo founder",
+          "opc-registration"
+        ],
+        [
+          "I want MSME benefits",
+          "udyam-registration"
+        ],
+        [
+          "My company has annual filings due",
+          "annual-company-compliance"
+        ]
+      ],
+      "also": [
+        "gst-registration",
+        "business-website-development"
+      ],
+      "instagram": {
+        "enabled": false,
+        "handle": "@mmdai.in",
+        "url": "https://www.instagram.com/mmdai.in/",
+        "title": "Business Consulting in a minute",
+        "text": "Short reels on business consulting for businesses and families across India. New ones every week.",
+        "reels": []
+      },
+      "blog": {
+        "enabled": true,
+        "title": "From the blog",
+        "max": 6
+      },
+      "seo": {
+        "title": "Company, LLP and Udyam Registration in Ranchi, India | MMDAI",
+        "description": "Private limited, LLP, OPC and Udyam registration, plus bookkeeping and annual ROC compliance for businesses across India. Fixed fees, office in Ranchi.",
+        "h1": "Company registration and compliance.",
+        "sub": "Across India."
+      },
+      "audiences": [
+        {
+          "who": "Solo founder",
+          "need": "Form a one person company with a nominee and limited liability.",
+          "slug": "opc-registration",
+          "image": "contact-portrait.webp"
+        },
+        {
+          "who": "Founders and investors",
+          "need": "Incorporate a private limited company and issue shares.",
+          "slug": "private-limited-company-registration",
+          "image": "divisions/business-consulting.webp"
+        },
+        {
+          "who": "Partners and professionals",
+          "need": "Limited liability with simpler compliance than a company.",
+          "slug": "llp-registration",
+          "image": "intro-image.webp"
+        },
+        {
+          "who": "Small shop or manufacturer",
+          "need": "Free Udyam registration for MSME benefits.",
+          "slug": "udyam-registration",
+          "image": "hero-image.webp"
+        },
+        {
+          "who": "Existing company",
+          "need": "AOC-4, MGT-7, auditor and director filings, done on time.",
+          "slug": "annual-company-compliance",
+          "image": "reel-thumbnail-2.webp"
+        }
+      ],
+      "deadlines": [
+        {
+          "date": "2026-12-15",
+          "label": "Advance tax, third instalment (companies and LLPs)",
+          "slug": "annual-company-compliance"
+        },
+        {
+          "date": "2027-03-15",
+          "label": "Advance tax, last instalment of FY 2026-27",
+          "slug": "annual-company-compliance"
+        },
+        {
+          "date": "2027-03-31",
+          "label": "FY 2026-27 ends: books should be closed and reconciled",
+          "slug": "bookkeeping-and-accounting"
+        },
+        {
+          "date": "2027-04-30",
+          "label": "MSME-1 half-yearly return, October to March",
+          "slug": "annual-company-compliance"
+        },
+        {
+          "date": "2027-05-30",
+          "label": "LLP Form 11 annual return, FY 2026-27",
+          "slug": "llp-registration"
+        }
+      ],
+      "deadlines_title": "Compliance deadlines",
+      "local": {
+        "areas": [
+          "Ranchi",
+          "Jamshedpur",
+          "Dhanbad",
+          "Bokaro",
+          "Hazaribagh",
+          "Deoghar",
+          "Ramgarh"
+        ],
+        "maps": "https://www.google.com/maps/search/?api=1&query=MMDAI+Argora+Kathal+More+Road+Ranchi"
+      },
+      "search_faqs": [
+        [
+          "How much does private limited company registration cost?",
+          "Our fee is ₹6,999 plus GST, with government fees and stamp duty at cost. See the <a href=\"private-limited-company-registration.html\">private limited company page</a>."
+        ],
+        [
+          "LLP or private limited company: which should I choose?",
+          "An LLP needs at least two partners and has no minimum capital, but it cannot issue shares to investors. The <a href=\"llp-registration.html\">LLP page</a> has a quick three-question check."
+        ],
+        [
+          "Is Udyam registration free?",
+          "Yes. The government charges nothing, and our fee is ₹999 plus GST for checking your category and filing it. See <a href=\"udyam-registration.html\">Udyam registration</a>."
+        ],
+        [
+          "Can you register my company if I am not in Ranchi?",
+          "Yes. Clients across India share documents on WhatsApp or email, and the filings are done online. You are also welcome at our Ranchi office."
+        ]
+      ],
+      "cases": [
+        {
+          "slug": "annual-company-compliance",
+          "problem": "ROC filings missed for several years",
+          "fix": "Late fees run at ₹100 a day and directors can be disqualified. We list what is pending, prepare the accounts and forms in order, and file them so the company is current again."
+        },
+        {
+          "slug": "llp-registration",
+          "problem": "Unsure whether to pick an LLP or a company",
+          "fix": "The choice depends on the number of owners, investors and turnover. We go through these with you, explain the trade-offs in plain terms, and register the structure you choose."
+        },
+        {
+          "slug": "bookkeeping-and-accounting",
+          "problem": "Books a year behind, GST and ITR waiting",
+          "fix": "We rebuild the books from bank statements, bills and the GST portal, then move you to monthly bookkeeping. Your returns can then be filed from clean records."
+        }
+      ],
+      "calculators": [],
+      "team_line": "Meet the people who set up and maintain your company."
+    },
+    {
+      "slug": "software-web",
+      "name": "Software and Web",
+      "anchor": "division-software",
+      "image": "divisions/software-and-web.webp",
+      "tagline": "Websites, web apps and software, built and maintained in-house.",
+      "intro": "Business websites, web applications and custom software, designed, built and maintained by our in-house development team.",
+      "team": "our development team",
+      "groups": [
+        {
+          "label": "Websites and applications",
+          "services": [
+            "business-website-development",
+            "ecommerce-website-development",
+            "web-application-development",
+            "custom-software-development",
+            "mobile-app-development",
+            "mvp-development",
+            "ui-ux-design"
+          ]
+        },
+        {
+          "label": "Automation, integrations and support",
+          "services": [
+            "website-maintenance-and-support",
+            "business-automation",
+            "api-integration",
+            "ai-integration",
+            "managed-hosting"
+          ]
+        },
+        {
+          "label": "Digital marketing",
+          "services": [
+            "seo",
+            "social-media-management",
+            "digital-advertising"
+          ]
+        }
+      ],
+      "needs": [
+        [
+          "I need a website for my business",
+          "business-website-development"
+        ],
+        [
+          "I want to sell online",
+          "ecommerce-website-development"
+        ],
+        [
+          "I need a portal or tool with logins",
+          "web-application-development"
+        ],
+        [
+          "I want software built around how we work",
+          "custom-software-development"
+        ],
+        [
+          "I have a site that needs looking after",
+          "website-maintenance-and-support"
+        ]
+      ],
+      "also": [
+        "private-limited-company-registration",
+        "gst-registration"
+      ],
+      "instagram": {
+        "enabled": false,
+        "handle": "@mmdai.in",
+        "url": "https://www.instagram.com/mmdai.in/",
+        "title": "Software and Web in a minute",
+        "text": "Short reels on software and web for businesses and families across India. New ones every week.",
+        "reels": []
+      },
+      "blog": {
+        "enabled": true,
+        "title": "From the blog",
+        "max": 6
+      },
+      "seo": {
+        "title": "Website and Software Development in Ranchi, India | MMDAI",
+        "description": "Business websites, online stores, web apps and custom software built for clients across India, delivered online by our development team in Ranchi.",
+        "h1": "Website and software development.",
+        "sub": "Across India."
+      },
+      "audiences": [
+        {
+          "who": "Local shop or clinic",
+          "need": "A clear business website that works on phones. From ₹9,999 + GST.",
+          "slug": "business-website-development",
+          "image": "divisions/software-and-web.webp"
+        },
+        {
+          "who": "Seller going online",
+          "need": "An online store with payments and GST invoices.",
+          "slug": "ecommerce-website-development",
+          "image": "hero-image.webp"
+        },
+        {
+          "who": "Founder with an idea",
+          "need": "Scope it first, then build a working first version.",
+          "slug": "web-application-development",
+          "image": "intro-image.webp"
+        },
+        {
+          "who": "Trader or manufacturer",
+          "need": "Replace spreadsheets with your own CRM or dispatch tool.",
+          "slug": "custom-software-development",
+          "image": "divisions/coal-trading.webp"
+        },
+        {
+          "who": "Existing site owner",
+          "need": "Updates, backups and fixes from ₹999 a month + GST.",
+          "slug": "website-maintenance-and-support",
+          "image": "divisions/business-consulting.webp"
+        }
+      ],
+      "deadlines": [],
+      "local": {
+        "areas": [
+          "Ranchi",
+          "Jamshedpur",
+          "Dhanbad",
+          "Bokaro",
+          "Hazaribagh",
+          "Deoghar",
+          "Ramgarh"
+        ],
+        "maps": "https://www.google.com/maps/search/?api=1&query=MMDAI+Argora+Kathal+More+Road+Ranchi"
+      },
+      "search_faqs": [
+        [
+          "How much does a business website cost?",
+          "Packages start at ₹9,999 plus GST for up to five pages. Domain and hosting are extra, at cost. See <a href=\"business-website-development.html\">business website development</a>."
+        ],
+        [
+          "Can you build my website if I am not in Ranchi?",
+          "Yes. Projects run online through calls, WhatsApp and email, so clients anywhere in India work with us the same way. You are also welcome at our Ranchi office."
+        ],
+        [
+          "How much does a web application cost?",
+          "Discovery starts at ₹15,000 and is credited against the build. A focused first version commonly falls in the ₹1.5–5 lakh range. See <a href=\"web-application-development.html\">web application development</a>."
+        ],
+        [
+          "Do you maintain websites you did not build?",
+          "Often yes. We review the site first, give you a short written report and a price. Plans run from ₹999 a month plus GST, as on the <a href=\"website-maintenance-and-support.html\">maintenance page</a>."
+        ]
+      ],
+      "cases": [
+        {
+          "slug": "business-website-development",
+          "problem": "No website, only a WhatsApp number",
+          "fix": "Customers cannot find your services or prices online. We build a mobile-first site with your services, contact details and Google Business Profile basics, in your own domain and hosting account."
+        },
+        {
+          "slug": "custom-software-development",
+          "problem": "Orders tracked across scattered spreadsheets",
+          "fix": "Data gets copied between sheets and mistakes creep in. We scope your process first, then build a small internal tool with logins and reports, in phases, and tell you if ready-made software fits better."
+        },
+        {
+          "slug": "website-maintenance-and-support",
+          "problem": "Site is slow, outdated or got hacked",
+          "fix": "Old plugins and no backups put a site at risk. We review it, restore from a clean backup if needed, close the gap, then keep updates, backups and checks running month to month."
+        }
+      ],
+      "calculators": [],
+      "team_line": "Meet the people who build your website and software."
+    },
+    {
+      "slug": "coal-trading",
+      "name": "Coal Trading",
+      "anchor": "division-coal",
+      "image": "divisions/coal-trading.webp",
+      "tagline": "Coal to your specification, sourced, checked and delivered.",
+      "intro": "Industrial coal supply for plants and manufacturers, with sourcing, quality checks and dispatch coordinated from Jharkhand.",
+      "team": "our coal trading desk",
+      "groups": [
+        {
+          "label": "Products and sourcing",
+          "services": [
+            "thermal-coal-supply",
+            "industrial-coal-supply",
+            "coal-sourcing-and-quality-testing",
+            "coal-for-brick-kilns",
+            "coal-for-sponge-iron-plants",
+            "washed-coal-supply"
+          ]
+        },
+        {
+          "label": "Supply and delivery",
+          "services": [
+            "bulk-coal-supply",
+            "coal-logistics-and-dispatch"
+          ]
+        }
+      ],
+      "needs": [
+        [
+          "I run a boiler, kiln or power unit",
+          "thermal-coal-supply"
+        ],
+        [
+          "I need coal for a plant or process",
+          "industrial-coal-supply"
+        ],
+        [
+          "I need a grade matched and tested",
+          "coal-sourcing-and-quality-testing"
+        ],
+        [
+          "I buy large volumes every month",
+          "bulk-coal-supply"
+        ],
+        [
+          "I need coal moved to my site",
+          "coal-logistics-and-dispatch"
+        ]
+      ],
+      "also": [
+        "gst-return-filing",
+        "bookkeeping-and-accounting"
+      ],
+      "instagram": {
+        "enabled": false,
+        "handle": "@mmdai.in",
+        "url": "https://www.instagram.com/mmdai.in/",
+        "title": "Coal Trading in a minute",
+        "text": "Short reels on coal trading for businesses and families across India. New ones every week.",
+        "reels": []
+      },
+      "blog": {
+        "enabled": true,
+        "title": "From the blog",
+        "max": 6
+      },
+      "seo": {
+        "title": "Coal Supplier for Industry in Jharkhand, India | MMDAI",
+        "description": "Thermal and industrial coal sourced to your grade, tested and delivered to plants across India. Quotes in about a day. Based in Ranchi, Jharkhand.",
+        "h1": "Coal supply for plants and industry.",
+        "sub": "Across India."
+      },
+      "audiences": [
+        {
+          "who": "Boiler or power plant",
+          "need": "Thermal coal to your design GCV, with a written quote.",
+          "slug": "thermal-coal-supply",
+          "image": "divisions/coal-trading.webp"
+        },
+        {
+          "who": "Manufacturer or factory",
+          "need": "Steady coal for kilns, furnaces and process heat.",
+          "slug": "industrial-coal-supply",
+          "image": "divisions/business-consulting.webp"
+        },
+        {
+          "who": "Buyer with a spec",
+          "need": "Coal sourced to your GCV, ash and moisture limits, then tested.",
+          "slug": "coal-sourcing-and-quality-testing",
+          "image": "hero-image.webp"
+        },
+        {
+          "who": "High-volume buyer",
+          "need": "Monthly supply in the thousands of tonnes under a contract.",
+          "slug": "bulk-coal-supply",
+          "image": "divisions/broking.webp"
+        },
+        {
+          "who": "Plant needing delivery",
+          "need": "Trucks, e-way bills and weighbridge slips coordinated.",
+          "slug": "coal-logistics-and-dispatch",
+          "image": "intro-image.webp"
+        }
+      ],
+      "deadlines": [],
+      "local": {
+        "areas": [
+          "Dhanbad",
+          "Ramgarh",
+          "Bokaro",
+          "Giridih",
+          "Hazaribagh",
+          "Jamshedpur",
+          "Ranchi"
+        ],
+        "maps": "https://www.google.com/maps/search/?api=1&query=MMDAI+Argora+Kathal+More+Road+Ranchi"
+      },
+      "search_faqs": [
+        [
+          "Do you own coal mines or depots?",
+          "No. We do not own mines, washeries, depots, wagons or trucks. We source from suppliers and coordinate transport, and the quote names both for your lot."
+        ],
+        [
+          "How fast can I get a coal quote?",
+          "Usually within 1 working day if you send the grade or GCV, size, quantity and delivery place. See <a href=\"thermal-coal-supply.html\">thermal coal supply</a>."
+        ],
+        [
+          "Can you supply coal if my plant is outside Jharkhand?",
+          "We quote the route for your state and plant. Sales to another state carry IGST, and the movement needs an interstate e-way bill. See <a href=\"coal-logistics-and-dispatch.html\">coal logistics</a>."
+        ],
+        [
+          "Is GST and TCS included in the coal price?",
+          "No. The quote shows the price, 18% GST and any TCS separately. TCS is 2%, and nil if you give the prescribed end-use declaration. See <a href=\"bulk-coal-supply.html\">bulk coal supply</a>."
+        ]
+      ],
+      "cases": [
+        {
+          "slug": "coal-sourcing-and-quality-testing",
+          "problem": "Delivered coal does not match the spec",
+          "fix": "Ash or GCV comes in worse than ordered. We arrange independent sampling on a sealed sample, read the lab report with you, and use the remedy written in the order."
+        },
+        {
+          "slug": "industrial-coal-supply",
+          "problem": "Offers are priced per tonne, not per heat",
+          "fix": "A cheaper tonne can cost more per unit of heat. We quote against your required grade and help you compare offers per 1,000 kcal, with GST and TCS shown separately."
+        },
+        {
+          "slug": "coal-logistics-and-dispatch",
+          "problem": "Trucks arrive late and weights disagree",
+          "fix": "We agree loading point, e-way bill and weighbridge rules before dispatch. We coordinate the transporters and share slips from loading and from your gate."
+        }
+      ],
+      "calculators": [
+        {
+          "id": "cost-per-heat",
+          "title": "Coal cost per heat",
+          "text": "Compare offers by price per 1,000 kcal, not per tonne.",
+          "icon": "kcal"
+        }
+      ],
+      "team_line": "Meet the people who source and dispatch your coal."
+    },
+    {
+      "slug": "financial-services",
+      "name": "Financial Services",
+      "anchor": "division-financial",
+      "image": "divisions/financial-services.webp",
+      "tagline": "Investing that starts with your goals and risk appetite.",
+      "intro": "Mutual funds, PMS and AIF guidance, and financial planning that starts with understanding your goals and risk appetite.",
+      "team": "our financial services team",
+      "groups": [
+        {
+          "label": "Investments",
+          "services": [
+            "mutual-fund-investment",
+            "sip-investment",
+            "portfolio-management-services",
+            "alternative-investment-funds",
+            "lump-sum-mutual-fund-investment",
+            "stp-investment-support",
+            "swp-investment-support"
+          ]
+        },
+        {
+          "label": "Planning and protection",
+          "services": [
+            "retirement-planning",
+            "regular-income-planning",
+            "insurance-claims-and-renewal-support"
+          ]
+        }
+      ],
+      "needs": [
+        [
+          "I want to start investing in mutual funds",
+          "mutual-fund-investment"
+        ],
+        [
+          "I want to invest a fixed amount every month",
+          "sip-investment"
+        ],
+        [
+          "I have ₹50 lakh or more to invest",
+          "portfolio-management-services"
+        ],
+        [
+          "I am looking at alternative investments",
+          "alternative-investment-funds"
+        ],
+        [
+          "I want to plan for retirement",
+          "retirement-planning"
+        ]
+      ],
+      "also": [
+        "demat-account-opening",
+        "income-tax-return-filing"
+      ],
+      "instagram": {
+        "enabled": false,
+        "handle": "@mmdai.in",
+        "url": "https://www.instagram.com/mmdai.in/",
+        "title": "Financial Services in a minute",
+        "text": "Short reels on financial services for businesses and families across India. New ones every week.",
+        "reels": []
+      },
+      "blog": {
+        "enabled": true,
+        "title": "From the blog",
+        "max": 6
+      },
+      "seo": {
+        "title": "Mutual Fund, SIP, PMS and AIF Services in India | MMDAI",
+        "description": "Mutual fund and SIP investing, PMS and AIF access, and retirement account setup across India. No advice, no return promises. Office in Ranchi, Jharkhand.",
+        "h1": "Mutual funds, SIP, PMS and AIF.",
+        "sub": "Across India."
+      },
+      "audiences": [
+        {
+          "who": "First-time investor",
+          "need": "Complete KYC and open a mutual fund folio in your own name.",
+          "slug": "mutual-fund-investment",
+          "image": "divisions/financial-services.webp"
+        },
+        {
+          "who": "Salaried, monthly saver",
+          "need": "Set up a SIP mandate that debits on the day you choose.",
+          "slug": "sip-investment",
+          "image": "contact-portrait.webp"
+        },
+        {
+          "who": "Investor with ₹50 lakh or more",
+          "need": "Access to SEBI-registered portfolio managers, with the paperwork done.",
+          "slug": "portfolio-management-services",
+          "image": "hero-image.webp"
+        },
+        {
+          "who": "Eligible investor",
+          "need": "Private placement access to AIFs, with eligibility checked first.",
+          "slug": "alternative-investment-funds",
+          "image": "divisions/broking.webp"
+        },
+        {
+          "who": "Planning ahead",
+          "need": "Understand EPF, PPF and NPS, and get your accounts set up.",
+          "slug": "retirement-planning",
+          "image": "intro-image.webp"
+        }
+      ],
+      "deadlines": [],
+      "local": {
+        "areas": [
+          "Ranchi",
+          "Jamshedpur",
+          "Dhanbad",
+          "Bokaro",
+          "Hazaribagh",
+          "Deoghar",
+          "Ramgarh"
+        ],
+        "maps": "https://www.google.com/maps/search/?api=1&query=MMDAI+Argora+Kathal+More+Road+Ranchi"
+      },
+      "search_faqs": [
+        [
+          "Is there a fee for investing in mutual funds through you?",
+          "No separate fee. Our commission is built into regular-plan costs, which you pay, and we show it in writing. See <a href=\"mutual-fund-investment.html\">mutual fund investment</a>. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+        ],
+        [
+          "Will you tell me which fund to buy?",
+          "No. MMDAI is a mutual fund distributor, not a SEBI Registered Investment Adviser. We explain categories, costs and tax, and the choice is yours."
+        ],
+        [
+          "Can you set up my SIP if I am not in Ranchi?",
+          "Yes. KYC, documents and the bank mandate are all handled online, so clients across India can start a <a href=\"sip-investment.html\">SIP</a>. You are also welcome at our Ranchi office."
+        ],
+        [
+          "What is the minimum for PMS or an AIF?",
+          "PMS is ₹50 lakh per client and an AIF is ₹1 crore per investor, with exemptions for accredited investors. AIFs are offered only by private placement. See <a href=\"portfolio-management-services.html\">PMS</a> and <a href=\"alternative-investment-funds.html\">AIF</a>."
+        ]
+      ],
+      "cases": [
+        {
+          "slug": "mutual-fund-investment",
+          "problem": "KYC on hold, so investment is rejected",
+          "fix": "A missing document or mismatched detail keeps your KYC on hold. We find the reason on the KRA record, help you submit the correction, and place the order once the status is validated."
+        },
+        {
+          "slug": "sip-investment",
+          "problem": "SIP mandate failed or debits bounce",
+          "fix": "The bank rejects the mandate, or instalments fail for a limit or balance reason. We check the cause, set up a fresh mandate with the right limit, and show you the next debit date."
+        },
+        {
+          "slug": "mutual-fund-investment",
+          "problem": "Scattered old folios and no nominee",
+          "fix": "Folios from several years sit with different fund houses, some without a nominee. We list them from your statement, help you add nominees and update contact details so they are easier to track."
+        }
+      ],
+      "calculators": [
+        {
+          "id": "sip",
+          "title": "SIP calculator",
+          "text": "See what a monthly SIP could grow to at an assumed return.",
+          "icon": "₹"
+        },
+        {
+          "id": "lumpsum",
+          "title": "Lump sum calculator",
+          "text": "See what a one-time investment could grow to at an assumed return.",
+          "icon": "%"
+        }
+      ],
+      "team_line": "Meet the people who set up your investments."
+    },
+    {
+      "slug": "broking",
+      "name": "Broking",
+      "anchor": "division-broking",
+      "image": "divisions/broking.webp",
+      "tagline": "Demat and trading accounts with Bajaj Broking, set up with our help.",
+      "intro": "Demat and trading account opening as an authorised partner of Bajaj Broking, with help on documents and questions after.",
+      "team": "our broking desk",
+      "groups": [
+        {
+          "label": "Account setup and securities",
+          "services": [
+            "demat-account-opening",
+            "trading-account-opening",
+            "dematerialisation-of-shares",
+            "account-kyc-support",
+            "nominee-update",
+            "transmission-of-shares"
+          ]
+        },
+        {
+          "label": "Market access through Bajaj Broking",
+          "services": [
+            "futures-and-options-activation",
+            "ipo-application-help"
+          ]
+        }
+      ],
+      "needs": [
+        [
+          "I need a demat account",
+          "demat-account-opening"
+        ],
+        [
+          "I want to buy and sell shares",
+          "trading-account-opening"
+        ],
+        [
+          "I have old paper share certificates",
+          "dematerialisation-of-shares"
+        ],
+        [
+          "I want to trade futures and options",
+          "futures-and-options-activation"
+        ],
+        [
+          "I need KYC, nominee or bank details changed",
+          "account-kyc-support"
+        ]
+      ],
+      "also": [
+        "mutual-fund-investment",
+        "income-tax-return-filing"
+      ],
+      "instagram": {
+        "enabled": false,
+        "handle": "@mmdai.in",
+        "url": "https://www.instagram.com/mmdai.in/",
+        "title": "Broking in a minute",
+        "text": "Short reels on broking for businesses and families across India. New ones every week.",
+        "reels": []
+      },
+      "blog": {
+        "enabled": true,
+        "title": "From the blog",
+        "max": 6
+      },
+      "seo": {
+        "title": "Demat & Trading Account Opening in India | MMDAI",
+        "description": "Open a demat and trading account with Bajaj Broking through MMDAI, its authorised partner. Help across India, office in Ranchi. No fee from MMDAI.",
+        "h1": "Demat and trading account opening.",
+        "sub": "Across India."
+      },
+      "audiences": [
+        {
+          "who": "First-time investor",
+          "need": "Open a demat and trading account with Bajaj Broking.",
+          "slug": "demat-account-opening",
+          "image": "contact-portrait.webp"
+        },
+        {
+          "who": "Active share trader",
+          "need": "Set up a trading account and know the charges before you start.",
+          "slug": "trading-account-opening",
+          "image": "divisions/broking.webp"
+        },
+        {
+          "who": "Holder of paper shares",
+          "need": "Convert old certificates into your demat account.",
+          "slug": "dematerialisation-of-shares",
+          "image": "intro-image.webp"
+        },
+        {
+          "who": "Existing account holder",
+          "need": "Fix KYC, nominee or bank details, or move shares to Bajaj Broking.",
+          "slug": "account-kyc-support",
+          "image": "hero-image.webp"
+        },
+        {
+          "who": "Considering F&O",
+          "need": "Apply for activation, with the risks stated plainly.",
+          "slug": "futures-and-options-activation",
+          "image": "reel-thumbnail-2.webp"
+        }
+      ],
+      "deadlines": [],
+      "local": {
+        "areas": [
+          "Ranchi",
+          "Jamshedpur",
+          "Dhanbad",
+          "Bokaro",
+          "Hazaribagh",
+          "Deoghar",
+          "Ramgarh"
+        ],
+        "maps": "https://www.google.com/maps/search/?api=1&query=MMDAI+Argora+Kathal+More+Road+Ranchi"
+      },
+      "search_faqs": [
+        [
+          "How much does it cost to open a demat account?",
+          "MMDAI charges ₹0 for its help. Bajaj Broking sets the account charges, which are shown on the <a href=\"demat-account-opening.html\">demat account page</a> once its tariff is confirmed."
+        ],
+        [
+          "Can I open a demat account if I am not in Ranchi?",
+          "Yes. Clients across India share documents online and finish the application with an e-sign. You are also welcome at our Ranchi office."
+        ],
+        [
+          "Who holds my money and shares, MMDAI or Bajaj Broking?",
+          "Bajaj Broking. MMDAI is its authorised partner (AP3054006333) and cannot accept money or securities. See <a href=\"trading-account-opening.html\">trading account opening</a>."
+        ],
+        [
+          "How do I convert my old share certificates to demat?",
+          "You need a demat account first, then a request through it. We help with the forms and check your certificates. See <a href=\"dematerialisation-of-shares.html\">dematerialisation</a>."
+        ]
+      ],
+      "cases": [
+        {
+          "slug": "dematerialisation-of-shares",
+          "problem": "Old paper share certificates at home",
+          "fix": "Listed shares cannot be sold in paper form. We check the certificates, help fill the request and follow it up through your demat account at Bajaj Broking."
+        },
+        {
+          "slug": "account-kyc-support",
+          "problem": "KYC on hold, account restricted",
+          "fix": "We help you check your status on a KRA website and tell you what the fix needs. We then prepare the request and follow it up with Bajaj Broking."
+        },
+        {
+          "slug": "futures-and-options-activation",
+          "problem": "F&O activation needs income proof",
+          "fix": "We explain which proofs are accepted and prepare your request. We also point you to the risk document first. Bajaj Broking decides on activation."
+        }
+      ],
+      "calculators": [],
+      "team_line": "Meet the people who help you open your account."
+    }
+  ],
+  "planned": {
+    "gst-reconciliation": "GST reconciliation",
+    "gst-notices": "GST notices and replies",
+    "gst-amendment": "GST registration amendment",
+    "gst-cancellation-revocation": "GST cancellation and revocation",
+    "salaried-itr-filing": "ITR filing for salaried",
+    "business-itr-filing": "Business and professional ITR",
+    "company-income-tax-filing": "Company income tax filing",
+    "tax-planning": "Tax planning",
+    "income-tax-notices": "Income tax notices",
+    "tcs-return-filing": "TCS return filing",
+    "tds-tcs-corrections": "TDS and TCS corrections",
+    "partnership-registration": "Partnership firm registration",
+    "sole-proprietorship": "Sole proprietorship setup",
+    "startup-india-recognition": "Startup India recognition help",
+    "llp-annual-filing": "LLP annual filing",
+    "audit-preparation": "Audit preparation support",
+    "payroll-outsourcing": "Payroll outsourcing",
+    "mobile-app-development": "Mobile app development",
+    "mvp-development": "MVP development",
+    "ui-ux-design": "UI and UX design",
+    "business-automation": "Business process automation",
+    "api-integration": "API and system integration",
+    "ai-integration": "AI integration",
+    "managed-hosting": "Managed hosting",
+    "seo": "Search engine optimisation",
+    "social-media-management": "Social media management",
+    "digital-advertising": "Digital advertising",
+    "coal-for-brick-kilns": "Coal for brick kilns",
+    "coal-for-sponge-iron-plants": "Coal for sponge iron plants",
+    "washed-coal-supply": "Washed coal supply",
+    "lump-sum-mutual-fund-investment": "Lump sum mutual fund investment",
+    "stp-investment-support": "STP investment support",
+    "swp-investment-support": "SWP investment support",
+    "regular-income-planning": "Regular income planning",
+    "insurance-claims-and-renewal-support": "Insurance claims and renewal support",
+    "nominee-update": "Nominee update",
+    "transmission-of-shares": "Transmission of shares",
+    "ipo-application-help": "IPO application help"
+  }
+}

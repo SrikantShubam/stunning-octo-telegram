@@ -1,0 +1,854 @@
+{
+  "service": "Thermal coal supply",
+  "seo": {
+    "title": "Thermal Coal Supplier in Jharkhand, India | MMDAI",
+    "description": "Request a quote for thermal coal for boilers, captive power and industrial heating. See grades, what to specify and taxes. Jharkhand desk, supplying India.",
+    "noindex": true
+  },
+  "cta": "Request a quote",
+  "hero": {
+    "title": "Thermal coal supply",
+    "title_muted": "for power and industrial heating.",
+    "promise": "For boilers, kilns and captive power. Tell us your equipment, the GCV you need and your monthly use. We quote thermal coal to that specification, with delivery from Jharkhand. If a lot fails the agreed test, the order states the remedy, with claims within [__] days.",
+    "facts": [
+      [
+        "Our price",
+        "On quote <small>per tonne</small>"
+      ],
+      [
+        "Minimum order",
+        "[Minimum order]"
+      ],
+      [
+        "Time to quote",
+        "1 working day <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "GSTIN, PAN, delivery address, GCV and ash limits"
+      ]
+    ],
+    "urgency": "Compare thermal coal quotes by <strong>cost per unit of heat</strong>, not only per tonne. A cheaper tonne with lower GCV and higher ash can cost more to run."
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Is thermal coal the right fit, and what do you specify?",
+    "intro": "Three quick questions. See what to tell us so the quote matches your plant.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "use",
+        "legend": "1. What will the coal fire?",
+        "options": [
+          [
+            "boiler",
+            "A boiler or power plant"
+          ],
+          [
+            "kiln",
+            "A kiln or furnace"
+          ],
+          [
+            "unsure",
+            "Not sure"
+          ]
+        ],
+        "summary_prefix": "fires"
+      },
+      {
+        "name": "design",
+        "legend": "2. Do you know the coal your plant is designed for (GCV, ash)?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "No"
+          ]
+        ],
+        "summary_prefix": "design coal known"
+      },
+      {
+        "name": "priority",
+        "legend": "3. What matters most?",
+        "options": [
+          [
+            "cost",
+            "Lowest cost per tonne"
+          ],
+          [
+            "heat",
+            "Steady heat, low ash"
+          ],
+          [
+            "unsure",
+            "Not sure"
+          ]
+        ],
+        "summary_prefix": "priority"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "design": [
+            "no"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Find your design coal first.",
+        "text": "Send the boiler or kiln maker and model, or a lab report of the coal you burn today. With that, we set a GCV and ash range before quoting. Our sourcing page covers testing."
+      },
+      {
+        "when": {
+          "use": [
+            "boiler"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, thermal coal suits a boiler.",
+        "text": "Boilers are designed for a coal range. We quote within it, agree GCV, ash, moisture and size limits in writing, and show two or three grades by ₹ per 1,000 kcal so you compare heat, not tonnes."
+      },
+      {
+        "when": {
+          "use": [
+            "kiln"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, but size and ash need care.",
+        "text": "Kilns and furnaces are sensitive to size and ash as well as heat. We agree a size range and an ash limit with you, not only a grade, and show cost per unit of heat."
+      },
+      {
+        "when": {
+          "priority": [
+            "cost"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Thermal coal can fit. Compare cost per unit of heat.",
+        "text": "A lower grade can cost less per tonne, but you burn more of it and handle more ash. We quote two or three grades so that you compare ₹ per 1,000 kcal."
+      },
+      {
+        "when": {},
+        "result": "maybe",
+        "verdict": "Probably, once we know what it fires.",
+        "text": "Tell us the equipment and how many hours a day it runs. We then suggest a grade."
+      }
+    ],
+    "yes_button": "Request a quote",
+    "other_button": "Talk to the coal desk",
+    "wait": "Answer all three to see what applies to you.",
+    "note": "General guidance, not a commitment to supply. Grades and availability are confirmed on the quote."
+  },
+  "video": {
+    "key": "thermal-explained",
+    "title": "Thermal coal for boilers: what to ask for",
+    "hook": "Full explainer",
+    "length": "9:30",
+    "image": "divisions/coal-trading.webp",
+    "heading": "Watch what a boiler needs from its coal,",
+    "heading_muted": "and how to write it down.",
+    "cta_lead": "Ready to ask for a price?",
+    "chapters": [
+      [
+        "0:00",
+        "What thermal coal is"
+      ],
+      [
+        "1:20",
+        "GCV, ash and moisture in plain words"
+      ],
+      [
+        "3:10",
+        "Matching coal to a boiler"
+      ],
+      [
+        "5:00",
+        "Size, and why fines matter"
+      ],
+      [
+        "6:40",
+        "Comparing quotes per unit of heat"
+      ],
+      [
+        "8:15",
+        "Tax and paperwork on a thermal coal order"
+      ]
+    ],
+    "ladder_text": "From boiler details to a written coal specification.",
+    "kicker": "MMDAI coal trading desk · Explainer"
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "What a buyer provides",
+    "group_label": "Buyer type",
+    "groups": [
+      {
+        "key": "power",
+        "label": "Power or captive plant",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly or seasonal coal consumption in tonnes",
+          "Required GCV, ash, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "Boiler make, capacity and design coal from the plant manual",
+          "Any licence or consent for the plant, as required",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      },
+      {
+        "key": "boiler",
+        "label": "Industrial boiler or process heat",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly or seasonal coal consumption in tonnes",
+          "Required GCV, ash, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "Boiler or heater type and steam or heat load",
+          "Hours of operation per day",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      },
+      {
+        "key": "brick",
+        "label": "Brick kiln",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly or seasonal coal consumption in tonnes",
+          "Required GCV, ash, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "Kiln type and expected consumption for the firing season",
+          "Pollution board consent for the kiln, if applicable",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      },
+      {
+        "key": "sponge-steel",
+        "label": "Sponge iron or steel",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly or seasonal coal consumption in tonnes",
+          "Required GCV, ash, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "Kiln or furnace type and the size range the feed needs",
+          "Ash, fixed carbon and sulphur limits",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      },
+      {
+        "key": "other",
+        "label": "Other",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly or seasonal coal consumption in tonnes",
+          "Required GCV, ash, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "What the coal fuels, and any special limit such as sulphur",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      }
+    ],
+    "foot": "A lab report of the coal you burn today is the best specification. Photos or scans on WhatsApp are enough."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps from enquiry to delivery.",
+    "items": [
+      [
+        "Tell us your plant",
+        "Send the boiler or kiln, quantity per month, and delivery place."
+      ],
+      [
+        "Agree the specification",
+        "We set GCV, ash, moisture and size limits that suit your equipment."
+      ],
+      [
+        "Get a quote",
+        "A per-tonne price with GST, TCS where applicable, freight and validity."
+      ],
+      [
+        "Coal is arranged and checked",
+        "We source the grade, check it as agreed and dispatch with an e-way bill."
+      ],
+      [
+        "Receive and verify",
+        "You check weight and quality at your gate against the order."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "Thermal coal matched to your equipment.",
+    "heading_muted": "Written down before it moves.",
+    "rows": [
+      [
+        "Grade advice",
+        "We suggest grades from your design coal or a lab report, and say when a lower grade will cost you more to burn."
+      ],
+      [
+        "Sourcing from [Sourcing regions]",
+        "We source from upstream suppliers we have checked [Supplier checking process] and tell you what is available. Each lot comes with [Origin documents per lot: for example the mine or siding challan and delivery order]."
+      ],
+      [
+        "Quality checks",
+        "Sampling and testing are agreed in the order, so a dispute is settled by a result."
+      ],
+      [
+        "Delivery paperwork",
+        "GST tax invoice, e-way bill and weighbridge slips come with each lot."
+      ]
+    ],
+    "not_included": [
+      "Ash handling and disposal at your plant",
+      "Unloading and yard storage",
+      "Boiler tuning or plant advice beyond fuel choice"
+    ],
+    "figures": [
+      [
+        "18%",
+        "GST on coal since 22 September 2025"
+      ],
+      [
+        "4",
+        "numbers that describe a coal: GCV, ash, moisture, size"
+      ],
+      [
+        "17",
+        "GCV grades, G1 to G17, for non-coking coal"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a supply mode.",
+    "heading_muted": "Every price is quoted per tonne.",
+    "items": [
+      {
+        "name": "Trial lot",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "One lot to test the coal in your plant",
+          "Specification agreed on the quote",
+          "Lab check of the lot"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Monthly supply",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "Fixed monthly quantity",
+          "Price reviewed each month",
+          "Quality checks on every lot"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Seasonal or long-term supply",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "A season or 6–12 months",
+          "Price formula agreed up front",
+          "Dispatch schedule planned"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "thermal-60",
+      "title": "Thermal coal in 60 seconds",
+      "hook": "What it is and who burns it",
+      "length": "0:55",
+      "image": "divisions/coal-trading.webp"
+    },
+    {
+      "key": "heat-cost",
+      "title": "Cost per unit of heat",
+      "hook": "Why the cheapest tonne can cost more",
+      "length": "0:58",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "ash",
+      "title": "What ash does to a boiler",
+      "hook": "Slag, handling and lost output",
+      "length": "0:50",
+      "image": "divisions/coal-trading.webp"
+    },
+    {
+      "key": "moisture",
+      "title": "Why wet coal costs you",
+      "hook": "Moisture in the weighbridge slip",
+      "length": "0:55",
+      "image": "hero-image.webp"
+    },
+    {
+      "key": "size",
+      "title": "Coal size for boilers",
+      "hook": "Fines, lumps and feeders",
+      "length": "0:45",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "quote",
+      "title": "Reading a thermal coal quote",
+      "hook": "Price, GST, TCS and freight",
+      "length": "1:00",
+      "image": "divisions/taxation.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Coal grades G1 to G17 in plain words",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Cost per unit of heat: comparing two coal quotes",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "What ash and moisture do to a boiler",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "What changed in coal GST in September 2025",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Spot or monthly supply for a boiler",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to check a coal lot on delivery",
+      "read_time": "6 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on grades, boilers and coal tax, and the complete guide.",
+  "guide": {
+    "title": "Everything about thermal coal",
+    "intro": "What thermal coal is, how it is graded and tested, how to match it to a boiler or kiln, and how it is taxed and bought. Tap a question to open it.",
+    "search_placeholder": "Search the guide, e.g. ash",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Thermal coal basics"
+      },
+      {
+        "key": "spec",
+        "label": "Grades and tests"
+      },
+      {
+        "key": "fit",
+        "label": "Matching coal to your plant"
+      },
+      {
+        "key": "tax",
+        "label": "Tax and payment"
+      },
+      {
+        "key": "order",
+        "label": "Ordering from us"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-thermal",
+        "label": "What is thermal coal?",
+        "question": "What is thermal coal?",
+        "topic": "basics",
+        "body": "<p>Thermal coal, also called steam coal, is burnt for heat. The heat raises steam in boilers, which drives turbines in power plants or supplies process steam in factories. It is also used directly in kilns and furnaces.</p><p>In India it is non-coking coal. This is different from coking coal, which is turned into coke for blast furnaces and is not burnt for heat.</p>",
+        "watch": "thermal-explained"
+      },
+      {
+        "id": "who-uses",
+        "label": "Who uses it",
+        "question": "Who uses thermal coal?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li>Power and captive power plants</li><li>Industrial boilers in textiles, paper, chemicals, food and dairy</li><li>Cement kilns and captive power</li><li>Sponge iron kilns and re-rolling units</li><li>Brick kilns</li><li>Dryers, maltsters and other process heat users</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "thermal-vs-coking",
+        "label": "Thermal vs coking coal",
+        "question": "What is the difference between thermal and coking coal?",
+        "topic": "basics",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\"></th><th scope=\"col\">Thermal</th><th scope=\"col\">Coking</th></tr></thead><tbody><tr><td>Purpose</td><td>Burnt for heat</td><td>Heated without air to make coke</td></tr><tr><td>Graded by</td><td>GCV (G1 to G17)</td><td>Mainly ash content</td></tr><tr><td>Used in</td><td>Boilers, power, kilns</td><td>Blast furnace steelmaking</td></tr><tr><td>Supply</td><td>Wide</td><td>Scarcer, partly imported</td></tr></tbody></table></div>",
+        "watch": null
+      },
+      {
+        "id": "gcv",
+        "label": "Grades and GCV",
+        "question": "What do thermal coal grades mean?",
+        "topic": "spec",
+        "body": "<p>Coal India and Singareni grade non-coking coal into 17 bands, G1 to G17, by gross calorific value (GCV). A grade is a band, so lots of the same grade can differ in ash, moisture and heat, and a lot can test a band lower than declared. Write your limit as a tested GCV number. The full G1 to G17 table is on our <a href=\"coal-sourcing-and-quality-testing.html\">coal sourcing and testing page</a>.</p>",
+        "watch": "heat-cost"
+      },
+      {
+        "id": "proximate",
+        "label": "Ash, moisture and the rest",
+        "question": "What do ash, moisture and volatile matter mean?",
+        "topic": "spec",
+        "body": "<p>A proximate analysis reports moisture, ash, volatile matter and fixed carbon, with GCV and sulphur beside it. Always ask which basis the figures use (as received, air-dried or equilibrated), because the same coal reads differently on each. The full explanation is on our <a href=\"coal-sourcing-and-quality-testing.html\">coal sourcing and testing page</a>.</p>",
+        "watch": "ash"
+      },
+      {
+        "id": "ash-effect",
+        "label": "What ash does",
+        "question": "How does ash affect a boiler?",
+        "topic": "spec",
+        "body": "<p>Ash does not burn. It cools the flame, adds weight to carry, and has to be removed and disposed of. High ash can also form slag on boiler surfaces and wear fans and pipes.</p><p>Each extra point of ash also means less coal by heat in every tonne you pay for. For this reason plants set a maximum ash limit, and the limit is part of the specification.</p>",
+        "watch": "ash"
+      },
+      {
+        "id": "moisture-effect",
+        "label": "Moisture and weight",
+        "question": "Why does coal moisture matter?",
+        "topic": "spec",
+        "body": "<p>Water adds weight but no heat, and it takes heat to evaporate it. Coal can pick up moisture in the rain, at the stockyard or in the wagon.</p><p>Say in the order how moisture is measured, on which sample, and who bears a high reading. This is the most common cause of disputes.</p>",
+        "watch": "moisture"
+      },
+      {
+        "id": "sizes",
+        "label": "Coal sizes",
+        "question": "What size of coal does my plant need?",
+        "topic": "spec",
+        "body": "<p>A coal size is a range, such as 0 to 50 mm, with a limit for oversize and fines. Write the range your feeder, kiln or boiler needs, not a single number. Size labels and an example are on our <a href=\"coal-sourcing-and-quality-testing.html\">coal sourcing and testing page</a>.</p>",
+        "watch": "size"
+      },
+      {
+        "id": "rom-washed",
+        "label": "ROM, washed and sized",
+        "question": "ROM, washed or sized thermal coal?",
+        "topic": "spec",
+        "body": "<p>ROM coal is unwashed, washed coal has stone and shale removed, and sized coal is screened to a range. Washed coal costs more per tonne but can cost less per unit of heat. Ask for the test report, not just the word 'washed'. More on our <a href=\"coal-sourcing-and-quality-testing.html\">coal sourcing and testing page</a>.</p>",
+        "watch": null
+      },
+      {
+        "id": "match-boiler",
+        "label": "Matching coal to a boiler",
+        "question": "How do I choose the right coal for my boiler?",
+        "topic": "fit",
+        "body": "<p>Start from the design coal in the boiler manual: the GCV and ash the boiler was built for. Burning much worse coal lowers output and raises wear. Burning much better coal costs more than needed.</p><p>If the manual is not available, send the boiler make, capacity and a lab report of the coal that works now. We suggest a range around it.</p><ol class=\"g-steps\"><li>Find the design GCV and ash</li><li>Check size limits for your feeder or stoker</li><li>Decide the cheapest grade within that range</li><li>Run a trial lot and compare output and ash</li><li>Move to a monthly supply</li></ol>",
+        "watch": null
+      },
+      {
+        "id": "cost-per-heat",
+        "label": "Cost per unit of heat",
+        "question": "How do I compare two coal quotes?",
+        "topic": "fit",
+        "body": "<p>Divide the delivered price per tonne by the GCV in kcal/kg. That gives ₹ per 1,000 kcal. The lower number is cheaper heat.</p><p>Example: ₹6,000 a tonne at 5,000 kcal/kg costs ₹1.20 per 1,000 kcal. ₹5,200 a tonne at 4,000 kcal/kg costs ₹1.30. The cheaper tonne is the dearer heat.</p><p class=\"key-fact\"><strong>Key fact:</strong> include freight, GST and ash handling when you compare, not only the price at the mine.</p><p>Compare ex-GST (the credit is claimable), on the same GCV basis (as received or equilibrated), and on a delivered basis.</p>",
+        "watch": "heat-cost"
+      },
+      {
+        "id": "kiln-note",
+        "label": "Kilns and furnaces",
+        "question": "Is thermal coal for kilns different?",
+        "topic": "fit",
+        "body": "<p>Kilns and furnaces care about size and ash as much as GCV. A sponge iron kiln wants a sized coal with low ash. A brick kiln often burns a lower grade or slack, but sets a size and moisture limit.</p><p>Tell us the kiln type and what has worked before. Plants set their own limits, and we write them into the order. [Grades we supply]</p>",
+        "watch": null
+      },
+      {
+        "id": "gst-coal",
+        "label": "GST on coal",
+        "question": "What is the GST rate on coal in 2026?",
+        "topic": "tax",
+        "body": "<p>Coal (HSN 2701) was taxed at 5% GST plus a compensation cess of ₹400 a tonne. The 56th GST Council raised GST on coal to <strong>18%</strong> and removed the cess, from <strong>22 September 2025</strong>. The Ministry of Coal says the tax burden is now uniform across grades.</p><p class=\"key-fact\"><strong>Key fact:</strong> any old quote or contract that mentions the ₹400 cess is out of date. A registered buyer can claim the 18% GST as input tax credit if the coal is used for taxable business.</p><p>GST on freight is separate and depends on the service. Sales to another state carry IGST instead of CGST and SGST. Confirm rates with your tax adviser before signing a long-term contract.</p>",
+        "watch": null
+      },
+      {
+        "id": "tcs-coal",
+        "label": "TCS on coal",
+        "question": "Is tax collected at source on coal sales?",
+        "topic": "tax",
+        "body": "<p>Section 394 of the Income-tax Act, 2025 requires the seller to collect tax at source (TCS) on the sale of coal, lignite and iron ore: <strong>2%</strong> from 1 April 2026 (earlier 1%). It is shown on the invoice and the buyer can claim it as a credit against income tax.</p><p>No TCS is collected when a buyer who uses the coal for manufacturing, processing or generating power, and not for trading, gives the prescribed end-use declaration. [Declaration form and conditions: confirm against the current Income-tax Rules]</p><p class=\"key-fact\"><strong>Key fact:</strong> our quote shows TCS as 2%, or nil where your declaration is on file.</p>",
+        "watch": null
+      },
+      {
+        "id": "payment",
+        "label": "Payment terms",
+        "question": "How is thermal coal paid for?",
+        "topic": "tax",
+        "body": "<p>CIL and SCCL take payment before coal leaves the mine, so suppliers buying from them also pay early. Terms for buyers are usually advance, or payment against dispatch.</p><p>Credit is considered for regular buyers after a trial. Our terms are set on each quote: [Payment terms].</p>",
+        "watch": null
+      },
+      {
+        "id": "docs",
+        "label": "What to send us",
+        "question": "What do I need to provide for a quote?",
+        "topic": "order",
+        "body": "<ul class=\"g-list\"><li>GSTIN and PAN of the buying entity</li><li>Plant or delivery address, and the nearest railway station</li><li>Monthly or seasonal coal consumption in tonnes</li><li>Required GCV, ash, moisture and size (a lab report of your current coal helps)</li><li>Delivery mode: road, rail siding or ex-mine pickup</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "disputes",
+        "label": "If the coal fails the test",
+        "question": "What happens if the coal does not meet the specification?",
+        "topic": "order",
+        "body": "<p>The order states the test, the lab and the remedy before dispatch. A sample is taken at loading or unloading, split into parts, and one is sealed for an independent lab.</p><p>If the result is outside the limits, the order says whether the price is reduced, the lot is rejected or replaced. Weighbridge slips from both ends settle weight.</p><p class=\"inline-cta\">Want this written into your order? <a href=\"#enquire\">Request a quote</a>, it is free.</p><p>Remedy terms for the order: [Claim window: claims within __ days of delivery]. [Lab appointment policy: you name the lab, or we appoint one jointly]. [Who pays the lab]. [Sample split: three parts, buyer, seller and a sealed referee sample]. [Weight paid for: loading or gate weighbridge].</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why buy thermal coal through MMDAI?",
+        "topic": "order",
+        "body": "<ul class=\"g-list\"><li><strong>A desk in Jharkhand you can call.</strong> Sourcing, checks and dispatch come from one team.</li><li><strong>Specification first.</strong> We agree the numbers before the price.</li><li><strong>Plain paperwork.</strong> Tax invoice, e-way bill and weighbridge slips on every lot.</li><li><strong>Stated availability.</strong> We say what we can supply and what we cannot.</li></ul><p>We do not own mines, washeries, depots, wagons or trucks. We source from [named suppliers] and coordinate transporters and the railway process.</p>",
+        "watch": null
+      }
+    ],
+    "reviewed": "Reviewed by [Coal trading lead name, role] · Updated 13 Dec 2026"
+  },
+  "faqs": [
+    [
+      "Do you own coal mines, depots or rakes?",
+      "We do not own mines, washeries, depots, wagons or trucks. We source from [named suppliers] and coordinate transporters and the railway process. The quote names the supplier and transport arrangement for your lot."
+    ],
+    [
+      "What is thermal coal used for?",
+      "It is burnt for heat in power plants, boilers, kilns and furnaces. Coking coal is a separate type, used to make coke."
+    ],
+    [
+      "Which grade should I buy?",
+      "The one your boiler or kiln is designed for. Send the design coal or a lab report and we suggest a range."
+    ],
+    [
+      "Do you supply washed coal?",
+      "[Washed and sized coal availability.] Ask, and we confirm on the quote."
+    ],
+    [
+      "How fast do I get a quote?",
+      "Usually within 1 working day [Sample] if you send GCV or grade, size, quantity and delivery place."
+    ],
+    [
+      "Is GST included in the price?",
+      "The quote shows the price, 18% GST and any TCS separately."
+    ],
+    [
+      "Is the coal cess still charged?",
+      "No. The ₹400 a tonne GST compensation cess on coal was removed from 22 September 2025."
+    ],
+    [
+      "What is the minimum order?",
+      "[Minimum order]. For a single truck lot the minimum is [Minimum truck lot]. Tell us your quantity and we say whether we can serve it."
+    ],
+    [
+      "Can I try a small lot first?",
+      "Yes, a trial lot is available. Its size is set on the quote."
+    ],
+    [
+      "Do you deliver to Jamshedpur, Dhanbad or Bokaro?",
+      "Yes, [delivery areas] by road. We quote freight with the coal."
+    ],
+    [
+      "Can I claim GST credit on coal?",
+      "If the coal is used for taxable business, yes. You need our tax invoice with the right HSN code."
+    ],
+    [
+      "Do you supply outside Jharkhand?",
+      "[Supply outside Jharkhand: states and modes covered, road or rail to your siding]. Sales to another state carry IGST instead of CGST and SGST, and the movement needs an interstate e-way bill. Tell us your state and plant, and we quote the route."
+    ]
+  ],
+  "enquire": {
+    "title": "Request a thermal coal quote.",
+    "text": "Tell us your equipment, grade and quantity. Our coal trading desk calls you back within one working day."
+  },
+  "form": {
+    "title": "Request a thermal coal quote",
+    "sub": "Your name and number. Our coal trading desk calls you within one working day.",
+    "business_types": [
+      [
+        "power",
+        "Power or captive plant"
+      ],
+      [
+        "boiler",
+        "Industrial boiler or process heat"
+      ],
+      [
+        "brick",
+        "Brick kiln"
+      ],
+      [
+        "sponge-steel",
+        "Sponge iron or steel"
+      ],
+      [
+        "other",
+        "Other"
+      ]
+    ],
+    "service_options": [
+      "Trial lot",
+      "Monthly supply",
+      "Seasonal or long-term supply",
+      "Not sure yet"
+    ],
+    "promises": [
+      "No obligation to buy",
+      "Quote shows price, taxes and delivery terms",
+      "Specification agreed in writing"
+    ],
+    "privacy": "[Your document policy: who sees your GSTIN, PAN and plant details, and when they are deleted]",
+    "privacy_sample": true,
+    "submit": "Send, and get my quote"
+  },
+  "chat": {
+    "button": "Ask about thermal coal",
+    "sub": "Answers about thermal coal. A person takes over when needed.",
+    "faq_questions": [
+      2,
+      4,
+      5,
+      6
+    ]
+  },
+  "slug": "thermal-coal-supply",
+  "category": {
+    "name": "Coal Trading",
+    "href": "../index.html#division-coal",
+    "url": "https://mmdai.in/coal-trading/"
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "team": "our coal trading desk",
+  "price": {
+    "fee": "On quote",
+    "suffix": "",
+    "summary": "Priced per tonne · Quote in 1 working day [Sample]"
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "Thermal coal orders arranged"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Coal trading lead name]",
+        "reviews every quote, [role and qualification]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "related_services": [
+    {
+      "title": "Industrial coal supply",
+      "text": "Range of grades for steel, cement and manufacturing",
+      "href": "industrial-coal-supply.html"
+    },
+    {
+      "title": "Bulk coal supply",
+      "text": "Volume supply for continuous operations",
+      "href": "bulk-coal-supply.html"
+    },
+    {
+      "title": "Coal sourcing by grade and specification",
+      "text": "Sourcing tuned to your GCV, ash and moisture limits",
+      "href": "coal-sourcing-and-quality-testing.html"
+    },
+    {
+      "title": "Coal logistics coordination",
+      "text": "Movement, tracking and documentation",
+      "href": "coal-logistics-and-dispatch.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Claim input tax credit on coal purchases",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Books for a high-volume buying business",
+      "href": "bookkeeping-and-accounting.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Coal grades and GCV bands explained",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Proximate analysis: ash, moisture, volatile matter",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "GST and TCS on coal in 2026",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Writing a coal specification",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "How to check a coal consignment on delivery",
+      "meta": "6 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Thermal coal supplier in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Thermal coal supplier in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Thermal coal supplier in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Thermal coal in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "Thermal coal price per tonne",
+      "href": "#"
+    },
+    {
+      "title": "Steam coal for boilers",
+      "href": "#"
+    },
+    {
+      "title": "Coal for captive power plant",
+      "href": "#"
+    },
+    {
+      "title": "Non-coking coal supplier Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "Coal GST rate",
+      "href": "#"
+    },
+    {
+      "title": "Coal for brick kiln",
+      "href": "#"
+    }
+  ]
+}

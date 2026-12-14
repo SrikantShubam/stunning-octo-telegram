@@ -1,0 +1,882 @@
+{
+  "slug": "tds-return-filing",
+  "service": "TDS return filing",
+  "category": {
+    "name": "Taxation",
+    "href": "../index.html#division-taxation",
+    "url": "https://mmdai.in/taxation/"
+  },
+  "seo": {
+    "title": "TDS Return Filing Online: 24Q, 26Q | Ranchi, India | MMDAI",
+    "description": "File TDS returns online from anywhere in India. 24Q and 26Q are now Forms 138 and 140. Due dates, late fees and certificates, from MMDAI's Ranchi office.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Start TDS filing",
+  "team": "our tax team",
+  "price": {
+    "fee": "₹1,499",
+    "suffix": "+ GST per quarter",
+    "summary": "Per form (138 or 140) · Govt fee nil if filed on time · Filed in 2–3 working days"
+  },
+  "hero": {
+    "title": "TDS return filing",
+    "title_muted": "in Ranchi, every quarter.",
+    "promise": "We match your challans, prepare the quarterly return and file it before the due date. We fix defaults on TRACES. Your staff and vendors get their TDS certificates.",
+    "facts": [
+      [
+        "Our fee",
+        "₹1,499 <small>+ GST per quarter, per form</small>"
+      ],
+      [
+        "Government fee",
+        "Nil, if filed on time"
+      ],
+      [
+        "Time to file",
+        "2–3 working days after we get your data <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "TAN, challans, payment details, PAN of each payee"
+      ]
+    ],
+    "urgency": "TDS deducted in December must be deposited by <strong>7 January 2027</strong>. The October–December return is due by <strong>31 January 2027</strong>. Filing late costs ₹200 a day."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "TDS returns filed"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[CA name]",
+        "checks every return, ICAI no. [000000]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Do you need to deduct TDS and file returns?",
+    "intro": "Three quick questions. See what the law says for your business.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "who",
+        "legend": "1. Who is making the payments?",
+        "options": [
+          [
+            "entity",
+            "Company, firm, LLP or trust"
+          ],
+          [
+            "large",
+            "Proprietor or HUF whose turnover last year needed a tax audit (₹1 crore business, ₹50 lakh professional)"
+          ],
+          [
+            "small",
+            "Individual, proprietor or HUF below those limits"
+          ]
+        ]
+      },
+      {
+        "name": "payment",
+        "legend": "2. What do you mainly pay?",
+        "options": [
+          [
+            "salary",
+            "Salaries"
+          ],
+          [
+            "business",
+            "Contractors, rent, professional fees or commission"
+          ],
+          [
+            "property",
+            "Buying a property worth ₹50 lakh or more"
+          ],
+          [
+            "none",
+            "None of these"
+          ]
+        ]
+      },
+      {
+        "name": "limits",
+        "legend": "3. Do the payments cross the TDS limits? For example, salary above the taxable level, contractor bills over ₹1 lakh a year, fees over ₹50,000 a year or rent over ₹50,000 a month.",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "No"
+          ],
+          [
+            "unsure",
+            "Not sure"
+          ]
+        ],
+        "summary_prefix": "over the limits"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "payment": [
+            "none"
+          ]
+        },
+        "result": "no",
+        "verdict": "No TDS to deduct for now.",
+        "text": "TDS applies only to payments the law lists, such as salary, contractor bills, rent, fees and commission. Ask us if you start making any of these."
+      },
+      {
+        "when": {
+          "payment": [
+            "property"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Yes, but not through a quarterly return.",
+        "text": "The buyer deducts 1% TDS and files a one-time challan-cum-statement in Form 141 using their PAN, within 30 days from the end of the month. No TAN is needed. We can file it for you."
+      },
+      {
+        "when": {
+          "who": [
+            "small"
+          ],
+          "payment": [
+            "business"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Usually not, with two exceptions.",
+        "text": "Small individuals and HUFs need not deduct on contractor, fee or commission payments. But rent over ₹50,000 a month, or contract and professional payments over ₹50 lakh a year, need 2% TDS through Form 141. We confirm which applies."
+      },
+      {
+        "when": {
+          "limits": [
+            "no"
+          ]
+        },
+        "result": "no",
+        "verdict": "Not yet.",
+        "text": "Below the limits, no TDS is due. Keep a running total for each payee: once a payee crosses the limit in the year, you must start deducting, get a TAN and file quarterly returns."
+      },
+      {
+        "when": {
+          "limits": [
+            "unsure"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Probably, so check the totals.",
+        "text": "Each type of payment has its own limit, counted per payee for the year. Share last year's payments and we tell you free which ones need TDS."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "Yes, you must deduct TDS and file returns.",
+        "text": "You need a TAN, must deposit the TDS by the 7th of the next month, and file a return every quarter: Form 138 for salaries, Form 140 for other payments to residents."
+      }
+    ],
+    "yes_button": "Start TDS filing",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies to you.",
+    "note": "General guidance based on the Income-tax Act, 2025, not tax advice. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Filing a quarterly TDS return under the new forms, step by step",
+    "hook": "Full walkthrough",
+    "length": "14:20",
+    "image": "intro-image.webp",
+    "heading": "Watch a whole TDS return,",
+    "heading_muted": "from challan to certificate.",
+    "kicker": "MMDAI tax team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "Before you start: TAN, challans and payee PANs"
+      ],
+      [
+        "1:40",
+        "Paying TDS and reading the challan"
+      ],
+      [
+        "3:55",
+        "Preparing Form 138 or 140 in the utility"
+      ],
+      [
+        "7:10",
+        "Validating the file and fixing errors"
+      ],
+      [
+        "9:30",
+        "Uploading on the e-filing portal"
+      ],
+      [
+        "11:45",
+        "Checking defaults and downloading certificates on TRACES"
+      ]
+    ],
+    "ladder_text": "Every step of a quarterly TDS return, from challan to certificate."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents for each return",
+    "group_label": "Return type",
+    "groups": [
+      {
+        "key": "first",
+        "label": "First return",
+        "items": [
+          "TAN allotment letter, or PAN and details to apply for TAN",
+          "PAN of the business and details of the person responsible",
+          "Login for the income-tax e-filing portal, or we help you register",
+          "Digital signature, or Aadhaar-linked mobile for e-verification",
+          "Challans for all TDS paid so far",
+          "List of payments since you became liable to deduct"
+        ]
+      },
+      {
+        "key": "salary",
+        "label": "Salary (Form 138)",
+        "items": [
+          "Salary register for each month of the quarter",
+          "PAN of each employee",
+          "Tax regime each employee chose",
+          "Investment and HRA proofs, for old-regime employees",
+          "Challans for TDS paid each month",
+          "Details of joiners and leavers, with salary from previous employers"
+        ]
+      },
+      {
+        "key": "nonsalary",
+        "label": "Other payments (Form 140)",
+        "items": [
+          "List of payments: payee name, PAN, date, amount and type",
+          "Bills from contractors, landlords and professionals",
+          "Challans for TDS paid each month",
+          "Lower or nil deduction certificates received from payees",
+          "Declarations from payees claiming no deduction, if any"
+        ]
+      },
+      {
+        "key": "correction",
+        "label": "Correction or notice",
+        "items": [
+          "TAN and TRACES login",
+          "The notice, justification report or default summary",
+          "Original return acknowledgement (token number)",
+          "Correct PAN, challan or amount details",
+          "Challans for any extra tax, interest or fee paid"
+        ]
+      }
+    ],
+    "foot": "An Excel sheet or photos on WhatsApp are enough. Nothing to courier."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Free call",
+        "We confirm what you must deduct, the right forms and any past gaps."
+      ],
+      [
+        "Share the quarter's data",
+        "Send payments, salary details and challans on WhatsApp or email."
+      ],
+      [
+        "We prepare and check",
+        "We match every challan, check every PAN and validate the return file."
+      ],
+      [
+        "You approve, we file",
+        "You check the summary. We upload the return and send you the receipt."
+      ],
+      [
+        "Certificates issued",
+        "Once TRACES processes the return, we download the TDS certificates for your payees."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We handle it from challan to certificate.",
+    "heading_muted": "You send the data once a quarter.",
+    "rows": [
+      [
+        "Deduction check",
+        "We confirm which payments need TDS, at what rate, and whether any payee's lower deduction certificate applies."
+      ],
+      [
+        "Monthly reminders",
+        "We remind you before the 7th of each month and calculate the TDS to deposit, so challans are right first time."
+      ],
+      [
+        "Quarterly return",
+        "We prepare Form 138, 140, 143 or 144, validate it and file it on the e-filing portal before the due date."
+      ],
+      [
+        "Defaults and certificates",
+        "We check the processing result on TRACES, fix PAN or challan mismatches, and download Form 130 and 131 for your payees."
+      ]
+    ],
+    "not_included": [
+      "The TDS itself, and any interest or late fee due to the department",
+      "Correcting returns for past years we did not file (quoted separately)",
+      "Replies to scrutiny or penalty proceedings (separate service)",
+      "Payroll processing and salary slips"
+    ],
+    "figures": [
+      [
+        "7th",
+        "of the next month, the usual date to deposit TDS"
+      ],
+      [
+        "4",
+        "returns a year for each form you file"
+      ],
+      [
+        "₹200",
+        "late fee for each day a return is late"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "The government fee is nil if you file on time.",
+    "items": [
+      {
+        "name": "One quarter",
+        "price": "₹1,499",
+        "suffix": "+ GST",
+        "items": [
+          "One return (Form 138 or 140)",
+          "Up to 25 payees ([₹000 for each extra payee])",
+          "Certificates downloaded and shared",
+          "A quarter with both salary and vendor payments needs two forms: ₹1,499 for each"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Full year, one form",
+        "price": "₹4,999",
+        "suffix": "+ GST a year",
+        "items": [
+          "Four quarterly returns",
+          "Reminder and TDS calculation every month",
+          "Defaults on TRACES fixed",
+          "Annual salary or vendor certificates"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Full year, salary + other payments",
+        "price": "₹8,999",
+        "suffix": "+ GST a year",
+        "items": [
+          "Everything in the one-form plan",
+          "Form 138 and Form 140 every quarter",
+          "Lower deduction certificates checked",
+          "Year-end review call"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "tds-60",
+      "title": "TDS in 60 seconds",
+      "hook": "What TDS is and who deducts it",
+      "length": "0:58",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "new-forms",
+      "title": "24Q is now Form 138",
+      "hook": "The new TDS form numbers from April 2026",
+      "length": "0:50",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "due-dates",
+      "title": "The TDS calendar",
+      "hook": "Deposit by the 7th, file by the 31st",
+      "length": "0:45",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "need-tan",
+      "title": "Do you need a TAN?",
+      "hook": "And when your PAN is enough",
+      "length": "0:42",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "late-fee",
+      "title": "What a late TDS return costs",
+      "hook": "Fee, interest and penalty, added up",
+      "length": "1:02",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "certificates",
+      "title": "Form 16 is now Form 130",
+      "hook": "TDS certificates for staff and vendors",
+      "length": "0:55",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "TDS under the Income-tax Act, 2025: what changed from April 2026",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "TDS on rent: when tenants and businesses must deduct",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "TDS on contractor and professional payments, with examples",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Buying a flat over ₹50 lakh? How to file Form 141",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Reading a TRACES justification report",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Salary TDS for small employers: old or new regime",
+      "read_time": "7 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on deducting, depositing and fixing TDS, and the complete guide.",
+  "guide": {
+    "title": "Everything about TDS returns",
+    "intro": "What TDS is, who must deduct, the new forms, due dates, certificates, corrections and penalties. Tap a question to open it.",
+    "reviewed": "Reviewed by [Tax lead name, qualification] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. Form 138",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "who",
+        "label": "Who deducts, on what"
+      },
+      {
+        "key": "returns",
+        "label": "Returns and due dates"
+      },
+      {
+        "key": "certificates",
+        "label": "Certificates and corrections"
+      },
+      {
+        "key": "defaults",
+        "label": "Late fees and defaults"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-tds",
+        "label": "What is TDS?",
+        "question": "What is TDS?",
+        "topic": "basics",
+        "body": "<p>TDS, tax deducted at source, is income tax collected at the moment a payment is made. The person paying cuts a percentage from the payment, deposits it with the government and pays the rest to the recipient.</p><p>The recipient does not lose that money. The TDS shows against their PAN and counts as tax already paid when they file their income tax return. If their total tax is lower, they get a refund.</p><p>TCS, tax collected at source, works the other way: the seller collects extra tax from the buyer on certain sales, such as scrap or minerals, and deposits it.</p>",
+        "watch": "tds-60"
+      },
+      {
+        "id": "new-act",
+        "label": "What changed in April 2026",
+        "question": "What changed for TDS under the Income-tax Act, 2025?",
+        "topic": "basics",
+        "body": "<p>The Income-tax Act, 2025 and the Income-tax Rules, 2026 replaced the 1961 Act and the 1962 Rules from 1 April 2026. The basic system of deducting, depositing and filing is the same, but the section and form numbers are new.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">What</th><th scope=\"col\">Up to 31 March 2026</th><th scope=\"col\">From 1 April 2026</th></tr></thead><tbody><tr><td>TDS on salary</td><td>Section 192</td><td>Section 392</td></tr><tr><td>TDS on other payments</td><td>Sections 193–196 (194C, 194J and so on)</td><td>Section 393, with a table of payment types</td></tr><tr><td>Salary return</td><td>Form 24Q</td><td>Form 138</td></tr><tr><td>Other payments to residents</td><td>Form 26Q</td><td>Form 140</td></tr><tr><td>Payments to non-residents</td><td>Form 27Q</td><td>Form 144</td></tr><tr><td>TCS return</td><td>Form 27EQ</td><td>Form 143</td></tr><tr><td>Property, rent and contract payments by PAN</td><td>Forms 26QB, 26QC, 26QD, 26QE</td><td>Form 141</td></tr><tr><td>Salary certificate</td><td>Form 16</td><td>Form 130</td></tr><tr><td>Other TDS certificate</td><td>Form 16A</td><td>Form 131</td></tr></tbody></table></div><p class=\"key-fact\"><strong>Key fact:</strong> the date of the payment or credit decides which law applies. Anything paid or credited up to 31 March 2026, including the January–March 2026 return and its corrections, stays on the old forms. From April 2026, the new forms apply.</p>",
+        "watch": "new-forms"
+      },
+      {
+        "id": "tax-year",
+        "label": "Tax year, not FY and AY",
+        "question": "What is a tax year?",
+        "topic": "basics",
+        "body": "<p>The new Act drops the separate financial year and assessment year. It uses a single tax year, running from 1 April to 31 March. April 2026 to March 2027 is tax year 2026-27.</p><p>Challans for TDS deducted from April 2026 are tagged to tax year 2026-27. Returns and certificates for that period use the same label.</p>",
+        "watch": null
+      },
+      {
+        "id": "tan",
+        "label": "TAN",
+        "question": "What is a TAN and who needs one?",
+        "topic": "basics",
+        "body": "<p>A TAN, Tax Deduction and Collection Account Number, is a 10-character number for anyone who deducts or collects tax. It must be quoted on every TDS challan, return and certificate. Your PAN cannot be used in its place for quarterly returns.</p><p>You apply online through Protean or a TIN facilitation centre. From April 2026 the application is Form 135 (Form 134 for government offices), which replaced Form 49B. There is a small processing charge.</p><p class=\"key-fact\"><strong>Key fact:</strong> you do not need a TAN for Form 141, used by individuals for TDS on property purchases, high rent and large contract or professional payments. That form uses your PAN.</p>",
+        "watch": "need-tan"
+      },
+      {
+        "id": "who-deducts",
+        "label": "Who must deduct",
+        "question": "Who must deduct TDS?",
+        "topic": "who",
+        "body": "<p>Any person making a payment covered by the TDS rules must deduct, once the payment crosses the limit for that type. That includes:</p><ul class=\"g-list\"><li>Companies, LLPs, partnership firms, trusts and societies</li><li>Proprietors and HUFs whose turnover last year was over ₹1 crore, or receipts over ₹50 lakh for a profession (the business limit is ₹10 crore if cash receipts and payments are 5% or less of the total)</li><li>Any employer paying salary above the taxable level, whatever its size</li><li>Government offices and local bodies</li></ul><p>Smaller individuals and HUFs need not deduct on contractor, fee, commission or rent payments, with three exceptions handled by PAN through Form 141: rent over ₹50,000 a month, contract or professional payments over ₹50 lakh a year, and buying a property worth ₹50 lakh or more.</p><p class=\"inline-cta\">Unsure whether you must deduct? <a href=\"#enquire\">Send last year's payments</a> and we will mark the ones that need TDS.</p>",
+        "watch": null
+      },
+      {
+        "id": "rates",
+        "label": "Common payments and rates",
+        "question": "Which payments need TDS, and at what rate?",
+        "topic": "who",
+        "body": "<p>These are the payments most small businesses make, with the rates and limits for tax year 2026-27. Limits are counted per payee for the year unless stated.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Payment</th><th scope=\"col\">Limit</th><th scope=\"col\">Rate</th></tr></thead><tbody><tr><td>Salary</td><td>Above the taxable level for the employee</td><td>Slab rates, on estimated yearly salary</td></tr><tr><td>Contractors and sub-contractors</td><td>₹30,000 a bill, or ₹1 lakh in the year</td><td>1% to individuals and HUFs, 2% to others</td></tr><tr><td>Rent of land, building or furniture</td><td>₹50,000 a month</td><td>10%</td></tr><tr><td>Rent of plant and machinery</td><td>₹50,000 a month</td><td>2%</td></tr><tr><td>Professional fees</td><td>₹50,000 in the year</td><td>10%</td></tr><tr><td>Technical fees</td><td>₹50,000 in the year</td><td>2%</td></tr><tr><td>Commission or brokerage</td><td>₹20,000 in the year</td><td>2%</td></tr><tr><td>Fees to a company director</td><td>No limit</td><td>10%</td></tr><tr><td>Buying property (not farmland)</td><td>₹50 lakh or more</td><td>1%</td></tr></tbody></table></div><p>If the payee has no PAN, TDS is usually deducted at a higher rate, generally 20%. Payments to non-residents follow separate rules.</p>",
+        "watch": null
+      },
+      {
+        "id": "salary-tds",
+        "label": "TDS on salary",
+        "question": "How does TDS on salary work?",
+        "topic": "who",
+        "body": "<p>The employer estimates each employee's income for the whole year, works out the tax under the regime the employee has chosen, and deducts it evenly from each month's salary.</p><ul class=\"g-list\"><li>The new tax regime is the default. Employees who want the old regime must tell the employer.</li><li>Old-regime employees give proof of investments, rent and home loan interest, usually by January.</li><li>Employees who join mid-year should declare salary and TDS from their previous employer.</li></ul><p>If no employee earns above the taxable level, no salary TDS is due and no salary return is needed for that quarter.</p>",
+        "watch": null
+      },
+      {
+        "id": "property",
+        "label": "Buying property",
+        "question": "What about TDS when you buy a property?",
+        "topic": "who",
+        "body": "<p>A buyer paying ₹50 lakh or more for a flat, house or land (other than farmland) must deduct 1% of the price and deposit it. This applies to every buyer, including salaried individuals with no business.</p><ol class=\"g-steps\"><li>Fill in Form 141 online with the buyer's and seller's PAN and the property details. It is a challan and a statement in one.</li><li>Pay the TDS within 30 days from the end of the month of payment.</li><li>Download the TDS certificate from TRACES and give it to the seller.</li></ol><p>No TAN and no quarterly return are needed. Before April 2026 the same was done in Form 26QB.</p>",
+        "watch": null
+      },
+      {
+        "id": "deposit",
+        "label": "Deposit dates",
+        "question": "When must TDS be deposited?",
+        "topic": "returns",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">TDS deducted in</th><th scope=\"col\">Deposit by</th></tr></thead><tbody><tr><td>April to February</td><td>7th of the next month</td></tr><tr><td>March</td><td>30 April</td></tr><tr><td>Any month, by a government office paying without a challan</td><td>Same day</td></tr><tr><td>Form 141 payments (property, high rent, large contracts)</td><td>30 days from the end of the month</td></tr></tbody></table></div><p>Deposit online through the e-Pay Tax service on the income-tax e-filing portal or your bank's net banking. Pick the right section or payment code: the challan details must match the return exactly.</p><p class=\"key-fact\"><strong>Key fact:</strong> TDS deducted before 1 April 2026 is deposited under the 1961 Act. That is why the March 2026 deposit, due by 30 April 2026, followed the old rules.</p>",
+        "watch": "due-dates"
+      },
+      {
+        "id": "forms",
+        "label": "The quarterly forms",
+        "question": "Which TDS return form do I file?",
+        "topic": "returns",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Form from April 2026</th><th scope=\"col\">Old form</th><th scope=\"col\">Covers</th></tr></thead><tbody><tr><td>Form 138</td><td>24Q</td><td>TDS on salary</td></tr><tr><td>Form 140</td><td>26Q</td><td>TDS on other payments to residents: contractors, rent, fees, commission, interest</td></tr><tr><td>Form 144</td><td>27Q</td><td>TDS on payments to non-residents</td></tr><tr><td>Form 143</td><td>27EQ</td><td>TCS collected on sales</td></tr></tbody></table></div><p>Many businesses file two returns a quarter: Form 138 for staff and Form 140 for vendors and landlords. A quarter with no salary TDS needs no Form 138.</p><p>Returns are prepared in the free utility from Protean, checked with its validation tool, and uploaded on the income-tax e-filing portal with a digital signature or e-verification.</p>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "due-dates",
+        "label": "Return due dates",
+        "question": "What are the due dates for TDS returns?",
+        "topic": "returns",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Quarter</th><th scope=\"col\">Return due</th><th scope=\"col\">Form 131 due</th></tr></thead><tbody><tr><td>April–June</td><td>31 July</td><td>15 August</td></tr><tr><td>July–September</td><td>31 October</td><td>15 November</td></tr><tr><td>October–December</td><td>31 January</td><td>15 February</td></tr><tr><td>January–March</td><td>31 May</td><td>15 June</td></tr></tbody></table></div><p>For tax year 2026-27, the TCS return in Form 143 follows the same dates. The first returns on the new forms, for April–June 2026, were due on 31 July 2026.</p><p>The department sometimes extends a date. We track notifications and tell you if a date moves.</p>",
+        "watch": "due-dates"
+      },
+      {
+        "id": "nil-quarter",
+        "label": "Quarters with no TDS",
+        "question": "Do I file a return in a quarter with no TDS?",
+        "topic": "returns",
+        "body": "<p>A quarterly return is needed for every quarter in which you deducted tax. If you deducted nothing, there is no return to file for that form.</p><p>Keep a note of why nothing was deducted, for example that payments stayed below the limit, in case the department asks.</p>",
+        "watch": null
+      },
+      {
+        "id": "certificates",
+        "label": "Form 130 and 131",
+        "question": "What are Form 130 and Form 131?",
+        "topic": "certificates",
+        "body": "<p>These are the TDS certificates you must give to the people you deducted from. They replaced Form 16 and Form 16A from April 2026.</p><ul class=\"g-list\"><li><strong>Form 130</strong> (earlier Form 16) is the yearly salary certificate. It shows salary paid, deductions and TDS. Employees use it to file their income tax return.</li><li><strong>Form 131</strong> (earlier Form 16A) covers other payments. It is issued every quarter, within 15 days of the return's due date.</li></ul><p>Both are downloaded from TRACES after the return is processed. A certificate made outside TRACES is not valid. The salary certificate for 2025-26 was still issued as Form 16; the first Form 130s will be for tax year 2026-27, after the January–March 2027 return.</p>",
+        "watch": "certificates"
+      },
+      {
+        "id": "lower-deduction",
+        "label": "Lower deduction certificates",
+        "question": "What is a lower or nil deduction certificate?",
+        "topic": "certificates",
+        "body": "<p>If a payee's total tax for the year will be lower than the TDS on their payments, they can apply to the department for a certificate letting you deduct less, or nothing. A contractor with thin margins is a common example.</p><ol class=\"g-steps\"><li>The payee applies on TRACES in Form 128 (earlier Form 13), under section 395 of the new Act.</li><li>The assessing officer issues a certificate for a set rate, amount and period.</li><li>You check the certificate on TRACES, deduct at the lower rate and quote the certificate number in your return.</li></ol><p>Once the certificate's amount is used up or it expires, the normal rate applies again. Separately, some individuals with income below the taxable level can give a self-declaration (Form 121, earlier 15G or 15H) for interest and similar payments.</p>",
+        "watch": null
+      },
+      {
+        "id": "corrections",
+        "label": "Correcting a return",
+        "question": "How do you correct a TDS return?",
+        "topic": "certificates",
+        "body": "<p>Mistakes are common: a wrong PAN, a challan tagged to the wrong quarter, a missed payee. They are fixed by filing a correction statement for the original return.</p><ol class=\"g-steps\"><li>Download the consolidated file for the return from TRACES.</li><li>Make the changes in the return utility: add or edit payees, fix PANs, link the right challans.</li><li>Validate and upload the correction. Some changes, such as PAN fixes and challan linking, can be done online on TRACES.</li></ol><p>Corrections for periods up to March 2026 are made on the old forms. The law limits how far back you can correct: under the 1961 Act, from April 2025, no correction is allowed more than six years after the end of the year in which the original return was due.</p>",
+        "watch": null
+      },
+      {
+        "id": "traces",
+        "label": "Defaults on TRACES",
+        "question": "What are defaults on TRACES, and how do you clear them?",
+        "topic": "defaults",
+        "body": "<p>TRACES is the department's TDS reconciliation system. After it processes your return, it lists any defaults and may send a notice demanding payment.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Default</th><th scope=\"col\">Usual cause</th><th scope=\"col\">How it is cleared</th></tr></thead><tbody><tr><td>Short payment</td><td>Challan missing, too small or wrongly tagged</td><td>Link the right challan, or pay the gap and file a correction</td></tr><tr><td>Short deduction</td><td>Wrong rate, or PAN invalid so a higher rate applied</td><td>Fix the PAN or rate in a correction, or pay the difference</td></tr><tr><td>Interest on late deduction or payment</td><td>Deducted or deposited after the due date</td><td>Pay the interest and add the challan in a correction</td></tr><tr><td>Late filing fee</td><td>Return filed after the due date</td><td>Pay the fee and add the challan in a correction</td></tr></tbody></table></div><p>The justification report on TRACES shows each default line by line. Clearing defaults quickly also stops your payees' TDS from going missing in their tax statement.</p>",
+        "watch": null
+      },
+      {
+        "id": "late-fee",
+        "label": "Late fee",
+        "question": "What is the late fee for a TDS return?",
+        "topic": "defaults",
+        "body": "<p>A return filed after the due date attracts a fee of <strong>₹200 for every day</strong> of delay, until it is filed. The total cannot be more than the TDS in that return. Under the 2025 Act this is section 427; it was section 234E before.</p><p>The fee must be paid before or with the return. If it is not, TRACES raises a demand for it after processing.</p><p class=\"key-fact\"><strong>Key fact:</strong> a return 90 days late on ₹50,000 of TDS costs ₹18,000 in fees alone.</p>",
+        "watch": "late-fee"
+      },
+      {
+        "id": "interest",
+        "label": "Interest",
+        "question": "What interest applies to late TDS?",
+        "topic": "defaults",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Situation</th><th scope=\"col\">Interest</th><th scope=\"col\">Period</th></tr></thead><tbody><tr><td>Tax not deducted when due</td><td>1% a month or part of a month</td><td>From the date it should have been deducted to the date it is deducted</td></tr><tr><td>Tax deducted but deposited late</td><td>1.5% a month or part of a month</td><td>From the date of deduction to the date of deposit</td></tr></tbody></table></div><p>Part of a month counts as a full month. Depositing on the 8th instead of the 7th can mean two months' interest, counted from the date of deduction. Under the 2025 Act this is section 398; it was section 201(1A) before.</p>",
+        "watch": null
+      },
+      {
+        "id": "penalty",
+        "label": "Penalties",
+        "question": "What penalties apply for TDS defaults?",
+        "topic": "defaults",
+        "body": "<ul class=\"g-list\"><li><strong>Return not filed, or wrong details:</strong> a penalty of ₹10,000 to ₹1 lakh, on top of the late fee (section 461, earlier 271H). It is not levied if the TDS, fee and interest are paid and the return is filed within one month of the due date.</li><li><strong>Tax not deducted or not deposited:</strong> a penalty up to the amount of the tax, and the tax itself must still be paid with interest.</li><li><strong>Expense disallowed:</strong> if you fail to deduct or deposit, part of the payment may be disallowed as a business expense, raising your own income tax.</li><li><strong>No TAN, or no PAN quoted:</strong> a penalty of ₹10,000 each.</li></ul><p>Holding back deducted tax for a long time can also lead to prosecution. In practice, most small businesses only face fees and interest, and they are avoidable.</p>",
+        "watch": "late-fee"
+      },
+      {
+        "id": "diy",
+        "label": "Can I do it myself?",
+        "question": "Can I file TDS returns myself?",
+        "topic": "returns",
+        "body": "<p>Yes. The return utility is free and the e-filing portal is open to every deductor. The common problems are challans tagged to the wrong section or quarter, PANs with a typing error, a payee missed out, and forgetting the new form numbers and payment codes from April 2026.</p><p>Each mistake turns into a default notice a few weeks later, and fixing it needs a correction. Most businesses with more than a few payees find it cheaper to have the returns prepared by someone who files them every quarter.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for TDS returns?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>Monthly reminders.</strong> We work out the TDS before the 7th so challans are right the first time.</li><li><strong>PANs and challans matched first.</strong> This is the main cause of default notices.</li><li><strong>Certificates downloaded.</strong> Your staff and vendors get Form 130 and 131 from TRACES.</li><li><strong>One person to call.</strong> Our office is on Argora-Kathal More Road, Ranchi, and we file for clients across India.</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Quarter-end checklist",
+        "question": "Checklist before each quarterly return",
+        "topic": "returns",
+        "body": "<ul class=\"g-list\"><li>TAN and e-filing login working</li><li>All challans for the quarter, with the right section or payment code</li><li>Full list of payments, with each payee's PAN checked</li><li>Lower deduction certificates and payee declarations on file</li><li>For salary: tax regime and proofs for each employee</li><li>Any interest or late fee already paid</li><li>Digital signature or e-verification ready</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Is there a government fee to file a TDS return?",
+      "No. Filing on time is free. A late fee of ₹200 a day applies only if you file after the due date."
+    ],
+    [
+      "What are the TDS return due dates?",
+      "31 July, 31 October, 31 January and 31 May, for the four quarters ending June, September, December and March."
+    ],
+    [
+      "Is Form 24Q still used?",
+      "Only for periods up to March 2026, including corrections. From April 2026, salary TDS is reported in Form 138, and Form 26Q is replaced by Form 140."
+    ],
+    [
+      "Do I need a TAN to deduct TDS?",
+      "Yes, for quarterly returns. You do not need one to deduct TDS on buying property or paying high rent as an individual: those use Form 141 with your PAN."
+    ],
+    [
+      "I deducted TDS but filed the return late. What now?",
+      "Pay the late fee and any interest, then file. If you do it within a month of the due date, the separate penalty is not levied."
+    ],
+    [
+      "My vendor says his TDS is not showing. Why?",
+      "Usually the return was not filed, his PAN was wrong, or the challan was not linked. A correction fixes it, and the TDS then appears in his tax statement."
+    ],
+    [
+      "Can I deduct TDS at a lower rate if the payee asks?",
+      "Only if the payee shows a lower or nil deduction certificate issued by the department, and only within its limits and dates."
+    ],
+    [
+      "When do employees get Form 130?",
+      "After the year ends and the January–March return is processed. It replaced Form 16 from tax year 2026-27."
+    ],
+    [
+      "Can MMDAI fix past returns filed by someone else?",
+      "Yes. We download the processed returns from TRACES, find the defaults and file corrections. We quote a fee after seeing the notices."
+    ],
+    [
+      "Do I need to file a return if I deducted no TDS in a quarter?",
+      "No return is due for that quarter. Keep a note of why nothing was deducted, in case the department asks."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "GST return filing",
+      "text": "Monthly and quarterly returns, filed on time",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for TDS, GST and ITR",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "GST registration",
+      "text": "Get your GSTIN, with queries handled",
+      "href": "gst-registration-improved.html"
+    },
+    {
+      "title": "Private limited company registration",
+      "text": "Incorporate your company",
+      "href": "private-limited-company-registration.html"
+    },
+    {
+      "title": "Udyam registration",
+      "text": "MSME registration for small businesses",
+      "href": "udyam-registration.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "TDS rate chart for tax year 2026-27",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Old and new TDS form numbers, side by side",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "How to apply for a TAN",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "How to download Form 130 and 131 from TRACES",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Replying to a TDS default notice",
+      "meta": "6 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "TDS return filing in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "TDS return filing in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "TDS consultant in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Form 138 due date",
+      "href": "#"
+    },
+    {
+      "title": "Form 140 for contractor payments",
+      "href": "#"
+    },
+    {
+      "title": "TDS on rent above ₹50,000",
+      "href": "#"
+    },
+    {
+      "title": "TDS on property purchase, Form 141",
+      "href": "#"
+    },
+    {
+      "title": "Late fee for TDS return",
+      "href": "#"
+    },
+    {
+      "title": "TDS correction on TRACES",
+      "href": "#"
+    },
+    {
+      "title": "Form 16 new number",
+      "href": "#"
+    },
+    {
+      "title": "TAN application",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Get your TDS returns filed on time.",
+    "text": "Tell us a little about your business. Our Ranchi tax team calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your TDS filing",
+    "sub": "Your name and number. Our Ranchi tax team calls you within one working day.",
+    "business_types": [
+      [
+        "proprietor",
+        "Proprietor"
+      ],
+      [
+        "partnership",
+        "Partnership"
+      ],
+      [
+        "llp",
+        "LLP"
+      ],
+      [
+        "company",
+        "Company"
+      ],
+      [
+        "other",
+        "Trust or other"
+      ]
+    ],
+    "service_options": [
+      "Quarterly TDS returns",
+      "TDS correction or notice",
+      "TDS on property purchase (Form 141)",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Defaults on TRACES included",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your salary and payment data, and when it is deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about TDS",
+    "sub": "Answers about TDS returns. A person takes over when needed.",
+    "faq_questions": [
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+}

@@ -1,0 +1,913 @@
+{
+  "slug": "mutual-fund-investment",
+  "service": "Mutual fund investment",
+  "category": {
+    "name": "Financial Services",
+    "href": "../index.html#division-financial",
+    "url": "https://mmdai.in/financial-services/"
+  },
+  "seo": {
+    "title": "Mutual Fund Distributor in Ranchi | MMDAI",
+    "description": "Understand mutual funds, complete KYC and open a folio with our Ranchi team, serving all India. Mutual fund investments are subject to market risks.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Book a call",
+  "team": "our financial services team",
+  "price": {
+    "fee": "No separate fee",
+    "suffix": "",
+    "summary": "Our commission is built into regular-plan costs, which you pay. Shown in writing."
+  },
+  "hero": {
+    "title": "Mutual fund investment",
+    "title_muted": "in Ranchi, explained plainly.",
+    "promise": "We complete your KYC, explain the categories, costs and tax, and set up your folio. You decide what to buy. We do not promise returns.",
+    "facts": [
+      [
+        "Our fee",
+        "No separate fee <small>commission shown in writing</small>"
+      ],
+      [
+        "KYC check",
+        "Same day if documents are ready <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "Folio and first investment",
+        "1–3 working days <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "PAN, Aadhaar, bank proof, nominee details"
+      ]
+    ],
+    "urgency": "Mutual fund investments are subject to market risks, read all scheme related documents carefully. Our commission is built into regular-plan costs, which you pay, and we show the amount in writing."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "investors onboarded"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Lead name]",
+        "reviews every client file, [qualification], [AMFI ARN-000000]"
+      ]
+    ],
+    "note": "Replace with your real figures and registrations.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Which steps apply to you?",
+    "intro": "Three quick questions to see which KYC and account steps you need. This is not advice on what to buy.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "investor",
+        "legend": "1. Who will hold the investment?",
+        "options": [
+          [
+            "resident",
+            "Myself, resident in India"
+          ],
+          [
+            "nri",
+            "I am an NRI"
+          ],
+          [
+            "minor",
+            "My child (a minor)"
+          ],
+          [
+            "huf-company",
+            "An HUF or a company"
+          ]
+        ]
+      },
+      {
+        "name": "kyc",
+        "legend": "2. Is your KYC already done?",
+        "options": [
+          [
+            "yes",
+            "Yes, validated"
+          ],
+          [
+            "no",
+            "No, or not done"
+          ],
+          [
+            "unsure",
+            "Not sure"
+          ]
+        ],
+        "summary_prefix": "KYC"
+      },
+      {
+        "name": "mode",
+        "legend": "3. How do you plan to invest?",
+        "options": [
+          [
+            "lump",
+            "One amount"
+          ],
+          [
+            "sip",
+            "Monthly SIP"
+          ],
+          [
+            "unsure",
+            "Not decided"
+          ]
+        ],
+        "summary_prefix": "investing"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "investor": [
+            "nri"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "A few extra steps apply to NRIs.",
+        "text": "You invest through an NRE or NRO account and give overseas address proof and FATCA details. Some fund houses do not accept residents of the US or Canada. We confirm the options on a call."
+      },
+      {
+        "when": {
+          "investor": [
+            "minor"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "A guardian runs a minor's folio.",
+        "text": "You need the child's birth certificate and PAN, plus the guardian's KYC. The child must redo KYC at 18."
+      },
+      {
+        "when": {
+          "investor": [
+            "huf-company"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Entity folios need constitution papers.",
+        "text": "An HUF or company needs its PAN, constitution documents, signatory KYC and a resolution or authority letter. We list exactly what is needed."
+      },
+      {
+        "when": {
+          "kyc": [
+            "yes"
+          ],
+          "mode": [
+            "sip"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Your KYC is in place.",
+        "text": "We confirm your KYC status on the KRA records, explain the categories, and set up the bank mandate for your SIP."
+      },
+      {
+        "when": {
+          "kyc": [
+            "yes"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Your KYC is in place.",
+        "text": "You can open a folio with any fund house. We confirm your KYC status on the KRA records and then explain the categories before you decide."
+      },
+      {
+        "when": {
+          "kyc": [
+            "no"
+          ],
+          "mode": [
+            "sip"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Start with KYC, then the SIP mandate.",
+        "text": "Most resident individuals can finish eKYC with an Aadhaar OTP. We do it with you, open your folio and help with the bank mandate."
+      },
+      {
+        "when": {
+          "kyc": [
+            "no"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Start with KYC.",
+        "text": "Most resident individuals can finish eKYC with an Aadhaar OTP. We do it with you and then open your folio."
+      },
+      {
+        "when": {
+          "mode": [
+            "sip"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "We will check your KYC first.",
+        "text": "We look up your PAN on the KRA records at the start of the call. If it is validated, we go straight to the folio and the SIP mandate."
+      },
+      {
+        "result": "maybe",
+        "verdict": "We will check your KYC first.",
+        "text": "We look up your PAN on the KRA records at the start of the call. If it is validated, we go straight to the folio.",
+        "when": {}
+      }
+    ],
+    "yes_button": "Book a call",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see which steps apply.",
+    "note": "General information, not investment advice. We do not recommend schemes. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+  },
+  "video": {
+    "key": "mf-walkthrough",
+    "title": "Mutual funds from KYC to your first folio",
+    "hook": "Full walkthrough",
+    "length": "11:20",
+    "image": "divisions/financial-services.webp",
+    "heading": "See how it works,",
+    "heading_muted": "from KYC to statement.",
+    "kicker": "MMDAI financial services team · Explainer",
+    "cta_lead": "Want help with KYC and your folio?",
+    "chapters": [
+      [
+        "0:00",
+        "What a mutual fund is, and its risks"
+      ],
+      [
+        "2:10",
+        "KYC and the KRA status"
+      ],
+      [
+        "4:30",
+        "Direct and regular plans"
+      ],
+      [
+        "6:40",
+        "Expense ratio and exit load"
+      ],
+      [
+        "8:20",
+        "Reading the risk-o-meter and factsheet"
+      ],
+      [
+        "10:00",
+        "Your folio and statements"
+      ]
+    ],
+    "ladder_text": "From KYC to your first statement, in six short parts."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "KYC documents by investor type",
+    "group_label": "Investor type",
+    "groups": [
+      {
+        "key": "resident",
+        "label": "Resident individual",
+        "items": [
+          "PAN card (linked to Aadhaar)",
+          "Aadhaar, with the mobile number linked to it",
+          "Cancelled cheque or bank statement in your name",
+          "Passport-size photograph",
+          "Nominee details: name, relationship, date of birth, address"
+        ]
+      },
+      {
+        "key": "nri",
+        "label": "NRI",
+        "items": [
+          "PAN card",
+          "Passport and visa or OCI card where relevant",
+          "Overseas address proof and Indian address proof",
+          "NRE or NRO bank account proof",
+          "FATCA and tax-residency declaration",
+          "Nominee details"
+        ]
+      },
+      {
+        "key": "minor",
+        "label": "Minor",
+        "items": [
+          "Child's birth certificate and PAN",
+          "Parent's or guardian's PAN, Aadhaar and KYC",
+          "Proof of relationship, such as the birth certificate naming the parent",
+          "Bank proof of the minor with the guardian, or of the guardian",
+          "Nominee details, if any"
+        ]
+      },
+      {
+        "key": "huf-company",
+        "label": "HUF or company",
+        "items": [
+          "PAN of the HUF or company",
+          "HUF declaration or company incorporation papers and MOA and AOA",
+          "KYC of the Karta or of each authorised signatory",
+          "Board resolution or authority letter",
+          "Bank proof in the entity's name"
+        ]
+      }
+    ],
+    "foot": "Photos or scans on WhatsApp are enough to begin. Original signatures are needed only where the fund house asks."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You approve every one.",
+    "items": [
+      [
+        "Free call",
+        "We understand your goal, time frame and comfort with loss."
+      ],
+      [
+        "KYC check",
+        "We look up your KYC status and finish it if needed."
+      ],
+      [
+        "Understand the options",
+        "We explain categories, costs, tax and the risk-o-meter. You read the scheme documents."
+      ],
+      [
+        "You decide and apply",
+        "You choose. We help you fill the application."
+      ],
+      [
+        "Folio and statements",
+        "You invest from your own bank account and get your folio details."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "KYC, folio and explanation, handled.",
+    "heading_muted": "The decision stays with you.",
+    "rows": [
+      [
+        "KYC and folio",
+        "We check your KYC status, complete it if needed, and open your folio."
+      ],
+      [
+        "Plain-English explanation",
+        "Categories, direct and regular plans, expense ratio, exit load, tax and the risk-o-meter."
+      ],
+      [
+        "Nomination and mandates",
+        "We help you name a nominee and set up your bank details correctly."
+      ],
+      [
+        "Statements and service",
+        "Help with statements, address or bank changes, and redemptions. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+      ]
+    ],
+    "not_included": [
+      "Naming or recommending a scheme to buy",
+      "Fee-based investment advice (needs a SEBI Registered Investment Adviser)",
+      "Tax advice or tax filing (see our income tax return filing service)"
+    ],
+    "figures": [
+      [
+        "₹0",
+        "separate fee to you; our commission is built into regular-plan costs"
+      ],
+      [
+        "6",
+        "levels on the SEBI risk-o-meter"
+      ],
+      [
+        "1",
+        "KYC, valid across SEBI-registered intermediaries"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick how to start.",
+    "heading_muted": "No separate fee. Our commission is built into regular-plan costs, which you pay, and is shown in writing before you invest.",
+    "items": [
+      {
+        "name": "KYC and folio",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "KYC check and completion",
+          "Folio opening",
+          "Nominee set-up"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Guided start",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Everything in KYC and folio",
+          "Plain-English explanation of categories, costs and tax",
+          "Help to apply for the scheme you choose",
+          "Commission shown in writing"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Review what you hold",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Reading your CAS statement",
+          "Explanation of each holding's category, cost and risk-o-meter",
+          "Fee-based advice is separate and needs an RIA",
+          "Any switch or sale is your decision"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "mf-60",
+      "title": "Mutual funds in 60 seconds",
+      "hook": "What they are and what can go wrong",
+      "length": "0:58",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "kyc-3",
+      "title": "KYC in 3 steps",
+      "hook": "PAN, Aadhaar and your KRA status",
+      "length": "0:48",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "riskometer",
+      "title": "Reading the risk-o-meter",
+      "hook": "Six levels, in plain words",
+      "length": "0:50",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "direct-reg",
+      "title": "Direct or regular plan?",
+      "hook": "What the commission is and who pays it",
+      "length": "1:02",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "exit-expense",
+      "title": "Expense ratio and exit load",
+      "hook": "Two costs to read before you invest",
+      "length": "0:55",
+      "image": "intro-image.webp"
+    },
+    {
+      "key": "kyc-steps",
+      "title": "Your folio, step by step",
+      "hook": "From KYC to first statement",
+      "length": "0:45",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Direct or regular plan: what is the real difference?",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to read a mutual fund factsheet",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Capital gains on mutual funds in FY 2026–27",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Why a nominee matters for your folio",
+      "read_time": "4 min read",
+      "href": "#"
+    },
+    {
+      "title": "What is a consolidated account statement (CAS)?",
+      "read_time": "4 min read",
+      "href": "#"
+    },
+    {
+      "title": "NRI mutual fund investment: the rules in short",
+      "read_time": "6 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on costs, tax and reading fund documents, and the complete guide.",
+  "guide": {
+    "title": "Everything about investing in mutual funds",
+    "intro": "What a mutual fund is, the risks, KYC, plans, costs, tax and how to invest. Tap a question to open it. Mutual fund investments are subject to market risks, read all scheme related documents carefully.",
+    "reviewed": "Reviewed by [Lead name, qualification, registration] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. exit load",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics and risk"
+      },
+      {
+        "key": "kyc",
+        "label": "KYC and documents"
+      },
+      {
+        "key": "plans",
+        "label": "Plans and costs"
+      },
+      {
+        "key": "tax",
+        "label": "Tax"
+      },
+      {
+        "key": "invest",
+        "label": "Investing"
+      },
+      {
+        "key": "who",
+        "label": "Who can invest"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-mf",
+        "label": "What is a mutual fund?",
+        "question": "What is a mutual fund?",
+        "topic": "basics",
+        "body": "<p>A mutual fund pools money from many investors and invests it in shares, bonds or other securities, according to the scheme's stated objective. A fund house, called an asset management company (AMC), runs it. A trustee body oversees the AMC, and SEBI regulates the whole structure.</p><p>When you invest, you buy units. The price of a unit is the net asset value (NAV), which is calculated at the end of each business day. The value of your units goes up and down with the market value of what the scheme holds.</p><p class=\"key-fact\"><strong>Key fact:</strong> Mutual fund investments are subject to market risks, read all scheme related documents carefully.</p>",
+        "watch": "mf-60"
+      },
+      {
+        "id": "risk",
+        "label": "Risks",
+        "question": "Is investing in mutual funds risky?",
+        "topic": "basics",
+        "body": "<p>Yes. Every mutual fund scheme carries risk, and the amount can differ widely between schemes. Your units can be worth less than you paid, and no return is promised or guaranteed by the fund house, by SEBI or by us.</p><p>The risk depends on what the scheme holds. Equity schemes move with share prices. Debt schemes are affected by interest rates and the credit quality of the issuers. Hybrid schemes mix both.</p><p>Past performance does not indicate future results. Read the scheme information document, key information memorandum and factsheet before you invest.</p>",
+        "watch": null
+      },
+      {
+        "id": "riskometer",
+        "label": "Risk-o-meter",
+        "question": "What is the risk-o-meter?",
+        "topic": "basics",
+        "body": "<p>SEBI requires every scheme to show a risk-o-meter on its documents and advertisements. It has six levels:</p><ul class=\"g-list\"><li>Low</li><li>Low to moderate</li><li>Moderate</li><li>Moderately high</li><li>High</li><li>Very high</li></ul><p>The fund house assigns the level using SEBI's method and reviews it every month. Investors should also check the risk-o-meter of the scheme's benchmark. The level describes the scheme's risk, not what it will earn.</p>",
+        "watch": "riskometer"
+      },
+      {
+        "id": "categories",
+        "label": "Fund categories",
+        "question": "What are the main types of mutual fund?",
+        "topic": "basics",
+        "body": "<p>SEBI groups schemes into categories so that schemes with the same name hold similar kinds of assets. In plain terms:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Group</th><th scope=\"col\">What it mainly holds</th><th scope=\"col\">Typical points to consider</th></tr></thead><tbody><tr><td>Equity</td><td>Shares of listed companies</td><td>Can swing sharply in the short term; usually considered for long periods</td></tr><tr><td>Debt</td><td>Bonds, government securities, money-market instruments</td><td>Affected by interest-rate moves and issuer quality; the risk level varies by scheme</td></tr><tr><td>Hybrid</td><td>A mix of equity and debt</td><td>Risk depends on the mix, which differs by scheme</td></tr><tr><td>Solution-oriented</td><td>Retirement or children's schemes with a lock-in</td><td>Money is locked in for the period stated</td></tr><tr><td>Index funds and ETFs</td><td>A market index, copied as closely as possible</td><td>Follow the index up and down; usually lower cost</td></tr></tbody></table></div><p>Which category suits you depends on your goal, time frame and comfort with loss. We help you understand the categories. We do not name schemes to buy.</p>",
+        "watch": null
+      },
+      {
+        "id": "kyc",
+        "label": "KYC",
+        "question": "What is KYC for mutual funds?",
+        "topic": "kyc",
+        "body": "<p>KYC (know your customer) is the identity check every investor must complete before investing. You need a PAN, proof of address and, for most people, Aadhaar-based verification.</p><p>Your KYC is recorded with a KYC registration agency (KRA) and, for many people, also with CKYC. Once your KYC is complete and validated, it works across SEBI-registered intermediaries. You do not repeat it for each fund house.</p><p>Limits can apply to investors who have done only OTP-based eKYC without a full KYC. KYC rules change from time to time, so we confirm the position that applies on the day you apply.</p><p class=\"key-fact\"><strong>Key fact:</strong> Your KYC status shows as validated, registered or on hold. Only a validated status lets you invest freely. We check it before anything else.</p>",
+        "watch": "kyc-steps"
+      },
+      {
+        "id": "kyc-process",
+        "label": "KYC steps",
+        "question": "How do you complete KYC and open a folio?",
+        "topic": "kyc",
+        "body": "<ol class=\"g-steps\"><li><strong>Check your status.</strong> We look up your PAN on the KRA records to see whether KYC already exists.</li><li><strong>Complete KYC if needed.</strong> Most resident individuals can do eKYC with an Aadhaar OTP, a photo and a signature. Others use paper or in-person verification.</li><li><strong>Fill the application.</strong> It covers your PAN, bank account, nominee and FATCA/CRS tax-residency declaration.</li><li><strong>Get a folio.</strong> The fund house or its registrar creates a folio number, which is your account for that fund house.</li><li><strong>Invest.</strong> You pay from your own bank account. Money from a third party is not accepted.</li></ol>",
+        "watch": null
+      },
+      {
+        "id": "direct-regular",
+        "label": "Direct and regular plans",
+        "question": "What is the difference between direct and regular plans?",
+        "topic": "plans",
+        "body": "<p>Every scheme has two kinds of plan. A <strong>direct plan</strong> is bought straight from the fund house with no distributor. It has no distribution commission, so its expense ratio is lower.</p><p>A <strong>regular plan</strong> is bought through a distributor, such as an AMFI-registered mutual fund distributor. The fund house pays the distributor a commission out of the scheme's expenses, so the regular plan's expense ratio is higher.</p><p class=\"key-fact\"><strong>Key fact:</strong> MMDAI is a mutual fund distributor [AMFI ARN-000000]. The fund house pays us a commission on regular plans. It is built into the plan's expense ratio, so you bear it, and we show the amount in writing. We earn nothing on direct plans, which you can buy from the fund house yourself. We offer only the fund houses we are empanelled with, not every fund house or scheme in the market. A distributor cannot charge you an advisory fee. Fee-based advice needs SEBI Investment Adviser registration, which is a separate service.</p><p>Both plans of a scheme hold the same portfolio. You can choose either, and you can switch later, though a switch can have tax and exit-load effects.</p>",
+        "watch": null
+      },
+      {
+        "id": "expense-ratio",
+        "label": "Expense ratio",
+        "question": "What is the expense ratio?",
+        "topic": "plans",
+        "body": "<p>The expense ratio, or total expense ratio (TER), is the yearly cost of running the scheme, shown as a percentage of the money in it. It is deducted from the NAV every day, so you never see a bill.</p><p>SEBI sets upper limits on the TER. The current limit for each scheme and plan is in the scheme's factsheet and on the fund house's website.</p><p>A lower cost keeps more of the gross result with you. It does not tell you how a scheme will perform, and it should not be the only thing you look at.</p>",
+        "watch": null
+      },
+      {
+        "id": "exit-load",
+        "label": "Exit load",
+        "question": "What is an exit load?",
+        "topic": "plans",
+        "body": "<p>An exit load is a fee charged when you redeem units within a stated period after buying them. It is a percentage of the amount redeemed and is deducted before you receive the money.</p><p>The period and percentage differ by scheme, and many schemes have none. Check the scheme document. In a SIP, each instalment has its own exit-load clock.</p><p>Exit load is separate from tax. Both can apply to the same redemption.</p>",
+        "watch": null
+      },
+      {
+        "id": "tax",
+        "label": "Taxation",
+        "question": "How are mutual fund gains taxed?",
+        "topic": "tax",
+        "body": "<p>Tax depends on the type of fund and how long you hold it. The rates below apply to resident individuals for FY 2026–27, the first year under the Income-tax Act, 2025. The Act renumbers the sections but, for these gains, the rates stayed the same as before.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Fund type</th><th scope=\"col\">Holding period</th><th scope=\"col\">How the gain is taxed</th></tr></thead><tbody><tr><td>Equity-oriented (at least 65% in equity)</td><td>12 months or less</td><td>20% short-term capital gains tax</td></tr><tr><td>Equity-oriented</td><td>More than 12 months</td><td>12.5% on gains above ₹1.25 lakh in a financial year</td></tr><tr><td>Debt-oriented, units bought on or after 1 April 2023</td><td>Any period</td><td>Added to your income and taxed at your slab rate</td></tr><tr><td>Other funds, such as some hybrids and gold or international funds</td><td>Depends on the fund</td><td>Rules depend on the share of equity and the fund's structure; we check each case</td></tr></tbody></table></div><p>Add cess and surcharge where they apply. Dividends (IDCW) are taxed as income at your slab rate. For non-residents, tax is deducted at source. Tax rules change often, so confirm with your chartered accountant before acting.</p><p class=\"inline-cta\">Need your capital gains reported correctly? <a href=\"#enquire\">Talk to our financial services team</a>, it is free.</p>",
+        "watch": null
+      },
+      {
+        "id": "sip-lumpsum",
+        "label": "Lump sum or SIP",
+        "question": "What is the difference between a lump sum and a SIP?",
+        "topic": "invest",
+        "body": "<p>A <strong>lump sum</strong> is a single investment of a larger amount. A <strong>systematic investment plan (SIP)</strong> invests a fixed amount at a fixed interval, usually monthly, directly from your bank account.</p><p>A SIP spreads your purchases over time, so you buy at different prices. It does not remove risk and it does not guarantee a gain. It is mainly a way to invest regularly from income. See our SIP page for how it works.</p>",
+        "watch": null
+      },
+      {
+        "id": "how-to-invest",
+        "label": "How to invest",
+        "question": "How do I start investing in a mutual fund through MMDAI?",
+        "topic": "invest",
+        "body": "<ol class=\"g-steps\"><li>Book a free call. We understand your goal, time frame and comfort with loss.</li><li>We check your KYC and complete it if needed.</li><li>We explain the categories and the risk-o-meter, and give you the scheme documents for any scheme you consider.</li><li>You decide. Nothing is filed until you approve it.</li><li>You invest from your own bank account and receive your folio details and statements from the fund house.</li></ol><p>We do not tell you which fund to buy or promise any result.</p>",
+        "watch": "mf-60"
+      },
+      {
+        "id": "nomination",
+        "label": "Nomination",
+        "question": "Do I need a nominee?",
+        "topic": "invest",
+        "body": "<p>A nominee is the person who can claim your units if you die. SEBI rules say nomination for single-holder mutual fund folios opened on or after 1 September 2026 is required unless you formally opt out in the way the fund house allows. Joint folios can stay without a nominee.</p><p>Opting out can make things harder for your family later. We recommend naming a nominee, and you can change it at any time.</p><p class=\"key-fact\"><strong>Key fact:</strong> A nominee is a trustee for the legal heirs. A will or the law of succession decides who finally owns the units.</p>",
+        "watch": null
+      },
+      {
+        "id": "redeem",
+        "label": "Redemption",
+        "question": "How do I withdraw my money?",
+        "topic": "invest",
+        "body": "<p>You place a redemption request with the fund house, online or through us. Units are sold at the NAV of the day the request is accepted. Most schemes pay out within one to three working days, and the scheme document gives the exact time.</p><p>Before you sell, check the exit load and the tax effect. You can also take regular payments out through a systematic withdrawal plan (SWP) or move money between schemes of the same fund house through a systematic transfer plan (STP).</p>",
+        "watch": null
+      },
+      {
+        "id": "stp-swp",
+        "label": "STP and SWP",
+        "question": "What are STP and SWP?",
+        "topic": "invest",
+        "body": "<p>A <strong>systematic transfer plan (STP)</strong> moves a fixed amount at set intervals from one scheme of a fund house to another. People often use it to move a lump sum gradually.</p><p>A <strong>systematic withdrawal plan (SWP)</strong> pays out a fixed amount at set intervals from a scheme. People use it for regular income.</p><p>Each transfer or withdrawal is a redemption, so exit load and tax can apply every time.</p>",
+        "watch": null
+      },
+      {
+        "id": "documents",
+        "label": "Documents",
+        "question": "What documents do I need?",
+        "topic": "kyc",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Investor</th><th scope=\"col\">Main documents</th></tr></thead><tbody><tr><td>Resident individual</td><td>PAN, Aadhaar, bank proof, passport photo, nominee details</td></tr><tr><td>NRI</td><td>PAN, passport, overseas and Indian address proof, NRE or NRO account proof, visa or OCI/PIO card where relevant, FATCA details</td></tr><tr><td>Minor</td><td>Minor's birth certificate and PAN, guardian's PAN and KYC, proof of the guardian's relationship, bank proof</td></tr><tr><td>HUF or company</td><td>PAN of the HUF or company, constitution papers, authorised signatories' KYC, resolution, bank proof</td></tr></tbody></table></div><p>Scans or photos are enough to begin. Your bank account must be in your own name, or in the name of the minor and guardian for a minor's folio.</p>",
+        "watch": null
+      },
+      {
+        "id": "nri",
+        "label": "NRIs",
+        "question": "Can an NRI invest in mutual funds in India?",
+        "topic": "who",
+        "body": "<p>Yes, in most cases. An NRI invests through an NRE or NRO account, completes KYC with overseas address proof and gives FATCA/CRS details.</p><p>Some fund houses do not accept investors who live in the United States or Canada, so the choice of fund house can be limited. Tax is deducted at source on an NRI's gains, and the rates differ from a resident's. Ask us about the rules for your country.</p>",
+        "watch": null
+      },
+      {
+        "id": "minor",
+        "label": "Minors",
+        "question": "Can I invest for my child?",
+        "topic": "who",
+        "body": "<p>Yes. A minor's folio is held in the child's name and run by a parent or legal guardian. The minor's PAN and the guardian's KYC are needed, and the money must come from the guardian's or the child's own account.</p><p>When the child turns 18, the folio is converted to an adult folio and the child must complete KYC again. Until then, the child cannot operate it.</p>",
+        "watch": null
+      },
+      {
+        "id": "existing",
+        "label": "Existing holdings",
+        "question": "Can you review funds I already hold?",
+        "topic": "who",
+        "body": "<p>Yes. A review lets us explain what each scheme is, its category, what it costs and its risk-o-meter. We use your consolidated account statement (CAS), which you can get free from the depositories or the registrars.</p><p>We do not tell you to buy, sell or switch a scheme. Any change is your decision. For advice on your holdings, a SEBI Registered Investment Adviser is the right person.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI?",
+        "topic": "invest",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> Our office is on Argora-Kathal More Road.</li><li><strong>Plain explanations.</strong> Categories, costs, tax and risk, without jargon.</li><li><strong>Commission disclosed.</strong> It is built into regular-plan costs, which you pay. We show the amount in writing before you invest.</li><li><strong>No product pushing.</strong> We explain. You decide.</li><li><strong>Paperwork handled.</strong> KYC, folio, nomination and statements.</li></ul><p>Registrations: [AMFI ARN-000000], [NISM Series V-A certificate no.]. We offer only the fund houses we are empanelled with. Mutual fund distribution is subject to AMFI and SEBI rules.</p><p>MMDAI is not a SEBI Registered Investment Adviser. For advice on your own plan, consult one. We will never ask you to move provident or pension money, or sell you insurance or an annuity.</p><p>If you have a complaint, write to us first. You can also file it on SEBI's SCORES portal (scores.sebi.gov.in).</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Checklist",
+        "question": "Final checklist before you invest",
+        "topic": "kyc",
+        "body": "<ul class=\"g-list\"><li>PAN, linked to Aadhaar</li><li>Aadhaar-linked mobile number</li><li>Bank account in your own name</li><li>Nominee details</li><li>A clear goal and time frame</li><li>An emergency fund kept apart from investments</li><li>Health and term life cover, if people depend on your income</li><li>The scheme documents and the risk-o-meter of any scheme you consider</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Is there a fee for investing through MMDAI?",
+      "No separate fee. Our commission is built into regular-plan costs, which you pay. We show the amount in writing. Direct plans have no commission. You can buy them from the fund house yourself, and we explain how."
+    ],
+    [
+      "Will you tell me which fund to buy?",
+      "No. We explain categories, costs, tax and risk. The choice is yours. Fee-based advice on schemes needs a SEBI Registered Investment Adviser."
+    ],
+    [
+      "Can I lose money in a mutual fund?",
+      "Yes. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+    ],
+    [
+      "Do I need a demat account?",
+      "Not for a regular mutual fund folio. Units are held in a folio with the fund house. Exchange-traded funds are bought and held in a demat account."
+    ],
+    [
+      "What is the minimum amount to start?",
+      "It differs by scheme and fund house. Many allow small amounts to begin, and the scheme document gives the minimum."
+    ],
+    [
+      "Is my KYC valid for every fund house?",
+      "Yes, once it is validated on the KRA records, it works across SEBI-registered intermediaries."
+    ],
+    [
+      "Can I invest from someone else's bank account?",
+      "No. Payments must come from your own bank account, or the minor's or the guardian's in a minor's case."
+    ],
+    [
+      "How long does it take to get my money after redemption?",
+      "Usually one to three working days. The scheme document gives the exact time."
+    ],
+    [
+      "Do I pay tax on mutual fund gains?",
+      "Yes, when you sell units at a gain. The rate depends on the fund type and how long you held it. See the tax chapter in the guide."
+    ],
+    [
+      "Can an NRI invest through you?",
+      "Yes, through an NRE or NRO account with the right KYC and FATCA details. Some fund houses do not accept residents of the US or Canada."
+    ],
+    [
+      "What if I have a complaint?",
+      "If you have a complaint, write to us first. You can also file it on SEBI's SCORES portal (scores.sebi.gov.in). MMDAI is not a SEBI Registered Investment Adviser. For advice on your own plan, consult one."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "SIP investment",
+      "text": "Invest a fixed amount every month",
+      "href": "sip-investment.html"
+    },
+    {
+      "title": "Retirement planning",
+      "text": "Understand EPF, PPF, NPS and mutual funds, and set up accounts",
+      "href": "retirement-planning.html"
+    },
+    {
+      "title": "Portfolio management services (PMS)",
+      "text": "Access to SEBI-registered portfolio managers for eligible investors",
+      "href": "portfolio-management-services.html"
+    },
+    {
+      "title": "Alternative investment funds (AIF)",
+      "text": "Learn how AIFs work and whether you are eligible",
+      "href": "alternative-investment-funds.html"
+    },
+    {
+      "title": "Demat account opening",
+      "text": "Hold shares and bonds in your name",
+      "href": "demat-account-opening.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Direct vs regular plan, with an example",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "How to read a factsheet",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Debt fund taxation, in plain words",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Mutual fund KYC: KRA and CKYC",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "What is an STP and when is it used?",
+      "meta": "4 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Mutual fund investment in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Mutual fund distributor in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Mutual fund KYC online",
+      "href": "#"
+    },
+    {
+      "title": "Direct vs regular plan",
+      "href": "#"
+    },
+    {
+      "title": "Mutual fund for NRI",
+      "href": "#"
+    },
+    {
+      "title": "Mutual fund folio number",
+      "href": "#"
+    },
+    {
+      "title": "Mutual fund nominee update",
+      "href": "#"
+    },
+    {
+      "title": "Check KYC status by PAN",
+      "href": "#"
+    },
+    {
+      "title": "Mutual fund in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Mutual fund in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "Exit load meaning",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start with a free call.",
+    "text": "Tell us a little about yourself. Our Ranchi financial services team calls you back within one working day. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+  },
+  "form": {
+    "title": "Book a mutual fund call",
+    "sub": "Your name and number. Our Ranchi financial services team calls you within one working day.",
+    "business_types": [
+      [
+        "resident",
+        "Resident individual"
+      ],
+      [
+        "nri",
+        "NRI"
+      ],
+      [
+        "minor",
+        "Minor (through a guardian)"
+      ],
+      [
+        "huf-company",
+        "HUF or company"
+      ],
+      [
+        "not-sure",
+        "Not sure yet"
+      ]
+    ],
+    "service_options": [
+      "KYC and folio",
+      "Guided start",
+      "Review what I hold",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Commission disclosed in writing",
+      "No fund is pushed"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about mutual funds",
+    "sub": "Answers about mutual fund basics. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      5
+    ]
+  }
+}

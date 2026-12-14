@@ -1,0 +1,883 @@
+{
+  "slug": "retirement-planning",
+  "service": "Retirement planning",
+  "category": {
+    "name": "Financial Services",
+    "href": "../index.html#division-financial",
+    "url": "https://mmdai.in/financial-services/"
+  },
+  "seo": {
+    "title": "Retirement Planning Support in Ranchi | MMDAI",
+    "description": "Understand EPF, PPF, NPS and mutual funds and get accounts set up by our Ranchi team, serving India. Education, not advice. Subject to market risks.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Book a call",
+  "team": "our financial services team",
+  "price": {
+    "fee": "Free first call",
+    "suffix": "",
+    "summary": "Investing through us: no separate fee. Our commission is built into regular-plan costs, which you pay, and is shown in writing."
+  },
+  "hero": {
+    "title": "Retirement planning",
+    "title_muted": "in Ranchi: understand your options.",
+    "promise": "We explain EPF, PPF, NPS and mutual funds in plain words and help you set up the accounts you choose. We do not give investment advice or promise returns.",
+    "facts": [
+      [
+        "First call",
+        "Free"
+      ],
+      [
+        "Investing through us",
+        "No separate fee <small>commission shown in writing</small>"
+      ],
+      [
+        "Personal advice",
+        "Not offered. MMDAI is not a SEBI Registered Investment Adviser"
+      ],
+      [
+        "You will need",
+        "A rough list of what you hold"
+      ]
+    ],
+    "urgency": "Any plan rests on assumptions about inflation and lifespan, and no return is guaranteed. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "retirement plans discussed"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Lead name]",
+        "reviews every client file, [qualification], [AMFI ARN-000000]"
+      ]
+    ],
+    "note": "Replace with your real figures and registrations.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Which retirement accounts apply to you?",
+    "intro": "Three quick questions to see which schemes are open to you and what to sort out first. This is not advice on what to buy.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "age",
+        "legend": "1. Your age",
+        "options": [
+          [
+            "u35",
+            "Under 35"
+          ],
+          [
+            "35-45",
+            "35 to 45"
+          ],
+          [
+            "46-55",
+            "46 to 55"
+          ],
+          [
+            "o55",
+            "Over 55"
+          ]
+        ],
+        "summary_prefix": "age"
+      },
+      {
+        "name": "work",
+        "legend": "2. How do you earn?",
+        "options": [
+          [
+            "salaried",
+            "Salaried"
+          ],
+          [
+            "self",
+            "Self-employed, business or professional"
+          ],
+          [
+            "retired",
+            "Retired"
+          ]
+        ],
+        "summary_prefix": "work"
+      },
+      {
+        "name": "have",
+        "legend": "3. Which do you already have?",
+        "options": [
+          [
+            "epf",
+            "EPF or an employer pension"
+          ],
+          [
+            "nps-ppf",
+            "NPS or PPF"
+          ],
+          [
+            "none",
+            "None of these"
+          ]
+        ],
+        "summary_prefix": "existing accounts"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "work": [
+            "retired"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Common questions after retiring.",
+        "text": "People who have retired often ask about regular income, medical cover, nominations and a reserve. We explain how pensions, SCSS, annuities and SWPs work in plain words. The choice is yours, or a SEBI Registered Investment Adviser's if you want advice."
+      },
+      {
+        "when": {
+          "work": [
+            "self"
+          ],
+          "have": [
+            "none"
+          ]
+        },
+        "result": "yes",
+        "verdict": "No employer fund: these accounts are open to you.",
+        "text": "If you have no EPF, NPS and PPF are open to you, and mutual funds can add to them. We explain each and help you open them."
+      },
+      {
+        "when": {
+          "work": [
+            "self"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Check what you already hold.",
+        "text": "NPS, PPF, mutual funds and any EPF from earlier jobs can sit side by side. We explain how each works and help with set-up."
+      },
+      {
+        "when": {
+          "age": [
+            "o55"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Over 55: options we can explain.",
+        "text": "People at this age often think about how long money must last, a reserve for the early years and income options. We explain how each option works. For advice on your own plan, an RIA is the right person."
+      },
+      {
+        "when": {
+          "work": [
+            "salaried"
+          ],
+          "have": [
+            "none"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Check your EPF first.",
+        "text": "If you are salaried you probably have an EPF account under a UAN. We help you check it, and explain NPS and PPF as additions."
+      },
+      {
+        "when": {
+          "age": [
+            "u35"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Starting early.",
+        "text": "Starting early lets smaller regular amounts do more. We explain SIPs, step-ups and the schemes open to you."
+      },
+      {
+        "result": "yes",
+        "verdict": "We explain, you decide.",
+        "text": "On the call we go through EPF, PPF, NPS and mutual funds alongside what you hold. We do not recommend schemes.",
+        "when": {}
+      }
+    ],
+    "yes_button": "Book a call",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies.",
+    "note": "General information, not investment advice. We do not recommend schemes. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+  },
+  "video": {
+    "key": "rp-explained",
+    "title": "Retirement planning: from expenses to income",
+    "hook": "Full explainer",
+    "length": "11:05",
+    "image": "divisions/financial-services.webp",
+    "heading": "Plan your retirement,",
+    "heading_muted": "one step at a time.",
+    "kicker": "MMDAI financial services team · Explainer",
+    "cta_lead": "Want help setting up accounts?",
+    "chapters": [
+      [
+        "0:00",
+        "What a retirement plan is"
+      ],
+      [
+        "1:40",
+        "What affects how much people need"
+      ],
+      [
+        "3:30",
+        "EPF, PPF and NPS"
+      ],
+      [
+        "6:00",
+        "Mutual funds, SIP and SWP"
+      ],
+      [
+        "8:10",
+        "Tax and insurance"
+      ],
+      [
+        "9:50",
+        "What to do this month"
+      ]
+    ],
+    "ladder_text": "From your expenses to the accounts you may use."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "What to bring, by stage",
+    "group_label": "Your stage",
+    "groups": [
+      {
+        "key": "salaried",
+        "label": "Salaried",
+        "items": [
+          "Last three salary slips",
+          "EPF passbook or UAN details",
+          "NPS PRAN, if you have one",
+          "Statements of mutual funds, FDs and other savings",
+          "Health and life insurance policies",
+          "Details of loans and EMIs"
+        ]
+      },
+      {
+        "key": "self-employed",
+        "label": "Self-employed or business owner",
+        "items": [
+          "Last two years' ITR and computation",
+          "Bank statements of the last six months",
+          "PPF or NPS details, if any",
+          "Business loan and personal loan details",
+          "Investment and insurance statements"
+        ]
+      },
+      {
+        "key": "professional",
+        "label": "Professional",
+        "items": [
+          "Last two years' ITR",
+          "Details of any pension or provident fund",
+          "PPF, NPS and mutual fund statements",
+          "Insurance policies and loan details"
+        ]
+      },
+      {
+        "key": "near-retirement",
+        "label": "Within 5 years of retiring",
+        "items": [
+          "Estimate of monthly expenses after retirement",
+          "EPF, NPS and PPF statements",
+          "Pension (EPS) details, if any",
+          "All investment and insurance statements",
+          "Loans still to be paid"
+        ]
+      },
+      {
+        "key": "retired",
+        "label": "Already retired",
+        "items": [
+          "Pension statements and annuity details",
+          "Bank, FD and savings statements",
+          "Mutual fund statements",
+          "Health and life insurance policies",
+          "Nominee details for every account"
+        ]
+      }
+    ],
+    "foot": "Photos or scans on WhatsApp are enough. A rough list is fine for the first call."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You decide each one.",
+    "items": [
+      [
+        "Free call",
+        "We understand what you hold and what you want to know."
+      ],
+      [
+        "Your questions",
+        "You share what you hold. We explain how each option works."
+      ],
+      [
+        "Options explained",
+        "We explain EPF, PPF, NPS, mutual funds and annuities in plain words."
+      ],
+      [
+        "You decide",
+        "You choose what to do, and we help set up accounts and SIPs."
+      ],
+      [
+        "Yearly check-in",
+        "We check nominations and account details once a year and after major life events."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "A plan from your numbers.",
+    "heading_muted": "The decisions stay with you.",
+    "rows": [
+      [
+        "Worked example",
+        "A generic example of how expenses, inflation and years of income interact. It is not a plan for you and assumes no return."
+      ],
+      [
+        "Plain-English explanation",
+        "EPF, PPF, NPS, annuities, mutual funds, SIP and SWP, with tax points."
+      ],
+      [
+        "Set-up help",
+        "KYC, mutual fund folio, SIP and nominee. For NPS we explain the process and point you to the official eNPS route."
+      ],
+      [
+        "Yearly check-in",
+        "A call to check that nominations and account details are up to date. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+      ]
+    ],
+    "not_included": [
+      "Naming or recommending a scheme to buy",
+      "Calculating your retirement corpus, an asset mix, or a written plan (MMDAI is not a SEBI Registered Investment Adviser)",
+      "Tax filing (see our income tax return filing service)",
+      "Insurance or annuities. We do not sell them."
+    ],
+    "figures": [
+      [
+        "8.25%",
+        "EPF interest rate declared for 2025–26"
+      ],
+      [
+        "7.1%",
+        "PPF rate for October to December 2026, reset every quarter"
+      ],
+      [
+        "80%",
+        "maximum NPS lump sum for non-government subscribers at exit"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick how to start.",
+    "heading_muted": "The first call is free. No separate fee if you invest through us.",
+    "items": [
+      {
+        "name": "Retirement conversation",
+        "price": "Free",
+        "suffix": "",
+        "items": [
+          "One call on your questions and what you hold",
+          "Explanation of EPF, PPF, NPS and mutual funds",
+          "No obligation"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Set up and invest",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Mutual fund KYC, folio, SIP and nominee",
+          "Commission shown in writing",
+          "Yearly check-in"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Nominations check",
+        "price": "Free",
+        "suffix": "",
+        "items": [
+          "Check nominees on EPF, PPF, NPS, bank accounts and funds",
+          "How to update each one",
+          "No obligation"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "rp-60",
+      "title": "Retirement in 60 seconds",
+      "hook": "The five questions of a plan",
+      "length": "0:58",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "nps-rules",
+      "title": "NPS exit rules",
+      "hook": "What changed in December 2025",
+      "length": "0:55",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "epf-ppf",
+      "title": "EPF or PPF?",
+      "hook": "How they differ",
+      "length": "0:50",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "how-much",
+      "title": "How much do you need?",
+      "hook": "Expenses, inflation and years",
+      "length": "1:00",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "swp-income",
+      "title": "Income in retirement",
+      "hook": "SWP and its limits",
+      "length": "0:52",
+      "image": "divisions/broking.webp"
+    },
+    {
+      "key": "health-first",
+      "title": "Health cover first",
+      "hook": "Why it comes before investing",
+      "length": "0:45",
+      "image": "intro-image.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "What affects how much people need in retirement",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "NPS exit rules after December 2025",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "EPF, EPS and your pension",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "PPF: rules and limits",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "SWP and annuity compared",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Retirement planning for business owners",
+      "read_time": "6 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on NPS, EPF, PPF and drawing an income, and the complete guide.",
+  "guide": {
+    "title": "Everything about retirement planning",
+    "intro": "How to estimate what you need, the schemes open to you, tax, insurance and drawing an income. Tap a question to open it. Mutual fund investments are subject to market risks, read all scheme related documents carefully.",
+    "reviewed": "Reviewed by [Lead name, qualification, registration] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. NPS",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "schemes",
+        "label": "EPF, PPF, NPS and funds"
+      },
+      {
+        "key": "drawdown",
+        "label": "Income and tax"
+      },
+      {
+        "key": "protection",
+        "label": "Insurance and safety"
+      },
+      {
+        "key": "who",
+        "label": "For your situation"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is",
+        "label": "What is retirement planning?",
+        "question": "What is retirement planning?",
+        "topic": "basics",
+        "body": "<p>Retirement planning is thinking about how you will live after you stop earning: your expenses, your savings, government schemes such as EPF, PPF and NPS, and the risks that can upset a plan, such as inflation, illness and living longer than expected.</p><p>Any plan rests on assumptions about inflation, returns and lifespan. Assumptions can be wrong, so plans are usually reviewed at least once a year.</p><p class=\"key-fact\"><strong>Key fact:</strong> MMDAI explains your options and sets up accounts. We do not advise on your plan or promise returns. MMDAI is not a SEBI Registered Investment Adviser. For advice on your own plan, consult one.</p>",
+        "watch": "rp-60"
+      },
+      {
+        "id": "start",
+        "label": "When to start",
+        "question": "When should I start?",
+        "topic": "basics",
+        "body": "<p>As early as you can. Time lets small, regular amounts do more of the work, and it lets you take less risk later. Starting late is still better than not starting, but you will need to save more each month or retire later.</p><p>A first step at any age is to write down your monthly expenses and how long you expect to work.</p>",
+        "watch": null
+      },
+      {
+        "id": "how-much",
+        "label": "How much is enough",
+        "question": "How do I estimate how much I need?",
+        "topic": "basics",
+        "body": "<ol class=\"g-steps\"><li>List your monthly expenses today: food, utilities, medical, travel, family support.</li><li>Decide your retirement age and how many years you expect to live after it. Plan for a long life, since many people live into their late 80s.</li><li>Allow for inflation. Prices keep rising, so the same expenses cost more at retirement than today.</li><li>Subtract steady income you expect, such as a pension or rent.</li><li>The balance has to come from savings. Divide it over the years to retirement to see what to save each month.</li></ol><p>This is a way to think about it, not a plan for you. We do not calculate your corpus or assume a return, since none is guaranteed. For a plan built on your own numbers, consult a SEBI Registered Investment Adviser.</p>",
+        "watch": null
+      },
+      {
+        "id": "risks",
+        "label": "Risks",
+        "question": "What are the main risks to a retirement plan?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>Inflation:</strong> raises your costs every year.</li><li><strong>Longevity:</strong> your money must last as long as you do.</li><li><strong>Medical costs:</strong> rising, and not fully covered by savings.</li><li><strong>Market risk:</strong> investments in equity or debt can lose value.</li><li><strong>Sequence risk:</strong> a big fall early in retirement hurts more than one later.</li><li><strong>Dependants:</strong> children or parents who may need support.</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "epf",
+        "label": "EPF",
+        "question": "What is the EPF and how does it help?",
+        "topic": "schemes",
+        "body": "<p>The Employees' Provident Fund (EPF) is a retirement scheme for salaried employees of establishments covered by the EPFO. The employee and employer each contribute a share of basic pay. The government sets the interest rate each year, and it was 8.25% for 2025–26.</p><p>Part of the employer's share goes to the Employees' Pension Scheme (EPS), which can give a monthly pension after the stated service and age. Check your passbook and UAN regularly, and keep your KYC and nominee updated.</p><p>Rules on withdrawal and pension change from time to time, so check the EPFO's current rules before you act.</p>",
+        "watch": null
+      },
+      {
+        "id": "ppf",
+        "label": "PPF",
+        "question": "What is the PPF?",
+        "topic": "schemes",
+        "body": "<p>The Public Provident Fund (PPF) is a government savings scheme open to residents, run through banks and post offices. The account runs for 15 years and can be extended in blocks of five. You can put in between ₹500 and ₹1.5 lakh a year.</p><p>The government sets the interest rate each quarter. It was 7.1% for October to December 2026 and may change. Partial withdrawals and loans are allowed on conditions. People with no EPF, including the self-employed, can use PPF.</p>",
+        "watch": null
+      },
+      {
+        "id": "nps",
+        "label": "NPS",
+        "question": "What is the National Pension System (NPS)?",
+        "topic": "schemes",
+        "body": "<p>The NPS is a voluntary pension scheme regulated by PFRDA and open to Indian citizens. You contribute to a Tier I pension account, choose how it is invested within PFRDA's rules, and receive benefits at retirement. Tier II is a flexible savings account with no lock-in.</p><p>Contributions made by an employer, and an extra deduction for your own contribution under the old tax regime, can reduce tax. The rules for deductions depend on the tax regime you choose, and the section numbers changed under the Income-tax Act, 2025. Confirm with your chartered accountant.</p><p>In December 2025, PFRDA changed the exit rules for non-government subscribers. At exit, up to 80% of the corpus can be taken as a lump sum, with at least 20% used to buy an annuity. Smaller corpuses can be taken in full. The exit age limit was raised to 85. Government subscribers have separate rules.</p><p>MMDAI does not open NPS accounts. We explain how NPS works and point you to the official eNPS route or a registered point of presence.</p>",
+        "watch": "nps-rules"
+      },
+      {
+        "id": "annuity",
+        "label": "Annuities",
+        "question": "What is an annuity?",
+        "topic": "schemes",
+        "body": "<p>An annuity is a contract with an insurer or pension fund in which you pay a lump sum and receive a regular payment, for life or for a set period. It gives a steady income, but the money cannot usually be taken back, and the payment is taxable as income.</p><p>NPS requires part of the corpus to go into an annuity. The rate and terms differ between providers, so compare them before buying.</p>",
+        "watch": null
+      },
+      {
+        "id": "mf",
+        "label": "Mutual funds in retirement",
+        "question": "Can mutual funds be part of a retirement plan?",
+        "topic": "schemes",
+        "body": "<p>Yes. Many people use SIPs during their working years and systematic withdrawal plans (SWPs) afterwards. A mix of equity and debt schemes can suit different stages, and the right mix depends on your age, needs and comfort with risk. SEBI also has solution-oriented retirement schemes with a lock-in.</p><p>Mutual fund investments are subject to market risks, read all scheme related documents carefully. We explain the options. We do not name schemes to buy.</p>",
+        "watch": null
+      },
+      {
+        "id": "swp",
+        "label": "Drawing an income",
+        "question": "How do I take regular income from savings?",
+        "topic": "drawdown",
+        "body": "<p>Common ways are annuities, interest from fixed-income instruments such as the Senior Citizens' Savings Scheme, and systematic withdrawal plans from mutual funds. Each has trade-offs between certainty, flexibility, tax and inflation.</p><p>An SWP is not guaranteed. If you withdraw more than the scheme earns, the capital falls. Many people keep some money in a safe, easy-to-reach form to cover a few years of expenses, so they do not have to sell in a falling market.</p>",
+        "watch": null
+      },
+      {
+        "id": "tax",
+        "label": "Tax",
+        "question": "How are retirement savings taxed?",
+        "topic": "drawdown",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Item</th><th scope=\"col\">Tax point</th></tr></thead><tbody><tr><td>EPF</td><td>Rules differ for contributions, interest and withdrawals. Interest on contributions above a limit is taxable</td></tr><tr><td>PPF</td><td>Interest and maturity are tax-exempt under current rules</td></tr><tr><td>NPS</td><td>Deduction rules depend on the tax regime. Annuity income is taxable. Tax on the lump sum depends on the exit rules in force</td></tr><tr><td>Mutual funds</td><td>Equity: 20% short term, 12.5% long term above ₹1.25 lakh a year. Debt funds bought after 1 April 2023: slab rate</td></tr><tr><td>Annuity or pension</td><td>Taxed as income at your slab rate</td></tr></tbody></table></div><p>The Income-tax Act, 2025 replaced the 1961 Act from 1 April 2026. Rates here are those for FY 2026–27 for residents. Confirm with your chartered accountant before acting.</p><p class=\"inline-cta\">Need your retirement income taxed correctly? <a href=\"#enquire\">Talk to our financial services team</a>, it is free.</p>",
+        "watch": null
+      },
+      {
+        "id": "insurance",
+        "label": "Insurance",
+        "question": "Do I need insurance before saving for retirement?",
+        "topic": "protection",
+        "body": "<p>Health insurance is commonly the first cover people look at. A medical bill can use up years of savings. If others depend on your income, term life cover protects them while you save.</p><p>An emergency fund, commonly set at around six months of expenses, keeps you from breaking long-term investments in a crisis. Insurance is separate from our services, and we do not sell it.</p>",
+        "watch": null
+      },
+      {
+        "id": "emergency",
+        "label": "Emergency fund",
+        "question": "Why an emergency fund first?",
+        "topic": "protection",
+        "body": "<p>Because retirement money should not be touched for emergencies. Keep a separate fund in a savings or liquid form, sized to your expenses and job stability. Self-employed people often keep more, since income is less regular.</p>",
+        "watch": null
+      },
+      {
+        "id": "business",
+        "label": "Business owners",
+        "question": "I own a business. How do I plan?",
+        "topic": "who",
+        "body": "<p>You have no employer EPF, so retirement saving depends on you. Many owners rely on the business to fund retirement. That is a risk if the business is sold or closed late or at a low value.</p><p>Savings outside the business reduce that risk. NPS and PPF are open to you, and mutual funds can add to them. Tax questions about taking money out of the business go to our Taxation division.</p>",
+        "watch": null
+      },
+      {
+        "id": "late",
+        "label": "Starting late",
+        "question": "What if I am close to retirement?",
+        "topic": "who",
+        "body": "<p>People close to retirement often think about four things: an accurate list of expenses, how long the money must last, a reserve for the first few years, and which income sources to draw on. Some also consider working a little longer or reducing costs.</p><p>At this stage protecting what you have matters as much as growing it. A call helps us explain how each option works. For advice on your own plan, consult a SEBI Registered Investment Adviser.</p>",
+        "watch": null
+      },
+      {
+        "id": "retired",
+        "label": "Already retired",
+        "question": "What if I have already retired?",
+        "topic": "who",
+        "body": "<p>We explain the options for regular income, such as pensions, the Senior Citizens' Savings Scheme, annuities and SWPs, and help with nominations and statements. You choose. For advice on your own plan, consult a SEBI Registered Investment Adviser.</p>",
+        "watch": null
+      },
+      {
+        "id": "nominee",
+        "label": "Nominations and will",
+        "question": "What about nominations and a will?",
+        "topic": "protection",
+        "body": "<p>Check that nominees are up to date on EPF, PPF, NPS, bank accounts, mutual funds and insurance. For mutual funds, SEBI rules require a nominee on single-holder folios opened on or after 1 September 2026, unless you formally opt out.</p><p>A nominee is a trustee for the heirs. A will states who finally receives your assets. Consider writing one with a lawyer.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for retirement planning?",
+        "topic": "who",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> Our office is on Argora-Kathal More Road.</li><li><strong>Plain explanations.</strong> We start from your questions and what you hold.</li><li><strong>Clear about our role.</strong> We explain and help you set up. We do not promise returns or name schemes to buy.</li><li><strong>Commission disclosed in writing.</strong> No separate fee for mutual fund distribution. Our commission is built into regular-plan costs, which you pay.</li></ul><p>Registrations: [AMFI ARN-000000], [NISM Series V-A certificate no.]. We offer only the fund houses we are empanelled with.</p><p>MMDAI is not a SEBI Registered Investment Adviser. For advice on your own plan, consult one. We will never ask you to move provident or pension money, or sell you insurance or an annuity.</p><p>If you have a complaint, write to us first. You can also file it on SEBI's SCORES portal (scores.sebi.gov.in).</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Checklist",
+        "question": "Final checklist before a retirement call",
+        "topic": "who",
+        "body": "<ul class=\"g-list\"><li>Monthly expenses, as best you know them</li><li>Your planned retirement age</li><li>EPF passbook or UAN, NPS PRAN, PPF account details</li><li>Mutual fund and other investment statements</li><li>Health and life insurance policies</li><li>Loans and the EMIs due</li><li>Nominee details for each account</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Do you charge for retirement planning?",
+      "The first call is free. If you invest in mutual funds through us there is no separate fee: our commission is built into regular-plan costs, which you pay, and we show it in writing. MMDAI does not offer fee-based plans, because it is not a SEBI Registered Investment Adviser."
+    ],
+    [
+      "Will you tell me which scheme to buy?",
+      "No. We explain the options. The choice is yours."
+    ],
+    [
+      "Is NPS better than PPF?",
+      "Neither is better in every case. They differ in risk, lock-in, tax and how you take money out. We explain both."
+    ],
+    [
+      "What was the EPF interest rate?",
+      "8.25% for 2025–26, as declared. The rate is set each year."
+    ],
+    [
+      "How much should I save each month?",
+      "That depends on your expenses, age, retirement age and assumptions nobody can guarantee. We explain the factors. For a figure built on your own numbers, consult a SEBI Registered Investment Adviser."
+    ],
+    [
+      "Can I withdraw all my NPS at retirement?",
+      "Non-government subscribers can take up to 80% as a lump sum, with at least 20% in an annuity, and small corpuses in full. Check PFRDA's current rules."
+    ],
+    [
+      "I run a business. Is a business enough for retirement?",
+      "Relying only on the business is a concentration risk, because its value can fall or it may be hard to sell. Think about savings outside it too."
+    ],
+    [
+      "Are returns guaranteed?",
+      "No. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+    ],
+    [
+      "Do I need insurance first?",
+      "Many people look at health cover first, and term cover if others depend on their income. Insurance is separate from our services, and we do not sell it."
+    ],
+    [
+      "I am already retired. Can you help?",
+      "Yes. We explain options for regular income and help with nominations and statements. You choose."
+    ],
+    [
+      "What if I have a complaint?",
+      "If you have a complaint, write to us first. You can also file it on SEBI's SCORES portal (scores.sebi.gov.in). MMDAI is not a SEBI Registered Investment Adviser. For advice on your own plan, consult one."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Mutual fund investment",
+      "text": "Open a folio and start investing, with KYC handled",
+      "href": "mutual-fund-investment.html"
+    },
+    {
+      "title": "SIP investment",
+      "text": "Invest a fixed amount every month",
+      "href": "sip-investment.html"
+    },
+    {
+      "title": "Portfolio management services (PMS)",
+      "text": "Access to SEBI-registered portfolio managers for eligible investors",
+      "href": "portfolio-management-services.html"
+    },
+    {
+      "title": "Alternative investment funds (AIF)",
+      "text": "Access to private equity, venture capital and other funds for eligible investors",
+      "href": "alternative-investment-funds.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "Demat account opening",
+      "text": "Hold shares and bonds in your name",
+      "href": "demat-account-opening.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "How much do I need to retire?",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "NPS Tier I and Tier II",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "EPF withdrawal rules in plain words",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "SWP vs annuity",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Health insurance before investing",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Retirement planning in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "NPS in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Retirement planning in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Retirement planning in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Retirement planning in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "How much to retire",
+      "href": "#"
+    },
+    {
+      "title": "NPS withdrawal rules",
+      "href": "#"
+    },
+    {
+      "title": "PPF vs NPS",
+      "href": "#"
+    },
+    {
+      "title": "EPF pension",
+      "href": "#"
+    },
+    {
+      "title": "Retirement planning for business owners",
+      "href": "#"
+    },
+    {
+      "title": "SWP for retirement",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start with a free call.",
+    "text": "Tell us a little about yourself. Our Ranchi financial services team calls you back within one working day. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+  },
+  "form": {
+    "title": "Book a retirement planning call",
+    "sub": "Your name and number. Our Ranchi financial services team calls you within one working day.",
+    "business_types": [
+      [
+        "salaried",
+        "Salaried"
+      ],
+      [
+        "self-employed",
+        "Self-employed or business owner"
+      ],
+      [
+        "professional",
+        "Professional (doctor, CA, lawyer and others)"
+      ],
+      [
+        "near-retirement",
+        "Within 5 years of retiring"
+      ],
+      [
+        "retired",
+        "Already retired"
+      ]
+    ],
+    "service_options": [
+      "Retirement conversation",
+      "Set up and invest",
+      "Nominations check",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Commission disclosed in writing",
+      "No scheme is pushed"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about retirement",
+    "sub": "Answers about retirement planning basics. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      7
+    ]
+  }
+}

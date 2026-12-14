@@ -8,8 +8,8 @@
     "url": "https://mmdai.in/taxation/"
   },
   "seo": {
-    "title": "GST Registration in Ranchi: Process, Documents, Fees | MMDAI (improved)",
-    "description": "Check if you need GST, see the documents for your business type, and register with MMDAI's Ranchi tax team. Plus short videos and a complete guide to GST registration.",
+    "title": "GST Registration Online in India | Ranchi Office | MMDAI",
+    "description": "Apply for GST registration online from anywhere in India. See if you need it, the documents by business type, and get your GSTIN via MMDAI's Ranchi office.",
     "noindex": true
   },
   "sample_note": "<strong>Design sample: improved after the UX review.</strong> Proof figures and the document policy are placeholders. <a href=\"compare.html\">Compare side by side</a> · <a href=\"gst-registration.html\">Original</a>",
@@ -35,14 +35,14 @@
       ],
       [
         "Time to GSTIN",
-        "3–7 working days <em class=\"m-sample\">Sample</em>"
+        "3–7 working days if no queries <em class=\"m-sample\">Sample</em>"
       ],
       [
         "You will need",
         "PAN, Aadhaar, address proof, bank proof"
       ]
     ],
-    "urgency": "Crossed the turnover limit? You have <strong>30 days</strong> to apply. Registering late means paying tax on past sales, plus a penalty."
+    "urgency": "Crossed the turnover limit? You have <strong>30 days</strong> to apply. Registering late means paying tax on past sales, plus a penalty. Already past 30 days? Apply now and <a href=\"#enquire\">call us</a>: we tell you what you owe and how to fix it."
   },
   "proof": {
     "items": [
@@ -167,7 +167,7 @@
         },
         "result": "maybe",
         "verdict": "Probably not yet, but check soon.",
-        "text": "For goods alone the general limit is ₹40 lakh, but a few states use a lower limit. We confirm Jharkhand's limit and when you will cross it."
+        "text": "For goods alone the limit in Jharkhand is ₹40 lakh, so you have room. Keep a running total each month. We tell you when you will cross it."
       },
       {
         "when": {
@@ -267,7 +267,8 @@
           "PAN, Aadhaar and photo of designated partners",
           "Authorisation for the signing partner",
           "Proof of business address, plus rent agreement and NOC if rented",
-          "Cancelled cheque or statement in the LLP's name"
+          "Cancelled cheque or statement in the LLP's name",
+          "Digital signature certificate (DSC) of the signatory [DSC fee: ₹000, not included]"
         ]
       },
       {
@@ -279,11 +280,12 @@
           "PAN, Aadhaar and photo of each director",
           "Board resolution naming the signatory",
           "Proof of business address, plus rent agreement and NOC if rented",
-          "Cancelled cheque or statement in the company's name"
+          "Cancelled cheque or statement in the company's name",
+          "Digital signature certificate (DSC) of the signatory [DSC fee: ₹000, not included]"
         ]
       }
     ],
-    "foot": "Photos or scans on WhatsApp are enough. Nothing to courier."
+    "foot": "Photos or scans on WhatsApp or email are enough. [Document policy: how we store your PAN and Aadhaar copies and when we delete them.] Nothing to courier."
   },
   "steps": {
     "label": "How it works",
@@ -335,7 +337,8 @@
     "not_included": [
       "Physical verification visit, if the officer orders one (you or a representative must be present)",
       "GST return filing after registration (available as a plan below)",
-      "Trade licence, Udyam or other registrations (separate services)"
+      "Trade licence, Udyam or other registrations (separate services)",
+      "Digital signature certificate for companies and LLPs [DSC fee: ₹000]"
     ],
     "figures": [
       [
@@ -364,27 +367,32 @@
           "Officer queries handled",
           "Certificate and first-month checklist"
         ],
-        "recommended": false
+        "recommended": false,
+        "suffix": "+ GST"
       },
       {
-        "name": "Registration + 3 months of returns",
+        "name": "Registration + 3 months of returns (bundle)",
         "price": "₹3,999",
         "items": [
           "Everything in Registration",
           "GSTR-1 and GSTR-3B for 3 months",
-          "Reminder before each due date"
+          "Reminder before each due date",
+          "Bundle price: saves ₹1,997 against ₹5,996 bought separately (₹1,499 registration + 3 × ₹1,499 returns)"
         ],
-        "recommended": true
+        "recommended": true,
+        "suffix": "+ GST"
       },
       {
-        "name": "Registration + 12 months of returns",
+        "name": "Registration + 12 months of returns (bundle)",
         "price": "₹11,999",
         "items": [
           "Everything in the 3-month plan",
           "Returns for a full year",
-          "Annual review call"
+          "Annual review call",
+          "Bundle price: saves ₹7,488 against ₹19,487 bought separately (₹1,499 registration + 12 × ₹1,499 returns)"
         ],
-        "recommended": false
+        "recommended": false,
+        "suffix": "+ GST"
       }
     ]
   },
@@ -514,7 +522,7 @@
         "label": "What is a GSTIN?",
         "question": "What is a GSTIN?",
         "topic": "basics",
-        "body": "\n<p>A GSTIN (GST Identification Number) is the 15-character number given to every registered business. It goes on every invoice, e-way bill and return you file. Each part of it means something. Here is MMDAI's own GSTIN as an example:</p>\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Characters</th><th scope=\"col\">Example</th><th scope=\"col\">What it means</th></tr></thead><tbody><tr><td>1–2</td><td>20</td><td>State code (20 is Jharkhand)</td></tr><tr><td>3–12</td><td>AASCM5515H</td><td>PAN of the business</td></tr><tr><td>13</td><td>1</td><td>Number of registrations under this PAN in the state</td></tr><tr><td>14</td><td>Z</td><td>Fixed letter, Z by default</td></tr><tr><td>15</td><td>I</td><td>Check character to catch typing errors</td></tr></tbody></table></div><p>Because the PAN is built into it, the name on your GST application must exactly match the name on your PAN.</p>",
+        "body": "\n<p>A GSTIN (GST Identification Number) is the 15-character number given to every registered business. It goes on every invoice, e-way bill and return you file. Each part of it means something. Here is MMDAI's own GSTIN as an example: [MMDAI GSTIN]. Its parts:</p>\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Characters</th><th scope=\"col\">Example</th><th scope=\"col\">What it means</th></tr></thead><tbody><tr><td>1–2</td><td>20</td><td>State code (20 is Jharkhand)</td></tr><tr><td>3–12</td><td>[PAN of the business]</td><td>PAN of the business</td></tr><tr><td>13</td><td>1</td><td>Number of registrations under this PAN in the state</td></tr><tr><td>14</td><td>Z</td><td>Fixed letter, Z by default</td></tr><tr><td>15</td><td>[check character]</td><td>Check character to catch typing errors</td></tr></tbody></table></div><p>Because the PAN is built into it, the name on your GST application must exactly match the name on your PAN.</p>",
         "watch": "gstin"
       },
       {
@@ -522,7 +530,7 @@
         "label": "Who needs it",
         "question": "Who needs GST registration?",
         "topic": "who",
-        "body": "\n<p>Registration becomes compulsory in two ways: when your turnover crosses the limit, or when your business falls into a category that must register whatever its turnover. The compulsory categories include:</p>\n<ul class=\"g-list\"><li>Businesses making <strong>inter-state supplies of goods</strong></li><li><strong>Sellers on e-commerce platforms</strong> such as Amazon, Flipkart or Meesho (with limited exceptions for small service providers)</li><li><strong>E-commerce operators</strong> themselves</li><li><strong>Casual taxable persons</strong> who supply occasionally from a state where they have no fixed place of business, such as exhibitions</li><li><strong>Non-resident taxable persons</strong></li><li>Businesses that must pay tax under <strong>reverse charge</strong></li><li><strong>Input service distributors</strong> and <strong>agents</strong> supplying on behalf of a registered person</li><li>Persons required to deduct <strong>TDS</strong> or collect <strong>TCS</strong> under GST</li></ul><p class=\"inline-cta\">Not sure if this applies to you? <a href=\"#enquire\">Ask our tax team</a>, it is free.</p>",
+        "body": "\n<p>Registration becomes compulsory in two ways: when your turnover crosses the limit, or when your business falls into a category that must register whatever its turnover. The compulsory categories include:</p>\n<ul class=\"g-list\"><li>Businesses making <strong>inter-state supplies of goods</strong></li><li><strong>Sellers on e-commerce platforms</strong> such as Amazon, Flipkart or Meesho (with limited exceptions for small service providers and some small intra-state goods sellers)</li><li><strong>E-commerce operators</strong> themselves</li><li><strong>Casual taxable persons</strong> who supply occasionally from a state where they have no fixed place of business, such as exhibitions</li><li><strong>Non-resident taxable persons</strong></li><li>Businesses that must pay tax under <strong>reverse charge</strong></li><li><strong>Input service distributors</strong> and <strong>agents</strong> supplying on behalf of a registered person</li><li>Persons required to deduct <strong>TDS</strong> or collect <strong>TCS</strong> under GST</li></ul><p class=\"inline-cta\">Unsure which category you fall in? <a href=\"#enquire\">Tell us what you sell and where</a> and we will say.</p>",
         "watch": "need-gst"
       },
       {
@@ -538,7 +546,7 @@
         "label": "Turnover limits",
         "question": "What is the turnover limit for GST registration?",
         "topic": "who",
-        "body": "\n<p>The limit is based on your aggregate turnover across India in a financial year, including taxable, exempt and export sales.</p>\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Type of business</th><th scope=\"col\">Most states</th><th scope=\"col\">Special category states</th></tr></thead><tbody><tr><td>Supplying only goods</td><td>₹40 lakh</td><td>₹20 lakh</td></tr><tr><td>Supplying services (or goods and services)</td><td>₹20 lakh</td><td>₹10 lakh</td></tr><tr><td>Composition scheme limit, goods</td><td>₹1.5 crore</td><td>₹75 lakh</td></tr><tr><td>Composition scheme limit, services</td><td>₹50 lakh</td><td>₹50 lakh</td></tr></tbody></table></div><p>Special category states are a handful of north-eastern and hill states, and a few states have chosen the lower limit for goods. Jharkhand businesses should confirm the limit that applies before relying on it.</p><p class=\"key-fact\"><strong>Key fact:</strong> the turnover limit never applies to the compulsory categories above. An inter-state seller of goods must register from the first sale.</p>",
+        "body": "\n<p>The limit is based on your aggregate turnover across India in a financial year, including taxable, exempt and export sales.</p>\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Type of business</th><th scope=\"col\">Most states</th><th scope=\"col\">Special category states</th></tr></thead><tbody><tr><td>Supplying only goods</td><td>₹40 lakh</td><td>₹20 lakh</td></tr><tr><td>Supplying services (or goods and services)</td><td>₹20 lakh</td><td>₹10 lakh</td></tr><tr><td>Composition scheme limit, goods</td><td>₹1.5 crore</td><td>₹75 lakh</td></tr><tr><td>Composition scheme limit, services</td><td>₹50 lakh</td><td>₹50 lakh</td></tr></tbody></table></div><p>Special category states are a handful of north-eastern and hill states. Jharkhand is not one of them, so the limits for Jharkhand are ₹40 lakh for goods and ₹20 lakh for services. A few other states have chosen a lower limit for goods, so check if you also operate there.</p><p class=\"key-fact\"><strong>Key fact:</strong> the turnover limit never applies to the compulsory categories above. An inter-state seller of goods must register from the first sale.</p>",
         "watch": null
       },
       {
@@ -634,7 +642,7 @@
         "label": "After registration",
         "question": "What happens after GST registration?",
         "topic": "after",
-        "body": "\n<p>From the date of registration, the business must:</p>\n<ul class=\"g-list\"><li>Show the GSTIN on its signboard and display the certificate at the place of business</li><li>Issue GST invoices with the GSTIN on every sale</li><li>File returns on time, including nil returns in months with no sales</li><li>Keep records of sales, purchases, stock and tax paid</li></ul><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Return</th><th scope=\"col\">What it covers</th><th scope=\"col\">Due date</th></tr></thead><tbody><tr><td>GSTR-1</td><td>Details of sales</td><td>11th of the next month (13th after each quarter under QRMP)</td></tr><tr><td>GSTR-3B</td><td>Summary of sales, credit and tax paid</td><td>20th of the next month (22nd or 24th after each quarter under QRMP, by state)</td></tr><tr><td>GSTR-9</td><td>Annual return</td><td>31 December after the financial year (mandatory above ₹2 crore turnover)</td></tr></tbody></table></div><p class=\"inline-cta\">Want someone to file these for you? <a href=\"#enquire\">Ask our tax team</a>, it is free.</p>",
+        "body": "\n<p>From the date of registration, the business must:</p>\n<ul class=\"g-list\"><li>Show the GSTIN on its signboard and display the certificate at the place of business</li><li>Issue GST invoices with the GSTIN on every sale</li><li>File returns on time, including nil returns in months with no sales</li><li>Keep records of sales, purchases, stock and tax paid</li></ul><p>Returns are monthly or quarterly depending on your scheme and turnover. Due dates and late fees are on our <a href=\"gst-return-filing.html\">GST return filing</a> page.</p><p class=\"inline-cta\">Want us to file them? <a href=\"gst-return-filing.html\">See the return plans</a>.</p>",
         "watch": "first-30"
       },
       {
@@ -666,7 +674,7 @@
         "label": "Why MMDAI",
         "question": "Why choose MMDAI for GST registration?",
         "topic": "cost",
-        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> Our office is on Argora-Kathal More Road, and you can call or WhatsApp the person handling your file.</li><li><strong>Checked before it is filed.</strong> We match every name and address to your PAN and proofs, the main reason applications fail.</li><li><strong>Queries handled.</strong> If the officer asks questions, we reply within the deadline.</li><li><strong>One firm for what comes next.</strong> Returns, income tax, TDS and company compliance are handled by the same team.</li></ul>",
+        "body": "<ul class=\"g-list\"><li><strong>Your file has one owner.</strong> You can call or WhatsApp the person handling it. Our office is on Argora-Kathal More Road, Ranchi, and we also work with clients across India.</li><li><strong>Names and addresses checked first.</strong> We match every one to your PAN and proofs, the main reason applications fail.</li><li><strong>Officer questions answered.</strong> If a clarification notice arrives, we reply within the 7-working-day window.</li><li><strong>Returns next.</strong> If you want us to file your first returns, the bundles above cover them.</li></ul>",
         "watch": null
       },
       {
@@ -718,39 +726,43 @@
     ],
     [
       "Can a cancelled GST registration be restored?",
-      "If the department cancelled it, for example for not filing returns, you can apply for revocation after filing the pending returns."
+      "If the department cancelled it, for example for not filing returns, you can apply for revocation within 90 days of the cancellation order, after filing the pending returns and paying the dues."
+    ],
+    [
+      "I crossed the limit more than 30 days ago. What should I do?",
+      "Apply now. Tax is due from the date you became liable, even before you have a GSTIN, and you cannot charge GST on invoices until you are registered. Call us for a free check of what you owe and the best way to catch up. [Typical penalty range and our fee for late registration]"
     ]
   ],
   "related_services": [
     {
       "title": "GST return filing",
       "text": "Monthly and quarterly returns, filed on time",
-      "href": "#"
+      "href": "gst-return-filing.html"
     },
     {
       "title": "Income tax return filing",
       "text": "ITR for individuals, firms and companies",
-      "href": "#"
+      "href": "income-tax-return-filing.html"
     },
     {
       "title": "TDS return filing",
       "text": "Quarterly TDS returns and corrections",
-      "href": "#"
+      "href": "tds-return-filing.html"
     },
     {
       "title": "Private limited company registration",
       "text": "Incorporate your company",
-      "href": "#"
+      "href": "private-limited-company-registration.html"
     },
     {
       "title": "Udyam registration",
       "text": "MSME registration for small businesses",
-      "href": "#"
+      "href": "udyam-registration.html"
     },
     {
       "title": "Bookkeeping and accounting",
       "text": "Monthly books, ready for GST and ITR",
-      "href": "#"
+      "href": "bookkeeping-and-accounting.html"
     }
   ],
   "related_guides": [

@@ -1,0 +1,864 @@
+{
+  "service": "Bulk coal supply",
+  "seo": {
+    "title": "Bulk Coal Supplier in Jharkhand, India | MMDAI",
+    "description": "Plan bulk coal procurement for monthly or long-term needs: truck and rake volumes, price formulas, payment terms. Jharkhand coal desk, supplying India.",
+    "noindex": true
+  },
+  "cta": "Request a quote",
+  "hero": {
+    "title": "Bulk coal supply",
+    "title_muted": "for continuous operations.",
+    "promise": "For plants taking many trucks a day or full rakes under a term contract. We plan volume, grade and delivery schedule with you, and quote a price formula for the term. If a lot fails the agreed test, the contract states the remedy, with claims within [__] days.",
+    "facts": [
+      [
+        "Our price",
+        "On quote <small>per tonne</small>"
+      ],
+      [
+        "Minimum volume",
+        "[Minimum monthly volume]"
+      ],
+      [
+        "Time to quote",
+        "2 working days <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "GSTIN, PAN, monthly volume, specification, delivery plan"
+      ]
+    ],
+    "urgency": "For rake-sized volumes, <strong>plan 4–8 weeks ahead</strong> <em class=\"m-sample\">Sample</em>. Rail allotment, sidings and supplier lots take longer to line up than a truck order."
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Is bulk supply what you need?",
+    "intro": "Three quick questions. See whether a bulk contract fits your volume, delivery mode and term.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "volume",
+        "legend": "1. How much coal do you use a month?",
+        "options": [
+          [
+            "small",
+            "Under 1,000 tonnes"
+          ],
+          [
+            "mid",
+            "1,000 to 10,000 tonnes"
+          ],
+          [
+            "large",
+            "Over 10,000 tonnes"
+          ]
+        ],
+        "summary_prefix": "monthly use"
+      },
+      {
+        "name": "mode",
+        "legend": "2. How will you receive it?",
+        "options": [
+          [
+            "road",
+            "Road only"
+          ],
+          [
+            "rail",
+            "Own rail siding"
+          ],
+          [
+            "both",
+            "Road, with rail nearby"
+          ]
+        ],
+        "summary_prefix": "delivery"
+      },
+      {
+        "name": "term",
+        "legend": "3. How long do you want supply fixed?",
+        "options": [
+          [
+            "lot",
+            "One lot or a few weeks"
+          ],
+          [
+            "short",
+            "3 to 6 months"
+          ],
+          [
+            "long",
+            "A year or more"
+          ]
+        ],
+        "summary_prefix": "term"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "volume": [
+            "small"
+          ]
+        },
+        "result": "no",
+        "verdict": "A bulk contract is probably more than you need.",
+        "text": "At this volume, a spot order or a monthly supply from our <a href=\"industrial-coal-supply.html\">industrial coal page</a> is usually simpler and has fewer commitments."
+      },
+      {
+        "when": {
+          "volume": [
+            "large"
+          ],
+          "mode": [
+            "rail",
+            "both"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, a bulk contract fits.",
+        "text": "At this scale with rail access, we plan rake movement, a price formula and a monthly schedule for the term."
+      },
+      {
+        "when": {
+          "volume": [
+            "large"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Possible, but road logistics will decide it.",
+        "text": "Over 10,000 tonnes a month by road means many trucks a day. We check your gate, weighbridge and yard capacity before quoting."
+      },
+      {
+        "when": {
+          "volume": [
+            "mid"
+          ],
+          "term": [
+            "lot"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Try a monthly supply first.",
+        "text": "A bulk contract pays off over time. For one lot, a spot order is simpler. We can quote both and you compare."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "Yes, a bulk contract fits.",
+        "text": "At 1,000 to 10,000 tonnes a month with a fixed term, a contract gives steady supply and a known pricing method."
+      }
+    ],
+    "yes_button": "Request a quote",
+    "other_button": "Talk to the coal desk",
+    "wait": "Answer all three to see what applies to you.",
+    "note": "General guidance, not a commitment to supply. Volumes, grades and delivery are confirmed on the quote."
+  },
+  "video": {
+    "key": "bulk-explained",
+    "title": "How a bulk coal contract works",
+    "hook": "Full explainer",
+    "length": "11:00",
+    "image": "divisions/coal-trading.webp",
+    "heading": "Watch how a bulk contract is built,",
+    "heading_muted": "from volume plan to monthly invoice.",
+    "cta_lead": "Ready to plan your volumes?",
+    "chapters": [
+      [
+        "0:00",
+        "Why plants buy under contract"
+      ],
+      [
+        "1:30",
+        "Volume, grade and delivery schedule"
+      ],
+      [
+        "3:30",
+        "Price formulas and review dates"
+      ],
+      [
+        "5:30",
+        "Rail and road at volume"
+      ],
+      [
+        "7:30",
+        "Quality checks and disputes"
+      ],
+      [
+        "9:30",
+        "Payment, GST and TCS"
+      ]
+    ],
+    "ladder_text": "Every part of a bulk coal contract, in order.",
+    "kicker": "MMDAI coal trading desk · Explainer"
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "What a buyer provides",
+    "group_label": "Buyer type",
+    "groups": [
+      {
+        "key": "power",
+        "label": "Power or captive plant",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly or seasonal coal consumption in tonnes",
+          "Required GCV, ash, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "Annual coal plan and design coal",
+          "Siding, weighbridge and storage details",
+          "Financial statements or bank reference, if credit is sought",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      },
+      {
+        "key": "sponge-steel",
+        "label": "Sponge iron or steel",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly or seasonal coal consumption in tonnes",
+          "Required GCV, ash, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "Kiln or furnace size and feed size range",
+          "Ash, fixed carbon and sulphur limits",
+          "Share of coal from linkage or auctions, so we plan the balance",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      },
+      {
+        "key": "cement",
+        "label": "Cement",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly or seasonal coal consumption in tonnes",
+          "Required GCV, ash, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "Kiln and captive power coal needs",
+          "Annual coal plan",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      },
+      {
+        "key": "brick",
+        "label": "Brick kilns (group or cluster)",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly or seasonal coal consumption in tonnes",
+          "Required GCV, ash, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "List of kilns and season consumption of each",
+          "Pollution board consent for each kiln, if applicable",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      },
+      {
+        "key": "other",
+        "label": "Other large user",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly or seasonal coal consumption in tonnes",
+          "Required GCV, ash, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "What the coal fuels",
+          "Storage capacity at your site",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      }
+    ],
+    "foot": "A 12-month coal plan helps us quote. Photos or scans on WhatsApp are enough."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps from volume plan to first lot.",
+    "items": [
+      [
+        "Share the plan",
+        "Send monthly volume, term, grade and where the coal is delivered."
+      ],
+      [
+        "Agree the specification",
+        "GCV, ash, moisture and size limits, and how lots are tested."
+      ],
+      [
+        "Quote and formula",
+        "A per-tonne price and a formula, with review dates, GST and TCS shown."
+      ],
+      [
+        "Contract signed",
+        "Volumes, schedule, payment terms and remedies are written into the contract."
+      ],
+      [
+        "Supply starts",
+        "Lots move to schedule. We report what is dispatched and what is next."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "Procurement planned for the whole term.",
+    "heading_muted": "You get a monthly schedule.",
+    "rows": [
+      [
+        "Volume and schedule planning",
+        "We turn your annual need into monthly lots, with buffer for rain, plant shutdowns and rail delays."
+      ],
+      [
+        "Sourcing from [Sourcing regions]",
+        "We arrange supply from upstream suppliers we have checked [Supplier checking process]. We tell you early when a grade is short. Each lot comes with [Origin documents per lot: for example the mine or siding challan and delivery order]."
+      ],
+      [
+        "Quality checks on every lot",
+        "Sampling and testing follow the contract. Results are shared with you."
+      ],
+      [
+        "Movement and records",
+        "Road or rail movement, e-way bills, weighbridge slips and monthly statements. See our logistics page."
+      ]
+    ],
+    "not_included": [
+      "Coal bought in your own name from CIL or SCCL e-auctions",
+      "Stockyard, unloading and ash handling at your site",
+      "Plant licences and pollution board consents"
+    ],
+    "figures": [
+      [
+        "12 months",
+        "a common term for bulk contracts [Sample]"
+      ],
+      [
+        "18%",
+        "GST on coal since 22 September 2025"
+      ],
+      [
+        "0–2%",
+        "TCS on coal sales: 2% from 1 April 2026, nil with an end-use declaration"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a contract.",
+    "heading_muted": "Every price is quoted per tonne.",
+    "items": [
+      {
+        "name": "Monthly bulk supply",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "Fixed monthly volume",
+          "Price reviewed each month",
+          "Lot-wise quality checks"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Quarterly or half-yearly contract",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "3–6 month term",
+          "Price formula with review dates",
+          "Delivery schedule agreed up front"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Annual contract",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "12 months or more",
+          "Volume plan with flexibility band",
+          "Rake planning where rail is available. [Who books the rake: us or you]"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "bulk-60",
+      "title": "Bulk coal in 60 seconds",
+      "hook": "Why plants buy under contract",
+      "length": "0:55",
+      "image": "divisions/coal-trading.webp"
+    },
+    {
+      "key": "formula",
+      "title": "Price formulas",
+      "hook": "Fixed, indexed and reviewed prices",
+      "length": "0:58",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "schedule",
+      "title": "A monthly schedule",
+      "hook": "Lots, buffers and shutdowns",
+      "length": "0:50",
+      "image": "divisions/coal-trading.webp"
+    },
+    {
+      "key": "rake",
+      "title": "What a rake is",
+      "hook": "Wagons, tonnes and sidings",
+      "length": "0:55",
+      "image": "hero-image.webp"
+    },
+    {
+      "key": "terms",
+      "title": "Payment terms for bulk coal",
+      "hook": "Advance, dispatch and credit",
+      "length": "0:45",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "risk",
+      "title": "Four contract risks",
+      "hook": "Quality, weight, delay, price",
+      "length": "1:00",
+      "image": "divisions/taxation.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "How a bulk coal contract is structured",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Price formulas for coal: fixed, indexed or reviewed",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Rake or road: what changes at volume",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "How CIL linkages and e-auctions fit with a supplier",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Moisture, weight and transit loss in bulk supply",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "GST and TCS on bulk coal invoices",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on contracts, rakes and coal tax, and the complete guide.",
+  "guide": {
+    "title": "Everything about bulk coal supply",
+    "intro": "How bulk and ongoing supply works: volumes, contracts, price formulas, delivery, quality and tax. Tap a question to open it.",
+    "search_placeholder": "Search the guide, e.g. rake",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Bulk supply basics"
+      },
+      {
+        "key": "contract",
+        "label": "Contracts and pricing"
+      },
+      {
+        "key": "delivery",
+        "label": "Delivery at volume"
+      },
+      {
+        "key": "quality",
+        "label": "Quality and disputes"
+      },
+      {
+        "key": "tax",
+        "label": "Tax and payment"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-bulk",
+        "label": "What is bulk coal supply?",
+        "question": "What is bulk coal supply?",
+        "topic": "basics",
+        "body": "<p>Bulk supply means regular, large volumes of coal for a plant that burns it every day. The aim is not one good price but a steady flow, at the right grade, for a known term.</p><p>Typical buyers are power and captive plants, sponge iron and steel makers, cement works and large boiler users. A group of brick kilns can also buy in bulk.</p>",
+        "watch": "bulk-explained"
+      },
+      {
+        "id": "how-sold",
+        "label": "How coal is sold in India",
+        "question": "Where does bulk coal come from?",
+        "topic": "basics",
+        "body": "<p>Coal in India is sold through fuel supply agreements and linkages, CIL and SCCL e-auctions, linkage auctions for non-regulated sectors, private and captive mines, and imports. The CoalSETU window, approved by the Cabinet on 12 December 2025, opens linkage auctions to any domestic buyer for own use, washing or export. Traders are excluded and resale is not allowed. Plants without enough linkage buy the balance from suppliers. The full list is on our <a href=\"coal-sourcing-and-quality-testing.html\">coal sourcing and testing page</a>.</p>",
+        "watch": null
+      },
+      {
+        "id": "supplier-role",
+        "label": "Where a supplier fits",
+        "question": "Why buy through a supplier and not directly?",
+        "topic": "basics",
+        "body": "<p>A plant with a linkage buys the allotted quantity directly. Most plants need more than the linkage gives, or have none, and e-auctions need registration, deposits, lifting and transport of your own.</p><p>A supplier takes on that work and delivers a fixed grade on a fixed schedule. You pay for that service in the price. Compare it with what your own team would spend to do the same.</p>",
+        "watch": null
+      },
+      {
+        "id": "volume-plan",
+        "label": "Planning volumes",
+        "question": "How do I plan my coal volumes?",
+        "topic": "contract",
+        "body": "<ol class=\"g-steps\"><li>Work out monthly use from kiln or boiler hours and past consumption</li><li>Add a buffer of one or two weeks of stock</li><li>Plan for the monsoon, when mines and roads slow down</li><li>Plan for shutdowns, when you need less</li><li>Set a flexibility band, for example plus or minus 10%, in the contract [Sample]</li></ol><p>A contract that is too tight leaves you short. One that is too loose may cost you in price.</p>",
+        "watch": null
+      },
+      {
+        "id": "price-formulas",
+        "label": "Price formulas",
+        "question": "How is the price of bulk coal fixed?",
+        "topic": "contract",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Method</th><th scope=\"col\">How it works</th><th scope=\"col\">Suits</th></tr></thead><tbody><tr><td>Fixed price</td><td>One per-tonne price for the term</td><td>Short terms, stable markets</td></tr><tr><td>Reviewed monthly</td><td>Price reset each month from agreed references</td><td>Monthly supply</td></tr><tr><td>Indexed</td><td>Price follows an agreed index or notified pit-head price plus a margin</td><td>Long terms</td></tr></tbody></table></div><p>Whatever the method, ask what is included: freight, loading, GST and TCS. Compare on a delivered basis.</p>",
+        "watch": null
+      },
+      {
+        "id": "contract-terms",
+        "label": "What a contract should say",
+        "question": "What should a coal supply contract cover?",
+        "topic": "contract",
+        "body": "<ul class=\"g-list\"><li>Quantity per month, and the flexibility band</li><li>Grade, GCV, ash, moisture and size limits</li><li>Sampling point, method and the lab</li><li>Remedy for off-specification coal: discount, rejection or replacement</li><li>Delivery schedule and who bears delay</li><li>Price, review dates, taxes and payment terms</li><li>Force majeure: floods, strikes, rail disruption</li><li>How either side can end the contract</li></ul><p class=\"inline-cta\">Want a draft to read? <a href=\"#enquire\">Request a quote</a>, it is free.</p>",
+        "watch": null
+      },
+      {
+        "id": "gcv",
+        "label": "Grades and GCV",
+        "question": "What do the grades G1 to G17 mean?",
+        "topic": "contract",
+        "body": "<p>Coal India and Singareni grade non-coking coal into 17 bands, G1 to G17, by gross calorific value (GCV). A grade is a band, so lots of the same grade can differ in ash, moisture and heat, and a lot can test a band lower than declared. Write your limit as a tested GCV number. The full G1 to G17 table is on our <a href=\"coal-sourcing-and-quality-testing.html\">coal sourcing and testing page</a>.</p>",
+        "watch": null
+      },
+      {
+        "id": "rail-road",
+        "label": "Rail and road at volume",
+        "question": "Rail or road for bulk coal?",
+        "topic": "delivery",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\"></th><th scope=\"col\">Rail</th><th scope=\"col\">Road</th></tr></thead><tbody><tr><td>Best for</td><td>Large, steady volumes over long distance</td><td>Smaller lots, short distance, no siding</td></tr><tr><td>Unit</td><td>A rake is about 3,500–4,000 tonnes, depending on wagons</td><td>A truck carries tens of tonnes</td></tr><tr><td>Needs</td><td>A siding or goods shed, rail booking</td><td>Road access, weighbridge, yard</td></tr><tr><td>Risk</td><td>Allotment and wagon delays</td><td>Monsoon, traffic, vehicle breakdowns</td></tr></tbody></table></div><p>Our logistics page covers movement, e-way bills and records in detail.</p>",
+        "watch": "rake"
+      },
+      {
+        "id": "rake-plan",
+        "label": "Planning a rake",
+        "question": "What do I need to receive a rake?",
+        "topic": "delivery",
+        "body": "<ul class=\"g-list\"><li>A siding, or access to one, that can unload a full rake in the free time</li><li>Rail booking and indent with the railway</li><li>A weighbridge and a way to take samples at unloading</li><li>Labour or machines to unload quickly, because railways charge demurrage for delays</li><li>A schedule so rakes do not queue</li></ul>",
+        "watch": "rake"
+      },
+      {
+        "id": "e-way",
+        "label": "E-way bill",
+        "question": "Is an e-way bill needed for coal?",
+        "topic": "delivery",
+        "body": "<p>Yes, when the consignment value is above ₹50,000. It is generated on the e-way bill portal. For bulk lots, each truck or rake needs one. Validity is 1 day for every 200 km or part of it.</p><p>The seller or the transporter generates it, using the tax invoice. The vehicle number is updated if the truck changes.</p>",
+        "watch": null
+      },
+      {
+        "id": "weighbridge",
+        "label": "Weight and transit loss",
+        "question": "How is the weight of a bulk lot settled?",
+        "topic": "quality",
+        "body": "<p>Weight is taken on a weighbridge at loading and again at your gate. Use weighbridges that are verified and stamped under the Legal Metrology rules. The contract should name which weight is paid for.</p><p>Some loss in transit is normal, from dust and moisture. Agree an allowance, for example a fixed percentage, and what happens beyond it.</p><p>[Weight paid for: loading or gate weighbridge].</p>",
+        "watch": null
+      },
+      {
+        "id": "sampling",
+        "label": "Sampling and testing",
+        "question": "How is bulk coal sampled and tested?",
+        "topic": "quality",
+        "body": "<p>Sampling must follow a stated method, such as Indian Standard IS 436 for coal sampling, and be taken from the moving stream or from the truck in a defined pattern. The sample is crushed, mixed, divided into parts and sealed.</p><p>One part goes to each party and one to an independent lab. Labs accredited under NABL, and agencies such as CIMFR in Dhanbad, are used for such tests. See our sourcing and testing page.</p>",
+        "watch": null
+      },
+      {
+        "id": "disputes",
+        "label": "Disputes",
+        "question": "What if a lot is off-specification?",
+        "topic": "quality",
+        "body": "<p>A good contract answers this before the first lot: how the claim is made, in what time, on which sample, and what the remedy is. It should also say that the sealed sample, not the buyer's own, decides.</p><p>Keep every weighbridge slip, challan and the sealed samples for the dispute period.</p><p>Remedy terms for the order: [Claim window: claims within __ days of delivery]. [Lab appointment policy: you name the lab, or we appoint one jointly]. [Who pays the lab]. [Sample split: three parts, buyer, seller and a sealed referee sample]. [Weight paid for: loading or gate weighbridge].</p>",
+        "watch": null
+      },
+      {
+        "id": "gst-coal",
+        "label": "GST on coal",
+        "question": "What is the GST rate on bulk coal?",
+        "topic": "tax",
+        "body": "<p>Coal (HSN 2701) was taxed at 5% GST plus a compensation cess of ₹400 a tonne. The 56th GST Council raised GST on coal to <strong>18%</strong> and removed the cess, from <strong>22 September 2025</strong>. The Ministry of Coal says the tax burden is now uniform across grades.</p><p class=\"key-fact\"><strong>Key fact:</strong> any old quote or contract that mentions the ₹400 cess is out of date. A registered buyer can claim the 18% GST as input tax credit if the coal is used for taxable business.</p><p>GST on freight is separate and depends on the service. Sales to another state carry IGST instead of CGST and SGST. Confirm rates with your tax adviser before signing a long-term contract.</p>",
+        "watch": null
+      },
+      {
+        "id": "tcs-coal",
+        "label": "TCS on coal",
+        "question": "Is tax collected at source on coal?",
+        "topic": "tax",
+        "body": "<p>Section 394 of the Income-tax Act, 2025 requires the seller to collect tax at source (TCS) on the sale of coal, lignite and iron ore: <strong>2%</strong> from 1 April 2026 (earlier 1%). It is shown on the invoice and the buyer can claim it as a credit against income tax.</p><p>No TCS is collected when a buyer who uses the coal for manufacturing, processing or generating power, and not for trading, gives the prescribed end-use declaration. [Declaration form and conditions: confirm against the current Income-tax Rules]</p><p class=\"key-fact\"><strong>Key fact:</strong> our quote shows TCS as 2%, or nil where your declaration is on file.</p>",
+        "watch": null
+      },
+      {
+        "id": "payment",
+        "label": "Payment terms",
+        "question": "What are the payment terms in bulk supply?",
+        "topic": "tax",
+        "body": "<p>Usual terms are advance for the first lots, then payment against dispatch, then a short credit period for buyers with a good record. A letter of credit or bank guarantee can support larger contracts.</p><p>Terms for each contract are set on the quote: [Payment terms].</p>",
+        "watch": null
+      },
+      {
+        "id": "docs",
+        "label": "What to send us",
+        "question": "What do I provide for a bulk quote?",
+        "topic": "contract",
+        "body": "<ul class=\"g-list\"><li>GSTIN and PAN of the buying entity</li><li>Plant or delivery address, and the nearest railway station</li><li>Monthly or seasonal coal consumption in tonnes</li><li>Required GCV, ash, moisture and size (a lab report of your current coal helps)</li><li>Delivery mode: road, rail siding or ex-mine pickup</li><li>A 12-month coal plan</li><li>Siding and weighbridge details</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why plan bulk supply with MMDAI?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>One team in Jharkhand.</strong> Sourcing, quality checks and logistics are coordinated together.</li><li><strong>Written specification and remedies.</strong> Before the first lot.</li><li><strong>A monthly schedule.</strong> You see what is planned and what moved.</li><li><strong>Supply limits stated early.</strong> We say early when a grade or volume is short.</li></ul><p>We do not own mines, washeries, depots, wagons or trucks. We source from [named suppliers] and coordinate transporters and the railway process.</p>",
+        "watch": null
+      }
+    ],
+    "reviewed": "Reviewed by [Coal trading lead name, role] · Updated 13 Dec 2026"
+  },
+  "faqs": [
+    [
+      "Do you own coal mines, depots or rakes?",
+      "We do not own mines, washeries, depots, wagons or trucks. We source from [named suppliers] and coordinate transporters and the railway process. The quote names the supplier and transport arrangement for your lot."
+    ],
+    [
+      "What counts as bulk?",
+      "[Minimum monthly volume]. In general, bulk means regular monthly volumes in the thousands of tonnes."
+    ],
+    [
+      "Can you arrange rake movement?",
+      "[Rake movement capability]. We do not own mines, washeries, depots, wagons or trucks. We source from [named suppliers] and coordinate transporters and the railway process. Rake movement needs a siding and railway booking; [Who books the rake: us or you, as agreed]."
+    ],
+    [
+      "Is the price fixed for the whole term?",
+      "It depends on the contract. Fixed, monthly-reviewed and indexed methods are all used. The quote states which."
+    ],
+    [
+      "How are quality disputes settled?",
+      "By a test on a sealed sample at an independent lab, as written in the contract."
+    ],
+    [
+      "Can I get credit?",
+      "Credit is considered for buyers with a record. Terms are on the quote. [Payment terms]"
+    ],
+    [
+      "What happens if you cannot supply a month?",
+      "The contract states the remedy. We tell you early when a lot is at risk."
+    ],
+    [
+      "Who arranges transport?",
+      "We coordinate it, as set on the quote. See our logistics page."
+    ],
+    [
+      "Is TCS charged on bulk coal?",
+      "The seller collects TCS at 2% under section 394 of the Income-tax Act, 2025 (1% before 1 April 2026), and none where you give the prescribed end-use declaration."
+    ],
+    [
+      "Can I change the volume during the term?",
+      "Within the flexibility band in the contract. Beyond it, we agree the change in writing."
+    ],
+    [
+      "Do you supply outside Jharkhand?",
+      "[Supply outside Jharkhand: states and modes covered, road or rail to your siding]. Sales to another state carry IGST instead of CGST and SGST, and the movement needs an interstate e-way bill. Tell us your state and plant, and we quote the route."
+    ]
+  ],
+  "enquire": {
+    "title": "Plan your bulk coal supply.",
+    "text": "Tell us your monthly volume and term. Our coal trading desk calls you back within one working day."
+  },
+  "form": {
+    "title": "Request a bulk coal quote",
+    "sub": "Your name and number. Our coal trading desk calls you within one working day.",
+    "business_types": [
+      [
+        "power",
+        "Power or captive plant"
+      ],
+      [
+        "sponge-steel",
+        "Sponge iron or steel"
+      ],
+      [
+        "cement",
+        "Cement"
+      ],
+      [
+        "brick",
+        "Brick kilns (group or cluster)"
+      ],
+      [
+        "other",
+        "Other large user"
+      ]
+    ],
+    "service_options": [
+      "Monthly bulk supply",
+      "Quarterly or half-yearly contract",
+      "Annual contract",
+      "Not sure yet"
+    ],
+    "promises": [
+      "No obligation to buy",
+      "Quote shows price, taxes and delivery terms",
+      "Specification agreed in writing"
+    ],
+    "privacy": "[Your document policy: who sees your GSTIN, PAN and plant details, and when they are deleted]",
+    "privacy_sample": true,
+    "submit": "Send, and get my quote"
+  },
+  "chat": {
+    "button": "Ask about bulk supply",
+    "sub": "Answers about bulk coal supply. A person takes over when needed.",
+    "faq_questions": [
+      1,
+      3,
+      4,
+      5
+    ]
+  },
+  "slug": "bulk-coal-supply",
+  "category": {
+    "name": "Coal Trading",
+    "href": "../index.html#division-coal",
+    "url": "https://mmdai.in/coal-trading/"
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "team": "our coal trading desk",
+  "price": {
+    "fee": "On quote",
+    "suffix": "",
+    "summary": "Priced per tonne · Contract quote in 2 working days [Sample]"
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "Bulk supply contracts arranged"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Coal trading lead name]",
+        "reviews every quote, [role and qualification]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "related_services": [
+    {
+      "title": "Industrial coal supply",
+      "text": "Range of grades for steel, cement and manufacturing",
+      "href": "industrial-coal-supply.html"
+    },
+    {
+      "title": "Thermal coal supply",
+      "text": "Coal for power generation and industrial heating",
+      "href": "thermal-coal-supply.html"
+    },
+    {
+      "title": "Coal sourcing by grade and specification",
+      "text": "Sourcing tuned to your GCV, ash and moisture limits",
+      "href": "coal-sourcing-and-quality-testing.html"
+    },
+    {
+      "title": "Coal logistics coordination",
+      "text": "Movement, tracking and documentation",
+      "href": "coal-logistics-and-dispatch.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Claim input tax credit on coal purchases",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Books for a high-volume buying business",
+      "href": "bookkeeping-and-accounting.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Coal grades and GCV bands explained",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "GST and TCS on coal in 2026",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Rail rake or road: choosing a mode",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "E-way bill for coal",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "How to check a coal consignment on delivery",
+      "meta": "6 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Bulk coal supplier in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Bulk coal supplier in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Bulk coal supply in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Coal rake supply Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "Long-term coal supply contract",
+      "href": "#"
+    },
+    {
+      "title": "Coal supply for sponge iron plant",
+      "href": "#"
+    },
+    {
+      "title": "Coal supply for cement plant",
+      "href": "#"
+    },
+    {
+      "title": "Bulk coal price per tonne",
+      "href": "#"
+    },
+    {
+      "title": "Coal trader in Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "Coal supply agreement",
+      "href": "#"
+    }
+  ]
+}

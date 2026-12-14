@@ -1,0 +1,853 @@
+{
+  "service": "Coal sourcing by grade and specification",
+  "seo": {
+    "title": "Coal Sourcing and Quality Testing, Jharkhand | MMDAI",
+    "description": "Coal sourced to your calorific value, ash and moisture limits, with sampling and independent testing arranged. Jharkhand coal desk, serving all India.",
+    "noindex": true
+  },
+  "cta": "Request a quote",
+  "hero": {
+    "title": "Coal sourcing by grade",
+    "title_muted": "and specification.",
+    "promise": "Give us your GCV, ash and moisture limits. We source coal to them from upstream suppliers and arrange sampling and lab testing. We are not a laboratory. If a lot fails, the order states the remedy, with claims within [__] days.",
+    "facts": [
+      [
+        "Our price",
+        "On quote <small>per tonne</small>"
+      ],
+      [
+        "Testing",
+        "Quoted per sample <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "Time to quote",
+        "1–2 working days <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "Required GCV, ash, moisture and size, or a current lab report"
+      ]
+    ],
+    "urgency": "A grade name is not a guarantee. <strong>Grades are bands</strong> of calorific value, so write your limits as numbers and say how they will be tested."
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "What do you need us to do?",
+    "intro": "Three quick questions. See whether sourcing, testing or specification help fits your case.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "need",
+        "legend": "1. What do you need?",
+        "options": [
+          [
+            "find",
+            "Coal sourced to my specification"
+          ],
+          [
+            "test",
+            "A consignment tested or checked"
+          ],
+          [
+            "set",
+            "Help writing a specification"
+          ]
+        ],
+        "summary_prefix": "need"
+      },
+      {
+        "name": "spec",
+        "legend": "2. Do you know your required GCV and ash?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "Not yet"
+          ]
+        ],
+        "summary_prefix": "specification known"
+      },
+      {
+        "name": "lab",
+        "legend": "3. Do you need an independent lab report?",
+        "options": [
+          [
+            "yes",
+            "Yes, for a contract or dispute"
+          ],
+          [
+            "no",
+            "No, a quick check is enough"
+          ]
+        ],
+        "summary_prefix": "independent report"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "need": [
+            "set"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, we help write the specification.",
+        "text": "Send the equipment details or a lab report of the coal you use. We propose GCV, ash, moisture and size limits you can put in an order."
+      },
+      {
+        "when": {
+          "need": [
+            "test"
+          ],
+          "lab": [
+            "yes"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, we arrange independent sampling and testing.",
+        "text": "We arrange sampling with sealed samples and a lab test. [Lab partners] Send the consignment details and the specification it should meet."
+      },
+      {
+        "when": {
+          "need": [
+            "test"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "A quick check is possible, but it settles nothing.",
+        "text": "A quick check means a basic proximate test on a sample you send, or a review of a supplier's report. It helps you decide on a lot. It will not hold up in a dispute. For that, you need independent sampling and an accredited lab."
+      },
+      {
+        "when": {
+          "need": [
+            "find"
+          ],
+          "spec": [
+            "yes"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, send the specification for a quote.",
+        "text": "We check what suppliers can offer against your limits and quote only coal that meets them, with the testing method agreed."
+      },
+      {
+        "when": {},
+        "result": "maybe",
+        "verdict": "Start with the specification.",
+        "text": "We cannot source to limits that are not written down. Tell us what the coal fuels, and we set the numbers first, then source."
+      }
+    ],
+    "yes_button": "Request a quote",
+    "other_button": "Talk to the coal desk",
+    "wait": "Answer all three to see what applies to you.",
+    "note": "General guidance, not a commitment to supply. Availability and test results depend on the coal."
+  },
+  "video": {
+    "key": "sourcing-explained",
+    "title": "How coal is graded, sampled and tested",
+    "hook": "Full explainer",
+    "length": "11:20",
+    "image": "divisions/coal-trading.webp",
+    "heading": "Watch how a coal sample becomes a result,",
+    "heading_muted": "from the stockpile to the lab report.",
+    "cta_lead": "Need coal to a specification?",
+    "chapters": [
+      [
+        "0:00",
+        "Grades are bands, not guarantees"
+      ],
+      [
+        "1:30",
+        "GCV, ash, moisture and size"
+      ],
+      [
+        "3:30",
+        "Taking a representative sample"
+      ],
+      [
+        "5:40",
+        "Sealing, splitting and the lab"
+      ],
+      [
+        "7:30",
+        "Reading a test report"
+      ],
+      [
+        "9:30",
+        "Which basis? As received, air-dried, equilibrated"
+      ]
+    ],
+    "ladder_text": "From grade names to a test report you can rely on.",
+    "kicker": "MMDAI coal trading desk · Explainer"
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "What a buyer provides",
+    "group_label": "Buyer type",
+    "groups": [
+      {
+        "key": "power",
+        "label": "Power or captive plant",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly or seasonal coal consumption in tonnes",
+          "Required GCV, ash, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "Boiler design coal",
+          "Past lab reports of coal that has worked"
+        ]
+      },
+      {
+        "key": "sponge-steel",
+        "label": "Sponge iron or steel",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly or seasonal coal consumption in tonnes",
+          "Required GCV, ash, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "Kiln or furnace feed size range",
+          "Ash, fixed carbon, sulphur and reactivity limits, if you have them"
+        ]
+      },
+      {
+        "key": "cement",
+        "label": "Cement",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly or seasonal coal consumption in tonnes",
+          "Required GCV, ash, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "Kiln coal limits, including ash and sulphur"
+        ]
+      },
+      {
+        "key": "brick",
+        "label": "Brick kiln",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly or seasonal coal consumption in tonnes",
+          "Required GCV, ash, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "Kiln type and the coal that has worked before"
+        ]
+      },
+      {
+        "key": "other",
+        "label": "Other manufacturer",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly or seasonal coal consumption in tonnes",
+          "Required GCV, ash, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "What the coal fuels, and any special limit"
+        ]
+      }
+    ],
+    "foot": "For testing a consignment, add the challan, weighbridge slip and the specification it should meet. Photos or scans on WhatsApp are enough."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps from specification to test report.",
+    "items": [
+      [
+        "Share what you need",
+        "Equipment, current coal and a lab report if you have one."
+      ],
+      [
+        "Write the specification",
+        "GCV, ash, moisture, size and the test basis, in numbers."
+      ],
+      [
+        "We source and quote",
+        "Suppliers offer coal against the specification. We quote only what meets it."
+      ],
+      [
+        "Sample and test",
+        "A representative sample is drawn, sealed and sent to a lab as agreed."
+      ],
+      [
+        "Report and decision",
+        "You get the report. A lot that fails is handled as the order says."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "Coal sourced to numbers.",
+    "heading_muted": "Tested by a lab named in advance.",
+    "rows": [
+      [
+        "Specification help",
+        "We turn your equipment and current coal into limits for GCV, ash, moisture and size, and the test basis."
+      ],
+      [
+        "Sourcing from [Sourcing regions]",
+        "We approach upstream suppliers we have checked [Supplier checking process] and ask what meets your limits. Each lot comes with [Origin documents per lot: for example the mine or siding challan and delivery order]."
+      ],
+      [
+        "Sampling and testing",
+        "Sampling follows a stated method. Samples are sealed and tested by a lab named in advance. [Lab partners] [Lab appointment policy: you name the lab, or we appoint one jointly]. Because MMDAI also sells coal, the buyer's right to name the lab is set in the order."
+      ],
+      [
+        "Report review",
+        "We explain the report in plain words and say whether the lot meets the order."
+      ]
+    ],
+    "not_included": [
+      "Lab fees for tests you ask for outside the quote",
+      "Plant trials and boiler tuning",
+      "Legal action on a disputed lot"
+    ],
+    "figures": [
+      [
+        "17",
+        "GCV grades, G1 to G17, for non-coking coal"
+      ],
+      [
+        "4",
+        "basic numbers in a proximate analysis"
+      ],
+      [
+        "3",
+        "parts a sample is divided into: buyer, seller, referee"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick what you need.",
+    "heading_muted": "Coal is priced per tonne. Tests are quoted per sample.",
+    "items": [
+      {
+        "name": "Specification review",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "Review of your current coal report",
+          "Written limits for GCV, ash, moisture and size",
+          "Advice on the test basis"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Sourcing to specification",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "Coal sourced to your limits",
+          "Testing method agreed in the order",
+          "Lot-wise report shared"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Independent sampling and testing",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "Sealed sample, accredited lab",
+          "Report explained in plain words",
+          "For disputes and contracts"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "grade-60",
+      "title": "Coal grades in 60 seconds",
+      "hook": "G1 to G17 in plain words",
+      "length": "0:55",
+      "image": "divisions/coal-trading.webp"
+    },
+    {
+      "key": "basis",
+      "title": "Which basis?",
+      "hook": "As received, air-dried, equilibrated",
+      "length": "0:58",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "sample",
+      "title": "A good coal sample",
+      "hook": "Why where you sample matters",
+      "length": "0:55",
+      "image": "divisions/coal-trading.webp"
+    },
+    {
+      "key": "lab",
+      "title": "Choosing a lab",
+      "hook": "Accredited, independent, named in advance",
+      "length": "0:50",
+      "image": "hero-image.webp"
+    },
+    {
+      "key": "report",
+      "title": "Reading a test report",
+      "hook": "Five lines to check",
+      "length": "1:00",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "spec",
+      "title": "Writing a specification",
+      "hook": "Numbers, not grade names",
+      "length": "0:45",
+      "image": "divisions/taxation.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Coal grades G1 to G17: what the bands hide",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Proximate analysis explained",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to take a coal sample that stands up in a dispute",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Reading a coal test report line by line",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Washed, sized or ROM: which for your plant",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Moisture: as received or equilibrated",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on grades, sampling and test reports, and the complete guide.",
+  "guide": {
+    "title": "Everything about coal grades, sampling and testing",
+    "intro": "How coal is graded, what the tests measure, how samples are taken and how to write a specification. Tap a question to open it.",
+    "search_placeholder": "Search the guide, e.g. GCV",
+    "topics": [
+      {
+        "key": "grades",
+        "label": "Grades and numbers"
+      },
+      {
+        "key": "forms",
+        "label": "Washed, sized and sources"
+      },
+      {
+        "key": "testing",
+        "label": "Sampling and testing"
+      },
+      {
+        "key": "spec",
+        "label": "Writing a specification"
+      },
+      {
+        "key": "order",
+        "label": "Working with us"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-grade",
+        "label": "What a coal grade is",
+        "question": "What is a coal grade?",
+        "topic": "grades",
+        "body": "<p>A grade is a label for a band of quality. For non-coking coal, Coal India and Singareni grade by gross calorific value (GCV), from G1 (the best) to G17. Coking coal is graded by ash content.</p><p>The label is a guide to price and use. It does not tell you the ash, moisture or size, which matter as much.</p><p>Declared grade and tested grade can differ: a lot sold as one grade can test a band lower when it is sampled independently. Write your limit as a tested number.</p>",
+        "watch": "grade-60"
+      },
+      {
+        "id": "gcv-grades",
+        "label": "GCV bands G1 to G17",
+        "question": "What GCV does each grade cover?",
+        "topic": "grades",
+        "body": "<p>Since 1 January 2012, Coal India (CIL) grades non-coking coal by gross calorific value (GCV), in 17 grades from G1 to G17. Singareni (SCCL) uses the same bands. The grade is the band the coal's GCV falls in.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Grade</th><th scope=\"col\">GCV (kcal/kg)</th></tr></thead><tbody><tr><td>G1</td><td>Above 7,000</td></tr><tr><td>G2</td><td>6,701–7,000</td></tr><tr><td>G3</td><td>6,401–6,700</td></tr><tr><td>G4</td><td>6,101–6,400</td></tr><tr><td>G5</td><td>5,801–6,100</td></tr><tr><td>G6</td><td>5,501–5,800</td></tr><tr><td>G7</td><td>5,201–5,500</td></tr><tr><td>G8</td><td>4,901–5,200</td></tr><tr><td>G9</td><td>4,601–4,900</td></tr><tr><td>G10</td><td>4,301–4,600</td></tr><tr><td>G11</td><td>4,001–4,300</td></tr><tr><td>G12</td><td>3,701–4,000</td></tr><tr><td>G13</td><td>3,401–3,700</td></tr><tr><td>G14</td><td>3,101–3,400</td></tr><tr><td>G15</td><td>2,801–3,100</td></tr><tr><td>G16</td><td>2,501–2,800</td></tr><tr><td>G17</td><td>2,201–2,500</td></tr></tbody></table></div><p>Coal below G17 is classed as ungraded. Coking coal is graded differently, mainly by ash content. The tested GCV of a consignment, not the grade printed on a challan, is what decides whether it meets your spec.</p>",
+        "watch": "grade-60"
+      },
+      {
+        "id": "gcv-meaning",
+        "label": "What GCV is",
+        "question": "What is gross calorific value?",
+        "topic": "grades",
+        "body": "<p>GCV is the heat released when a unit weight of coal burns completely, measured in a bomb calorimeter and reported in kcal/kg. It is the headline measure of coal quality.</p><p>Net calorific value (NCV) subtracts the heat lost in evaporating water. Plants often work from NCV, so ask which one a report quotes.</p>",
+        "watch": null
+      },
+      {
+        "id": "basis",
+        "label": "Test basis",
+        "question": "What does 'as received' or 'equilibrated' mean on a report?",
+        "topic": "grades",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Basis</th><th scope=\"col\">Meaning</th></tr></thead><tbody><tr><td>As received</td><td>Coal as it arrived, with all its moisture</td></tr><tr><td>Air-dried</td><td>After drying in the air to remove surface moisture</td></tr><tr><td>Equilibrated</td><td>Coal conditioned to a standard humidity and temperature, used for grading</td></tr><tr><td>Dry basis</td><td>With all moisture removed, a theoretical figure</td></tr></tbody></table></div><p class=\"key-fact\"><strong>Key fact:</strong> the same coal gives different figures on each basis. Always write the basis in the specification.</p>",
+        "watch": "basis"
+      },
+      {
+        "id": "proximate",
+        "label": "Ash, moisture and the rest",
+        "question": "What is a proximate analysis?",
+        "topic": "grades",
+        "body": "<p>A proximate analysis is the basic coal test. It reports four numbers, as percentages of the sample:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Measure</th><th scope=\"col\">What it tells you</th></tr></thead><tbody><tr><td>Moisture</td><td>Water in the coal. It adds weight you pay for and lowers heat. Total moisture is higher when coal is wet from rain or washing.</td></tr><tr><td>Ash</td><td>What is left after burning. More ash means less heat per tonne, more handling and more slag. It is the number most buyers watch.</td></tr><tr><td>Volatile matter</td><td>Gases released on heating. It affects how easily the coal lights and burns.</td></tr><tr><td>Fixed carbon</td><td>The solid carbon that remains. Usually worked out by difference: 100 less the other three.</td></tr></tbody></table></div><p>Two more figures usually sit beside it: gross calorific value (GCV), measured in a bomb calorimeter, and sulphur. Always ask on which basis the numbers are reported: as received, air-dried or equilibrated. The same coal gives different figures on each basis.</p>",
+        "watch": null
+      },
+      {
+        "id": "ultimate",
+        "label": "Sulphur and other tests",
+        "question": "What other tests matter besides proximate analysis?",
+        "topic": "grades",
+        "body": "<ul class=\"g-list\"><li><strong>Sulphur:</strong> affects emissions and corrosion; some plants set a limit</li><li><strong>Ash fusion temperature:</strong> shows when ash turns sticky, which matters for boilers</li><li><strong>Hardgrove grindability:</strong> how easily coal grinds, for pulverised fuel</li><li><strong>Size analysis:</strong> share of oversize and fines</li><li><strong>Reactivity:</strong> important for sponge iron kilns</li><li><strong>Ultimate analysis:</strong> carbon, hydrogen, nitrogen and oxygen content, for design and emissions work</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "rom-washed",
+        "label": "ROM, washed and sized coal",
+        "question": "What is the difference between ROM, washed and sized coal?",
+        "topic": "forms",
+        "body": "<p><strong>ROM coal</strong> is mined and sold with little treatment. <strong>Washed coal</strong> goes through a washery that removes stone and shale, so the ash falls and the GCV rises. <strong>Sized coal</strong> is crushed and screened to a size range but not necessarily washed.</p><p>Washing costs money and loses some coal as rejects, so washed coal costs more per tonne. It can still work out cheaper per unit of heat if your plant pays for ash handling, transport of dead weight or lost output. Ask for the test report of the washed product, not just the word 'washed'.</p>",
+        "watch": null
+      },
+      {
+        "id": "sizes",
+        "label": "Sizes",
+        "question": "How is coal size specified?",
+        "topic": "forms",
+        "body": "<p>Coal is sold in sizes, and a size is a range, not a single number. The usual labels are:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Label</th><th scope=\"col\">Meaning</th></tr></thead><tbody><tr><td>ROM (run of mine)</td><td>Coal as it comes from the mine, unscreened. A mix of lumps and fines.</td></tr><tr><td>Steam coal / sized</td><td>Crushed and screened to a stated range, often 0–50 mm for power plants.</td></tr><tr><td>Lump / bold</td><td>Larger pieces, often 50–100 mm and above.</td></tr><tr><td>Rice / nut / slack</td><td>Smaller, screened fractions. Slack and rejects are the finest, cheapest grades.</td></tr></tbody></table></div><p>Size limits vary by buyer and by supplier, so write the range you need and the share of oversize and fines you will accept, for example 'top size 50 mm, not more than 10% under 5 mm'. Sponge iron kilns, boilers and kilns each need different sizes.</p>",
+        "watch": null
+      },
+      {
+        "id": "sources",
+        "label": "Where the coal comes from",
+        "question": "Where can quality coal be sourced from?",
+        "topic": "forms",
+        "body": "<p>Coal in India is sold in five main ways:</p><ul class=\"g-list\"><li><strong>Fuel supply agreements (FSA) and linkages.</strong> Long-term allocation of coal from CIL or SCCL subsidiaries to the end user, mainly power and other regulated sectors, at notified prices.</li><li><strong>E-auctions.</strong> CIL and SCCL sell coal through online auctions: spot, special spot and forward e-auctions. Registration, earnest money and payment before delivery are required.</li><li><strong>Linkage auctions for the non-regulated sector.</strong> Cement, sponge iron, steel and other industries bid for linkages. A CoalSETU window approved by the Cabinet on 12 December 2025 opens linkage auctions to any domestic buyer for own use, washing or export. Traders are excluded and resale is not allowed. Coking coal is not offered.</li><li><strong>Commercial mining and captive mines.</strong> Private mine owners sell coal on the open market, subject to the mining rules.</li><li><strong>Imported coal.</strong> Coal bought from Indonesia, South Africa, Australia and other countries and sold through ports, with customs duty and port charges.</li></ul><p>Plants that have no linkage, or need more than it gives, buy the balance from suppliers. That is where a trading desk fits.</p>",
+        "watch": null
+      },
+      {
+        "id": "sampling",
+        "label": "How to sample coal",
+        "question": "How is coal sampled?",
+        "topic": "testing",
+        "body": "<p>A coal sample must represent the whole lot. Indian Standard IS 436 sets out how to sample coal. In practice:</p><ol class=\"g-steps\"><li>Draw many small increments across the lot, from the moving stream or across the truck</li><li>Combine them into a gross sample</li><li>Crush, mix and divide the sample, keeping it away from rain and sun</li><li>Split it into three parts: buyer, seller and a sealed referee sample</li><li>Seal and label each part, with date, lot and both parties' signatures</li></ol><p>A sample taken from the top of a heap, or one that dried out in the sun, misleads.</p>",
+        "watch": "sample"
+      },
+      {
+        "id": "third-party",
+        "label": "Third-party sampling",
+        "question": "What is third-party sampling?",
+        "topic": "testing",
+        "body": "<p>An independent agency takes and tests the sample, so neither buyer nor seller controls the result. Coal India itself uses third-party agencies for sampling at loading, and agencies such as CIMFR (the CSIR Central Institute of Mining and Fuel Research, Dhanbad) are among those used for coal testing.</p><p>For private contracts, name the agency and lab in the order and say that its report is final. [Lab partners]</p>",
+        "watch": null
+      },
+      {
+        "id": "labs",
+        "label": "Choosing a lab",
+        "question": "How do I choose a coal testing lab?",
+        "topic": "testing",
+        "body": "<ul class=\"g-list\"><li>Accredited under NABL to ISO/IEC 17025 for the tests you need</li><li>Independent of both buyer and seller</li><li>Reports the basis, method and the date of sampling</li><li>Retains the referee sample for the dispute period</li><li>Located so samples reach it quickly, before moisture changes</li></ul>",
+        "watch": "lab"
+      },
+      {
+        "id": "report",
+        "label": "Reading a report",
+        "question": "How do I read a coal test report?",
+        "topic": "testing",
+        "body": "<ol class=\"g-steps\"><li>Check the sample ID, date and lot match your consignment</li><li>Check the basis of each figure</li><li>Compare moisture, ash, volatile matter, fixed carbon and GCV with your limits</li><li>Note the size analysis, if given</li><li>Check the lab's accreditation number and the signature</li></ol><p>If any figure looks wrong, ask for the method and the retained sample before disputing.</p>",
+        "watch": "report"
+      },
+      {
+        "id": "moisture-dispute",
+        "label": "Moisture and weight disputes",
+        "question": "Why do moisture and weight cause disputes?",
+        "topic": "testing",
+        "body": "<p>Moisture adds weight. Rain, wet stockyards and washed coal all raise it. If the weight is paid on the wet basis, the buyer pays for water.</p><p>Agree in the order which weight and moisture figures count, where the lot is weighed, and how a high-moisture lot is priced. Use a weighbridge verified and stamped under Legal Metrology rules.</p><p>Remedy terms for the order: [Claim window: claims within __ days of delivery]. [Lab appointment policy: you name the lab, or we appoint one jointly]. [Who pays the lab]. [Sample split: three parts, buyer, seller and a sealed referee sample]. [Weight paid for: loading or gate weighbridge].</p>",
+        "watch": null
+      },
+      {
+        "id": "write-spec",
+        "label": "Writing a specification",
+        "question": "How do I write a coal specification?",
+        "topic": "spec",
+        "body": "<ol class=\"g-steps\"><li>State the use: boiler, kiln or furnace</li><li>Minimum GCV with the basis</li><li>Maximum ash and maximum total moisture</li><li>Size range, with limits for oversize and fines</li><li>Other limits: sulphur, reactivity, fusion temperature</li><li>Sampling point, method and lab</li><li>Remedy: discount, rejection or replacement</li></ol><p class=\"key-fact\"><strong>Key fact:</strong> a spec that says 'G10 coal' leaves too much open. Write numbers.</p>",
+        "watch": "spec"
+      },
+      {
+        "id": "start-point",
+        "label": "Where to start",
+        "question": "I do not know what my plant needs. What do I do?",
+        "topic": "spec",
+        "body": "<p>Send us the equipment manual or its make and model, and a lab report of coal that has worked. If you have neither, test a sample of what you burn today. We propose a range around it.</p><p>Then run a trial lot and compare output, ash and cost. Tighten the limits from the result.</p>",
+        "watch": null
+      },
+      {
+        "id": "tax",
+        "label": "GST and TCS",
+        "question": "What tax applies to coal?",
+        "topic": "spec",
+        "body": "<p>Coal (HSN 2701) was taxed at 5% GST plus a compensation cess of ₹400 a tonne. The 56th GST Council raised GST on coal to <strong>18%</strong> and removed the cess, from <strong>22 September 2025</strong>. The Ministry of Coal says the tax burden is now uniform across grades.</p><p class=\"key-fact\"><strong>Key fact:</strong> any old quote or contract that mentions the ₹400 cess is out of date. A registered buyer can claim the 18% GST as input tax credit if the coal is used for taxable business.</p><p>GST on freight is separate and depends on the service. Sales to another state carry IGST instead of CGST and SGST. Confirm rates with your tax adviser before signing a long-term contract.</p><p>Section 394 of the Income-tax Act, 2025 requires the seller to collect tax at source (TCS) on the sale of coal, lignite and iron ore: <strong>2%</strong> from 1 April 2026 (earlier 1%). It is shown on the invoice and the buyer can claim it as a credit against income tax.</p><p>No TCS is collected when a buyer who uses the coal for manufacturing, processing or generating power, and not for trading, gives the prescribed end-use declaration. [Declaration form and conditions: confirm against the current Income-tax Rules]</p><p class=\"key-fact\"><strong>Key fact:</strong> our quote shows TCS as 2%, or nil where your declaration is on file.</p>",
+        "watch": null
+      },
+      {
+        "id": "what-we-do",
+        "label": "What we do and do not do",
+        "question": "What does MMDAI do for sourcing and testing?",
+        "topic": "order",
+        "body": "<p>We coordinate sourcing from upstream suppliers we have checked [Supplier checking process], help agree specifications, and arrange sampling and testing with labs [Lab partners]. We are not a testing laboratory.</p><p>We do not certify coal ourselves. The lab's report is the evidence.</p>",
+        "watch": null
+      },
+      {
+        "id": "docs",
+        "label": "What to send us",
+        "question": "What do I provide to start?",
+        "topic": "order",
+        "body": "<ul class=\"g-list\"><li>GSTIN and PAN of the buying entity</li><li>Plant or delivery address, and the nearest railway station</li><li>Monthly or seasonal coal consumption in tonnes</li><li>Required GCV, ash, moisture and size (a lab report of your current coal helps)</li><li>Delivery mode: road, rail siding or ex-mine pickup</li><li>Past lab reports, if any</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why source through MMDAI?",
+        "topic": "order",
+        "body": "<ul class=\"g-list\"><li><strong>Numbers first.</strong> We agree the specification before the price.</li><li><strong>Named lab, sealed sample.</strong> The report decides disputes. [Lab appointment policy: you name the lab, or we appoint one jointly]</li><li><strong>Plain reports.</strong> We explain what the test means.</li><li><strong>One desk.</strong> Sourcing, supply and dispatch are coordinated with the same team.</li></ul><p>We do not own mines, washeries, depots, wagons or trucks. We source from [named suppliers] and coordinate transporters and the railway process.</p>",
+        "watch": null
+      }
+    ],
+    "reviewed": "Reviewed by [Coal trading lead name, role] · Updated 13 Dec 2026"
+  },
+  "faqs": [
+    [
+      "Do you own coal mines, depots or rakes?",
+      "We do not own mines, washeries, depots, wagons or trucks. We source from [named suppliers] and coordinate transporters and the railway process. The quote names the supplier and transport arrangement for your lot."
+    ],
+    [
+      "Can you source coal to my exact GCV and ash?",
+      "We source to the limits you give and quote only coal that meets them. Availability depends on suppliers. [Grades we supply]"
+    ],
+    [
+      "Do you test the coal yourselves?",
+      "No. Testing is done by independent labs. [Lab partners] We arrange sampling and explain the report."
+    ],
+    [
+      "What does a test cost?",
+      "Quoted per sample on the request. The fee is [Testing fee per sample] and depends on which tests you need."
+    ],
+    [
+      "How long does a test take?",
+      "Usually a few working days after the sample reaches the lab [Sample]. Ask for the time on the quote."
+    ],
+    [
+      "What is the difference between G10 and G11?",
+      "They are adjacent GCV bands: G10 covers 4,301–4,600 kcal/kg and G11 covers 4,001–4,300 kcal/kg. Ash and moisture are separate."
+    ],
+    [
+      "Which basis should I use?",
+      "Write it in the specification. Many buyers use equilibrated or air-dried figures for GCV, as received for moisture."
+    ],
+    [
+      "Can you test coal I bought elsewhere?",
+      "Yes. Send the details and we arrange independent sampling and testing."
+    ],
+    [
+      "Is coal tested at the mine too?",
+      "Coal India uses third-party sampling at loading, but your plant's own test at delivery is still worth having."
+    ],
+    [
+      "What if my lot fails the test?",
+      "The order states the remedy. Keep the sealed sample and all slips."
+    ],
+    [
+      "Do you supply outside Jharkhand?",
+      "[Supply outside Jharkhand: states and modes covered, road or rail to your siding]. Sales to another state carry IGST instead of CGST and SGST, and the movement needs an interstate e-way bill. Tell us your state and plant, and we quote the route."
+    ]
+  ],
+  "enquire": {
+    "title": "Get coal sourced to your specification.",
+    "text": "Tell us your limits or send a current lab report. Our coal trading desk calls you back within one working day."
+  },
+  "form": {
+    "title": "Request coal sourcing or testing",
+    "sub": "Your name and number. Our coal trading desk calls you within one working day.",
+    "business_types": [
+      [
+        "power",
+        "Power or captive plant"
+      ],
+      [
+        "sponge-steel",
+        "Sponge iron or steel"
+      ],
+      [
+        "cement",
+        "Cement"
+      ],
+      [
+        "brick",
+        "Brick kiln"
+      ],
+      [
+        "other",
+        "Other manufacturer"
+      ]
+    ],
+    "service_options": [
+      "Sourcing to specification",
+      "Independent sampling and testing",
+      "Specification review",
+      "Not sure yet"
+    ],
+    "promises": [
+      "No obligation to buy",
+      "Quote shows price, taxes and delivery terms",
+      "Specification agreed in writing"
+    ],
+    "privacy": "[Your document policy: who sees your GSTIN, PAN and plant details, and when they are deleted]",
+    "privacy_sample": true,
+    "submit": "Send, and get my quote"
+  },
+  "chat": {
+    "button": "Ask about coal grades",
+    "sub": "Answers about coal grades and testing. A person takes over when needed.",
+    "faq_questions": [
+      1,
+      2,
+      5,
+      6
+    ]
+  },
+  "slug": "coal-sourcing-and-quality-testing",
+  "category": {
+    "name": "Coal Trading",
+    "href": "../index.html#division-coal",
+    "url": "https://mmdai.in/coal-trading/"
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "team": "our coal trading desk",
+  "price": {
+    "fee": "On quote",
+    "suffix": "",
+    "summary": "Coal priced per tonne · Testing quoted per sample [Sample]"
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "Specification-based sourcing requests handled"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Coal trading lead name]",
+        "reviews every quote, [role and qualification]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "related_services": [
+    {
+      "title": "Industrial coal supply",
+      "text": "Range of grades for steel, cement and manufacturing",
+      "href": "industrial-coal-supply.html"
+    },
+    {
+      "title": "Thermal coal supply",
+      "text": "Coal for power generation and industrial heating",
+      "href": "thermal-coal-supply.html"
+    },
+    {
+      "title": "Bulk coal supply",
+      "text": "Volume supply for continuous operations",
+      "href": "bulk-coal-supply.html"
+    },
+    {
+      "title": "Coal logistics coordination",
+      "text": "Movement, tracking and documentation",
+      "href": "coal-logistics-and-dispatch.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Claim input tax credit on coal purchases",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Books for a high-volume buying business",
+      "href": "bookkeeping-and-accounting.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Coal grades and GCV bands explained",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Proximate analysis: ash, moisture, volatile matter",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Writing a coal specification",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Third-party sampling for coal",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Weighbridge and moisture disputes",
+      "meta": "6 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Coal sourcing to specification Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "GCV test for coal",
+      "href": "#"
+    },
+    {
+      "title": "Coal sampling Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Coal ash and moisture test",
+      "href": "#"
+    },
+    {
+      "title": "Coal grade G11 GCV",
+      "href": "#"
+    },
+    {
+      "title": "Coal supplier to specification",
+      "href": "#"
+    },
+    {
+      "title": "Coal test report format",
+      "href": "#"
+    },
+    {
+      "title": "Third party coal sampling",
+      "href": "#"
+    }
+  ]
+}

@@ -1,0 +1,839 @@
+{
+  "slug": "opc-registration",
+  "service": "One person company registration",
+  "category": {
+    "name": "Business Consulting",
+    "href": "../index.html#division-consulting",
+    "url": "https://mmdai.in/business-consulting/"
+  },
+  "seo": {
+    "title": "One Person Company (OPC) Registration in India | MMDAI",
+    "description": "Register a one person company online from anywhere in India. MMDAI's Ranchi team files SPICe+, nominee and MOA. See fees, documents and timeline.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Start OPC registration",
+  "team": "our company law team",
+  "price": {
+    "fee": "₹7,499",
+    "suffix": "+ GST",
+    "summary": "Govt fee and stamp duty extra · OPC in 10–15 working days"
+  },
+  "hero": {
+    "title": "One person company registration",
+    "title_muted": "in Ranchi, done for you.",
+    "promise": "We choose the name, file the incorporation and record your nominee. You get the certificate of incorporation, PAN and TAN.",
+    "facts": [
+      [
+        "Our fee",
+        "₹7,499 <small>+ GST</small>"
+      ],
+      [
+        "Government fee",
+        "By authorised capital, at cost. Typical [₹__ all-in]"
+      ],
+      [
+        "Time to certificate",
+        "10–15 working days <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "PAN, ID, address proof, and a nominee's papers"
+      ]
+    ],
+    "urgency": "After incorporation, file <strong>INC-20A</strong> within <strong>180 days</strong> and appoint the first auditor within <strong>30 days</strong>. We remind you and can file both."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "OPCs registered"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Company secretary name]",
+        "checks every filing, [qualification and membership no.]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Can you form a one person company?",
+    "intro": "Three quick questions. See whether an OPC is open to you and whether it suits your plans.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "owner",
+        "legend": "1. Who will own the company?",
+        "options": [
+          [
+            "me",
+            "Only me"
+          ],
+          [
+            "others",
+            "Me and one or more others"
+          ]
+        ]
+      },
+      {
+        "name": "status",
+        "legend": "2. Who are you?",
+        "options": [
+          [
+            "resident",
+            "An Indian citizen living in India"
+          ],
+          [
+            "nri",
+            "An Indian citizen living abroad"
+          ],
+          [
+            "foreign",
+            "Not an Indian citizen"
+          ]
+        ],
+        "summary_prefix": "status"
+      },
+      {
+        "name": "plan",
+        "legend": "3. What will the company do?",
+        "options": [
+          [
+            "operate",
+            "Run a business or offer services"
+          ],
+          [
+            "raise",
+            "Raise investor money or add shareholders soon"
+          ],
+          [
+            "lend",
+            "Lend money or invest, as the main activity"
+          ]
+        ],
+        "summary_prefix": "plan"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "owner": [
+            "others"
+          ]
+        },
+        "result": "no",
+        "verdict": "Not an OPC. You need a private company or an LLP.",
+        "text": "An OPC has exactly one member. With two or more owners, a private limited company or an LLP is the right structure."
+      },
+      {
+        "when": {
+          "status": [
+            "foreign"
+          ]
+        },
+        "result": "no",
+        "verdict": "An OPC is not open to you.",
+        "text": "Only a natural person who is an Indian citizen can be the member of an OPC. A private company with two or more members can have a foreign shareholder, subject to the foreign investment rules."
+      },
+      {
+        "when": {
+          "plan": [
+            "lend"
+          ]
+        },
+        "result": "no",
+        "verdict": "An OPC cannot do this.",
+        "text": "An OPC cannot carry on non-banking financial activities, including investing in securities as its main business. A different structure, and RBI rules, apply."
+      },
+      {
+        "when": {
+          "plan": [
+            "raise"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "A private company is likely a better start.",
+        "text": "An OPC has one member and cannot take investors without converting first. If you expect to raise money soon, start as a private company to avoid a conversion. We compare both on a free call."
+      },
+      {
+        "when": {
+          "status": [
+            "nri"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes. An OPC is open to you.",
+        "text": "An Indian citizen living abroad can form an OPC if they stayed in India for at least 120 days in the previous year, or if their residence status makes them eligible. We confirm this from your passport stamps and travel record."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "Yes, an OPC fits, with a yearly audit.",
+        "text": "One owner, an Indian citizen resident in India and an operating business is the usual OPC case. You get limited liability and your own legal entity, with a nominee named to take over if needed. Expect a yearly audit and ROC filings whatever your turnover. If turnover will stay small, a proprietorship may be enough."
+      }
+    ],
+    "yes_button": "Start OPC registration",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies.",
+    "note": "General guidance based on the Companies Act, 2013, not legal advice. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "OPC registration on the MCA portal, step by step",
+    "hook": "Full walkthrough",
+    "length": "14:05",
+    "image": "intro-image.webp",
+    "heading": "Watch the whole registration,",
+    "heading_muted": "from name to certificate.",
+    "kicker": "MMDAI company law team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "Before you start: what to keep ready"
+      ],
+      [
+        "1:30",
+        "Digital signature and the nominee's consent"
+      ],
+      [
+        "3:20",
+        "Choosing the OPC name"
+      ],
+      [
+        "5:10",
+        "Filling in SPICe+ and the e-MOA"
+      ],
+      [
+        "9:00",
+        "Fee, signing and the Registrar's review"
+      ],
+      [
+        "11:40",
+        "Certificate, PAN and the first month"
+      ]
+    ],
+    "ladder_text": "Every step on the MCA portal, from name to certificate."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "What we need from you",
+    "group_label": "Who you are",
+    "groups": [
+      {
+        "key": "member",
+        "label": "You, the member and director",
+        "items": [
+          "PAN card and Aadhaar",
+          "Passport, voter ID or driving licence as a second ID",
+          "Recent bank statement or utility bill as address proof (not older than two months)",
+          "Passport-size photograph and a working mobile number and email",
+          "Two or three name options and the business activity"
+        ]
+      },
+      {
+        "key": "nominee",
+        "label": "Your nominee",
+        "items": [
+          "PAN card and ID proof",
+          "Address proof",
+          "Photograph and signed consent to be the nominee (Form INC-3)",
+          "The nominee must be an Indian citizen resident in India, and a natural person"
+        ]
+      },
+      {
+        "key": "nri",
+        "label": "Indian citizen living abroad",
+        "items": [
+          "Passport with entry and exit stamps showing the days spent in India last year",
+          "Foreign address proof, notarised or apostilled as the rules need",
+          "Indian PAN, or we apply for one in the filing",
+          "We confirm your residence status before filing"
+        ]
+      },
+      {
+        "key": "office",
+        "label": "Registered office",
+        "items": [
+          "Recent electricity bill, property tax receipt or similar proof of the address",
+          "If rented: rent agreement and no-objection letter from the owner",
+          "A home address works with the same proofs"
+        ]
+      }
+    ],
+    "foot": "Photos or scans on WhatsApp are enough. We arrange the digital signature by video call."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Six steps. You do two of them.",
+    "items": [
+      [
+        "Free eligibility call",
+        "We confirm an OPC suits you and pick a nominee."
+      ],
+      [
+        "Share documents",
+        "Send your PAN, ID, address proof and the nominee's papers on WhatsApp or email."
+      ],
+      [
+        "Digital signature and name",
+        "We arrange your digital signature and reserve the name."
+      ],
+      [
+        "We file SPICe+",
+        "We file the incorporation form with the e-MOA and e-AOA on the MCA portal."
+      ],
+      [
+        "You sign",
+        "You sign with your digital signature. The nominee signs the consent form (INC-3)."
+      ],
+      [
+        "Certificate, PAN and TAN",
+        "The Registrar issues the certificate of incorporation. PAN and TAN follow, then you open the bank account."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We handle it from name to bank account.",
+    "heading_muted": "You sign and approve.",
+    "rows": [
+      [
+        "Eligibility and nominee",
+        "We confirm that you can form an OPC, check the nominee meets the rules and record their consent."
+      ],
+      [
+        "Name and incorporation",
+        "We check the name against existing companies and trademarks, then file SPICe+ with the e-MOA and e-AOA."
+      ],
+      [
+        "Director ID and tax numbers",
+        "Your DIN, PAN and TAN are applied for within the same filing."
+      ],
+      [
+        "First steps",
+        "You get the certificate and a checklist for the bank account, the first board meeting, the auditor and the first filings."
+      ]
+    ],
+    "not_included": [
+      "Government fee and stamp duty (paid at actual cost)",
+      "GST registration, Udyam and trade licence (separate services)",
+      "Annual compliance after incorporation, unless you choose the plan with it"
+    ],
+    "figures": [
+      [
+        "1",
+        "member, who must be a natural person"
+      ],
+      [
+        "1",
+        "nominee named, who takes over if you die or cannot act"
+      ],
+      [
+        "₹0",
+        "minimum paid-up capital required by law"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "Government fee and stamp duty are paid at actual cost.",
+    "items": [
+      {
+        "name": "Incorporation",
+        "price": "₹7,499",
+        "items": [
+          "Name, DSC and DIN",
+          "SPICe+ with e-MOA and e-AOA",
+          "Certificate, PAN and TAN"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Incorporation + first-month set-up",
+        "price": "₹9,999",
+        "items": [
+          "Everything in Incorporation",
+          "First board meeting and auditor appointment",
+          "Bank account and GST guidance"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Incorporation + first-year compliance",
+        "price": "₹18,999",
+        "items": [
+          "Everything in the set-up plan",
+          "AOC-4, MGT-7A and ADT-1 for year one",
+          "Income tax return and audit coordination"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "opc-60",
+      "title": "OPC in 60 seconds",
+      "hook": "One owner, limited liability",
+      "length": "0:57",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "opc-vs-prop",
+      "title": "OPC or proprietorship?",
+      "hook": "What changes when you incorporate",
+      "length": "0:54",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "nominee",
+      "title": "Your OPC nominee",
+      "hook": "Who to pick and why it matters",
+      "length": "0:49",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "opc-vs-pvt",
+      "title": "OPC or private company?",
+      "hook": "The funding question",
+      "length": "0:58",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "opc-rules",
+      "title": "What an OPC cannot do",
+      "hook": "Three limits to know",
+      "length": "0:44",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "opc-yearly",
+      "title": "Your OPC's yearly filings",
+      "hook": "A short list in plain words",
+      "length": "0:52",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "OPC or sole proprietorship: which is better for a freelancer?",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "OPC or private limited company: how to choose",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "Choosing a nominee for your OPC",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Can an NRI start a one person company?",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Converting an OPC into a private limited company",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Annual filings for an OPC: a plain-English list",
+      "read_time": "6 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on choosing a nominee and converting later, and the complete guide.",
+  "guide": {
+    "title": "Everything about OPC registration",
+    "intro": "What an OPC is, who can form one, the documents, the steps, the costs and what comes after. Tap a question to open it.",
+    "reviewed": "Reviewed by [Company secretary name, qualification] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. nominee",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "who",
+        "label": "Who can form an OPC"
+      },
+      {
+        "key": "process",
+        "label": "Documents and process"
+      },
+      {
+        "key": "cost",
+        "label": "Cost and time"
+      },
+      {
+        "key": "after",
+        "label": "After incorporation"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-opc",
+        "label": "What is an OPC?",
+        "question": "What is a one person company?",
+        "topic": "basics",
+        "body": "<p>A one person company (OPC) is a company with a single member. It was introduced by the Companies Act, 2013. It is a separate legal entity, registered with the Registrar of Companies, and the owner's liability is limited to the share capital they hold.</p><p>An OPC is a private company, so its name ends with \"(OPC) Private Limited\". The single member can also be the only director. Because there is only one member, an OPC must name a nominee who takes over if the member dies or cannot act.</p>",
+        "watch": "opc-60"
+      },
+      {
+        "id": "benefits",
+        "label": "Benefits",
+        "question": "What are the benefits of an OPC?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>Limited liability:</strong> your personal assets are separate from the company's debts, except where you give a personal guarantee.</li><li><strong>Sole control:</strong> you hold all the shares and can be the only director.</li><li><strong>Own legal identity:</strong> the company can own property, open bank accounts, sign contracts and sue or be sued.</li><li><strong>Credibility:</strong> a registered company is easier to deal with for banks, larger buyers and government departments.</li><li><strong>Lighter compliance:</strong> no AGM, shorter annual return and fewer board meeting rules than a normal company.</li><li><strong>No minimum capital:</strong> the law sets none.</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "who-can",
+        "label": "Who can form an OPC",
+        "question": "Who can form an OPC?",
+        "topic": "who",
+        "body": "<p>Only a natural person, who is an Indian citizen, can be the member of an OPC. They must be resident in India, meaning they stayed in India for at least 120 days in the previous financial year. Indian citizens who live abroad (NRIs) can form an OPC once they meet the residence test.</p><p>A company, LLP or trust cannot be the member of an OPC. A person can be the member of only one OPC at a time.</p><p class=\"inline-cta\">Not sure you qualify? <a href=\"#enquire\">Ask our company law team</a>, it is free.</p>",
+        "watch": null
+      },
+      {
+        "id": "nominee",
+        "label": "The nominee",
+        "question": "What is a nominee in an OPC?",
+        "topic": "who",
+        "body": "<p>The nominee is the person who will become the member if the owner dies or becomes incapable of acting. They must be a natural person, an Indian citizen and resident in India. Their name is stated in the Memorandum of Association, and they give written consent in Form INC-3.</p><p>You can change the nominee later by filing Form INC-4, with the new nominee's consent.</p><p>Pick someone you trust, such as a spouse or a parent. The nominee has no say in running the company while you are alive and able.</p>",
+        "watch": "nominee"
+      },
+      {
+        "id": "restrictions",
+        "label": "What an OPC cannot do",
+        "question": "What can an OPC not do?",
+        "topic": "who",
+        "body": "<ul class=\"g-list\"><li>Carry on non-banking financial activities, including investing in securities as its main business</li><li>Be formed as a charitable (section 8) company</li><li>Have more than one member. To add owners, it must first convert into a private or public company</li><li>Be a subsidiary, or be owned by a company</li></ul><p>Earlier rules forced an OPC to convert once its paid-up capital passed ₹50 lakh or its three-year average turnover passed ₹2 crore. Those limits were removed from 1 April 2021. Conversion is now your choice, and is done when you want to add shareholders or raise equity.</p>",
+        "watch": "opc-rules"
+      },
+      {
+        "id": "vs-prop",
+        "label": "OPC vs proprietorship",
+        "question": "How is an OPC different from a sole proprietorship?",
+        "topic": "who",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Proprietorship</th><th scope=\"col\">OPC</th></tr></thead><tbody><tr><td>Legal status</td><td>Same as the owner</td><td>Separate legal entity</td></tr><tr><td>Liability</td><td>Unlimited, personal assets at risk</td><td>Limited to shares held</td></tr><tr><td>Registration</td><td>Simple, through GST, Udyam and a bank account</td><td>Incorporation with the Registrar</td></tr><tr><td>Compliance</td><td>Tax return and GST only</td><td>Annual ROC filings, audit and tax return</td></tr><tr><td>Continuity</td><td>Ends with the owner</td><td>Continues through the nominee</td></tr></tbody></table></div><p>A proprietorship is cheaper and fine for a small business. An OPC suits an owner who wants liability protection and a stronger image with customers and lenders.</p>",
+        "watch": "opc-vs-prop"
+      },
+      {
+        "id": "vs-pvt",
+        "label": "OPC vs private company",
+        "question": "How is an OPC different from a private limited company?",
+        "topic": "who",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">OPC</th><th scope=\"col\">Private limited company</th></tr></thead><tbody><tr><td>Members</td><td>One</td><td>Two to 200</td></tr><tr><td>Directors</td><td>One, up to 15</td><td>Two, up to 15</td></tr><tr><td>Investors</td><td>Cannot take shareholders without converting</td><td>Can issue shares to investors</td></tr><tr><td>AGM</td><td>Not required</td><td>Required every year</td></tr><tr><td>Annual return</td><td>MGT-7A</td><td>MGT-7, or MGT-7A if a small company</td></tr></tbody></table></div><p>If you expect co-founders or investors within a year or two, start as a private company. If the business is yours alone, an OPC costs less to run.</p>",
+        "watch": "opc-vs-pvt"
+      },
+      {
+        "id": "which-structure",
+        "label": "Pvt Ltd, LLP or OPC: which fits?",
+        "question": "Private limited company, LLP or OPC: which fits me?",
+        "topic": "who",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Private limited</th><th scope=\"col\">LLP</th><th scope=\"col\">OPC</th></tr></thead><tbody><tr><td>Owners</td><td>2 or more shareholders</td><td>2 or more partners</td><td>1 person, an Indian citizen resident in India</td></tr><tr><td>Investors or employee shares (ESOPs)</td><td>Yes</td><td>No</td><td>No, convert to a company first</td></tr><tr><td>Yearly audit</td><td>Always</td><td>Only above ₹40 lakh turnover or ₹25 lakh contribution</td><td>Always</td></tr><tr><td>Yearly filings</td><td>Heaviest: AGM, AOC-4, MGT-7</td><td>Lightest: Form 11 and Form 8</td><td>Medium: AOC-4 and MGT-7A, no AGM</td></tr><tr><td>Our fee, plus GST</td><td>From ₹6,999</td><td>From ₹9,999 with agreement and Form 3 (₹6,999 incorporation only)</td><td>From ₹7,499</td></tr><tr><td>Typical all-in with government fees</td><td>[₹__ all-in]</td><td>[₹__ all-in]</td><td>[₹__ all-in]</td></tr></tbody></table></div><p><strong>The tiebreaker:</strong> if you plan to raise investor money or give employees shares (ESOPs), choose a private limited company. Two or more partners funding the business themselves usually suit an LLP. A solo founder with no investors suits an OPC, or a proprietorship if turnover will stay small.</p><p>Read the full pages: <a href=\"private-limited-company-registration.html\">private limited company registration</a>, <a href=\"llp-registration.html\">LLP registration</a> and <a href=\"opc-registration.html\">OPC registration</a>.</p><p class=\"inline-cta\">Still unsure? <a href=\"#enquire\">Ask our company law team</a>, it is free.</p>"
+      },
+      {
+        "id": "documents",
+        "label": "Documents required",
+        "question": "What documents are required for OPC registration?",
+        "topic": "process",
+        "body": "<p>You and your nominee each need PAN, an ID proof, an address proof not older than two months, a photograph and an email and mobile number. For the registered office, a recent electricity bill or property tax receipt, with a rent agreement and no-objection letter if rented.</p><p>A name with two or three options, the business activity and your plan for the share capital are also needed. Indian citizens living abroad need notarised or apostilled copies of foreign documents, as the rules require.</p>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "process",
+        "label": "The registration process",
+        "question": "How is an OPC registered online?",
+        "topic": "process",
+        "body": "<ol class=\"g-steps\"><li><strong>Digital signature:</strong> you get a Class 3 digital signature certificate (DSC). The nominee signs a consent form.</li><li><strong>Name:</strong> the name is proposed within SPICe+, or reserved first through the RUN service. It must end with \"(OPC) Private Limited\".</li><li><strong>SPICe+:</strong> the integrated incorporation form on the MCA portal captures the director, the member, the nominee, the registered office, the capital and the activity. It applies for DIN, PAN and TAN at the same time.</li><li><strong>e-MOA and e-AOA:</strong> the Memorandum and Articles are filed with the form, with the nominee's consent in INC-3.</li><li><strong>Fee, signing and review:</strong> you pay the fee and stamp duty, sign with your DSC, and the Registrar reviews the filing.</li><li><strong>Certificate:</strong> the Registrar issues the certificate of incorporation with your CIN.</li></ol>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "name",
+        "label": "Choosing the name",
+        "question": "How do you choose an OPC name?",
+        "topic": "process",
+        "body": "<p>The name must end with \"(OPC) Private Limited\". It cannot be the same as, or too close to, an existing company, LLP or trademark. It cannot suggest a link with a government body, or use restricted words such as \"Bank\" or \"National\" without approval.</p><p>Give two or three options. Check the name on the MCA name search and the trademark register before you decide. A cleared name can still infringe a trademark.</p>",
+        "watch": null
+      },
+      {
+        "id": "fees",
+        "label": "Government fees",
+        "question": "What government fees apply to OPC registration?",
+        "topic": "cost",
+        "body": "<p>The MCA fee depends on the authorised share capital and is paid with SPICe+. For companies with small authorised capital, the fee is nominal. Stamp duty on the MOA and AOA is set by each state. DSC and name reservation, if done separately, have their own small fees.</p><p>We tell you the exact government fee and the Jharkhand stamp duty in your quote, and charge them at actual cost.</p>",
+        "watch": null
+      },
+      {
+        "id": "cost-time",
+        "label": "Cost and time",
+        "question": "How much does OPC registration cost and how long does it take?",
+        "topic": "cost",
+        "body": "<p>MMDAI's fee starts at ₹7,499 plus GST for incorporation. Plans that add the first month's set-up or the first year's compliance are shown above. The government fee and stamp duty are extra. A typical all-in total is [₹__ all-in].</p><p>With documents ready, the digital signature and name take a few working days, and a clean filing is often approved within about a week. Allow two weeks from start to certificate.</p>",
+        "watch": null
+      },
+      {
+        "id": "after",
+        "label": "After incorporation",
+        "question": "What must an OPC do after it is incorporated?",
+        "topic": "after",
+        "body": "<ul class=\"g-list\"><li>Record the first decisions in writing, including the bank account and the auditor</li><li>Appoint the first auditor within 30 days of incorporation</li><li>Open a bank account in the company's name and pay in the subscribed capital</li><li>File Form INC-20A, the declaration of commencement of business, within 180 days</li><li>Register for GST if needed, and get a trade licence or other permits for your activity</li><li>Keep books of account and the statutory registers</li></ul><p>The Registrar can strike off a company that does not file it.</p>",
+        "watch": null
+      },
+      {
+        "id": "annual",
+        "label": "Annual compliance",
+        "question": "Which filings does an OPC have every year?",
+        "topic": "after",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Item</th><th scope=\"col\">What it is</th><th scope=\"col\">Due</th></tr></thead><tbody><tr><td>Board meeting</td><td>One in each half of the year, with 90 days between them, if there is more than one director</td><td>Twice a year</td></tr><tr><td>Audit</td><td>Statutory audit by a chartered accountant, appointed in Form ADT-1</td><td>Every year</td></tr><tr><td>AOC-4</td><td>Financial statements</td><td>Within 180 days of the financial year end</td></tr><tr><td>MGT-7A</td><td>Annual return, in the short form for OPCs</td><td>Within 60 days after that 180-day period</td></tr><tr><td>DIR-3 KYC</td><td>Director's KYC</td><td>Once every three years, from 31 March 2026</td></tr><tr><td>Income tax return</td><td>ITR-6 of the company</td><td>31 October for an audited company</td></tr></tbody></table></div><p>An OPC with one director does not need to hold board meetings, but must record decisions and keep minutes. An OPC does not hold an AGM; the member signs the resolutions that an AGM would pass. Dates and forms change, so we check them each year.</p>",
+        "watch": "opc-yearly"
+      },
+      {
+        "id": "tax",
+        "label": "Tax",
+        "question": "How is an OPC taxed?",
+        "topic": "after",
+        "body": "<p>An OPC is taxed as a company. It pays tax on its profit at the corporate rate, which depends on whether it opts for the concessional regime that gives up certain deductions. Dividends paid to you are taxed in your hands at your slab rate. Salary paid to you as a director is a deductible expense for the company and taxable income for you.</p><p>We work out both ways for your profit level, and tell you which costs less in total.</p>",
+        "watch": null
+      },
+      {
+        "id": "conversion",
+        "label": "Converting",
+        "question": "Can an OPC be converted into a private company?",
+        "topic": "after",
+        "body": "<p>Yes. An OPC can convert into a private or a public company by passing the resolution, adding members, and filing the conversion form with the Registrar. You can do this when you want co-founders or investors.</p><p>Conversion to a private company is a one-way step in practice, so decide with care. We help with the conversion, and with the share transfer that adds the new members.</p><p class=\"inline-cta\">Planning to add partners or investors? <a href=\"#enquire\">Ask our company law team</a>, it is free.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for OPC registration?",
+        "topic": "cost",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> Our office is on Argora-Kathal More Road, and you can call or WhatsApp the person handling your file.</li><li><strong>Checked before it is filed.</strong> Our company secretary reviews the name, the nominee and the memorandum.</li><li><strong>Fees shown in full.</strong> Our fee, the government fee and stamp duty are listed separately before you pay.</li><li><strong>One firm for what comes next.</strong> GST, bookkeeping, tax returns and annual filings are handled by the same team.</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Final checklist",
+        "question": "Final checklist before you apply",
+        "topic": "process",
+        "body": "<ul class=\"g-list\"><li>You are the only owner and an Indian citizen, resident in India</li><li>A nominee who is an Indian citizen, resident in India, and has agreed</li><li>PAN, ID, address proof and photographs of you and the nominee</li><li>Two or three name options, checked on the trademark register</li><li>Registered office address with proof, and rent papers if rented</li><li>A clear business activity that is not a financial business</li><li>A decision on share capital</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Can a single person start a company in India?",
+      "Yes. A one person company has one member, who can also be the only director. A nominee is named in the incorporation papers."
+    ],
+    [
+      "Who can be the nominee?",
+      "An Indian citizen resident in India, who is a natural person and gives written consent in Form INC-3."
+    ],
+    [
+      "Can an NRI form an OPC?",
+      "Yes, an Indian citizen living abroad can, once they meet the 120-day residence test. A foreign national cannot."
+    ],
+    [
+      "Is there a minimum capital for an OPC?",
+      "No. You choose the authorised and paid-up capital. The government fee depends on the authorised capital."
+    ],
+    [
+      "Does an OPC need an audit?",
+      "Yes. An OPC has its accounts audited every year by a chartered accountant, whatever its size."
+    ],
+    [
+      "Does an OPC need an AGM?",
+      "No. An OPC does not hold an AGM. The member's resolutions are recorded instead."
+    ],
+    [
+      "Can I run two OPCs?",
+      "No. A person can be the sole member of only one OPC at a time."
+    ],
+    [
+      "Can I take loans or investment in an OPC?",
+      "You can take bank loans. You cannot sell shares to investors without first converting into a private or public company."
+    ],
+    [
+      "What happens to the OPC if I die?",
+      "The nominee becomes the member. The company carries on, and the nominee can continue it or convert it."
+    ],
+    [
+      "Can an OPC be a startup?",
+      "An OPC may be able to apply for Startup India (DPIIT) recognition if it meets the conditions, including age and turnover. We check eligibility before you apply."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Private limited company registration",
+      "text": "Incorporate with two or more owners",
+      "href": "private-limited-company-registration.html"
+    },
+    {
+      "title": "LLP registration",
+      "text": "A lighter structure for two or more partners",
+      "href": "llp-registration.html"
+    },
+    {
+      "title": "Annual compliance for companies",
+      "text": "ROC filings, audit and meetings each year",
+      "href": "annual-company-compliance.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for audit and returns",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "Udyam registration",
+      "text": "MSME registration for small businesses",
+      "href": "udyam-registration.html"
+    },
+    {
+      "title": "GST registration",
+      "text": "Get a GSTIN for your company",
+      "href": "gst-registration-improved.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "OPC annual filing checklist",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "How to change the nominee in an OPC",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "Converting an OPC into a private company",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "OPC vs LLP for a consultant",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Bank account for a new company: what to carry",
+      "meta": "4 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "OPC registration in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "OPC registration in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "OPC registration in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "One person company registration fees",
+      "href": "#"
+    },
+    {
+      "title": "OPC registration documents",
+      "href": "#"
+    },
+    {
+      "title": "OPC nominee rules",
+      "href": "#"
+    },
+    {
+      "title": "OPC vs sole proprietorship",
+      "href": "#"
+    },
+    {
+      "title": "OPC for freelancers",
+      "href": "#"
+    },
+    {
+      "title": "NRI one person company",
+      "href": "#"
+    },
+    {
+      "title": "Convert OPC to private limited",
+      "href": "#"
+    },
+    {
+      "title": "OPC annual compliance",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start your OPC registration today.",
+    "text": "Tell us a little about your business. Our Ranchi company law team calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your OPC registration",
+    "sub": "Your name and number. Our Ranchi company law team calls you within one working day.",
+    "business_types": [
+      [
+        "freelancer",
+        "Freelancer or consultant"
+      ],
+      [
+        "trader",
+        "Shop or trader"
+      ],
+      [
+        "service",
+        "Service business"
+      ],
+      [
+        "proprietor",
+        "Existing proprietorship"
+      ],
+      [
+        "not-sure",
+        "Not sure which structure"
+      ]
+    ],
+    "service_options": [
+      "OPC registration",
+      "OPC registration + first-month set-up",
+      "OPC + first-year compliance",
+      "Convert a proprietorship to an OPC",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Government fee shown separately",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about OPCs",
+    "sub": "Answers about OPC registration. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      7
+    ]
+  }
+}

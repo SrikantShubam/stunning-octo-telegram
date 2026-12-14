@@ -1,0 +1,923 @@
+{
+  "slug": "bookkeeping-and-accounting",
+  "service": "Bookkeeping and accounting",
+  "category": {
+    "name": "Business Consulting",
+    "href": "../index.html#division-consulting",
+    "url": "https://mmdai.in/business-consulting/"
+  },
+  "seo": {
+    "title": "Bookkeeping & Accounting Services in India | MMDAI",
+    "description": "Monthly bookkeeping for small businesses across India, from MMDAI's Ranchi office. Tally, Zoho, Busy or Excel. GST-ready books, clear plans.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Start my books",
+  "team": "our accounts team",
+  "price": {
+    "fee": "₹2,499",
+    "suffix": "/month + GST",
+    "summary": "Starter: quarterly reports · Monthly reports and GSTR-2B matching from Growth (₹4,999)"
+  },
+  "hero": {
+    "title": "Bookkeeping and accounting",
+    "title_muted": "in Ranchi, kept every month.",
+    "promise": "You send bills and bank statements. We post every entry, reconcile your bank and send a profit and loss and balance sheet each quarter on Starter. Growth adds monthly reports and GSTR-2B matching. Your GST and ITR filings start from clean books.",
+    "facts": [
+      [
+        "Our fee",
+        "From ₹2,499 <small>/month + GST</small>"
+      ],
+      [
+        "Reports",
+        "Quarterly on Starter. Monthly, by the 7th, from Growth <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "Software",
+        "Tally, Zoho Books, Busy or Excel"
+      ],
+      [
+        "You share",
+        "Sales and purchase bills, bank statements"
+      ]
+    ],
+    "urgency": "Behind on your books? GST credit on a year's purchases is lost if it is not claimed by 30 November after that year ends. The date for 2025–26 has just passed, so check older gaps now. We catch up the backlog first, then keep you current."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "businesses with books kept by us"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[CA name]",
+        "reviews every monthly close, ICAI no. [000000]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Do you have to keep books?",
+    "intro": "Three quick questions. See what the income tax law says for your business.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "type",
+        "legend": "1. What best describes you?",
+        "options": [
+          [
+            "prof",
+            "Doctor, lawyer, CA, engineer, architect or similar"
+          ],
+          [
+            "indiv",
+            "Proprietor (shop, trade, other services)"
+          ],
+          [
+            "firm",
+            "Partnership firm"
+          ],
+          [
+            "company",
+            "Company or LLP"
+          ]
+        ]
+      },
+      {
+        "name": "turnover",
+        "legend": "2. Highest yearly turnover or fees in the last three years",
+        "options": [
+          [
+            "u10",
+            "Under ₹10 lakh"
+          ],
+          [
+            "10-25",
+            "₹10–25 lakh"
+          ],
+          [
+            "25-1cr",
+            "₹25 lakh–₹1 crore"
+          ],
+          [
+            "o1cr",
+            "Over ₹1 crore"
+          ]
+        ]
+      },
+      {
+        "name": "profit",
+        "legend": "3. Highest yearly profit from the business in the same years",
+        "options": [
+          [
+            "low",
+            "Under ₹1.2 lakh"
+          ],
+          [
+            "mid",
+            "₹1.2–2.5 lakh"
+          ],
+          [
+            "high",
+            "Over ₹2.5 lakh"
+          ]
+        ],
+        "summary_prefix": "profit"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "type": [
+            "company"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, books are compulsory.",
+        "text": "Every company must keep books under the Companies Act, and every LLP under the LLP Act, whatever the turnover. A company's software must also keep an audit trail (edit log), and its accounts are audited every year."
+      },
+      {
+        "when": {
+          "turnover": [
+            "o1cr"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, and a tax audit may apply too.",
+        "text": "Books are compulsory at this size. A business above ₹1 crore turnover also needs a tax audit, unless cash receipts and cash payments are each within 5% of the total, when the limit is ₹10 crore. For professionals the audit limit is ₹50 lakh of receipts."
+      },
+      {
+        "when": {
+          "type": [
+            "prof"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, almost certainly.",
+        "text": "Doctors, lawyers, CAs, engineers, architects and other specified professionals must keep books whatever their income. The prescribed list of books (cash book, journal, ledger, bill copies) applies once fees cross ₹1.5 lakh in each of the last three years. Above ₹50 lakh of fees, a tax audit also applies."
+      },
+      {
+        "when": {
+          "type": [
+            "firm"
+          ],
+          "turnover": [
+            "10-25",
+            "25-1cr"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, books are compulsory.",
+        "text": "For a partnership firm the limit is ₹10 lakh of turnover or ₹1.2 lakh of profit in any of the last three years. You are above it."
+      },
+      {
+        "when": {
+          "type": [
+            "indiv"
+          ],
+          "turnover": [
+            "25-1cr"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, books are compulsory.",
+        "text": "For a proprietor the limit is ₹25 lakh of turnover or ₹2.5 lakh of profit in any of the last three years. Your turnover is above it."
+      },
+      {
+        "when": {
+          "profit": [
+            "high"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, books are compulsory.",
+        "text": "Profit above ₹2.5 lakh in any of the last three years crosses the limit for every business type, even when turnover is below the turnover limit."
+      },
+      {
+        "when": {
+          "type": [
+            "firm"
+          ],
+          "profit": [
+            "mid"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, books are compulsory.",
+        "text": "For a partnership firm the profit limit is ₹1.2 lakh in any of the last three years, and your profit is above it."
+      },
+      {
+        "when": {},
+        "result": "no",
+        "verdict": "Not compulsory under income tax law yet.",
+        "text": "You are under the limits. Two exceptions: if you use the presumptive scheme and declare profit below the deemed rate, books become compulsory, and if you are GST-registered, GST law still requires accounts of sales, purchases and stock. Simple books also make loans and ITR easier."
+      }
+    ],
+    "yes_button": "Start my books",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies to you.",
+    "note": "General guidance based on section 62 of the Income-tax Act 2025 (section 44AA for years before April 2026), not tax advice. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Closing a month of books in Tally, step by step",
+    "hook": "Full walkthrough",
+    "length": "14:20",
+    "image": "intro-image.webp",
+    "heading": "Watch a whole month-end close,",
+    "heading_muted": "from bills to balance sheet.",
+    "kicker": "MMDAI accounts team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "What to collect before you start"
+      ],
+      [
+        "1:40",
+        "Posting sales and purchase bills"
+      ],
+      [
+        "4:10",
+        "Expenses, salaries and journal entries"
+      ],
+      [
+        "6:30",
+        "Bank reconciliation, line by line"
+      ],
+      [
+        "9:15",
+        "Matching purchases with GSTR-2B"
+      ],
+      [
+        "11:50",
+        "Reading the profit and loss and balance sheet"
+      ]
+    ],
+    "ladder_text": "A full month of books in Tally, from bills to balance sheet."
+  },
+  "documents": {
+    "label": "What you share each month",
+    "title": "What we need from you, by business type",
+    "group_label": "Business type",
+    "groups": [
+      {
+        "key": "trader",
+        "label": "Shop or trader",
+        "items": [
+          "Sales bills or your billing software export",
+          "Purchase bills from suppliers",
+          "Bank statements for every business account",
+          "Cash sales and cash expenses summary",
+          "Credit notes and returns, if any",
+          "Closing stock figure at the end of each quarter"
+        ]
+      },
+      {
+        "key": "services",
+        "label": "Services or professional",
+        "items": [
+          "Invoices raised to clients",
+          "Bills for rent, software, travel and other expenses",
+          "Bank statements for every business account",
+          "Payment gateway or UPI settlement reports",
+          "TDS certificates or Form 26AS entries when clients deduct TDS",
+          "Salary sheet, if you have staff"
+        ]
+      },
+      {
+        "key": "manufacturer",
+        "label": "Manufacturer",
+        "items": [
+          "Sales invoices and e-way bills",
+          "Purchase bills for raw material, packing and consumables",
+          "Bank and loan account statements",
+          "Salary and wages sheet, with PF and ESI challans",
+          "Bills for machinery and other fixed assets bought",
+          "Stock and production figures at month end"
+        ]
+      },
+      {
+        "key": "company",
+        "label": "Company or LLP",
+        "items": [
+          "Sales and purchase invoices",
+          "Bank, loan and credit card statements",
+          "Payroll sheet, with PF, ESI and TDS challans",
+          "Director or partner loans and capital introduced",
+          "Agreements for rent, loans and large contracts",
+          "Access to your accounting software, if you already use one"
+        ]
+      }
+    ],
+    "foot": "Photos, PDFs or a shared Google Drive folder are enough. Nothing to courier."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do one of them each month.",
+    "items": [
+      [
+        "Free review call",
+        "We look at your business, volume and current books, and suggest a plan and software."
+      ],
+      [
+        "Setup",
+        "We create or clean up your ledgers, opening balances and GST settings."
+      ],
+      [
+        "You share documents",
+        "Each month, bills and bank statements go into a shared folder or WhatsApp."
+      ],
+      [
+        "We post and reconcile",
+        "Every entry is posted and your bank is matched. On Growth and above, GSTR-2B is matched before GST returns are due."
+      ],
+      [
+        "Monthly reports",
+        "You receive a profit and loss, balance sheet and a short list of open items: quarterly on Starter, monthly on Growth and above."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We keep the books from bill to balance sheet.",
+    "heading_muted": "You send the documents.",
+    "rows": [
+      [
+        "Every entry posted",
+        "Sales, purchases, expenses, salaries, loans and journal entries, with the right GST rate and ledger for each."
+      ],
+      [
+        "Bank reconciliation",
+        "Every bank and credit card account matched to the books each month, so nothing is missed or counted twice."
+      ],
+      [
+        "GSTR-2B matching",
+        "Your purchase register compared with GSTR-2B before GSTR-3B is filed, with a list of suppliers who have not uploaded your bills. (Growth plan and above.)"
+      ],
+      [
+        "Monthly reports",
+        "Profit and loss, balance sheet, receivables and payables, plus a short note on anything unusual. Monthly from Growth, quarterly on Starter."
+      ]
+    ],
+    "not_included": [
+      "Filing GST, TDS and income tax returns (available as separate services, or bundled at a lower fee)",
+      "Tax audit or statutory audit (done by an independent auditor, which we can arrange)",
+      "Paying salaries, vendors or taxes from your bank account (you approve and pay)"
+    ],
+    "figures": [
+      [
+        "₹1 crore",
+        "turnover above which a business usually needs a tax audit"
+      ],
+      [
+        "8 years",
+        "that a company must keep its books under the Companies Act"
+      ],
+      [
+        "30 Nov",
+        "after the year ends, the last date to claim GST credit for that year"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan by monthly volume.",
+    "heading_muted": "Count one entry per bill or bank line. For example, 60 sales bills, 20 purchase bills and 40 bank lines is about 120 entries, so Growth.",
+    "items": [
+      {
+        "name": "Starter, up to 100 entries a month",
+        "price": "₹2,499",
+        "suffix": "/month + GST",
+        "items": [
+          "Sales, purchase and expense entries",
+          "Bank reconciliation for one account",
+          "Quarterly profit and loss and balance sheet",
+          "Monthly reports and GSTR-2B matching start at Growth"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Growth, up to 400 entries a month",
+        "price": "₹4,999",
+        "suffix": "/month + GST",
+        "items": [
+          "Everything in Starter",
+          "GSTR-2B matching every month",
+          "Up to three bank accounts, payroll entries for up to 10 staff",
+          "Monthly reports and a quarterly review call"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Business, up to 1,000 entries a month",
+        "price": "₹8,999",
+        "suffix": "/month + GST",
+        "items": [
+          "Everything in Growth",
+          "Stock and fixed asset registers",
+          "Receivables and payables follow-up list",
+          "Year-end books ready for the auditor"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "books-60",
+      "title": "Bookkeeping in 60 seconds",
+      "hook": "What it is and why it pays",
+      "length": "0:58",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "need-books",
+      "title": "Do you have to keep books?",
+      "hook": "The income tax limits, simply",
+      "length": "0:50",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "gstr-2b",
+      "title": "Matching purchases with GSTR-2B",
+      "hook": "Stop losing GST credit",
+      "length": "1:02",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "bank-rec",
+      "title": "Bank reconciliation in a minute",
+      "hook": "Why your books and bank differ",
+      "length": "0:55",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "pl-bs",
+      "title": "Read your P&L and balance sheet",
+      "hook": "Five numbers to check each month",
+      "length": "1:05",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "backlog",
+      "title": "A year behind? Here is the fix",
+      "hook": "How we catch up old books",
+      "length": "0:48",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Tally, Zoho Books or Busy: which suits a small business?",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Cash or accrual: which method should your books use?",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "GSTR-2B reconciliation in plain words",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "Tax audit under the new Income-tax Act: who needs one",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "What banks look for in your books before a loan",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Audit trail in accounting software: what companies must do",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on software, reconciliation and audits, and the complete guide.",
+  "guide": {
+    "title": "Everything about bookkeeping and accounting",
+    "intro": "What bookkeeping covers, who must keep books, how long to keep them, the reports you get, and how to switch or catch up. Tap a question to open it.",
+    "reviewed": "Reviewed by [Accounts lead name, qualification] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. tax audit",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "law",
+        "label": "What the law requires"
+      },
+      {
+        "key": "work",
+        "label": "The monthly work"
+      },
+      {
+        "key": "reports",
+        "label": "Reports and benefits"
+      },
+      {
+        "key": "start",
+        "label": "Cost and getting started"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-bookkeeping",
+        "label": "What is bookkeeping?",
+        "question": "What is bookkeeping?",
+        "topic": "basics",
+        "body": "<p>Bookkeeping is recording every money transaction of a business: each sale, purchase, expense, salary, loan and bank entry, in the right account and on the right date.</p><p>The records are kept as ledgers, one for each customer, supplier, bank, expense head and tax. Put together, they produce the profit and loss account and the balance sheet.</p><p>Good books are the base for everything else: GST returns, TDS returns, income tax returns, audits and loan applications all start from them.</p>",
+        "watch": "books-60"
+      },
+      {
+        "id": "bookkeeping-vs-accounting",
+        "label": "Bookkeeping vs accounting",
+        "question": "What is the difference between bookkeeping and accounting?",
+        "topic": "basics",
+        "body": "<p><strong>Bookkeeping</strong> is the recording: posting entries and keeping ledgers up to date.</p><p><strong>Accounting</strong> goes a step further: checking the entries, making adjustments such as depreciation and outstanding expenses, reconciling accounts, and preparing the financial statements that owners, banks, auditors and the tax department rely on.</p><p>For a small business the two are usually done by the same team. Our monthly plans cover both.</p>",
+        "watch": null
+      },
+      {
+        "id": "whats-included",
+        "label": "What it includes",
+        "question": "What does monthly bookkeeping include?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>Sales entries:</strong> every invoice, with GST, and credit notes for returns</li><li><strong>Purchase entries:</strong> supplier bills, with the GST you can claim as credit</li><li><strong>Expenses:</strong> rent, electricity, fuel, software, travel and other running costs</li><li><strong>Payroll entries:</strong> salaries, PF, ESI and TDS on salary, from your salary sheet</li><li><strong>Bank reconciliation:</strong> books matched to every bank and card statement</li><li><strong>GST reconciliation:</strong> purchases matched with GSTR-2B, sales matched with GSTR-1</li><li><strong>Ledgers:</strong> customers, suppliers, loans, capital and fixed assets kept up to date</li><li><strong>Reports:</strong> profit and loss, balance sheet, receivables and payables</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "cash-vs-accrual",
+        "label": "Cash vs accrual",
+        "question": "Should my books use the cash or accrual method?",
+        "topic": "basics",
+        "body": "<p>Under the <strong>cash method</strong>, income is recorded when money comes in and expenses when money goes out. Under the <strong>accrual method</strong> (also called mercantile), income is recorded when you earn it, for example when you raise an invoice, and expenses when you incur them, whether or not paid.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Business</th><th scope=\"col\">Method</th></tr></thead><tbody><tr><td>Company</td><td>Accrual is compulsory under the Companies Act</td></tr><tr><td>Firm, LLP or proprietor</td><td>Either, followed consistently, under income tax law</td></tr><tr><td>GST-registered business</td><td>GST is due on invoices, so sales are tracked by invoice date anyway</td></tr></tbody></table></div><p>Most businesses that sell on credit are better off on accrual: it shows who owes you money and what you owe, which cash books hide.</p>",
+        "watch": null
+      },
+      {
+        "id": "software",
+        "label": "Which software",
+        "question": "Which accounting software do you use?",
+        "topic": "basics",
+        "body": "<p>We work in the software you already have, or suggest one that fits.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Software</th><th scope=\"col\">Suits</th></tr></thead><tbody><tr><td>Tally Prime</td><td>Traders, manufacturers and most CAs' clients. Strong on GST, stock and reports.</td></tr><tr><td>Zoho Books</td><td>Service businesses that want cloud access, online invoicing and bank feeds.</td></tr><tr><td>Busy</td><td>Traders and distributors with heavy stock and billing.</td></tr><tr><td>Excel</td><td>Very small businesses with few entries. Not suitable for companies, which need an audit trail.</td></tr></tbody></table></div><p>The licence is in your name and the data stays yours. If you leave us, you keep the books.</p>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "who-must",
+        "label": "Who must keep books",
+        "question": "Who must keep books of account under income tax law?",
+        "topic": "law",
+        "body": "<p>From 1 April 2026 the rule is in <strong>section 62 of the Income-tax Act 2025</strong>. For earlier years it was section 44AA of the 1961 Act. The limits are the same in both.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Who</th><th scope=\"col\">Books compulsory if, in any of the last three years</th></tr></thead><tbody><tr><td>Specified professionals (doctor, lawyer, CA, engineer, architect and others)</td><td>Always. The prescribed list of books applies once fees cross ₹1.5 lakh in each of the last three years.</td></tr><tr><td>Individual or HUF in business or other profession</td><td>Profit over ₹2.5 lakh or turnover over ₹25 lakh</td></tr><tr><td>Firm, LLP, company and others</td><td>Profit over ₹1.2 lakh or turnover over ₹10 lakh</td></tr><tr><td>New business</td><td>Likely to cross these limits in its first year</td></tr><tr><td>Presumptive scheme user</td><td>Declares profit below the deemed rate and income is above the basic exemption limit</td></tr></tbody></table></div><p class=\"key-fact\"><strong>Key fact:</strong> companies and LLPs must keep books under their own laws whatever the turnover, and every GST-registered business must keep GST records.</p>",
+        "watch": "need-books"
+      },
+      {
+        "id": "professionals",
+        "label": "Doctors, lawyers and other professionals",
+        "question": "What books must doctors, lawyers and other professionals keep?",
+        "topic": "law",
+        "body": "<p>The specified professions are legal, medical, engineering, architecture, accountancy, technical consultancy, interior decoration, and notified ones such as authorised representative, film artist, company secretary and information technology.</p><p>Once gross receipts cross ₹1.5 lakh in each of the last three years, the rules prescribe these books:</p><ul class=\"g-list\"><li>A cash book</li><li>A journal, if accounts are kept on the accrual method</li><li>A ledger</li><li>Copies of bills or receipts you issue</li><li>Original bills for expenses, and signed vouchers for small payments where no bill exists</li></ul><p>Doctors must also keep a daily case register and an inventory of drugs and consumables. The Income-tax Rules set the rupee amount above which each bill must be kept, and we follow the current version.</p>",
+        "watch": null
+      },
+      {
+        "id": "tax-audit",
+        "label": "Tax audit limits",
+        "question": "When do my books need a tax audit?",
+        "topic": "law",
+        "body": "<p>A tax audit is a check of your books by an independent chartered accountant, reported to the tax department. From 1 April 2026 it is under <strong>section 63</strong> of the new Act, on Form 26. For earlier years it was section 44AB, on Forms 3CA, 3CB and 3CD.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Who</th><th scope=\"col\">Audit needed when</th></tr></thead><tbody><tr><td>Business</td><td>Turnover over ₹1 crore</td></tr><tr><td>Business with cash receipts and cash payments each within 5% of the total</td><td>Turnover over ₹10 crore</td></tr><tr><td>Profession</td><td>Gross receipts over ₹50 lakh</td></tr><tr><td>Presumptive scheme users</td><td>Declaring profit below the deemed rate, with income above the basic exemption limit</td></tr></tbody></table></div><p>The audit report is due one month before the return due date, usually 30 September. For the tax year 2026–27 that is 30 September 2027.</p>",
+        "watch": null
+      },
+      {
+        "id": "retention",
+        "label": "How long to keep records",
+        "question": "How long must I keep my books and bills?",
+        "topic": "law",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Law</th><th scope=\"col\">How long</th></tr></thead><tbody><tr><td>Income tax, tax year 2026–27 onwards</td><td>Seven tax years from the end of the tax year (Income-tax Rules 2026)</td></tr><tr><td>Income tax, earlier years</td><td>Six years from the end of the assessment year (old rule 6F)</td></tr><tr><td>GST</td><td>72 months from the due date of the annual return for that year</td></tr><tr><td>Companies Act</td><td>Eight years, including the audit trail</td></tr></tbody></table></div><p>If a case is reopened or an appeal is pending, keep the records until it is finished, even beyond these periods.</p><p class=\"key-fact\"><strong>Key fact:</strong> keep the longest period that applies to you. For most small businesses, eight years is a safe rule.</p>",
+        "watch": null
+      },
+      {
+        "id": "companies",
+        "label": "Companies and the audit trail",
+        "question": "What extra rules apply to companies?",
+        "topic": "law",
+        "body": "<ul class=\"g-list\"><li><strong>Books always:</strong> section 128 of the Companies Act requires every company to keep books on the accrual method and double-entry system, at its registered office or another place the board decides.</li><li><strong>Audit trail:</strong> since 1 April 2023, accounting software must record an edit log of every change, with the date, and the log cannot be switched off. The statutory auditor reports on it every year.</li><li><strong>Backups in India:</strong> books kept electronically must be backed up daily on a server located in India.</li><li><strong>Eight years:</strong> books and the audit trail must be kept for eight years.</li><li><strong>Annual audit:</strong> every company's accounts are audited, whatever its size.</li></ul><p>Tally Prime, Zoho Books and Busy all offer an audit trail setting. Excel does not, so a company cannot rely on it.</p>",
+        "watch": null
+      },
+      {
+        "id": "gst-records",
+        "label": "GST records",
+        "question": "What records does GST law require?",
+        "topic": "law",
+        "body": "<p>Every GST-registered business must keep accounts at its principal place of business showing:</p><ul class=\"g-list\"><li>Sales and purchases (outward and inward supplies)</li><li>Stock of goods</li><li>Input tax credit claimed</li><li>Tax payable and paid</li><li>Any other details prescribed, such as advances received and e-way bills</li></ul><p>This applies whatever the turnover, so a small GST-registered shop below the income tax limits still needs proper records. Missing records can lead the officer to estimate your tax.</p>",
+        "watch": null
+      },
+      {
+        "id": "gstr-2b",
+        "label": "GSTR-2B reconciliation",
+        "question": "What is GSTR-2B reconciliation and why does it matter?",
+        "topic": "work",
+        "body": "<p>GSTR-2B is a monthly statement on the GST portal listing the purchase invoices your suppliers have reported. You can generally claim GST credit only on invoices that appear in it.</p><ol class=\"g-steps\"><li>We export your purchase register from the books.</li><li>We compare it, invoice by invoice, with GSTR-2B.</li><li>Bills in your books but missing from 2B go on a list to chase with the supplier.</li><li>Bills in 2B but missing from your books are checked, in case a bill was lost or someone misused your GSTIN.</li><li>Only matched credit is claimed in GSTR-3B.</li></ol><p class=\"key-fact\"><strong>Key fact:</strong> credit for a year must be claimed by 30 November after that year ends. Monthly matching catches missing bills while there is still time.</p>",
+        "watch": "gstr-2b"
+      },
+      {
+        "id": "bank-reconciliation",
+        "label": "Bank reconciliation",
+        "question": "What is bank reconciliation?",
+        "topic": "work",
+        "body": "<p>Bank reconciliation compares the bank balance in your books with your bank statement and explains every difference.</p><p>Differences are usually cheques issued but not yet cleared, deposits not yet credited, bank charges or interest not yet entered, and UPI or card payments recorded under the wrong party.</p><p>We reconcile every bank, credit card and payment gateway account each month. It is the simplest check that no sale or expense has been missed or posted twice.</p>",
+        "watch": "bank-rec"
+      },
+      {
+        "id": "monthly-vs-quarterly",
+        "label": "Monthly or quarterly",
+        "question": "Should books be updated monthly or quarterly?",
+        "topic": "work",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Frequency</th><th scope=\"col\">Suits</th></tr></thead><tbody><tr><td>Monthly</td><td>Businesses filing GSTR-1 and GSTR-3B every month, with staff, loans or credit sales to track</td></tr><tr><td>Quarterly</td><td>Small businesses under the QRMP scheme or composition scheme, with few entries</td></tr></tbody></table></div><p>Monthly is safer for most. GST credit is matched every month, mistakes are found while bills are still easy to get, and you always know your profit and cash position.</p>",
+        "watch": null
+      },
+      {
+        "id": "how-we-work",
+        "label": "How we work",
+        "question": "How does MMDAI keep my books each month?",
+        "topic": "work",
+        "body": "<ol class=\"g-steps\"><li><strong>By the 3rd:</strong> you upload last month's bills and bank statements to a shared folder or send them on WhatsApp.</li><li><strong>Posting:</strong> our team posts every entry and flags anything unclear.</li><li><strong>Reconciliation:</strong> bank and GSTR-2B are matched before GST returns are due.</li><li><strong>By the 7th (Growth and above; Starter gets quarterly reports):</strong> you receive the profit and loss, balance sheet and a short list of open items. <em class=\"m-sample\">Sample</em></li><li><strong>Questions:</strong> one named accountant answers on call or WhatsApp.</li></ol><p>Nothing is paid or filed from your accounts without your approval.</p>",
+        "watch": null
+      },
+      {
+        "id": "pnl-balance-sheet",
+        "label": "P&L and balance sheet",
+        "question": "What do the profit and loss account and balance sheet tell me?",
+        "topic": "reports",
+        "body": "<p>The <strong>profit and loss account</strong> covers a period, such as a month or a year. It shows sales, minus the cost of goods and expenses, and the profit or loss left.</p><p>The <strong>balance sheet</strong> is a snapshot on one date. It shows what the business owns (cash, stock, money owed by customers, equipment) and what it owes (loans, suppliers, taxes, the owner's capital).</p><p>Five numbers to check each month: sales, gross margin, cash in bank, money owed by customers and money owed to suppliers.</p>",
+        "watch": "pl-bs"
+      },
+      {
+        "id": "loans",
+        "label": "Books and loans",
+        "question": "How do good books help with bank loans?",
+        "topic": "reports",
+        "body": "<p>Banks and NBFCs lending to a business usually ask for:</p><ul class=\"g-list\"><li>Profit and loss and balance sheet for the last two or three years</li><li>Income tax returns that match those accounts</li><li>GST returns, which they compare with the sales in your books</li><li>Bank statements that agree with your books</li><li>Provisional accounts for the current year</li></ul><p>When these numbers agree, the loan is processed faster and on better terms. When they do not, the bank assumes the lower figure or asks for explanations.</p>",
+        "watch": null
+      },
+      {
+        "id": "gst-credit",
+        "label": "Books and GST credit",
+        "question": "How do good books protect my GST credit?",
+        "topic": "reports",
+        "body": "<p>GST credit is real money. On a purchase of ₹1 lakh at 18%, the ₹18,000 of GST is yours to set off, but only if the bill is recorded, the supplier has reported it, it appears in GSTR-2B and you claim it in time.</p><p>Monthly books catch the common leaks: bills never entered, suppliers who did not upload, credit claimed twice, and credit on items where it is blocked, such as most cars and food. Fixing these each month avoids notices, interest and lost credit at the year end.</p>",
+        "watch": null
+      },
+      {
+        "id": "switching",
+        "label": "Switching accountants",
+        "question": "How do I switch to MMDAI from another accountant?",
+        "topic": "start",
+        "body": "<ol class=\"g-steps\"><li>Ask your current accountant for a backup of your books, or access to the cloud software, and the last filed GST and income tax returns.</li><li>We check the closing balances against bank statements and the GST portal.</li><li>We list any gaps or errors and agree with you how to fix them.</li><li>We take over from the next open month, so nothing is posted twice.</li></ol><p>Your books belong to you. A backup is usually enough, and we handle the conversation with the previous accountant if you prefer.</p>",
+        "watch": null
+      },
+      {
+        "id": "backlog",
+        "label": "Catching up a backlog",
+        "question": "My books are months behind. Can you catch up?",
+        "topic": "start",
+        "body": "<p>Yes. We collect bank statements for the whole period first, since they show every transaction, then rebuild the books month by month from bills, GST returns and the GST portal.</p><p>Where bills are missing, we use the GST portal, supplier ledgers and bank narrations, and mark what still needs a document. Once the backlog is done, you move to the regular monthly plan.</p><p class=\"inline-cta\">Not sure how far behind you are? <a href=\"#enquire\">Ask our accounts team</a>, it is free.</p>",
+        "watch": "backlog"
+      },
+      {
+        "id": "cost",
+        "label": "Cost",
+        "question": "How much does bookkeeping cost?",
+        "topic": "start",
+        "body": "<p>Our fee depends on how many entries you have each month, counting one per bill or bank line. Plans start at ₹2,499 a month plus GST for up to 100 entries, and are shown above.</p><p>Catching up a backlog is quoted separately after we see the bank statements. GST and income tax return filing can be added at a lower combined fee.</p>",
+        "watch": null
+      },
+      {
+        "id": "penalties",
+        "label": "Penalties",
+        "question": "What happens if I do not keep proper books?",
+        "topic": "start",
+        "body": "<ul class=\"g-list\"><li><strong>Penalty:</strong> failing to keep books when required attracts a penalty, ₹25,000 under the old Act, with a similar penalty in the new Act.</li><li><strong>Tax audit penalty:</strong> missing a required audit can cost up to 0.5% of turnover, capped at ₹1.5 lakh.</li><li><strong>Estimated income:</strong> without books, the tax officer can estimate your income, usually higher than the real figure.</li><li><strong>Lost GST credit:</strong> credit on unrecorded or unmatched bills is lost once the deadline passes.</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for bookkeeping?",
+        "topic": "start",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> Our office is on Argora-Kathal More Road, and one named accountant handles your books.</li><li><strong>Reviewed every month.</strong> A senior reviews each close before the reports go to you.</li><li><strong>One firm for the filings.</strong> GST, TDS and income tax returns come from the same books, by the same team.</li><li><strong>Your data stays yours.</strong> The software licence and the books are in your name.</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Is bookkeeping compulsory for a small business?",
+      "Under income tax law, a proprietor must keep books once profit crosses ₹2.5 lakh or turnover crosses ₹25 lakh, and a firm at ₹1.2 lakh or ₹10 lakh. Companies, LLPs and most professionals must keep books in any case, and GST-registered businesses must keep GST records."
+    ],
+    [
+      "How much does bookkeeping cost in Ranchi?",
+      "Our plans start at ₹2,499 a month plus GST for up to 100 entries a month, and rise with volume. Backlog work is quoted after we see your bank statements."
+    ],
+    [
+      "Do I need to visit your office?",
+      "No. You share bills and statements on WhatsApp, email or a shared folder, and receive reports the same way. You are welcome to visit our Ranchi office."
+    ],
+    [
+      "Can you work in my existing Tally or Zoho Books?",
+      "Yes. We work in Tally, Zoho Books, Busy or Excel, in your own licence, so the books stay with you."
+    ],
+    [
+      "Does bookkeeping include GST return filing?",
+      "No, filing is a separate service, but the books are prepared so that GST returns can be filed straight from them. Most clients take both together at a lower combined fee."
+    ],
+    [
+      "Do you do the tax audit as well?",
+      "A tax audit must be done by an independent chartered accountant. We keep your books audit-ready and can arrange an auditor."
+    ],
+    [
+      "How long should I keep old bills?",
+      "Keep them for at least eight years. That covers the Companies Act, the GST rule of 72 months after the annual return due date, and income tax, unless a case is still open."
+    ],
+    [
+      "My books are a year behind. Is that a problem?",
+      "It can be fixed. We rebuild the books from bank statements, bills and the GST portal, then move you to monthly bookkeeping."
+    ],
+    [
+      "Is my data safe with you?",
+      "Your documents are seen only by the team handling your books, and the software and data stay in your name."
+    ],
+    [
+      "What is an audit trail and do I need it?",
+      "It is an edit log in accounting software recording every change to an entry. Companies must keep it switched on since 1 April 2023. Other businesses do not have to, but it is good practice."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "GST return filing",
+      "text": "Monthly and quarterly returns, filed from your books",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "TDS return filing",
+      "text": "Quarterly TDS returns and corrections",
+      "href": "tds-return-filing.html"
+    },
+    {
+      "title": "GST registration",
+      "text": "Get your GSTIN, with queries handled",
+      "href": "gst-registration-improved.html"
+    },
+    {
+      "title": "Private limited company registration",
+      "text": "Incorporate your company",
+      "href": "private-limited-company-registration.html"
+    },
+    {
+      "title": "Udyam registration",
+      "text": "MSME registration for small businesses",
+      "href": "udyam-registration.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Tax audit limits under the Income-tax Act 2025",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "GSTR-2B reconciliation, step by step",
+      "meta": "8 min",
+      "href": "#"
+    },
+    {
+      "title": "Books of account for doctors and lawyers",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "How long to keep business records",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "Presumptive taxation: when you can skip books",
+      "meta": "6 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Bookkeeping services in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Accountant for small business in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Tally accountant in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Zoho Books setup for a small business",
+      "href": "#"
+    },
+    {
+      "title": "Books of account limit for a proprietor",
+      "href": "#"
+    },
+    {
+      "title": "Tax audit limit 2026–27",
+      "href": "#"
+    },
+    {
+      "title": "GSTR-2B mismatch",
+      "href": "#"
+    },
+    {
+      "title": "Bank reconciliation statement",
+      "href": "#"
+    },
+    {
+      "title": "Accounting for a partnership firm",
+      "href": "#"
+    },
+    {
+      "title": "Audit trail in Tally",
+      "href": "#"
+    },
+    {
+      "title": "Outsourced accounting for startups",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Get your books in order this month.",
+    "text": "Tell us a little about your business. Our Ranchi accounts team calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your monthly books",
+    "sub": "Your name and number. Our Ranchi accounts team calls you within one working day.",
+    "business_types": [
+      [
+        "proprietor",
+        "Proprietor"
+      ],
+      [
+        "partnership",
+        "Partnership"
+      ],
+      [
+        "llp",
+        "LLP"
+      ],
+      [
+        "company",
+        "Company"
+      ],
+      [
+        "professional",
+        "Doctor, lawyer or other professional"
+      ]
+    ],
+    "service_options": [
+      "Monthly bookkeeping",
+      "Bookkeeping + GST returns",
+      "Catching up past books",
+      "Switching from another accountant",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Free review of your current books",
+      "Books stay in your name",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your bills and bank statements, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about bookkeeping",
+    "sub": "Answers about bookkeeping and accounting. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      3,
+      7
+    ]
+  }
+}

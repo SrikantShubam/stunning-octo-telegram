@@ -1,0 +1,860 @@
+{
+  "slug": "website-maintenance-and-support",
+  "service": "Website maintenance and support",
+  "category": {
+    "name": "Software and Web",
+    "href": "../index.html#division-software",
+    "url": "https://mmdai.in/software-web/"
+  },
+  "seo": {
+    "title": "Website Maintenance Services in Ranchi, India | MMDAI",
+    "description": "Monthly website maintenance from ₹999 + GST: updates, backups, security and fixes, with a short report. Ranchi office, supporting sites across India.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Choose a plan",
+  "team": "our development team",
+  "price": {
+    "fee": "From ₹999",
+    "suffix": "per month + GST",
+    "summary": "Month to month · Hosting extra, at cost"
+  },
+  "hero": {
+    "title": "Website maintenance and support",
+    "title_muted": "in Ranchi, so your site stays up.",
+    "promise": "We update, back up, secure and monitor your site, and fix problems. You get a short report each month.",
+    "facts": [
+      [
+        "Our fee",
+        "From ₹999 <small>per month + GST</small>"
+      ],
+      [
+        "Hosting and renewals",
+        "At cost, in your name"
+      ],
+      [
+        "Time to start",
+        "Review in [__] working day, plan live in 1–3 working days <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "Site address, admin and hosting access"
+      ]
+    ],
+    "urgency": "Out-of-date software is a common way small sites get hacked. A backup you have actually restored is the one you can trust."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "Websites maintained"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Development lead name]",
+        "reviews every project, [qualification]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Which plan fits your site?",
+    "intro": "Three quick questions. See which plan suits your site, or whether we should look at it first.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "built",
+        "legend": "1. Who built the site?",
+        "options": [
+          [
+            "us",
+            "MMDAI"
+          ],
+          [
+            "other",
+            "Someone else, on a common platform such as WordPress, Wix or Shopify"
+          ],
+          [
+            "unknown",
+            "I do not know, or I cannot get access"
+          ],
+          [
+            "broken",
+            "It is down, hacked or broken right now"
+          ]
+        ],
+        "summary_prefix": "built by"
+      },
+      {
+        "name": "sells",
+        "legend": "2. Does it take payments, orders or customer data?",
+        "options": [
+          [
+            "no",
+            "No, information or an enquiry form only"
+          ],
+          [
+            "yes",
+            "Yes: online payments, orders or customer logins"
+          ]
+        ]
+      },
+      {
+        "name": "changes",
+        "legend": "3. How often does it change?",
+        "options": [
+          [
+            "rare",
+            "Rarely"
+          ],
+          [
+            "monthly",
+            "A few times a month"
+          ],
+          [
+            "weekly",
+            "Weekly or more"
+          ]
+        ],
+        "summary_prefix": "changes"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "built": [
+            "broken"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Start with a free review, not a plan.",
+        "text": "Send us the address and what you see. We look at it first, give a short written report and a price for the repair, and then you decide on a plan. For something urgent, call or WhatsApp [phone number]."
+      },
+      {
+        "when": {
+          "built": [
+            "unknown"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "We review the site first.",
+        "text": "Before we quote, we need access and a look at the platform, hosting and backups. If the logins are lost, recovering them comes first. We give a short written report and a price."
+      },
+      {
+        "when": {
+          "sells": [
+            "yes"
+          ]
+        },
+        "result": "yes",
+        "verdict": "The Business plan fits.",
+        "text": "A site that takes online payments, orders or customer logins needs faster response, deeper checks and more hours. It is where downtime and breaches cost the most."
+      },
+      {
+        "when": {
+          "changes": [
+            "weekly"
+          ]
+        },
+        "result": "yes",
+        "verdict": "The Standard plan or above fits.",
+        "text": "With weekly changes you want content updates done for you, with a monthly allowance. The Standard plan covers that."
+      },
+      {
+        "when": {
+          "changes": [
+            "monthly"
+          ]
+        },
+        "result": "yes",
+        "verdict": "The Standard plan fits.",
+        "text": "A few changes a month plus updates, backups and monitoring suits the Standard plan."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "The Basic plan fits.",
+        "text": "A simple, rarely changing site needs updates, backups, security scans and monitoring. The Basic plan covers them."
+      }
+    ],
+    "yes_button": "Choose a plan",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see which plan fits.",
+    "note": "General guidance, not a quote. We confirm your plan and price free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "What website maintenance involves, month by month",
+    "hook": "Full walkthrough",
+    "length": "9:40",
+    "image": "divisions/software-and-web.webp",
+    "heading": "Watch what happens each month,",
+    "heading_muted": "behind a site that stays up.",
+    "kicker": "MMDAI development team · Explainer",
+    "cta_lead": "Rather have us do it?",
+    "chapters": [
+      [
+        "0:00",
+        "Why sites break"
+      ],
+      [
+        "1:20",
+        "Updates, tested first"
+      ],
+      [
+        "3:30",
+        "Backups and restores"
+      ],
+      [
+        "5:30",
+        "Security and monitoring"
+      ],
+      [
+        "7:20",
+        "Small changes and fixes"
+      ],
+      [
+        "8:30",
+        "The monthly report"
+      ]
+    ],
+    "ladder_text": "Every part of a monthly maintenance plan."
+  },
+  "documents": {
+    "label": "What we need from you",
+    "title": "What to share, by type of site",
+    "group_label": "Type of site",
+    "groups": [
+      {
+        "key": "info",
+        "label": "Information site",
+        "items": [
+          "Site address",
+          "Admin login, or a way to recover it",
+          "Hosting account access",
+          "Domain registrar access",
+          "Name and number of your contact person",
+          "A list of what changes regularly"
+        ]
+      },
+      {
+        "key": "store",
+        "label": "Online store",
+        "items": [
+          "Site address and store admin login",
+          "Hosting and domain access",
+          "Payment gateway and shipping accounts, view access",
+          "List of plugins and paid licences",
+          "Order peaks, such as festival sales",
+          "Name and number of your contact person"
+        ]
+      },
+      {
+        "key": "app",
+        "label": "Web application",
+        "items": [
+          "Source code access, or the name of the developer",
+          "Hosting and database access",
+          "Documentation, if any",
+          "List of integrations and their accounts",
+          "Known problems and wish list",
+          "Users and expected load"
+        ]
+      }
+    ],
+    "foot": "Send what you have. We tell you what is missing, and we help recover lost logins."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Four steps. You stay in control.",
+    "items": [
+      [
+        "Free review",
+        "We look at your site and say what it needs. If it is down or hacked right now, tell us first and we start there."
+      ],
+      [
+        "Choose a plan",
+        "You pick a plan and give us access, which you can remove at any time."
+      ],
+      [
+        "We set up",
+        "We add backups, monitoring and security scans, and run any pending updates."
+      ],
+      [
+        "Monthly care",
+        "We keep it up to date, fix problems, make small changes and send a report."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We look after it every month.",
+    "heading_muted": "You keep the logins.",
+    "rows": [
+      [
+        "Updates and backups",
+        "Platform and plugin updates, tested first, with automatic backups and a tested restore."
+      ],
+      [
+        "Security and monitoring",
+        "Malware scans, login protection, certificate checks and alerts if the site goes down."
+      ],
+      [
+        "Fixes and changes",
+        "Broken forms and layout bugs repaired and small content changes made for you, within the hours in the Standard and Business plans. On Basic, fixes are quoted per job."
+      ],
+      [
+        "Monthly report",
+        "A short note on what was done, what was found and what to do next."
+      ]
+    ],
+    "not_included": [
+      "Hosting, domain and licence fees, paid at cost to those providers",
+      "New pages, features and redesigns (quoted separately)",
+      "Repair after a hack or breakage, or after lost access or very old software (quoted after a free review, from ₹[__])",
+      "Marketing and ad management"
+    ],
+    "figures": [
+      [
+        "Monthly",
+        "plans with no long lock-in"
+      ],
+      [
+        "Every few minutes",
+        "uptime checks, with alerts to our team"
+      ],
+      [
+        "100%",
+        "of logins stay in your name"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a monthly plan.",
+    "heading_muted": "Hosting and renewals are extra.",
+    "items": [
+      {
+        "name": "Basic",
+        "price": "₹999 per month",
+        "items": [
+          "Updates and backups",
+          "Uptime monitoring",
+          "Malware scans",
+          "Monthly report",
+          "Response within [__] working days",
+          "Fixes quoted per job"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Standard",
+        "price": "₹2,499 per month",
+        "items": [
+          "Everything in Basic",
+          "Up to 3 hours of content changes and fixes",
+          "Speed and Search Console checks",
+          "Renewal reminders",
+          "Response within [__] working day"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Business",
+        "price": "₹4,999 per month",
+        "items": [
+          "Everything in Standard",
+          "Up to 8 hours of changes and fixes",
+          "Priority response within [__] hours",
+          "Store, payment and application checks",
+          "Quarterly review call"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "maint-60",
+      "title": "Website care in 60 seconds",
+      "hook": "What a plan covers",
+      "length": "0:58",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "hacked",
+      "title": "If your site is hacked",
+      "hook": "The first five steps",
+      "length": "1:00",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "backup",
+      "title": "Backups that actually work",
+      "hook": "Test the restore",
+      "length": "0:50",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "cost-reel",
+      "title": "What maintenance costs",
+      "hook": "Plans, renewals and extras",
+      "length": "0:55",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "renew",
+      "title": "Never lose your domain",
+      "hook": "Renewals and ownership",
+      "length": "0:45",
+      "image": "intro-image.webp"
+    },
+    {
+      "key": "takeover",
+      "title": "Taking over a site",
+      "hook": "What we check first",
+      "length": "0:52",
+      "image": "hero-image.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Why websites get hacked, and how to prevent it",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "A backup plan for a small business site",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to renew a domain without losing it",
+      "read_time": "4 min read",
+      "href": "#"
+    },
+    {
+      "title": "What to check if your site is slow",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Questions to ask a maintenance provider",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Keeping your privacy policy in step with your site",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on keeping a site healthy, and the complete guide.",
+  "guide": {
+    "title": "Everything about website maintenance and support",
+    "intro": "What maintenance covers, backups, security, what to do if hacked, renewals, cost and contracts. Tap a question to open it.",
+    "reviewed": "Reviewed by [Development lead name, role] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. backup",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "build",
+        "label": "What we do"
+      },
+      {
+        "key": "rules",
+        "label": "Access, renewals and law"
+      },
+      {
+        "key": "cost",
+        "label": "Cost and plans"
+      },
+      {
+        "key": "after",
+        "label": "Contract"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is",
+        "label": "What is website maintenance?",
+        "question": "What is website maintenance?",
+        "topic": "basics",
+        "body": "<p>Maintenance is the regular work that keeps a website or application safe, working and current after launch. It covers software updates, backups, security checks, uptime monitoring, small fixes and content changes.</p><p>A website is like a shop. It needs opening, cleaning and repairs, or customers notice.</p><p class=\"inline-cta\">Not sure what your site needs? <a href=\"#enquire\">Ask our development team</a>, it is free.</p>",
+        "watch": "maint-60"
+      },
+      {
+        "id": "why",
+        "label": "Why it is needed",
+        "question": "Why does a website need maintenance?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>Security:</strong> out-of-date software and plugins are the main way small sites get hacked</li><li><strong>Reliability:</strong> servers fail, certificates expire and domains lapse</li><li><strong>Compatibility:</strong> browsers, phones and payment gateways change, and old code breaks</li><li><strong>Speed and search:</strong> slow, broken sites lose visitors and rank lower</li><li><strong>Accuracy:</strong> old prices, closed branches and dead phone numbers lose customers</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "included",
+        "label": "What a plan covers",
+        "question": "What does a maintenance plan include?",
+        "topic": "basics",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Item</th><th scope=\"col\">What it means</th></tr></thead><tbody><tr><td>Updates</td><td>Platform, themes, plugins and libraries kept current, tested before going live</td></tr><tr><td>Backups</td><td>Automatic copies, stored away from the server, with a tested restore</td></tr><tr><td>Security</td><td>Malware scans, login protection and fixes for known weaknesses</td></tr><tr><td>Monitoring</td><td>Alerts if the site goes down, with a person who responds</td></tr><tr><td>Fixes</td><td>Broken forms, layout bugs and errors repaired</td></tr><tr><td>Small changes</td><td>Text, photos, prices and banners updated for you</td></tr><tr><td>Reports</td><td>A short monthly note on what was done</td></tr></tbody></table></div>",
+        "watch": "maint-60"
+      },
+      {
+        "id": "updates",
+        "label": "Software updates",
+        "question": "Why do updates matter and can they break my site?",
+        "topic": "build",
+        "body": "<p>Most small business sites run on a platform plus plugins. Each gets security fixes regularly. If you skip them, known weaknesses stay open.</p><p>Updates can occasionally break a page. That is why careful maintenance tests the update on a copy of the site first, keeps a backup, and can roll back quickly.</p>",
+        "watch": null
+      },
+      {
+        "id": "backups",
+        "label": "Backups",
+        "question": "How should backups work?",
+        "topic": "build",
+        "body": "<ul class=\"g-list\"><li>Automatic, daily for sites that change often, and weekly for static ones</li><li>Stored away from the server that hosts the site</li><li>Kept for a period, so you can go back before a problem began</li><li>Tested. A backup you have never restored is a hope, not a backup</li></ul><p>Ask any provider how long a restore takes and who does it.</p>",
+        "watch": null
+      },
+      {
+        "id": "security",
+        "label": "Security",
+        "question": "How is a website kept secure?",
+        "topic": "build",
+        "body": "<ul class=\"g-list\"><li>HTTPS with a certificate that renews on time</li><li>Updates applied promptly</li><li>Strong passwords, two-step login for admins, and no shared accounts</li><li>Limits on login attempts, and a firewall where the hosting allows</li><li>Regular malware scans</li><li>Removal of old plugins, themes and users you no longer need</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "hacked",
+        "label": "If the site is hacked",
+        "question": "What should I do if my website is hacked?",
+        "topic": "build",
+        "body": "<ol class=\"g-steps\"><li>Do not panic and do not delete anything. Take a screenshot of what you see.</li><li>Tell your developer or maintenance provider at once, and change the passwords for hosting, admin and email.</li><li>Take the site offline or show a maintenance page if it is spreading harm.</li><li>Restore from a clean backup and find how the attacker got in. Fixing the symptom only invites a second attack.</li><li>If customer data may have been exposed, tell the customers affected and take advice. Some organisations must report incidents to CERT-In within six hours.</li></ol><p>A maintenance plan makes this faster, because the backups and monitoring already exist.</p>",
+        "watch": null
+      },
+      {
+        "id": "uptime",
+        "label": "Uptime and monitoring",
+        "question": "How do I know my site is up?",
+        "topic": "build",
+        "body": "<p>Monitoring tools check your site every few minutes and send an alert if it stops responding. A person then looks at the cause: hosting, an expired certificate, a failed update or a fault in the code.</p><p>No provider can promise a site is never down. Ask what the target is, how fast you get a response, and what happens if the hosting company has an outage.</p>",
+        "watch": null
+      },
+      {
+        "id": "speed-seo",
+        "label": "Speed and search",
+        "question": "Does maintenance help speed and search ranking?",
+        "topic": "build",
+        "body": "<p>Yes, indirectly. A fast, secure site that works on phones is easier for search engines to read and nicer to use. Maintenance covers image and cache tuning, broken links, and checks in Google Search Console. It does not promise rankings, which depend on competition, content and time.</p>",
+        "watch": null
+      },
+      {
+        "id": "content",
+        "label": "Content changes",
+        "question": "Who should update prices, photos and text?",
+        "topic": "build",
+        "body": "<p>You can do it yourself if the site is built to be edited. Many owners prefer to hand the work to someone else, because it never gets done otherwise. Decide how many changes you expect each month, and pick a plan with enough included.</p>",
+        "watch": null
+      },
+      {
+        "id": "renewals",
+        "label": "Domain and hosting renewals",
+        "question": "What happens if the domain or hosting expires?",
+        "topic": "rules",
+        "body": "<p>The site goes offline. A lapsed domain can be bought by someone else, and recovery can be costly. Keep the domain and hosting in your name, keep auto-renewal on, use a working email for reminders, and note the renewal dates.</p><p>A maintenance plan can track renewals for you and remind you well before the date. The renewal fees themselves go to the domain registrar and host.</p>",
+        "watch": null
+      },
+      {
+        "id": "hosting",
+        "label": "Managed hosting",
+        "question": "What is managed hosting?",
+        "topic": "rules",
+        "body": "<p>Managed hosting means the provider also looks after the server: updates to the server software, security, backups and monitoring. It suits owners who do not want to manage a server. MMDAI offers managed hosting and maintenance. The hosting account stays in your name.</p>",
+        "watch": null
+      },
+      {
+        "id": "takeover",
+        "label": "Sites we did not build",
+        "question": "Can you maintain a site that someone else built?",
+        "topic": "rules",
+        "body": "<p>Often yes. First we review the site: platform, plugins, code quality, hosting, backups, security and who holds the logins. You get a short written report and a quote, and if the site is in poor shape we say so, with the cost of fixing it.</p><p>To take over, we need admin access, hosting and domain access, and ideally the source files. If you do not have them, getting them back comes first.</p>",
+        "watch": null
+      },
+      {
+        "id": "apps",
+        "label": "Applications and software",
+        "question": "Does maintenance cover web applications and custom software?",
+        "topic": "rules",
+        "body": "<p>It can. Applications need security updates, bug fixes, database care and small improvements, and often a person who knows the code. Plans for these depend on the size of the system, so we quote them after a look at it. Our Business plan includes more hours for this.</p>",
+        "watch": null
+      },
+      {
+        "id": "cost",
+        "label": "Cost",
+        "question": "How much does website maintenance cost?",
+        "topic": "cost",
+        "body": "<p>Maintenance plans from small providers commonly cost from about ₹1,000 to ₹5,000 a month in this market, depending on what is covered. MMDAI's plans run from ₹999 a month, shown above. Hosting and renewals are extra, at cost.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Cost</th><th scope=\"col\">How often</th></tr></thead><tbody><tr><td>Maintenance plan</td><td>Monthly</td></tr><tr><td>Domain</td><td>Yearly</td></tr><tr><td>Hosting</td><td>Monthly or yearly</td></tr><tr><td>Paid plugins or licences</td><td>Yearly, if used</td></tr><tr><td>Larger changes or new features</td><td>Quoted separately</td></tr></tbody></table></div>",
+        "watch": "cost-reel"
+      },
+      {
+        "id": "choose",
+        "label": "Which plan",
+        "question": "How do I choose a maintenance plan?",
+        "topic": "cost",
+        "body": "<ul class=\"g-list\"><li><strong>Basic:</strong> a simple site that rarely changes, where you want updates, backups and monitoring</li><li><strong>Standard:</strong> a site that takes enquiries or changes monthly, and where you want regular content changes done for you</li><li><strong>Business:</strong> a store, a site that takes payments or data, or an application, where downtime costs money</li></ul><p>You can change plans later. A year of a lower plan often costs less than one emergency repair.</p><p>On Basic, fixes and changes are quoted per job.</p>",
+        "watch": null
+      },
+      {
+        "id": "response",
+        "label": "Response time",
+        "question": "How fast will problems be fixed?",
+        "topic": "cost",
+        "body": "<p>Ask for it in writing: how you report a problem, how quickly someone replies, and how quickly urgent faults are worked on. Our plans list response targets by plan. Targets are not guarantees. A fault caused by a hosting company or a third-party service can take longer.</p>",
+        "watch": null
+      },
+      {
+        "id": "privacy",
+        "label": "Privacy law (DPDP)",
+        "question": "How does data protection law affect maintenance?",
+        "topic": "rules",
+        "body": "<p>If your site holds enquiries, orders or accounts, it holds personal data, and the Digital Personal Data Protection Act, 2023 applies. The DPDP Rules were notified on 13 November 2025, with most business duties starting in stages, around 18 months later, about May 2027. Confirm the current position.</p><p>Maintenance supports this by keeping the software secure, removing old data and accounts, and checking that forms, cookie notices and the privacy policy match what the site does. This is general information, not legal advice.</p>",
+        "watch": null
+      },
+      {
+        "id": "access",
+        "label": "Access and ownership",
+        "question": "Who should hold the logins?",
+        "topic": "rules",
+        "body": "<p>You should. The domain, hosting and admin logins belong in your name or your business's name. A provider working for you should use their own named accounts with the access you grant, so you can remove them at any time.</p><p>Under the Indian Copyright Act, 1957, a developer who is not your employee generally keeps copyright in the code they write unless a written agreement assigns it to you. Check that your original build agreement did that. This is general information, not legal advice.</p><p>If MMDAI built your site: On full payment we assign copyright in the code we write for you, in writing. Third-party and open-source parts keep their own licences.</p>",
+        "watch": null
+      },
+      {
+        "id": "contract",
+        "label": "Contract and notice",
+        "question": "Can I cancel a maintenance plan?",
+        "topic": "after",
+        "body": "<p>Ask before you sign. A good plan runs month to month or for a clear term, with a notice period. On leaving, you should receive the current backup, the logins and any notes about the site. Do not accept a plan that locks the files or the domain.</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Final checklist",
+        "question": "Final checklist before you start",
+        "topic": "after",
+        "body": "<ul class=\"g-list\"><li>Site address and platform</li><li>Admin, hosting and domain logins, or a plan to recover them</li><li>What changes monthly: prices, offers, listings</li><li>Whether the site sells or collects data</li><li>Who is the contact when something breaks</li><li>Budget range per month</li><li>Renewal dates for the domain and hosting</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "How much does maintenance cost?",
+      "Our plans run from ₹999 to ₹4,999 a month plus GST. Hosting, domain and licences are extra, at cost."
+    ],
+    [
+      "Do I have to sign a long contract?",
+      "No. Plans are month to month. If you leave, you get the latest backup, the logins and any notes."
+    ],
+    [
+      "Can you maintain a site you did not build?",
+      "Often yes. We review it first, give you a short written report and a price, and tell you if it needs repair before we take it on."
+    ],
+    [
+      "What if my site is hacked?",
+      "Tell us at once. We restore from a clean backup, find how it happened and close the gap. Plans with backups make this much faster."
+    ],
+    [
+      "Will updates break my site?",
+      "Sometimes, which is why we test on a copy first, keep a backup and can roll back."
+    ],
+    [
+      "Do you handle domain and hosting renewals?",
+      "We track the dates and remind you. The accounts stay in your name and the fees go to the provider."
+    ],
+    [
+      "Can you make changes to my content?",
+      "Yes. Standard and Business plans include hours for text, photos and price changes."
+    ],
+    [
+      "Do you maintain web applications?",
+      "Yes, with plans quoted after we look at the system. Our Business plan includes application checks."
+    ],
+    [
+      "How quickly will you respond?",
+      "Response targets are listed by plan, and the Business plan has priority. They are targets, and outages at hosting companies can take longer."
+    ],
+    [
+      "Can I change plans?",
+      "Yes. You can move up or down at the start of any month."
+    ],
+    [
+      "My site is down or hacked right now. What do I do?",
+      "Do not delete anything. Send us the address and a screenshot, and call or WhatsApp [phone number]. We review it first, give you a written report and a repair price, and you decide on a plan after that."
+    ],
+    [
+      "Does the Basic plan include fixes?",
+      "Basic covers updates, backups, monitoring and scans. Fixes and content changes on Basic are quoted per job. Standard and Business include hours for them."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Business website development",
+      "text": "Brochure sites that bring enquiries",
+      "href": "business-website-development.html"
+    },
+    {
+      "title": "E-commerce website development",
+      "text": "Sell products online with payments",
+      "href": "ecommerce-website-development.html"
+    },
+    {
+      "title": "Web application development",
+      "text": "Portals, dashboards and MVPs",
+      "href": "web-application-development.html"
+    },
+    {
+      "title": "Custom software development",
+      "text": "CRMs, internal tools and integrations",
+      "href": "custom-software-development.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for GST and ITR",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Monthly returns, filed on time",
+      "href": "gst-return-filing.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Website security checklist",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Backup and restore, explained",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Domain ownership checklist",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "Taking over a website: what to check",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Maintenance contract: what to look for",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Website maintenance in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Website maintenance plans",
+      "href": "#"
+    },
+    {
+      "title": "Website AMC",
+      "href": "#"
+    },
+    {
+      "title": "Website support in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Fix a hacked website",
+      "href": "#"
+    },
+    {
+      "title": "WordPress maintenance",
+      "href": "#"
+    },
+    {
+      "title": "Website backup service",
+      "href": "#"
+    },
+    {
+      "title": "Website maintenance in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Website speed fix",
+      "href": "#"
+    },
+    {
+      "title": "Domain renewal service",
+      "href": "#"
+    },
+    {
+      "title": "Website support in Bokaro",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Get your site looked after.",
+    "text": "Tell us your site address. Our Ranchi development team calls you back within one working day."
+  },
+  "form": {
+    "title": "Choose a maintenance plan",
+    "sub": "Your name and number. Our development team calls you within one working day.",
+    "business_types": [
+      [
+        "info",
+        "Information site"
+      ],
+      [
+        "store",
+        "Online store"
+      ],
+      [
+        "app",
+        "Web application"
+      ],
+      [
+        "unsure",
+        "Not sure"
+      ]
+    ],
+    "service_options": [
+      "Basic plan",
+      "Standard plan",
+      "Business plan",
+      "Free site review",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Month to month, no lock-in",
+      "Logins stay in your name",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your business files and credentials, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about maintenance",
+    "sub": "Answers about website maintenance. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

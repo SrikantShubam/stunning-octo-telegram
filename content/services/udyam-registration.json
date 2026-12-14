@@ -1,0 +1,887 @@
+{
+  "slug": "udyam-registration",
+  "service": "Udyam registration",
+  "category": {
+    "name": "Business Consulting",
+    "href": "../index.html#division-consulting",
+    "url": "https://mmdai.in/business-consulting/"
+  },
+  "seo": {
+    "title": "Udyam (MSME) Registration in India | MMDAI Ranchi",
+    "description": "Get Udyam registration online from anywhere in India. MMDAI's Ranchi team checks your category, picks NIC codes and files. Government fee is nil.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Start registration",
+  "team": "our registrations team",
+  "price": {
+    "fee": "₹999",
+    "suffix": "+ GST",
+    "summary": "Govt fee nil · Certificate in 1–3 working days"
+  },
+  "hero": {
+    "title": "Udyam registration",
+    "title_muted": "in Ranchi, done right the first time.",
+    "promise": "We check your category, pick the right activity codes and file on the government portal. You get your Udyam certificate.",
+    "facts": [
+      [
+        "Our fee",
+        "₹999 <small>+ GST</small>"
+      ],
+      [
+        "Government fee",
+        "Nil"
+      ],
+      [
+        "Time to certificate",
+        "1–3 working days <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "Aadhaar, PAN, GSTIN if you have one, bank details"
+      ]
+    ],
+    "urgency": "Udyam registration is <strong>free</strong> on the government portal, udyamregistration.gov.in. Look-alike sites that charge a fee are not the government."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "Udyam registrations filed"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Consultant name]",
+        "checks every application, [qualification]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Micro, small or medium?",
+    "intro": "Three quick questions. See which category your business falls in and whether Udyam is open to you.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "activity",
+        "legend": "1. What does your business do?",
+        "options": [
+          [
+            "manufacturing",
+            "Makes goods"
+          ],
+          [
+            "services",
+            "Provides services"
+          ],
+          [
+            "trading",
+            "Buys and sells (shop or wholesale)"
+          ]
+        ]
+      },
+      {
+        "name": "investment",
+        "legend": "2. Investment in plant, machinery or equipment",
+        "options": [
+          [
+            "u2.5",
+            "Up to ₹2.5 crore"
+          ],
+          [
+            "2.5-25",
+            "₹2.5 to 25 crore"
+          ],
+          [
+            "25-125",
+            "₹25 to 125 crore"
+          ],
+          [
+            "o125",
+            "Over ₹125 crore"
+          ]
+        ],
+        "summary_prefix": "investment"
+      },
+      {
+        "name": "turnover",
+        "legend": "3. Turnover last financial year",
+        "options": [
+          [
+            "u10",
+            "Up to ₹10 crore, or just started"
+          ],
+          [
+            "10-100",
+            "₹10 to 100 crore"
+          ],
+          [
+            "100-500",
+            "₹100 to 500 crore"
+          ],
+          [
+            "o500",
+            "Over ₹500 crore"
+          ]
+        ],
+        "summary_prefix": "turnover"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "investment": [
+            "o125"
+          ]
+        },
+        "result": "no",
+        "verdict": "Above the MSME limits.",
+        "text": "Investment over ₹125 crore is above the medium enterprise limit, so the business cannot register on Udyam. We can confirm how investment is counted, as land and buildings are left out."
+      },
+      {
+        "when": {
+          "turnover": [
+            "o500"
+          ]
+        },
+        "result": "no",
+        "verdict": "Above the MSME limits.",
+        "text": "Turnover over ₹500 crore is above the medium enterprise limit. Export sales are not counted, so if part of your turnover is exports, ask us to check again."
+      },
+      {
+        "when": {
+          "activity": [
+            "trading"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, you can register as a trader.",
+        "text": "Retail and wholesale traders can register on Udyam, but the registration counts only for priority sector lending from banks. Other MSME benefits, such as delayed payment protection, do not apply to trading."
+      },
+      {
+        "when": {
+          "investment": [
+            "25-125"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes. You would be a medium enterprise.",
+        "text": "Investment above ₹25 crore puts you in the medium category. Note that some benefits, such as CGTMSE guarantees and delayed payment protection, are only for micro and small units."
+      },
+      {
+        "when": {
+          "turnover": [
+            "100-500"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes. You would be a medium enterprise.",
+        "text": "Turnover above ₹100 crore puts you in the medium category, even if investment is lower. Some benefits, such as CGTMSE guarantees and delayed payment protection, are only for micro and small units."
+      },
+      {
+        "when": {
+          "investment": [
+            "2.5-25"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes. You would be a small enterprise.",
+        "text": "Investment above ₹2.5 crore takes you past the micro limit, so you fall in the small category. Most MSME benefits apply to you."
+      },
+      {
+        "when": {
+          "turnover": [
+            "10-100"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes. You would be a small enterprise.",
+        "text": "Turnover above ₹10 crore takes you past the micro limit, so you fall in the small category. Most MSME benefits apply to you."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "Yes. You would be a micro enterprise.",
+        "text": "You are within both micro limits: investment up to ₹2.5 crore and turnover up to ₹10 crore. Micro units get the widest set of MSME benefits."
+      }
+    ],
+    "yes_button": "Start registration",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see your category.",
+    "note": "General guidance based on the MSME limits in force from 1 April 2025. A business takes the higher category of the two tests. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Udyam registration on the portal, step by step",
+    "hook": "Full walkthrough",
+    "length": "9:20",
+    "image": "intro-image.webp",
+    "heading": "Watch the whole registration,",
+    "heading_muted": "from Aadhaar OTP to certificate.",
+    "kicker": "MMDAI registrations team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "Before you start: what to keep ready"
+      ],
+      [
+        "1:05",
+        "Finding the real portal, and avoiding fake sites"
+      ],
+      [
+        "2:00",
+        "Aadhaar OTP and PAN validation"
+      ],
+      [
+        "3:40",
+        "Business details, address and bank account"
+      ],
+      [
+        "5:30",
+        "Choosing NIC activity codes"
+      ],
+      [
+        "7:15",
+        "Final OTP, Udyam number and certificate"
+      ]
+    ],
+    "ladder_text": "Every screen on the Udyam portal, from Aadhaar OTP to certificate."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Details for your business type",
+    "group_label": "Business type",
+    "groups": [
+      {
+        "key": "proprietor",
+        "label": "Proprietor",
+        "items": [
+          "Aadhaar of the owner, linked to a working mobile number",
+          "PAN of the owner",
+          "GSTIN, if the business is registered for GST",
+          "Business name and address",
+          "Bank account number and IFSC",
+          "What you make or sell, and the number of employees"
+        ]
+      },
+      {
+        "key": "partnership",
+        "label": "Partnership or LLP",
+        "items": [
+          "Aadhaar of the managing or designated partner, linked to a working mobile number",
+          "PAN of the firm or LLP",
+          "GSTIN, if the business is registered for GST",
+          "Date the business started and its address",
+          "Bank account number and IFSC in the firm's name",
+          "What you make or sell, and the number of employees"
+        ]
+      },
+      {
+        "key": "company",
+        "label": "Company",
+        "items": [
+          "Aadhaar of the authorised director, linked to a working mobile number",
+          "PAN of the company",
+          "GSTIN, if the company is registered for GST",
+          "Date of incorporation and registered address",
+          "Bank account number and IFSC in the company's name",
+          "What you make or sell, and the number of employees"
+        ]
+      },
+      {
+        "key": "informal",
+        "label": "Informal micro unit",
+        "items": [
+          "Aadhaar of the owner, linked to a working mobile number",
+          "Business name, address and type of activity",
+          "Bank account number and IFSC",
+          "PAN is not compulsory on the Udyam Assist Platform"
+        ]
+      }
+    ],
+    "foot": "No uploads are needed. The portal fetches PAN, ITR and GST data itself. Send us details on WhatsApp."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Free call",
+        "We confirm you can register, your category and the right route: Udyam portal or Udyam Assist."
+      ],
+      [
+        "Share details",
+        "Send your Aadhaar, PAN, GSTIN and bank details on WhatsApp or email."
+      ],
+      [
+        "We prepare the form",
+        "We fill in the business details and choose NIC codes for what you actually do."
+      ],
+      [
+        "Aadhaar OTP",
+        "You share the one-time OTP sent to your Aadhaar-linked mobile when we file."
+      ],
+      [
+        "Udyam certificate",
+        "You get your Udyam number and the e-certificate by email."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We handle it from category check to certificate.",
+    "heading_muted": "You share one OTP.",
+    "rows": [
+      [
+        "Category check",
+        "We work out whether you are micro, small or medium from your ITR and GST figures, and whether a trader or informal-unit route fits better."
+      ],
+      [
+        "Correct NIC codes",
+        "We choose the activity codes that match what you make, sell or do, so the registration supports the loans and schemes you plan to use."
+      ],
+      [
+        "PAN and GST linking",
+        "We check that your name, PAN and GSTIN match before filing, and fix mismatches that stop the portal from validating your details."
+      ],
+      [
+        "Certificate and next steps",
+        "You receive your Udyam certificate, plus a short note on the benefits you can use and what to update each year."
+      ]
+    ],
+    "not_included": [
+      "Fixing errors in your ITR or GST records themselves (we can do this as a separate service)",
+      "Loan applications, subsidy claims or delayed payment cases (quoted separately)",
+      "GST registration, trade licence or other registrations (separate services)"
+    ],
+    "figures": [
+      [
+        "₹0",
+        "government fee for Udyam registration"
+      ],
+      [
+        "1",
+        "Udyam registration per enterprise, with no renewal"
+      ],
+      [
+        "45 days",
+        "most a buyer can take to pay a micro or small supplier"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "The government fee is nil.",
+    "items": [
+      {
+        "name": "Registration",
+        "price": "₹999",
+        "items": [
+          "Category check and NIC codes",
+          "Udyam registration filed",
+          "Certificate and benefits note"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Udyam + GST registration",
+        "price": "₹2,199",
+        "items": [
+          "Everything in Registration",
+          "GST registration filed and officer queries handled",
+          "Udyam updated with your new GSTIN"
+        ],
+        "recommended": true
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "udyam-60",
+      "title": "Udyam in 60 seconds",
+      "hook": "What it is and why banks ask for it",
+      "length": "0:58",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "category",
+      "title": "Micro, small or medium?",
+      "hook": "The 2025 limits in one table",
+      "length": "0:50",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "fake-sites",
+      "title": "Spot the fake Udyam site",
+      "hook": "The real portal is free",
+      "length": "0:42",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "45-days",
+      "title": "The 45-day payment rule",
+      "hook": "What buyers owe micro and small suppliers",
+      "length": "1:02",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "loans",
+      "title": "Loans without collateral",
+      "hook": "How CGTMSE works for small units",
+      "length": "0:55",
+      "image": "divisions/broking.webp"
+    },
+    {
+      "key": "traders",
+      "title": "Udyam for shops and traders",
+      "hook": "What you get, and what you do not",
+      "length": "0:48",
+      "image": "divisions/taxation.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Udyam and GST registration: what is the difference?",
+      "read_time": "4 min read",
+      "href": "#"
+    },
+    {
+      "title": "Getting paid on time: using the 45-day rule and MSME Samadhaan",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Collateral-free business loans under CGTMSE, explained",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Selling to government buyers on GeM as an MSME",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "NIC codes: how to choose the right activity for Udyam",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Your business grew past the micro limit: what changes",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on using your Udyam benefits, and the complete guide.",
+  "guide": {
+    "title": "Everything about Udyam registration",
+    "intro": "What Udyam is, who can register, the limits for each category, the steps, the benefits and what to keep up to date. Tap a question to open it.",
+    "reviewed": "Reviewed by [Consulting lead name, qualification] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. CGTMSE",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "who",
+        "label": "Who can register"
+      },
+      {
+        "key": "process",
+        "label": "Documents and process"
+      },
+      {
+        "key": "benefits",
+        "label": "Benefits"
+      },
+      {
+        "key": "after",
+        "label": "After registration"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-udyam",
+        "label": "What is Udyam?",
+        "question": "What is Udyam registration?",
+        "topic": "basics",
+        "body": "\n<p>Udyam registration is the government's registration for micro, small and medium enterprises (MSMEs). It is run by the Ministry of MSME under the MSME Development Act, 2006, on the portal udyamregistration.gov.in.</p>\n<p>It replaced the older Udyog Aadhaar (UAM) system from 1 July 2020. Registration is online, paperless and based on self-declaration. The portal checks your details against PAN, income tax and GST records.</p>\n<p>Once registered, the business gets a permanent Udyam Registration Number and an e-certificate. Banks, government buyers and scheme offices use it to confirm that you are an MSME and which category you fall in.</p>\n",
+        "watch": "udyam-60"
+      },
+      {
+        "id": "classification",
+        "label": "Micro, small and medium limits",
+        "question": "How are micro, small and medium enterprises defined?",
+        "topic": "basics",
+        "body": "\n<p>A business is classified on two tests: investment in plant, machinery or equipment, and annual turnover. The limits below have applied since 1 April 2025, and are the same for manufacturing and services.</p>\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Category</th><th scope=\"col\">Investment up to</th><th scope=\"col\">Turnover up to</th></tr></thead><tbody><tr><td>Micro</td><td>₹2.5 crore</td><td>₹10 crore</td></tr><tr><td>Small</td><td>₹25 crore</td><td>₹100 crore</td></tr><tr><td>Medium</td><td>₹125 crore</td><td>₹500 crore</td></tr></tbody></table></div>\n<p>The business must be within <strong>both</strong> limits for a category. If it crosses either one, it moves to the next category. For example, a unit with ₹1 crore of machinery but ₹15 crore turnover is small, not micro.</p>\n<p class=\"key-fact\"><strong>Key fact:</strong> before April 2025 the micro limits were ₹1 crore investment and ₹5 crore turnover. Many businesses that were small are now micro.</p>",
+        "watch": "category"
+      },
+      {
+        "id": "investment-turnover",
+        "label": "How investment and turnover are counted",
+        "question": "How are investment and turnover counted for Udyam?",
+        "topic": "basics",
+        "body": "\n<p><strong>Investment</strong> is the written-down value of plant, machinery or equipment, taken from the income tax return of the previous year. Land, buildings, and furniture and fittings are left out. A new business with no return yet uses the owner's self-declaration until its first return is filed.</p>\n<p><strong>Turnover</strong> is taken from income tax and GST records linked to the PAN. Export sales are not counted, so an exporter can have a higher total turnover and still be micro or small.</p>\n<p>Because the figures come from your PAN, they cover all units and GSTINs under that PAN together.</p>\n",
+        "watch": null
+      },
+      {
+        "id": "udyam-number",
+        "label": "Udyam number and certificate",
+        "question": "What does the Udyam number and certificate look like?",
+        "topic": "basics",
+        "body": "\n<p>The Udyam Registration Number has the form <strong>UDYAM-XX-00-0000000</strong>: the state code (JH for Jharkhand), a two-digit district code and a seven-digit serial number.</p>\n<p>The e-certificate shows the enterprise name, type of organisation, category, NIC activity codes, address and the date of registration. It carries a QR code that links to the enterprise's details on the portal, so anyone can check it is genuine.</p>\n<p>The number is permanent and does not need renewal. The category shown can change each year as your investment and turnover change.</p>\n",
+        "watch": null
+      },
+      {
+        "id": "who-can-register",
+        "label": "Who can register",
+        "question": "Who can register on Udyam?",
+        "topic": "who",
+        "body": "\n<p>Any enterprise within the medium limits that makes goods or provides services can register. That includes:</p>\n<ul class=\"g-list\"><li>Sole proprietors</li><li>Hindu Undivided Families (HUFs)</li><li>Partnership firms and LLPs</li><li>Private and public limited companies</li><li>Co-operative societies, societies and trusts carrying on a business</li></ul>\n<p>Registration is voluntary. No law forces a small business to take it, but many banks, buyers and schemes ask for it before they deal with you as an MSME.</p>\n<p class=\"inline-cta\">Not sure if this applies to you? <a href=\"#enquire\">Ask our registrations team</a>, it is free.</p>",
+        "watch": null
+      },
+      {
+        "id": "traders",
+        "label": "Shops and traders",
+        "question": "Can retail and wholesale traders register on Udyam?",
+        "topic": "who",
+        "body": "\n<p>Yes. Since July 2021, retail and wholesale traders can register on Udyam. The registration, however, counts <strong>only for priority sector lending</strong>: banks can treat your loans as MSME loans, which helps you get credit.</p>\n<p>Traders do not get the other MSME benefits, such as protection against delayed payments or the 45-day rule. A business that both trades and manufactures, or provides services, should list those activities too.</p>\n<p>Small shopkeepers who are not registered under GST can also use the Udyam Assist Platform, explained below.</p>\n",
+        "watch": "traders"
+      },
+      {
+        "id": "udyam-assist",
+        "label": "Udyam Assist Platform",
+        "question": "What is the Udyam Assist Platform?",
+        "topic": "who",
+        "body": "\n<p>The Udyam Assist Platform was launched in January 2023 for informal micro enterprises: small units such as street vendors, home businesses and artisans that are not registered under GST.</p>\n<p>These units register through a designated agency, such as a bank, NBFC, SIDBI or a Common Service Centre, using Aadhaar and a mobile number. PAN is not compulsory. The unit receives an Udyam Assist Certificate.</p>\n<p>The Reserve Bank of India treats units with this certificate as micro enterprises for priority sector lending. If the business later gets a PAN and GSTIN, it should move to a full Udyam registration.</p>\n",
+        "watch": null
+      },
+      {
+        "id": "documents",
+        "label": "Documents required",
+        "question": "What documents are required for Udyam registration?",
+        "topic": "process",
+        "body": "\n<p>No documents are uploaded. The portal works on Aadhaar, PAN and self-declared details, and fetches the rest from government records. Keep these ready:</p>\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Business type</th><th scope=\"col\">Whose Aadhaar</th><th scope=\"col\">Whose PAN</th></tr></thead><tbody><tr><td>Sole proprietor</td><td>Owner</td><td>Owner</td></tr><tr><td>HUF</td><td>Karta</td><td>HUF</td></tr><tr><td>Partnership firm or LLP</td><td>Managing or designated partner</td><td>Firm or LLP</td></tr><tr><td>Company, society or trust</td><td>Authorised signatory</td><td>Company, society or trust</td></tr></tbody></table></div>\n<p>You also need the <strong>GSTIN</strong> if the business is required to be registered under GST, the bank account number and IFSC, the business address, the date it started, the number of employees and a description of what you make or sell.</p>\n",
+        "watch": null
+      },
+      {
+        "id": "how-to-apply",
+        "label": "How to apply online",
+        "question": "How do you apply for Udyam registration online?",
+        "topic": "process",
+        "body": "<ol class=\"g-steps\"><li>Go to <strong>udyamregistration.gov.in</strong> and choose the option for new entrepreneurs who are not yet registered.</li><li>Enter the Aadhaar number and name, and verify with the OTP sent to the Aadhaar-linked mobile.</li><li>Choose the type of organisation and enter the PAN. The portal validates it and pulls in ITR and GST details.</li><li>Fill in the enterprise name, units and addresses, date of starting, bank details, employees and NIC activity codes.</li><li>Submit with a final OTP. The Udyam Registration Number is issued, and the e-certificate follows by email.</li></ol><p>The whole form takes about 20–30 minutes when the details are ready.</p>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "nic-codes",
+        "label": "Choosing NIC codes",
+        "question": "What are NIC codes and why do they matter?",
+        "topic": "process",
+        "body": "\n<p>NIC (National Industrial Classification) codes describe what your business does. On Udyam you pick a main activity and can add more. The code decides whether you are shown as manufacturing, services or trading.</p>\n<p>The wrong code causes real problems. A manufacturer shown as a trader loses most MSME benefits. A scheme or tender for a specific industry may reject a unit whose code does not match.</p>\n<p class=\"key-fact\"><strong>Key fact:</strong> choose codes for what you actually do, not what sounds broad. You can add or change codes later by updating the registration.</p>",
+        "watch": null
+      },
+      {
+        "id": "fake-sites",
+        "label": "Fake Udyam sites",
+        "question": "Is Udyam registration free, and how do you avoid fake sites?",
+        "topic": "process",
+        "body": "\n<p>Udyam registration is <strong>free</strong>. The government charges nothing to register, update or print the certificate.</p>\n<p>Many private websites copy the look of the government portal, use words like \"MSME\" or \"Udyam\" in their address and charge ₹1,000–₹5,000 to \"register\". The Ministry of MSME has warned about such sites more than once. Some never file anything.</p>\n<ul class=\"g-list\"><li>The only official portal is <strong>udyamregistration.gov.in</strong>.</li><li>A government site will never ask you to pay to register.</li><li>If you choose a consultant, they should tell you plainly that the government fee is nil and what their own fee covers.</li></ul>",
+        "watch": "fake-sites"
+      },
+      {
+        "id": "do-it-yourself",
+        "label": "Can I do it myself?",
+        "question": "Can I register on Udyam myself?",
+        "topic": "process",
+        "body": "\n<p>Yes. The portal is built for owners to use themselves, and for a simple proprietorship it is quick.</p>\n<p>Owners usually come to us when something does not match: a PAN name that differs from Aadhaar, a GSTIN under a different name, ITR figures that put them in the wrong category, or uncertainty about NIC codes. Our fee pays for checking these before filing, not for access to the portal.</p>\n",
+        "watch": null
+      },
+      {
+        "id": "time-cost",
+        "label": "Cost and time",
+        "question": "How much does Udyam registration cost, and how long does it take?",
+        "topic": "process",
+        "body": "\n<p>The government fee is nil. The Udyam number is usually issued as soon as the form is submitted, and the e-certificate arrives by email, normally within a few days.</p>\n<p>MMDAI's fee starts at ₹999 plus GST. It covers the category check, NIC codes, linking PAN and GSTIN, fixing mismatches that block validation, and filing. A plan that adds GST registration is shown above.</p>\n",
+        "watch": null
+      },
+      {
+        "id": "benefits",
+        "label": "Benefits",
+        "question": "What are the benefits of Udyam registration?",
+        "topic": "benefits",
+        "body": "<ul class=\"g-list\"><li><strong>Priority sector lending:</strong> banks must lend a share of their credit to MSMEs, so registered units are easier to finance.</li><li><strong>Collateral-free loans:</strong> micro and small units can get loans covered by a CGTMSE guarantee instead of property security.</li><li><strong>Payment protection:</strong> buyers must pay micro and small suppliers within 45 days, or pay interest.</li><li><strong>Government tenders:</strong> exemption from earnest money deposits and a reserved share of government purchases.</li><li><strong>Schemes and subsidies:</strong> many central and Jharkhand state schemes require an Udyam number.</li><li><strong>Credibility:</strong> large buyers often ask for Udyam status before onboarding a supplier.</li></ul><p>Medium enterprises and traders get fewer of these. The chapters below explain who gets what.</p>",
+        "watch": null
+      },
+      {
+        "id": "loans",
+        "label": "Loans and CGTMSE",
+        "question": "How does Udyam help with business loans?",
+        "topic": "benefits",
+        "body": "\n<p>Banks are required by the Reserve Bank of India to lend a fixed share of their credit to priority sectors, and MSME loans count towards it. A valid Udyam or Udyam Assist certificate is how a bank classifies your loan as an MSME loan.</p>\n<p>Micro and small enterprises can also get loans without collateral or a third-party guarantee under the Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE). The trust guarantees most of the loan to the bank, so the bank does not ask for property security. From April 2025 the guarantee ceiling is ₹10 crore per borrower with eligible lenders. A guarantee fee is charged, usually passed on to the borrower.</p>\n<p>The bank still decides whether to lend. Udyam makes you eligible; it does not guarantee a loan.</p>\n",
+        "watch": "loans"
+      },
+      {
+        "id": "delayed-payments",
+        "label": "Delayed payments and Samadhaan",
+        "question": "How does Udyam protect you against delayed payments?",
+        "topic": "benefits",
+        "body": "\n<p>Under the MSME Development Act, a buyer must pay a micro or small supplier within the agreed time, which can be <strong>no more than 45 days</strong> from acceptance of the goods or services. Without a written agreement, the limit is 15 days.</p>\n<p>If the buyer pays late, it owes compound interest at three times the bank rate notified by the RBI. The supplier can file a case on the <strong>MSME Samadhaan</strong> portal, which goes to the Micro and Small Enterprises Facilitation Council of the state. In Jharkhand, that council sits with the state industries department.</p>\n<p>Parliament amended the MSME Development Act in August 2026 to speed up these cases and allow online dispute resolution. Parts of it take effect as the government notifies them, so we check the current position when we take on a case.</p>\n<p class=\"key-fact\"><strong>Key fact:</strong> this protection is for micro and small manufacturers and service providers. Medium enterprises and trader registrations are not covered.</p>",
+        "watch": "45-days"
+      },
+      {
+        "id": "payment-45-days",
+        "label": "The 45-day rule in income tax",
+        "question": "What is the 45-day payment rule under section 43B(h)?",
+        "topic": "benefits",
+        "body": "\n<p>From the financial year 2023–24, section 43B(h) of the Income-tax Act lets a buyer deduct a payment due to a micro or small enterprise only in the year it is actually paid, if it is paid after the MSME Act time limit of 15 or 45 days. The rule has been carried into the new Income-tax Act, 2025, which applies from 1 April 2026.</p>\n<p>In practice, a buyer that owes you money at the year end, beyond the time limit, loses the expense deduction for that year. This gives buyers a strong reason to pay registered micro and small suppliers on time.</p>\n<p>Buyers usually check your Udyam certificate to decide whether the rule applies, so share it with them and print the Udyam number on your invoices.</p>\n",
+        "watch": "45-days"
+      },
+      {
+        "id": "tenders",
+        "label": "Government tenders and subsidies",
+        "question": "What does Udyam do for government tenders and subsidies?",
+        "topic": "benefits",
+        "body": "\n<p>Under the Public Procurement Policy for Micro and Small Enterprises, central ministries and public sector units must buy at least 25% of their yearly purchases from micro and small enterprises. Registered MSEs are also exempt from paying earnest money deposits and are usually given tender documents free.</p>\n<p>On the Government e-Marketplace (GeM), linking your Udyam number shows you as an MSE seller, so buyers can see and apply these preferences.</p>\n<p>Many subsidy and support schemes, from the central government and the Jharkhand government, ask for an Udyam number. Each scheme has its own rules, so check the conditions before you apply.</p>\n",
+        "watch": null
+      },
+      {
+        "id": "updating",
+        "label": "Updating details each year",
+        "question": "Do you need to update or renew Udyam registration?",
+        "topic": "after",
+        "body": "\n<p>There is no renewal. The registration stays valid as long as the business runs.</p>\n<p>You must keep the details current. The portal updates investment and turnover from your income tax return and GST data, so filing those on time matters. Changes to address, bank account, activity codes, units or employees should be updated on the portal yourself.</p>\n<p class=\"key-fact\"><strong>Key fact:</strong> the rules allow the portal to suspend an enterprise's status if it fails to update its details, such as its ITR and GST information. File your returns and check your Udyam details once a year.</p>",
+        "watch": null
+      },
+      {
+        "id": "growth",
+        "label": "When your business grows",
+        "question": "What happens when your business grows past its category?",
+        "topic": "after",
+        "body": "\n<p>When investment or turnover crosses the limit for your category, the portal moves you to the next category, based on your ITR and GST figures. A micro unit becomes small, and a small unit becomes medium.</p>\n<p>To avoid a sudden loss of support, an enterprise that moves up keeps its <strong>non-tax benefits for three years</strong> from the upward change.</p>\n<p>Moving down works differently. You are placed in a lower category only when you fall below its limits on <strong>both</strong> investment and turnover. If you grow beyond the medium limits, the business stops being an MSME.</p>\n",
+        "watch": null
+      },
+      {
+        "id": "udyog-aadhaar",
+        "label": "Old Udyog Aadhaar",
+        "question": "I have an old Udyog Aadhaar. Is it still valid?",
+        "topic": "after",
+        "body": "\n<p>No. Udyog Aadhaar (UAM) registrations stopped being valid after the migration deadline at the end of 2022. A business with only a UAM number must register afresh on the Udyam portal, using the option for those already registered under UAM.</p>\n<p>Each enterprise can hold only one Udyam registration. Extra factories, shops or offices are added as units within the same registration, not registered again. Giving false information or hiding facts can lead to a penalty under the MSME Development Act.</p>\n",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for Udyam registration?",
+        "topic": "after",
+        "body": "<ul class=\"g-list\"><li><strong>Honest about the fee.</strong> We tell you up front that the government charges nothing, and what our fee covers.</li><li><strong>A team in Ranchi you can visit.</strong> Our office is on Argora-Kathal More Road, and you can call or WhatsApp the person handling your file.</li><li><strong>Checked before it is filed.</strong> We match names, PAN and GSTIN, and choose NIC codes that fit the benefits you want.</li><li><strong>One firm for what comes next.</strong> GST, income tax, bookkeeping and loan paperwork are handled by the same team.</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Is Udyam registration free?",
+      "Yes. The government charges no fee on udyamregistration.gov.in. You pay only a professional fee if you use a firm like MMDAI to prepare and file it."
+    ],
+    [
+      "Is GST registration required for Udyam?",
+      "Only if your business is required to be registered under GST. A business below the GST limit can register on Udyam with its PAN alone."
+    ],
+    [
+      "Is Udyam registration compulsory?",
+      "No. It is voluntary, but you need it to claim MSME benefits such as priority sector loans, CGTMSE guarantees and delayed payment protection."
+    ],
+    [
+      "Do I need to renew my Udyam certificate?",
+      "No. It has no expiry. You only need to keep details up to date and file your ITR and GST returns, which the portal uses to update your category."
+    ],
+    [
+      "Can a trader get Udyam registration?",
+      "Yes. Retail and wholesale traders can register, but the registration only counts for priority sector lending, not for other MSME benefits."
+    ],
+    [
+      "Can I register more than one business on one Udyam?",
+      "Each enterprise gets one registration. Extra units of the same business are added to it. A separate business with its own PAN needs its own registration."
+    ],
+    [
+      "Can I register a business run from home?",
+      "Yes. Udyam has no premises requirement. Give your home as the business address."
+    ],
+    [
+      "How do I print my Udyam certificate again?",
+      "Use the print or verify certificate option on udyamregistration.gov.in with your Udyam number and the mobile or email you registered with."
+    ],
+    [
+      "Can I change details after registration?",
+      "Yes. Log in on the portal with your Udyam number and an OTP, and update the address, bank, activity codes or units. There is no fee."
+    ],
+    [
+      "How do I cancel Udyam registration?",
+      "Use the cancel option on the portal after logging in, for example when the business closes. We can do this for you."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "GST registration",
+      "text": "Get your GSTIN and link it to Udyam",
+      "href": "gst-registration-improved.html"
+    },
+    {
+      "title": "Private limited company registration",
+      "text": "Incorporate your company",
+      "href": "private-limited-company-registration.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for loans and returns",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR that keeps your MSME category correct",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Monthly and quarterly returns, filed on time",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "TDS return filing",
+      "text": "Quarterly TDS returns and corrections",
+      "href": "tds-return-filing.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "MSME limits from April 2025, explained",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "How to file a delayed payment case on MSME Samadhaan",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Udyam for traders: what you can and cannot claim",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "How to update or cancel Udyam registration",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "Udyam Assist Platform for small vendors",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Udyam registration in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Udyam registration in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "MSME registration in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Udyam certificate download",
+      "href": "#"
+    },
+    {
+      "title": "Udyam registration for traders",
+      "href": "#"
+    },
+    {
+      "title": "Udyam registration without GST",
+      "href": "#"
+    },
+    {
+      "title": "MSME micro small medium limits",
+      "href": "#"
+    },
+    {
+      "title": "Update Udyam registration",
+      "href": "#"
+    },
+    {
+      "title": "Udyog Aadhaar to Udyam",
+      "href": "#"
+    },
+    {
+      "title": "CGTMSE loan for small business",
+      "href": "#"
+    },
+    {
+      "title": "MSME 45-day payment rule",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start your Udyam registration today.",
+    "text": "Tell us a little about your business. Our Ranchi registrations team calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your Udyam registration",
+    "sub": "Your name and number. Our Ranchi registrations team calls you within one working day.",
+    "business_types": [
+      [
+        "proprietor",
+        "Proprietor"
+      ],
+      [
+        "partnership",
+        "Partnership or LLP"
+      ],
+      [
+        "company",
+        "Company"
+      ],
+      [
+        "trader",
+        "Shop or trader"
+      ],
+      [
+        "not-yet",
+        "Not set up yet"
+      ]
+    ],
+    "service_options": [
+      "Udyam registration",
+      "Udyam + GST registration",
+      "Update or fix an existing Udyam",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Government fee is nil, and we say so",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about Udyam",
+    "sub": "Answers about Udyam registration. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

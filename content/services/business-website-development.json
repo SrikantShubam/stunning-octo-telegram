@@ -1,0 +1,861 @@
+{
+  "slug": "business-website-development",
+  "service": "Business website development",
+  "category": {
+    "name": "Software and Web",
+    "href": "../index.html#division-software",
+    "url": "https://mmdai.in/software-web/"
+  },
+  "seo": {
+    "title": "Website Development Company in Ranchi | MMDAI",
+    "description": "Business website packages from ₹9,999 + GST. We design, build and launch, then hand over domain and logins. Ranchi office, serving clients across India.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Get a website quote",
+  "team": "our development team",
+  "price": {
+    "fee": "From ₹9,999",
+    "suffix": "+ GST",
+    "summary": "Domain and hosting extra · Live in 1–5 weeks (Growth: 6–10)"
+  },
+  "hero": {
+    "title": "Business website development",
+    "title_muted": "in Ranchi, built to bring in enquiries.",
+    "promise": "We design, build and launch your website, and hand over the domain, logins and files in your name. You approve every page.",
+    "facts": [
+      [
+        "Our fee",
+        "From ₹9,999 <small>+ GST</small>"
+      ],
+      [
+        "Domain and hosting",
+        "At cost, in your name"
+      ],
+      [
+        "Time to launch",
+        "1–5 weeks (Growth: 6–10) <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "Logo, text, photos, contact details"
+      ]
+    ],
+    "urgency": "The longest delay is usually content. <strong>Send text and photos in week one</strong> and most small sites go live within a month."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "Websites launched"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Development lead name]",
+        "reviews every project, [qualification]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Which package fits?",
+    "intro": "Three quick questions. See which package suits you, or whether you need something different.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "pages",
+        "legend": "1. How many pages do you need?",
+        "options": [
+          [
+            "few",
+            "Up to 5"
+          ],
+          [
+            "mid",
+            "6 to 10"
+          ],
+          [
+            "many",
+            "11 to 20"
+          ],
+          [
+            "huge",
+            "More than 20"
+          ]
+        ],
+        "summary_prefix": "pages"
+      },
+      {
+        "name": "sell",
+        "legend": "2. Will you take orders and payments on the site?",
+        "options": [
+          [
+            "info",
+            "No, information and enquiries"
+          ],
+          [
+            "online",
+            "Yes, a full online shop"
+          ]
+        ]
+      },
+      {
+        "name": "logins",
+        "legend": "3. Do customers need to log in or see their own data?",
+        "options": [
+          [
+            "none",
+            "No"
+          ],
+          [
+            "logins",
+            "Yes"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "sell": [
+            "online"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "You need an online store.",
+        "text": "A site that takes orders, payments and stock needs more than a business website. Our e-commerce page covers it, and the page count then matters less than the product count."
+      },
+      {
+        "when": {
+          "logins": [
+            "logins"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "This is closer to a web application.",
+        "text": "Customer logins and stored data mean the site needs a database and user accounts. That is priced differently from a brochure site. We can still launch a business website first and add the application later."
+      },
+      {
+        "when": {
+          "pages": [
+            "huge"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "This is bigger than our Growth package.",
+        "text": "More than 20 pages usually means a larger content plan, custom features or several languages. We quote it after a free call. Growth is the nearest package."
+      },
+      {
+        "when": {
+          "pages": [
+            "many"
+          ]
+        },
+        "result": "yes",
+        "verdict": "The Growth package fits.",
+        "text": "With 11 to 20 pages you will want a custom design, a clear menu structure and a way to edit pages yourself. Final price depends on content and features."
+      },
+      {
+        "when": {
+          "pages": [
+            "mid"
+          ]
+        },
+        "result": "yes",
+        "verdict": "The Business package fits.",
+        "text": "Six to ten pages with a blog or gallery, WhatsApp and SEO basics is what most local firms need."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "The Starter package fits.",
+        "text": "Up to five pages is enough for a clear first site: home, about, services, contact and policies. You can add pages later."
+      }
+    ],
+    "yes_button": "Get a website quote",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see which package fits.",
+    "note": "General guidance, not a quote. We confirm your package and price free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "How we build a business website, start to launch",
+    "hook": "Full walkthrough",
+    "length": "11:20",
+    "image": "divisions/software-and-web.webp",
+    "heading": "Watch how a website gets built,",
+    "heading_muted": "from brief to launch day.",
+    "kicker": "MMDAI development team · Explainer",
+    "cta_lead": "Rather have us build it?",
+    "chapters": [
+      [
+        "0:00",
+        "Before you start: what to decide"
+      ],
+      [
+        "1:30",
+        "Pages, structure and design"
+      ],
+      [
+        "4:00",
+        "Domain and hosting"
+      ],
+      [
+        "6:10",
+        "Content, photos and approvals"
+      ],
+      [
+        "8:20",
+        "Testing on phones"
+      ],
+      [
+        "10:00",
+        "Launch day and handover"
+      ]
+    ],
+    "ladder_text": "Every stage of a website build, from brief to handover."
+  },
+  "documents": {
+    "label": "What we need from you",
+    "title": "What to send, by type of site",
+    "group_label": "Type of site",
+    "groups": [
+      {
+        "key": "new",
+        "label": "New business site",
+        "items": [
+          "Logo file, or the name to set as text",
+          "Short description of each service",
+          "Your photos of the premises, team or work",
+          "Contact details, address and Google Maps location",
+          "Three sites you like, and why",
+          "Domain name you want, or three options"
+        ]
+      },
+      {
+        "key": "redesign",
+        "label": "Redesign of an old site",
+        "items": [
+          "Address of the current site",
+          "Login for the current site, domain and hosting",
+          "List of pages to keep, merge or drop",
+          "Current logo and brand colours",
+          "Photos and text you want to reuse",
+          "Google Analytics or Search Console access, if you have it"
+        ]
+      },
+      {
+        "key": "firm",
+        "label": "Firm, school or clinic",
+        "items": [
+          "Registration or licence details you want shown",
+          "Names, photos and short bios of key people",
+          "Timings, fees or price list",
+          "Brochure or prospectus in PDF",
+          "Testimonials with permission to use them (clinics and professionals: please check your profession's advertising rules first)",
+          "Social media and WhatsApp links"
+        ]
+      }
+    ],
+    "foot": "Photos, files and text on WhatsApp or email are enough. We tell you what is missing."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You approve each one.",
+    "items": [
+      [
+        "Free call and quote",
+        "We note your goals, pages and budget, and give a fixed quote."
+      ],
+      [
+        "Design for approval",
+        "You see the home page design and give feedback before we build the rest."
+      ],
+      [
+        "Build and content",
+        "We build the pages and add your text and photos."
+      ],
+      [
+        "Review and test",
+        "You check every page. We test on phones, tablets and computers."
+      ],
+      [
+        "Launch and handover",
+        "We go live and give you the logins, files and a short editing guide."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We build it from brief to launch.",
+    "heading_muted": "You approve the design and the final pages.",
+    "rows": [
+      [
+        "Planning",
+        "We confirm your pages, goals and the action you want visitors to take, then agree the plan and price in writing."
+      ],
+      [
+        "Design and build",
+        "A mobile-first design in your colours and logo, built on a platform you can edit yourself."
+      ],
+      [
+        "Basics done properly",
+        "Page titles and descriptions, a sitemap, speed checks, a contact form, WhatsApp button, HTTPS and a privacy policy page."
+      ],
+      [
+        "Launch and handover",
+        "Domain and hosting set up in your name, logins, a copy of the files, and a short guide to editing your content."
+      ]
+    ],
+    "not_included": [
+      "Writing a large amount of text, photography and translation (available as add-ons)",
+      "Domain and hosting charges, paid at cost to the provider",
+      "Monthly updates and support (see the maintenance plans)",
+      "Online shop or customer logins (see the e-commerce and web application pages)"
+    ],
+    "figures": [
+      [
+        "1–5",
+        "weeks from first call to launch for Starter and Business sites. Growth takes 6–10"
+      ],
+      [
+        "100%",
+        "of the site files and logins handed to you at the end, with copyright assigned on full payment"
+      ],
+      [
+        "₹0",
+        "extra charge to move the site to another host later"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a package.",
+    "heading_muted": "Domain and hosting are extra, at cost.",
+    "items": [
+      {
+        "name": "Starter",
+        "price": "₹9,999",
+        "items": [
+          "Up to 5 pages",
+          "Template-based, your colours and logo",
+          "Mobile design, contact form and WhatsApp button",
+          "Basic SEO setup",
+          "Fixes after launch quoted per job, or use a maintenance plan"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Business",
+        "price": "₹19,999",
+        "items": [
+          "Up to 10 pages",
+          "Blog or gallery",
+          "Google Business Profile and Search Console setup",
+          "SEO basics and speed tuning",
+          "1 month of free support"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Growth",
+        "price": "₹34,999",
+        "items": [
+          "Up to 20 pages",
+          "Custom design",
+          "Booking or enquiry workflows",
+          "Analytics and event tracking",
+          "3 months of free support"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "site-60",
+      "title": "A website in 60 seconds",
+      "hook": "What a small business site needs",
+      "length": "0:58",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "good-site",
+      "title": "What makes a good site",
+      "hook": "Five things every page needs",
+      "length": "0:50",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "docs-reel",
+      "title": "What to send us",
+      "hook": "Content to prepare before we start",
+      "length": "0:52",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "cost-reel",
+      "title": "What a website really costs",
+      "hook": "Build, domain, hosting and upkeep",
+      "length": "1:02",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "brief-reel",
+      "title": "How to brief a developer",
+      "hook": "One page that saves weeks",
+      "length": "0:48",
+      "image": "intro-image.webp"
+    },
+    {
+      "key": "own-it",
+      "title": "Do you own your site?",
+      "hook": "Domain, hosting and files",
+      "length": "0:45",
+      "image": "hero-image.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Template or custom website: which should you choose?",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to pick and register a domain name",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "What to put on your home page",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Google Business Profile: a setup guide for local firms",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Is your website slow? Five quick fixes",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Privacy policy for a small business site",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on getting the most from your site, and the complete guide.",
+  "guide": {
+    "title": "Everything about getting a business website",
+    "intro": "What a good site needs, domain and hosting, cost, time, ownership, privacy and what comes after launch. Tap a question to open it.",
+    "reviewed": "Reviewed by [Development lead name, role] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. domain",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "build",
+        "label": "What a good site needs"
+      },
+      {
+        "key": "cost",
+        "label": "Cost and time"
+      },
+      {
+        "key": "rules",
+        "label": "Domain, security and law"
+      },
+      {
+        "key": "after",
+        "label": "After launch"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "do-i-need",
+        "label": "Do I need a website?",
+        "question": "Does a small business need a website?",
+        "topic": "basics",
+        "body": "<p>Most buyers search on their phone before they call or visit. A website gives them your address, hours, services, prices and a way to reach you, at any hour. A WhatsApp number and a Google Business Profile help, but they do not replace a site you control.</p><p>A website is most useful when customers compare options before buying: clinics, schools, contractors, manufacturers, consultants, restaurants, and any firm that sells to other businesses.</p><p class=\"inline-cta\">Not sure what you need? <a href=\"#enquire\">Ask our development team</a>, it is free.</p>",
+        "watch": null
+      },
+      {
+        "id": "good-site",
+        "label": "What a good site needs",
+        "question": "What does a good business website need?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>A clear first screen:</strong> what you do, where, and how to contact you, without scrolling.</li><li><strong>Contact details on every page:</strong> phone, WhatsApp, address and a map.</li><li><strong>Real content:</strong> your own text and photos, not stock filler.</li><li><strong>Mobile first:</strong> most visitors in India use a phone.</li><li><strong>Speed:</strong> pages that open in a few seconds on a 4G connection.</li><li><strong>One action per page:</strong> call, enquire, or visit. Not ten.</li></ul>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "pages",
+        "label": "Which pages",
+        "question": "Which pages should my website have?",
+        "topic": "basics",
+        "body": "<p>A small business can start with five pages and add more later.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Page</th><th scope=\"col\">What it does</th></tr></thead><tbody><tr><td>Home</td><td>Says what you do and who it is for, and points to the next step</td></tr><tr><td>About</td><td>Shows who is behind the business. Builds trust</td></tr><tr><td>Services or products</td><td>One section or page per service, with plain descriptions</td></tr><tr><td>Contact</td><td>Phone, WhatsApp, email, address, map, enquiry form</td></tr><tr><td>Policy pages</td><td>Privacy policy and terms. Required if you collect enquiries or take payments</td></tr></tbody></table></div><p>Useful additions: gallery, testimonials, FAQs, a blog, and a downloadable brochure.</p>",
+        "watch": null
+      },
+      {
+        "id": "template-vs-custom",
+        "label": "Template or custom design",
+        "question": "Should I use a template or a custom design?",
+        "topic": "basics",
+        "body": "<p>A template-based site is built from a proven layout, adjusted to your brand. It is faster and cheaper, and works well for most local businesses. A custom design is drawn from scratch for your brand and content. It costs more and takes longer.</p><p>Choose custom when your brand is a core part of what you sell, or when you need layouts a template cannot give. Otherwise a well-adjusted template is a sensible start.</p><p class=\"key-fact\"><strong>Key fact:</strong> Template or custom, you should own the finished site. See the chapter on ownership.</p>",
+        "watch": null
+      },
+      {
+        "id": "domain",
+        "label": "Domain name",
+        "question": "What is a domain name and who should own it?",
+        "topic": "rules",
+        "body": "<p>A domain name is your web address, such as yourbusiness.in or yourbusiness.com. You rent it by the year from a registrar. A .com or .in name usually costs well under ₹2,000 a year, though prices vary by registrar and by renewal terms.</p><p>Check three things. First, the domain should be registered in <strong>your</strong> name or your business's name, with your email as the contact. Second, you should hold the login to the registrar account. Third, keep auto-renewal on and a working email on file, because a lapsed domain can be lost to someone else.</p><p class=\"key-fact\"><strong>Key fact:</strong> If a developer registers the domain in their own name, they control your address. Ask for the registrar login at handover.</p>",
+        "watch": null
+      },
+      {
+        "id": "hosting",
+        "label": "Hosting",
+        "question": "What is web hosting and what do I need?",
+        "topic": "rules",
+        "body": "<p>Hosting is the computer that stores your website and serves it to visitors. Shared hosting suits most small business sites. A virtual private server or cloud hosting suits busier sites and custom applications.</p><p>Look for automatic backups, free SSL (HTTPS), reasonable uptime and support that answers. Keep the hosting account in your name, like the domain. Hosting is a yearly or monthly cost on top of the build, and it is usually a few thousand rupees a year for a small site. MMDAI also offers managed hosting and maintenance, with the account still in your name.</p>",
+        "watch": null
+      },
+      {
+        "id": "cost",
+        "label": "Cost",
+        "question": "How much does a business website cost in Ranchi?",
+        "topic": "cost",
+        "body": "<p>For a small business, packages usually fall in the range of about ₹10,000 to ₹40,000, depending on pages and features. MMDAI's packages start at ₹9,999 plus GST and are shown above. Domain and hosting are extra.</p><p>Be careful with very low quotes. Check what is missing: mobile design, SEO basics, backups, a contact form that works, and who owns the files.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Cost</th><th scope=\"col\">How often</th></tr></thead><tbody><tr><td>Design and build</td><td>One time</td></tr><tr><td>Domain name</td><td>Yearly</td></tr><tr><td>Hosting</td><td>Yearly or monthly</td></tr><tr><td>Maintenance and updates</td><td>Monthly or as needed</td></tr><tr><td>Paid tools, such as a booking plugin</td><td>Yearly, if used</td></tr></tbody></table></div>",
+        "watch": "cost-reel"
+      },
+      {
+        "id": "cost-drivers",
+        "label": "What drives the price",
+        "question": "What makes a website cost more?",
+        "topic": "cost",
+        "body": "<ul class=\"g-list\"><li><strong>Number of pages</strong> and how much unique design each one needs.</li><li><strong>Custom design</strong> compared with a template.</li><li><strong>Features:</strong> booking, payments, member logins, multiple languages, calculators.</li><li><strong>Content:</strong> writing, photography and translation, if we do them for you.</li><li><strong>Integrations</strong> with WhatsApp, CRM, accounting or other tools.</li><li><strong>Speed of delivery</strong> and the number of revision rounds.</li></ul><p>Anything that needs logins and stored data is closer to a web application. See our web application development page.</p>",
+        "watch": null
+      },
+      {
+        "id": "timeline",
+        "label": "Timeline",
+        "question": "How long does it take to build a website?",
+        "topic": "cost",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Site size</th><th scope=\"col\">Typical time</th></tr></thead><tbody><tr><td>Up to 5 pages, content ready</td><td>1–2 weeks</td></tr><tr><td>6–10 pages</td><td>3–5 weeks</td></tr><tr><td>Growth: custom design, 11–20 pages</td><td>6–10 weeks</td></tr></tbody></table></div><p>The biggest cause of delay is content: text, photos and approvals arriving late. If you send everything in the first week, the project moves quickly. These are typical times, and we confirm yours after the first call.</p>",
+        "watch": "docs-reel"
+      },
+      {
+        "id": "content",
+        "label": "Text, photos and logo",
+        "question": "What content should I prepare?",
+        "topic": "build",
+        "body": "<ul class=\"g-list\"><li>Your logo in a high-quality file, if you have one</li><li>A short description of each service and who it is for</li><li>Photos of your premises, team, products or work. Your own photos beat stock images</li><li>Customer testimonials, with permission to use their names</li><li>Contact details, address, timings, and your Google Maps location</li><li>Registration details you want shown, such as GSTIN or licence numbers</li></ul><p>If you do not have these, we can help write text and arrange a photo shoot as separate items.</p><p>Clinics and other regulated professions: some advertising and testimonial rules may apply to what you can publish. Check your professional council's current rules first.</p>",
+        "watch": null
+      },
+      {
+        "id": "seo",
+        "label": "SEO basics",
+        "question": "What is SEO and what does a new site need?",
+        "topic": "build",
+        "body": "<p>SEO means making it easier for search engines to understand your site and show it to the right people. A new site needs the basics done properly:</p><ul class=\"g-list\"><li>One clear title and description for each page, naming the service and the city</li><li>Headings in logical order, and text that answers real customer questions</li><li>A fast, mobile-friendly design and a sitemap</li><li>Registration with Google Search Console, and a complete Google Business Profile for local search</li><li>Descriptive image names and alt text</li></ul><p>No one can promise a first-page ranking. Rankings depend on competition and time. Be wary of anyone who guarantees them.</p>",
+        "watch": null
+      },
+      {
+        "id": "speed",
+        "label": "Mobile and speed",
+        "question": "Why do mobile design and speed matter?",
+        "topic": "build",
+        "body": "<p>Most visitors will open your site on a phone, often on a slow connection. A page that takes too long to load loses people before they read a word. Google also measures page experience, including loading time (Largest Contentful Paint), responsiveness and layout stability.</p><p>Good practice: compressed images, few scripts, no auto-playing video on the first screen, and tap-friendly buttons. Ask for a speed test result before launch, and test the site on a real phone yourself.</p>",
+        "watch": null
+      },
+      {
+        "id": "accessibility",
+        "label": "Accessibility",
+        "question": "What is website accessibility?",
+        "topic": "build",
+        "body": "<p>An accessible site can be used by people with low vision, hearing loss, motor difficulties or a slow connection. The common reference is the Web Content Accessibility Guidelines (WCAG). Government websites in India follow the GIGW guidelines.</p><p>The basics are cheap when built in from the start: enough colour contrast, text that can be resized, alt text on images, labelled form fields, keyboard navigation, and a clear heading structure. These also help SEO and make the site easier for everyone.</p>",
+        "watch": null
+      },
+      {
+        "id": "india-contact",
+        "label": "WhatsApp, maps and calls",
+        "question": "How should customers reach my business from the site?",
+        "topic": "build",
+        "body": "<p>In India, many customers prefer WhatsApp or a call to a form. Good options are:</p><ul class=\"g-list\"><li>A tap-to-call phone number and a WhatsApp button that opens a chat with a ready message</li><li>A Google Maps link and an embedded map</li><li>A short enquiry form that goes to your email and phone</li><li>A UPI QR code or payment link for simple payments, if you take small advance payments</li></ul><p>A WhatsApp button is free. The official WhatsApp Business API, used for automated messages, is a paid service through a provider, and message templates need Meta's approval. If you need online checkout, see our e-commerce page.</p>",
+        "watch": null
+      },
+      {
+        "id": "security",
+        "label": "Security",
+        "question": "How is a website kept secure?",
+        "topic": "rules",
+        "body": "<ul class=\"g-list\"><li>HTTPS on every page, with an SSL certificate that renews automatically</li><li>Updates to the platform, themes and plugins. Out-of-date plugins are the usual way small sites get hacked</li><li>Strong, unique passwords, two-step login for admins, and only as many admin accounts as needed</li><li>Automatic backups, stored away from the web server, and a tested restore</li><li>A contact form with spam protection</li></ul><p>Security is ongoing work, not a one-time step. It is the main thing a maintenance plan pays for.</p>",
+        "watch": null
+      },
+      {
+        "id": "privacy",
+        "label": "Privacy law (DPDP)",
+        "question": "What does India's data protection law mean for my website?",
+        "topic": "rules",
+        "body": "<p>The Digital Personal Data Protection Act, 2023 governs how personal data is collected and used. The government notified the DPDP Rules on 13 November 2025, and most duties for businesses start in stages, around 18 months later, which is about May 2027. Rules can change, so confirm the current position with a lawyer.</p><p>For a business website the practical basics are:</p><ul class=\"g-list\"><li>Collect only what you need. A name and phone number is enough for most enquiry forms</li><li>Say clearly, in plain language, why you collect it, and ask for consent</li><li>Publish a privacy policy and a way for people to ask you to correct or delete their data</li><li>Keep the data safe, and do not share it without a reason</li><li>Take extra care with children's data</li></ul><p>This is general information, not legal advice.</p>",
+        "watch": null
+      },
+      {
+        "id": "ownership",
+        "label": "Who owns the site",
+        "question": "Who owns my website and its code?",
+        "topic": "rules",
+        "body": "<p>Under the Indian Copyright Act, 1957, a developer who is not your employee generally keeps the copyright in what they create unless a written agreement assigns it to you. An assignment must be in writing, and if the agreement is silent on duration or territory, the law assumes five years and India only.</p><p>So put it in the contract. Ask for: ownership of the site files and design on full payment, the domain and hosting in your name, the admin logins, and a full copy of the files and database at handover. Third-party items, such as paid themes and plugins, carry their own licences.</p><p>This is general information, not legal advice.</p><p><strong>At MMDAI:</strong> On full payment we assign copyright in the code we write for you, in writing. Third-party and open-source parts keep their own licences.</p>",
+        "watch": null
+      },
+      {
+        "id": "brief",
+        "label": "How to brief a developer",
+        "question": "How do I brief a web developer?",
+        "topic": "build",
+        "body": "<ol class=\"g-steps\"><li>Say what the site is for: more calls, more walk-ins, enquiries, or credibility.</li><li>List who visits and what they want to do.</li><li>Share three websites you like and say what you like about each.</li><li>List your pages and any special features.</li><li>Fix your budget range and the date you need it by.</li><li>Say who will approve things. One decision maker keeps a project on time.</li></ol><p>A short one-page brief saves weeks. We can help you write it on the first call.</p>",
+        "watch": "brief-reel"
+      },
+      {
+        "id": "launch",
+        "label": "At launch",
+        "question": "What happens when the site goes live?",
+        "topic": "after",
+        "body": "<p>Before launch we test every page and form on phones and computers, check speed, set up redirects if you had an older site, and connect analytics and Search Console. On launch day the domain points to the new site and we check that email still works.</p><p>You then receive the logins, a short guide to editing your own content, and a copy of the files.</p>",
+        "watch": null
+      },
+      {
+        "id": "after-launch",
+        "label": "After launch",
+        "question": "What does a website need after launch?",
+        "topic": "after",
+        "body": "<p>A site is not finished at launch. It needs software updates, backups, security checks, renewal of the domain and hosting, and fresh content. A site with old prices and a dead phone number does more harm than none.</p><p>You can handle updates yourself, or take a monthly plan. See our website maintenance and support page.</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Final checklist",
+        "question": "Final checklist before you start",
+        "topic": "after",
+        "body": "<ul class=\"g-list\"><li>Why you need the site, and what a good result looks like</li><li>Your list of pages, and your logo and photos</li><li>Whether the domain is already booked, and who holds the login</li><li>Your budget and the date you need it by</li><li>One person who approves changes</li><li>Whether you will sell online or need logins. If yes, tell us early</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "How much does a business website cost?",
+      "Our packages start at ₹9,999 plus GST for up to five pages. Larger or custom sites cost more. Domain and hosting are extra, at cost."
+    ],
+    [
+      "How long does it take?",
+      "Usually 1–2 weeks for a five-page site, 3–5 weeks for up to ten pages, and 6–10 weeks for a Growth site with custom design, once your text and photos are ready."
+    ],
+    [
+      "Will I own the website?",
+      "Yes. The domain and hosting are registered in your name and you get the logins and a copy of the files. On full payment we assign copyright in the code we write for you, in writing. Third-party and open-source parts keep their own licences. We put the ownership terms in writing."
+    ],
+    [
+      "Can I edit the site myself?",
+      "Yes. The site is built so you can change text, photos and prices. We give a short guide, and can edit for you under a maintenance plan."
+    ],
+    [
+      "Do I need to buy the domain and hosting myself?",
+      "We can do it for you at cost, in your name, or you can buy them and give us access. Either way you hold the account."
+    ],
+    [
+      "Will my site appear first on Google?",
+      "No one can promise that. We set up the basics that help, such as titles, speed, a sitemap and Google Business Profile. Rankings depend on competition and time."
+    ],
+    [
+      "Does the site work on mobile?",
+      "Yes. We design for phones first and test on real devices before launch."
+    ],
+    [
+      "Can I add an online shop later?",
+      "Yes, if we plan for it. Tell us now, so we pick a platform that can grow, rather than rebuilding."
+    ],
+    [
+      "What if I want changes after launch?",
+      "Small fixes are included for one month on the Business package and three months on Growth. After that, or on Starter, use a maintenance plan or ask for a quote per change."
+    ],
+    [
+      "Do you need a privacy policy on my site?",
+      "If you collect names, numbers or emails, yes. We add a privacy policy page and a consent line on forms. For legal review, speak to a lawyer."
+    ],
+    [
+      "Can the site be in Hindi?",
+      "Yes. We can build Hindi or bilingual pages. Translation is an add-on and is priced by the number of pages."
+    ],
+    [
+      "I run a clinic. Is there anything I should check before we publish?",
+      "Doctors, clinics and some other professions have advertising rules, which can limit patient testimonials, offers and some claims. Please check the current rules of your professional council before publishing, and tell us what you may and may not show."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "E-commerce website development",
+      "text": "Sell products online with payments",
+      "href": "ecommerce-website-development.html"
+    },
+    {
+      "title": "Web application development",
+      "text": "Logins, dashboards and workflows",
+      "href": "web-application-development.html"
+    },
+    {
+      "title": "Website maintenance and support",
+      "text": "Updates, backups and fixes every month",
+      "href": "website-maintenance-and-support.html"
+    },
+    {
+      "title": "Udyam registration",
+      "text": "MSME registration for small businesses",
+      "href": "udyam-registration.html"
+    },
+    {
+      "title": "GST registration",
+      "text": "Needed to sell online across states",
+      "href": "gst-registration-improved.html"
+    },
+    {
+      "title": "Private limited company registration",
+      "text": "Incorporate your company",
+      "href": "private-limited-company-registration.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Website content checklist",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Domain name ownership explained",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "Website cost breakdown for small firms",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "SEO basics for a local business",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "What to ask before hiring a web developer",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Website development in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Website for a small business",
+      "href": "#"
+    },
+    {
+      "title": "Website design in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Website developer in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Website for a clinic",
+      "href": "#"
+    },
+    {
+      "title": "Website for a school",
+      "href": "#"
+    },
+    {
+      "title": "Website for a contractor",
+      "href": "#"
+    },
+    {
+      "title": "Website cost in India",
+      "href": "#"
+    },
+    {
+      "title": "Cheap website for startups",
+      "href": "#"
+    },
+    {
+      "title": "Website redesign",
+      "href": "#"
+    },
+    {
+      "title": "Website in Bokaro",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start your website today.",
+    "text": "Tell us a little about your business. Our Ranchi development team calls you back within one working day."
+  },
+  "form": {
+    "title": "Get your website quote",
+    "sub": "Your name and number. Our development team calls you within one working day.",
+    "business_types": [
+      [
+        "shop",
+        "Shop or trader"
+      ],
+      [
+        "service",
+        "Service business"
+      ],
+      [
+        "firm",
+        "Firm or clinic"
+      ],
+      [
+        "industry",
+        "Manufacturer or industry"
+      ],
+      [
+        "startup",
+        "New business"
+      ]
+    ],
+    "service_options": [
+      "Business website",
+      "Website redesign",
+      "Website + maintenance",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Fixed quote before we start",
+      "Domain, files and copyright yours on full payment",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your business files and credentials, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about websites",
+    "sub": "Answers about business websites. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      4
+    ]
+  }
+}

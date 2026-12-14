@@ -1,0 +1,814 @@
+{
+  "slug": "dematerialisation-of-shares",
+  "service": "Dematerialisation of physical shares",
+  "category": {
+    "name": "Broking",
+    "href": "../index.html#division-broking",
+    "url": "https://mmdai.in/broking/"
+  },
+  "seo": {
+    "title": "Convert Physical Shares to Demat in India | MMDAI",
+    "description": "Convert paper share certificates to demat through Bajaj Broking. MMDAI, its authorised partner, helps with forms and documents from Ranchi, across India.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Start the conversion",
+  "team": "our broking desk",
+  "price": {
+    "fee": "₹0",
+    "suffix": "from MMDAI",
+    "summary": "DP charges by Bajaj Broking: [As per Bajaj Broking's tariff]"
+  },
+  "hero": {
+    "title": "Dematerialisation",
+    "title_muted": "of your paper shares, with the paperwork done.",
+    "promise": "We help you complete the forms and check your certificates. The request goes through your demat account at Bajaj Broking.",
+    "facts": [
+      [
+        "Our fee",
+        "₹0 <small>from MMDAI</small>"
+      ],
+      [
+        "Broker charges",
+        "[As per Bajaj Broking's tariff]"
+      ],
+      [
+        "Time to finish",
+        "2–5 weeks, often less. Inherited shares take longer <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "Original certificates, PAN, demat account, bank proof"
+      ]
+    ],
+    "urgency": "Paper shares cannot be sold on the exchange. Converting them is the first step before any sale."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "accounts and applications we have helped with"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Name]",
+        "reviews every file, [qualification and registration no.]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Can your paper shares be converted?",
+    "intro": "Three quick questions. See which extra steps apply to you.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "held",
+        "legend": "1. What do you hold?",
+        "options": [
+          [
+            "listed",
+            "Certificates of a listed company"
+          ],
+          [
+            "unlisted",
+            "Certificates of an unlisted company"
+          ],
+          [
+            "lost",
+            "Lost or damaged certificates"
+          ],
+          [
+            "old",
+            "Old certificates of a renamed or merged company"
+          ]
+        ]
+      },
+      {
+        "name": "holder",
+        "legend": "2. Who is the holder?",
+        "options": [
+          [
+            "same",
+            "Me, name unchanged"
+          ],
+          [
+            "changed",
+            "Me, name or signature changed"
+          ],
+          [
+            "deceased",
+            "A person who has died"
+          ]
+        ]
+      },
+      {
+        "name": "demat",
+        "legend": "3. Do you have a demat account?",
+        "options": [
+          [
+            "bajaj",
+            "Yes, with Bajaj Broking"
+          ],
+          [
+            "other",
+            "Yes, elsewhere"
+          ],
+          [
+            "no",
+            "No"
+          ]
+        ],
+        "summary_prefix": "demat"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "holder": [
+            "deceased"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Transmission comes first.",
+        "text": "The registrar must first record you as the holder. It then issues a Letter of Confirmation, valid 120 days, and the shares are credited to your demat account. Allow extra weeks. We list the papers for your case."
+      },
+      {
+        "when": {
+          "held": [
+            "lost"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Get a duplicate first.",
+        "text": "A lost certificate needs a duplicate through the registrar, with an FIR, indemnity and affidavit. Then it is converted within 120 days."
+      },
+      {
+        "when": {
+          "held": [
+            "unlisted"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Only if the company has an ISIN.",
+        "text": "Check whether the company is connected to CDSL or NSDL. If it is not, the shares stay in paper form."
+      },
+      {
+        "when": {
+          "held": [
+            "old"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Check the company's status first.",
+        "text": "A renamed or merged company may need an exchange of certificates or a new ISIN. We ask the registrar for you."
+      },
+      {
+        "when": {
+          "holder": [
+            "changed"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Name proof needed.",
+        "text": "Your certificate name must match your demat account. We tell you which proof the registrar accepts."
+      },
+      {
+        "when": {
+          "demat": [
+            "no"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Open a demat account first.",
+        "text": "Your shares are credited into it, in the same name and order as on the certificates. We open it with Bajaj Broking and start the conversion."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "You can start the conversion.",
+        "text": "Your papers look straightforward. We check each certificate and file the request."
+      }
+    ],
+    "yes_button": "Start the conversion",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies to you.",
+    "note": "General guidance based on depository rules. The registrar decides each request. Investments in securities market are subject to market risks, read all the related documents carefully before investing."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Converting paper shares to demat, step by step",
+    "hook": "Full walkthrough",
+    "length": "11:10",
+    "image": "divisions/broking.webp",
+    "heading": "Watch the whole conversion,",
+    "heading_muted": "from certificate to demat credit.",
+    "kicker": "MMDAI broking desk · Tutorial",
+    "cta_lead": "Rather have us handle the paperwork?",
+    "chapters": [
+      [
+        "0:00",
+        "Sorting your certificates"
+      ],
+      [
+        "1:30",
+        "Checking names and signatures"
+      ],
+      [
+        "3:20",
+        "Filling the Demat Request Form"
+      ],
+      [
+        "5:10",
+        "Stamping and handing in certificates"
+      ],
+      [
+        "7:00",
+        "Tracking with the registrar"
+      ],
+      [
+        "9:10",
+        "Shares credited: what to check"
+      ]
+    ],
+    "ladder_text": "Every step of converting physical share certificates to demat form."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents for your case",
+    "group_label": "Holder",
+    "groups": [
+      {
+        "key": "resident",
+        "label": "Resident individual",
+        "items": [
+          "Original share certificates",
+          "Demat Request Form for each company",
+          "PAN and Aadhaar",
+          "Demat account details or client master list",
+          "Bank proof"
+        ]
+      },
+      {
+        "key": "joint",
+        "label": "Joint holders",
+        "items": [
+          "Original share certificates",
+          "DRF signed by every holder in the order on the certificates",
+          "PAN and KYC of each holder",
+          "Joint demat account in the same order",
+          "Bank proof"
+        ]
+      },
+      {
+        "key": "nri",
+        "label": "NRI",
+        "items": [
+          "Original share certificates and DRF",
+          "PAN and passport",
+          "Overseas and Indian address proof",
+          "NRE or NRO account details",
+          "Demat account with the right permissions"
+        ]
+      },
+      {
+        "key": "heir",
+        "label": "Legal heir",
+        "items": [
+          "Death certificate of the holder",
+          "Nomination, will or succession papers",
+          "KYC of the claimant",
+          "Original share certificates and the claim request for the registrar",
+          "Demat account of the claimant"
+        ]
+      },
+      {
+        "key": "entity",
+        "label": "Company or HUF",
+        "items": [
+          "Authority resolution or Karta's authority",
+          "PAN of the entity",
+          "KYC of signatories",
+          "Original certificates and DRF",
+          "Demat account in the entity's name"
+        ]
+      }
+    ],
+    "foot": "Keep copies of every certificate before you hand them in. MMDAI never takes physical certificates. Hand them over only at [Bajaj Broking service point / courier address]."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Free certificate check",
+        "We review each certificate, the names and the holder order."
+      ],
+      [
+        "Demat account ready",
+        "We open an account with Bajaj Broking in the right name, or use yours."
+      ],
+      [
+        "Forms filled",
+        "We fill the DRF for each company and check the papers."
+      ],
+      [
+        "You hand in the certificates",
+        "You hand the certificates to Bajaj Broking at [Bajaj Broking service point / courier address]. MMDAI never takes physical certificates."
+      ],
+      [
+        "Shares credited",
+        "We track the request. You check your demat statement."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We do the paperwork.",
+    "heading_muted": "Bajaj Broking submits your request.",
+    "rows": [
+      [
+        "Certificate review",
+        "We check names, order, signatures, folios and whether the company is still listed."
+      ],
+      [
+        "Forms completed",
+        "We fill the DRF and any supporting forms. You sign them."
+      ],
+      [
+        "Follow-up",
+        "We track the request and chase the registrar. We tell you if anything is rejected."
+      ],
+      [
+        "Hard cases",
+        "Lost, inherited and mismatched certificates are mapped to the right route."
+      ]
+    ],
+    "not_included": [
+      "Submitting the request: Bajaj Broking does this as your DP",
+      "Decisions of the company or registrar: they accept or reject",
+      "Advice on whether to hold or sell: we do not give it",
+      "Accepting certificates, money or securities in MMDAI's name"
+    ],
+    "figures": [
+      [
+        "1 April 2019",
+        "date after which listed shares transfer only in demat form"
+      ],
+      [
+        "30 days",
+        "for the company to confirm a request"
+      ],
+      [
+        "120 days",
+        "validity of a Letter of Confirmation"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "What our help costs.",
+    "heading_muted": "Nothing. Broker charges are Bajaj Broking's.",
+    "items": [
+      {
+        "name": "What we do for you",
+        "price": "₹0",
+        "suffix": "from MMDAI",
+        "items": [
+          "Review of every certificate, name and holder order",
+          "Demat Request Form for each company filled with you",
+          "Follow-up with Bajaj Broking and the registrar",
+          "Lost, inherited, mismatched and IEPF cases mapped to the right route, with the extra papers listed"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "why-demat",
+      "title": "Why paper shares are stuck",
+      "hook": "You cannot sell them as they are",
+      "length": "0:55",
+      "image": "divisions/broking.webp"
+    },
+    {
+      "key": "drf",
+      "title": "The Demat Request Form",
+      "hook": "Section by section",
+      "length": "1:00",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "mismatch",
+      "title": "Name or signature mismatch",
+      "hook": "What to do when papers do not match",
+      "length": "0:50",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "lost",
+      "title": "Lost certificates",
+      "hook": "Get a duplicate first",
+      "length": "0:45",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "iepf",
+      "title": "Unclaimed dividends and the IEPF",
+      "hook": "Why some shares are not in your name any more",
+      "length": "0:58",
+      "image": "intro-image.webp"
+    },
+    {
+      "key": "inherited",
+      "title": "Inherited paper shares",
+      "hook": "Transmission before demat",
+      "length": "0:52",
+      "image": "hero-image.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Old share certificates: what to do with them",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Lost share certificate: the duplicate process",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Unclaimed dividends and the IEPF: how to claim",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Inheriting shares: transmission, step by step",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "What is a folio and why does the registrar need your PAN?",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Is demat conversion taxable?",
+      "read_time": "4 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on old shares and the complete guide.",
+  "guide": {
+    "title": "Everything about dematerialising shares",
+    "intro": "Why paper shares must be converted, the forms and steps, and what to do about lost, mismatched or inherited certificates. Tap a question to open it.",
+    "reviewed": "Reviewed by [Compliance officer name, qualification] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. lost certificate",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "process",
+        "label": "Process and papers"
+      },
+      {
+        "key": "issues",
+        "label": "Problem cases"
+      },
+      {
+        "key": "cost",
+        "label": "Cost and after"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is",
+        "label": "What is dematerialisation?",
+        "question": "What is dematerialisation?",
+        "topic": "basics",
+        "body": "<p>Dematerialisation is converting physical share certificates into electronic holdings in a demat account. The paper certificates are cancelled and the same number of shares is credited to your account. Nothing about your ownership changes.</p><p>You can reverse it. Rematerialisation turns demat holdings back into certificates, though few investors do this.</p>",
+        "watch": "why-demat"
+      },
+      {
+        "id": "why",
+        "label": "Why convert?",
+        "question": "Why should I convert my physical shares?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>Sales need it.</strong> Since 1 April 2019, transfers of listed shares are allowed only in demat form. You cannot sell paper certificates on the exchange</li><li><strong>Safety.</strong> Certificates can be lost, damaged, forged or stolen</li><li><strong>Servicing.</strong> Since January 2022, registrars issue duplicates, splits, renewals and transmission only in demat form, through a Letter of Confirmation that you must convert within 120 days</li><li><strong>Ease.</strong> Bonus shares, splits and dividends credit directly</li></ul><p>See also <a href=\"demat-account-opening.html\">Demat account opening</a> if you do not have an account.</p>",
+        "watch": "why-demat"
+      },
+      {
+        "id": "who-opens",
+        "label": "Who does what",
+        "question": "Who submits the request, MMDAI or Bajaj Broking?",
+        "topic": "basics",
+        "body": "<p>Bajaj Broking, as your depository participant, receives your certificates and submits the conversion request. MMDAI never takes physical certificates, money or securities. You pay MMDAI nothing; any DP charge goes to Bajaj Broking.</p><p><strong>Check us.</strong> Bajaj Broking Ltd, SEBI Reg. [INZ000000000], DP ID [IN-DP-000-0000], [CDSL/NSDL]. MMDAI is an Authorised Person of Bajaj Broking, NSE registration AP3054006333, which you can look up on the exchange website.</p><p>MMDAI is paid by Bajaj Broking for introducing and servicing clients. You pay MMDAI nothing.</p>",
+        "watch": null
+      },
+      {
+        "id": "process",
+        "label": "The process",
+        "question": "How are physical shares converted?",
+        "topic": "process",
+        "body": "<ol class=\"g-steps\"><li><strong>Open or choose a demat account</strong> with Bajaj Broking. The name and order of holders on the certificates must match the account.</li><li><strong>Fill a Demat Request Form (DRF)</strong>, one for each company (each ISIN), with the certificate numbers and quantity.</li><li><strong>Hand in the DRF and the original certificates at [Bajaj Broking service point / courier address].</strong> The DP stamps each one 'Surrendered for dematerialisation' and sends them to the company's registrar (RTA).</li><li><strong>The RTA verifies</strong> the certificates, signatures and records, and confirms to the depository.</li><li><strong>Shares are credited</strong> to your account. Check your demat statement.</li></ol><p>MMDAI helps you complete the forms, check each certificate and follow up. Bajaj Broking, as your depository participant, submits the request.</p>",
+        "watch": "drf"
+      },
+      {
+        "id": "time",
+        "label": "How long it takes",
+        "question": "How long does dematerialisation take?",
+        "topic": "process",
+        "body": "<p>The company has 30 days from the request to confirm or reject it under depository rules. A clean request with matching names and signatures often completes sooner. A request with a mismatch is rejected, and you correct and resubmit it, which adds weeks.</p><p>The time depends mostly on the registrar, not on the DP. We track the request and tell you when it moves.</p>",
+        "watch": null
+      },
+      {
+        "id": "documents",
+        "label": "Documents required",
+        "question": "What documents are required to dematerialise shares?",
+        "topic": "process",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Applicant</th><th scope=\"col\">Documents</th></tr></thead><tbody><tr><td>Resident individual</td><td>Original share certificates, filled DRF, PAN, KYC, demat account details, client master list or cancelled cheque</td></tr><tr><td>Joint holders</td><td>As above, signed by every holder in the order on the certificates</td></tr><tr><td>NRI</td><td>As above, plus passport, overseas address proof and the NRE or NRO account used</td></tr><tr><td>Legal heir or deceased holder</td><td>Transmission papers first: death certificate, succession proof or nomination. Then the demat request</td></tr><tr><td>Company or HUF</td><td>Authority resolution, PAN, signatory KYC, original certificates</td></tr></tbody></table></div><p>Folios in the registrar's records also need PAN, bank, contact and nomination details. Missing details can freeze a folio, so we check this first.</p>",
+        "watch": "drf"
+      },
+      {
+        "id": "mismatch",
+        "label": "Mismatches",
+        "question": "What if my name or signature has changed?",
+        "topic": "issues",
+        "body": "<p>The name on the certificate must match the name on your demat account and PAN. If it does not, the request is usually rejected. Common fixes:</p><ul class=\"g-list\"><li><strong>Married name or spelling change:</strong> a notarised or gazetted name-change proof, with a supporting ID</li><li><strong>Different holder order on a joint holding:</strong> open the demat account in the certificate's order</li><li><strong>Signature that no longer matches:</strong> a bank-attested signature and a form for the registrar</li><li><strong>Old address:</strong> normally not a ground for rejection</li></ul><p>The rules differ by company. The registrar names the paper it accepts, and we help you get it.</p>",
+        "watch": "mismatch"
+      },
+      {
+        "id": "lost",
+        "label": "Lost certificates",
+        "question": "What if I have lost a certificate?",
+        "topic": "issues",
+        "body": "<p>A lost certificate cannot be dematerialised. First you must apply to the company's registrar for a duplicate. You file a police report or FIR, an indemnity bond and an affidavit, and often a newspaper notice. The registrar issues a Letter of Confirmation, not a paper certificate.</p><p>You then give that letter to the DP to be converted. SEBI sets the validity of the letter at 120 days, so do not delay. This takes longer than a normal conversion.</p>",
+        "watch": "lost"
+      },
+      {
+        "id": "inherited",
+        "label": "Inherited shares",
+        "question": "My parent has died and we hold their paper certificates. What do we do?",
+        "topic": "issues",
+        "body": "<p>The certificates cannot be converted directly. The claim goes to the company's registrar (RTA) first. The route for a family is:</p><ol class=\"g-steps\"><li>The claimant, a nominee, joint holder or legal heir, opens a demat account in their own name.</li><li>The claim is sent to the registrar with the death certificate, the nomination, will or other succession papers, the claimant's KYC, the original certificates and an indemnity or affidavit if asked.</li><li>The registrar checks the claim and issues a Letter of Confirmation, valid for 120 days.</li><li>The shares are credited to the claimant's demat account against that letter. Check your demat statement.</li></ol><p>This takes longer than a normal conversion, often several weeks, and the papers depend on whether there is a nominee, a will or neither, and on the value. The registrar decides what it accepts. We list the papers, check them and follow up. For a Bajaj Broking account, see <a href=\"account-kyc-support.html\">KYC and support</a>.</p>",
+        "watch": "inherited"
+      },
+      {
+        "id": "iepf",
+        "label": "IEPF",
+        "question": "Why are some of my shares missing?",
+        "topic": "issues",
+        "body": "<p>If you do not claim a dividend for seven years in a row, the company must transfer both the unpaid dividend and the shares to the Investor Education and Protection Fund (IEPF) authority. They are not lost. You can claim them through the IEPF-5 form on the MCA website, with the supporting papers.</p><p>Claiming is a separate process and a part of the demat journey for old holdings. Check your old certificates and the dividends you have received.</p>",
+        "watch": "iepf"
+      },
+      {
+        "id": "unlisted",
+        "label": "Unlisted shares",
+        "question": "Can I dematerialise shares of an unlisted company?",
+        "topic": "issues",
+        "body": "<p>Only if the company has an ISIN with a depository. Unlisted public companies must issue and transfer securities in demat form, and since the 2023 rule change most private companies (other than small companies) must also hold their securities in demat form. Ask the company or its registrar.</p><p>If the company has no ISIN, your certificates stay on paper. Ask whether it is connected to CDSL or NSDL.</p>",
+        "watch": null
+      },
+      {
+        "id": "merged",
+        "label": "Old or merged companies",
+        "question": "What if the company was renamed, merged or delisted?",
+        "topic": "issues",
+        "body": "<p>A renamed company usually keeps the same shares and gets a new ISIN. A merged company swaps old shares for new ones on a ratio, and old certificates may need an exchange first. If a company is delisted, it can still be dematerialised if it has an ISIN, but you may not be able to sell it on the exchange.</p><p>Ask the company's registrar for its current status. We can do this for you.</p>",
+        "watch": null
+      },
+      {
+        "id": "charges",
+        "label": "Cost",
+        "question": "What does dematerialisation cost?",
+        "topic": "cost",
+        "body": "<p>The DP charges a fee to process the request, usually per certificate or per request, and for postage. Amounts are [As per Bajaj Broking's tariff]. The registrar normally does not charge to dematerialise, but charges apply for duplicates, name changes and some other services.</p><p>MMDAI charges nothing for its help. See the plans above.</p>",
+        "watch": null
+      },
+      {
+        "id": "tax",
+        "label": "Tax",
+        "question": "Is dematerialisation taxable?",
+        "topic": "cost",
+        "body": "<p>No. Converting paper shares to demat form is not a sale and does not create tax. The date of purchase and the cost stay as they were. You pay capital gains tax when you later sell.</p><p>For inherited shares, the cost and holding period come from the previous owner. A tax professional can help. Our <a href=\"income-tax-return-filing.html\">Income tax return filing</a> team can assist.</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Final checklist",
+        "question": "Final checklist before you apply",
+        "topic": "process",
+        "body": "<ul class=\"g-list\"><li>Every certificate, with the folio and certificate numbers noted</li><li>The names and order of holders on each</li><li>A demat account in exactly the same name and order</li><li>PAN of every holder, linked to Aadhaar</li><li>A cancelled cheque or bank proof</li><li>Death certificate and papers, if the holder has died</li><li>Lost certificate? Duplicate request first</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Does MMDAI convert my shares?",
+      "MMDAI is an authorised partner (Authorised Person, NSE registration AP3054006333) of Bajaj Broking. Your request is submitted through your demat account at Bajaj Broking. MMDAI helps with the forms, the papers and follow-up."
+    ],
+    [
+      "Can I sell my physical shares without converting?",
+      "No. Listed shares can be transferred only in demat form. Even after a holder's death, the registrar credits the heirs' shares into a demat account instead of issuing new certificates."
+    ],
+    [
+      "How long does it take?",
+      "The company has 30 days to confirm. Clean requests are often faster. Mismatches cause rejection and delay."
+    ],
+    [
+      "How much does it cost?",
+      "The DP's charge is [As per Bajaj Broking's tariff]. MMDAI charges nothing for its help."
+    ],
+    [
+      "I lost my certificate. What now?",
+      "Apply for a duplicate through the registrar, with an FIR, indemnity and affidavit. You then convert the Letter of Confirmation within 120 days."
+    ],
+    [
+      "Do I need a demat account first?",
+      "Yes. The shares are credited into it. See our Demat account opening page."
+    ],
+    [
+      "Is it taxable?",
+      "No. Dematerialisation is not a sale. Tax comes when you sell."
+    ],
+    [
+      "Can I convert only some of my certificates?",
+      "Yes. You can submit them in batches, but one DRF covers one company."
+    ],
+    [
+      "Can you tell me whether to sell old shares?",
+      "No. We do not give tips or recommendations. Investments in securities market are subject to market risks, read all the related documents carefully before investing."
+    ],
+    [
+      "Where do I send the certificates?",
+      "Only to Bajaj Broking, as your DP, at [Bajaj Broking service point / courier address]. MMDAI never takes physical certificates. Never send certificates or money to a person's own name or account."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Demat account opening",
+      "text": "Open the account that holds your shares",
+      "href": "demat-account-opening.html"
+    },
+    {
+      "title": "Trading account opening",
+      "text": "The account you use to place orders",
+      "href": "trading-account-opening.html"
+    },
+    {
+      "title": "Futures and options activation",
+      "text": "Add the derivatives segment to your account",
+      "href": "futures-and-options-activation.html"
+    },
+    {
+      "title": "Account KYC and support",
+      "text": "KYC updates, nominee changes, transfers and closure",
+      "href": "account-kyc-support.html"
+    },
+    {
+      "title": "Mutual fund investment",
+      "text": "Direct and regular plans, explained and set up",
+      "href": "mutual-fund-investment.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "How to fill the demat request form",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "IEPF-5 claim, step by step",
+      "meta": "8 min",
+      "href": "#"
+    },
+    {
+      "title": "Share certificate lost: the duplicate route",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Transmission of shares after death",
+      "meta": "8 min",
+      "href": "#"
+    },
+    {
+      "title": "Rematerialisation: when and how",
+      "meta": "4 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Dematerialisation in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Convert shares to demat in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Physical shares in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Physical shares in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "Demat request form DRF",
+      "href": "#"
+    },
+    {
+      "title": "Lost share certificate",
+      "href": "#"
+    },
+    {
+      "title": "Old share certificates demat",
+      "href": "#"
+    },
+    {
+      "title": "IEPF claim shares",
+      "href": "#"
+    },
+    {
+      "title": "Inherited shares demat",
+      "href": "#"
+    },
+    {
+      "title": "Sell physical shares",
+      "href": "#"
+    },
+    {
+      "title": "Demat charges per certificate",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start your share conversion today.",
+    "text": "Tell us what you hold. Our Ranchi broking desk calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your share conversion",
+    "sub": "Your name and number. Our Ranchi broking desk calls you within one working day.",
+    "business_label": "What do you hold?",
+    "business_types": [
+      [
+        "listed",
+        "Listed company shares"
+      ],
+      [
+        "unlisted",
+        "Unlisted shares"
+      ],
+      [
+        "lost",
+        "Lost certificates"
+      ],
+      [
+        "inherited",
+        "Inherited shares"
+      ],
+      [
+        "unsure",
+        "Not sure"
+      ]
+    ],
+    "service_options": [
+      "Dematerialisation",
+      "Demat account and dematerialisation",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing opened until you sign",
+      "No fee taken by MMDAI",
+      "Charges shown by Bajaj Broking up front"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about demat conversion",
+    "sub": "Answers about converting paper shares. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

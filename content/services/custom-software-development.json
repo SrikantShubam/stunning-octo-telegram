@@ -1,0 +1,840 @@
+{
+  "slug": "custom-software-development",
+  "service": "Custom software development",
+  "category": {
+    "name": "Software and Web",
+    "href": "../index.html#division-software",
+    "url": "https://mmdai.in/software-web/"
+  },
+  "seo": {
+    "title": "Custom Software Development in Ranchi, India | MMDAI",
+    "description": "Custom software, CRMs, automation, integrations and mobile apps, with a written scope first from ₹15,000 + GST. Ranchi office, serving all India.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Book a scoping call",
+  "team": "our development team",
+  "price": {
+    "fee": "On quote",
+    "suffix": "",
+    "summary": "Scoping from ₹15,000 · Small automations from ₹[__] · Projects from ₹1,50,000"
+  },
+  "hero": {
+    "title": "Custom software development",
+    "title_muted": "in Ranchi, for automation, integrations and internal tools.",
+    "promise": "We build CRMs, automation, integrations, internal tools and mobile apps, after a written scope you approve. On full payment we assign copyright in the code we write for you, in writing. Third-party and open-source parts keep their own licences.",
+    "facts": [
+      [
+        "Scoping",
+        "From ₹15,000 <small>+ GST</small>"
+      ],
+      [
+        "Build",
+        "Fixed quote or monthly team"
+      ],
+      [
+        "Time to first release",
+        "2–4 weeks for a small integration, 3–6 months for a CRM or app <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "The problem, sample files, a decision maker"
+      ]
+    ],
+    "urgency": "A tool that saves two hours a week rarely needs custom code. <strong>We ask what the problem costs you</strong> before we quote."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "Software projects delivered"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Development lead name]",
+        "reviews every project, [qualification]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Is custom software the right step?",
+    "intro": "Three quick questions. See whether to build, start with scoping, or choose something smaller.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "what",
+        "legend": "1. What do you need?",
+        "options": [
+          [
+            "process",
+            "Software for my own process"
+          ],
+          [
+            "connect",
+            "To connect tools I already use"
+          ],
+          [
+            "product",
+            "A product to sell to others"
+          ]
+        ]
+      },
+      {
+        "name": "req",
+        "legend": "2. Do you have written requirements?",
+        "options": [
+          [
+            "written",
+            "Yes, written"
+          ],
+          [
+            "rough",
+            "A rough list"
+          ],
+          [
+            "none",
+            "No, just the problem"
+          ]
+        ],
+        "summary_prefix": "requirements"
+      },
+      {
+        "name": "time",
+        "legend": "3. When do you need it?",
+        "options": [
+          [
+            "u1",
+            "Within a month"
+          ],
+          [
+            "1-3",
+            "In 1–3 months"
+          ],
+          [
+            "flex",
+            "Flexible, can be phased"
+          ]
+        ],
+        "summary_prefix": "timing"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "what": [
+            "connect"
+          ],
+          "time": [
+            "u1"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "A small integration may fit.",
+        "text": "Joining two systems can be done in a few weeks if both have APIs. We confirm that on a call before promising a date."
+      },
+      {
+        "when": {
+          "time": [
+            "u1"
+          ]
+        },
+        "result": "no",
+        "verdict": "A full build will not fit in a month.",
+        "text": "Custom software rarely fits that window. A ready-made tool, a spreadsheet fix or a small automation may serve you now, and we can plan a proper build in phases."
+      },
+      {
+        "when": {
+          "req": [
+            "none"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Start with scoping.",
+        "text": "With only a problem so far, a short paid scoping gives you a written plan and price. You can take it to any developer."
+      },
+      {
+        "when": {
+          "what": [
+            "product"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Build an MVP first.",
+        "text": "For a product you will sell, build a small first version, test it with real users and then grow it. We scope and build the MVP."
+      },
+      {
+        "when": {
+          "req": [
+            "rough"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "A short scoping will firm up your list.",
+        "text": "A rough list is a good start but not yet enough to price. A short paid scoping turns it into a written specification and a price, which you keep."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "Custom software is a good fit.",
+        "text": "Your written requirements are clear enough to scope and price. We confirm the details on a call."
+      }
+    ],
+    "yes_button": "Book a scoping call",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what fits.",
+    "note": "General guidance, not a quote. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "From problem to working software: how a custom project runs",
+    "hook": "Full walkthrough",
+    "length": "13:50",
+    "image": "divisions/software-and-web.webp",
+    "heading": "Watch a project run,",
+    "heading_muted": "from first call to handover.",
+    "kicker": "MMDAI development team · Explainer",
+    "cta_lead": "Rather have us build it?",
+    "chapters": [
+      [
+        "0:00",
+        "Before you start: the problem and its cost"
+      ],
+      [
+        "2:00",
+        "Scoping and specification"
+      ],
+      [
+        "5:10",
+        "Building in phases"
+      ],
+      [
+        "8:00",
+        "Integrations and data migration"
+      ],
+      [
+        "10:30",
+        "Testing and training"
+      ],
+      [
+        "12:15",
+        "Handover and support"
+      ]
+    ],
+    "ladder_text": "Every stage of a custom software project."
+  },
+  "documents": {
+    "label": "What we need from you",
+    "title": "What to share, by kind of project",
+    "group_label": "Kind of project",
+    "groups": [
+      {
+        "key": "internal",
+        "label": "Internal tool or CRM",
+        "items": [
+          "A description of the current process",
+          "Sample sheets, forms and reports",
+          "List of users and roles",
+          "Pain points, in order of priority",
+          "Current tools and logins, if integration is needed",
+          "Who decides, and who tests"
+        ]
+      },
+      {
+        "key": "integration",
+        "label": "Integration or automation",
+        "items": [
+          "Names and versions of the systems to connect",
+          "API documentation or admin access, if available",
+          "What should move, and when",
+          "Sample data from each system",
+          "Rules for errors and duplicates",
+          "Who owns each system"
+        ]
+      },
+      {
+        "key": "product",
+        "label": "Product or mobile app",
+        "items": [
+          "Idea summary and target users",
+          "Competing or reference products",
+          "Must-have features for the first release",
+          "Sketches, wireframes or designs",
+          "Platforms needed: Android, iOS, web",
+          "Budget range and launch date"
+        ]
+      }
+    ],
+    "foot": "Rough notes, screenshots and photos of forms are enough. Scoping turns them into a clear plan."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. Each one has your approval.",
+    "items": [
+      [
+        "Free call",
+        "We hear which process, systems or product you have in mind, and say whether a build, an integration or a ready-made tool is the right answer."
+      ],
+      [
+        "Scoping",
+        "We map the process, the systems it touches and the data that moves, then write a specification with a phased plan and price."
+      ],
+      [
+        "Build in phases",
+        "We release working software every few weeks, and you give feedback."
+      ],
+      [
+        "Test and train",
+        "Your team tests with real tasks, and we train them."
+      ],
+      [
+        "Handover and support",
+        "We hand over the code, documents and logins, and set up support if you want it."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We scope it, build it and hand it over.",
+    "heading_muted": "You set the priorities.",
+    "rows": [
+      [
+        "Scoping",
+        "Process map, sorted feature list, sketches or prototype, and a written specification you own."
+      ],
+      [
+        "Build",
+        "The software, its database, user roles and the integrations in the agreed scope, released in phases."
+      ],
+      [
+        "Testing and training",
+        "Our testing, your acceptance testing and a training session for your team."
+      ],
+      [
+        "Handover",
+        "Source code, database, documentation and hosting logins in your name."
+      ]
+    ],
+    "not_included": [
+      "Third-party licences, subscriptions and hosting, paid to those providers",
+      "Cleaning and entering historic data",
+      "Features outside the agreed scope (priced as changes)",
+      "Ongoing support (available as a monthly plan)"
+    ],
+    "figures": [
+      [
+        "₹15,000",
+        "starting price of scoping, credited against the build"
+      ],
+      [
+        "2 weeks–6 months",
+        "from a small integration to a CRM or mobile app. Your scope sets the real figure"
+      ],
+      [
+        "100%",
+        "of the code, database and logins handed over, with copyright assigned on full payment"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a way to work.",
+    "heading_muted": "Scoping comes first for anything above a small fix.",
+    "items": [
+      {
+        "name": "Scoping and specification",
+        "price": "₹15,000",
+        "items": [
+          "Process mapping",
+          "Sorted feature list",
+          "Prototype or sketches",
+          "Written scope and price"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Fixed-scope project",
+        "price": "From ₹1,50,000",
+        "items": [
+          "Agreed scope and schedule",
+          "Release in phases",
+          "Testing and training",
+          "Code and documents handed over",
+          "1 month of support"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Monthly development team",
+        "price": "From ₹60,000 per month",
+        "items": [
+          "[__] developer(s), about [__] hours a month",
+          "Minimum term [__] months",
+          "Priorities set by you each sprint",
+          "Good for changing scope",
+          "Monthly report"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "custom-60",
+      "title": "Custom software in 60 seconds",
+      "hook": "When to build and when to buy",
+      "length": "0:58",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "buy-build",
+      "title": "Build or buy?",
+      "hook": "Five questions to decide",
+      "length": "0:52",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "scope",
+      "title": "Why scope comes first",
+      "hook": "A written plan you keep",
+      "length": "0:55",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "cost-reel",
+      "title": "What custom software costs",
+      "hook": "Bands and what drives them",
+      "length": "1:02",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "brief-reel",
+      "title": "How to brief a developer",
+      "hook": "Describe the problem first",
+      "length": "0:48",
+      "image": "intro-image.webp"
+    },
+    {
+      "key": "integrate",
+      "title": "Join your tools, skip the copy-paste",
+      "hook": "What an integration does",
+      "length": "0:50",
+      "image": "hero-image.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Build or buy: how to decide on business software",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to connect Tally and your other tools",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "What a CRM should do for a small business",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Automating a weekly report: a worked example",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Software contracts: ownership, changes and support",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Using AI in business software, and where to be careful",
+      "read_time": "6 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on planning business software, and the complete guide.",
+  "guide": {
+    "title": "Everything about custom software development",
+    "intro": "Build or buy, integrations, automation, scoping, pricing, ownership, security and support. Tap a question to open it.",
+    "reviewed": "Reviewed by [Development lead name, role] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. integration",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "plan",
+        "label": "Planning"
+      },
+      {
+        "key": "cost",
+        "label": "Cost and time"
+      },
+      {
+        "key": "build",
+        "label": "Building it"
+      },
+      {
+        "key": "rules",
+        "label": "Security and ownership"
+      },
+      {
+        "key": "after",
+        "label": "After delivery"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is",
+        "label": "What is custom software?",
+        "question": "What is custom business software?",
+        "topic": "basics",
+        "body": "<p>Custom software is built around how your business works, instead of making your business fit a ready-made package. Common examples are a CRM and lead pipeline, an operations dashboard, a quotation or billing tool, a reporting tool, or a link between two systems you already use.</p><p>It can run in a browser, on a phone or in the background, such as a script that moves data between systems every night.</p><p class=\"inline-cta\">Have a process in mind? <a href=\"#enquire\">Ask our development team</a>, it is free.</p><p>Need a portal, dashboard or dispatch tracker that customers or staff log into? See our <a href=\"web-application-development.html\">web application development</a> page.</p>",
+        "watch": "custom-60"
+      },
+      {
+        "id": "ready-made",
+        "label": "Custom or ready-made",
+        "question": "Should I build custom software or buy a ready-made product?",
+        "topic": "basics",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\"></th><th scope=\"col\">Ready-made software</th><th scope=\"col\">Custom software</th></tr></thead><tbody><tr><td>Cost to start</td><td>Low</td><td>Higher</td></tr><tr><td>Fit to your process</td><td>You adapt to it</td><td>It adapts to you</td></tr><tr><td>Running cost</td><td>Usually a per-user subscription</td><td>Hosting and maintenance</td></tr><tr><td>Control of changes</td><td>The vendor decides</td><td>You decide</td></tr><tr><td>Time to start</td><td>Days</td><td>Weeks to months</td></tr></tbody></table></div><p>Ready-made is the right start for common needs such as accounts, payroll and basic CRM. Custom is right when your process is the thing that makes you different, when no product fits, or when subscriptions for many users cost more than owning a tool.</p><p class=\"key-fact\"><strong>Key fact:</strong> We will tell you if a ready-made product will serve you better than a build.</p>",
+        "watch": null
+      },
+      {
+        "id": "examples",
+        "label": "What we build",
+        "question": "What kinds of business software do you build?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>CRM and lead pipelines:</strong> enquiries, follow-ups and conversion tracking</li><li><strong>Operations dashboards:</strong> one view of what is happening across the business</li><li><strong>Back-office tools:</strong> approvals, job cards, stock, quotations</li><li><strong>Data and reporting tools:</strong> clean data and regular reports from many sources</li><li><strong>Mobile apps</strong> for customers, field teams and partners, on iOS and Android</li><li><strong>Automation and integrations:</strong> remove copy-paste work between systems</li></ul><p>[Case study] Placeholder for anonymised example projects, with scope and outcome.</p>",
+        "watch": null
+      },
+      {
+        "id": "same-team",
+        "label": "Business and technology together",
+        "question": "Why does it help that the same team also advises on business?",
+        "topic": "basics",
+        "body": "<p>Software goes wrong most often when it automates a poor process. MMDAI's software team works alongside its consulting and accounting divisions, so you can get advice on the process, the books or compliance, and then have it built. You can also use the development team alone.</p>",
+        "watch": null
+      },
+      {
+        "id": "integration",
+        "label": "Integrations and APIs",
+        "question": "What is an integration, and when do I need one?",
+        "topic": "plan",
+        "body": "<p>An API is a way for one program to talk to another. An integration uses it to join two systems so data moves on its own: a website order appearing in your accounts, a CRM enquiry creating a task, a payment updating an invoice.</p><p>Integrations are often the cheapest, most useful form of custom software. Before you build anything big, check whether joining the tools you already have solves the problem.</p><p>Check that the other system offers an API and allows your use. Some charge for access, or limit it.</p>",
+        "watch": null
+      },
+      {
+        "id": "india-systems",
+        "label": "Working with Indian systems",
+        "question": "Can software connect to Tally, GST and payment systems?",
+        "topic": "plan",
+        "body": "<ul class=\"g-list\"><li><strong>Accounting:</strong> data can usually be exchanged with accounting packages, including Tally, by import and export or through an API, depending on the product and version</li><li><strong>GST:</strong> tax invoices with GSTIN, HSN and CGST, SGST or IGST. E-invoicing and e-way bills, where they apply, go through the government's systems, often via an approved provider. Check the current thresholds with your accountant</li><li><strong>Payments:</strong> gateways such as Razorpay, PhonePe and Cashfree for UPI, cards and net banking</li><li><strong>WhatsApp, SMS and email:</strong> a chat link is free, and automated WhatsApp messages need the Business API through a provider</li></ul><p>Each connection adds work. We list them with you in the scope.</p>",
+        "watch": null
+      },
+      {
+        "id": "automation",
+        "label": "Automation",
+        "question": "What can be automated?",
+        "topic": "plan",
+        "body": "<p>Repetitive, rule-based work is the best candidate: entering the same data twice, sending reminders, producing a weekly report, checking a file against a list, routing an approval. If a person follows the same steps every time, software can probably do it.</p><p>Start with one process that costs real hours each week. Measure the hours before and after.</p>",
+        "watch": null
+      },
+      {
+        "id": "ai",
+        "label": "AI features",
+        "question": "Can AI be part of my software?",
+        "topic": "plan",
+        "body": "<p>AI can help with specific tasks such as reading documents and extracting fields, drafting replies, searching your own documents or answering common questions. It is not a general fix. It makes mistakes, so a person should check anything important.</p><p>Before using it, decide what data it will see. Customer and financial data needs consent, care and clear limits, because the DPDP Act applies. We scope AI features case by case, and tell you plainly if a simpler method works better.</p>",
+        "watch": null
+      },
+      {
+        "id": "discovery",
+        "label": "Scope first",
+        "question": "How is the scope agreed?",
+        "topic": "plan",
+        "body": "<ol class=\"g-steps\"><li>A free first call to understand the problem.</li><li>A paid discovery: interviews, process map, features sorted into must-have and later, and sketches or a prototype.</li><li>A written specification, a phased plan and a price.</li><li>Your decision, with no obligation to build with us.</li></ol><p>The written scope belongs to you. Discovery starts at ₹15,000 in our plans and is credited against the build if you continue.</p>",
+        "watch": "scope"
+      },
+      {
+        "id": "pricing-models",
+        "label": "Fixed price or monthly team",
+        "question": "How is custom software priced?",
+        "topic": "cost",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Model</th><th scope=\"col\">Best when</th><th scope=\"col\">Risk</th></tr></thead><tbody><tr><td>Fixed price for a fixed scope</td><td>The scope is clear and stable</td><td>Changes are charged separately</td></tr><tr><td>Monthly team or retainer</td><td>The scope will change, or the work is ongoing</td><td>Needs steady direction from you</td></tr><tr><td>Phases</td><td>The system is large</td><td>Each phase is priced when the last ends</td></tr></tbody></table></div><p>Whichever model you choose, ask for a written scope, a payment schedule tied to delivery, and a clear way to handle changes.</p>",
+        "watch": null
+      },
+      {
+        "id": "cost",
+        "label": "Cost",
+        "question": "How much does custom software cost?",
+        "topic": "cost",
+        "body": "<p>There is no standard price, because every project differs. As a rough guide, a focused tool or integration may start under ₹1 lakh, a CRM or operations system often falls between ₹2 lakh and ₹5 lakh, and larger systems cost more. The reliable number is a quote after discovery. Our fixed-scope projects start from ₹1,50,000.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Budget band</th><th scope=\"col\">What it usually buys</th></tr></thead><tbody><tr><td>Under ₹50,000</td><td>A small automation, report or integration</td></tr><tr><td>₹50,000–2 lakh</td><td>A focused tool with a few screens</td></tr><tr><td>₹2–5 lakh</td><td>A CRM, operations tool or mobile app with several roles</td></tr><tr><td>Above ₹5 lakh</td><td>A larger system, built in phases</td></tr></tbody></table></div><p>These bands are indicative, not quotes.</p><p>Projects from ₹1,50,000 are fixed-scope builds. Small automations and integrations are quoted separately from ₹[__].</p>",
+        "watch": "cost-reel"
+      },
+      {
+        "id": "timeline",
+        "label": "Timeline",
+        "question": "How long does custom software take?",
+        "topic": "cost",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Project</th><th scope=\"col\">Typical time</th></tr></thead><tbody><tr><td>Small integration or automation</td><td>2–4 weeks</td></tr><tr><td>Focused tool or dashboard</td><td>6–10 weeks</td></tr><tr><td>CRM or operations system</td><td>3–5 months</td></tr><tr><td>Mobile app</td><td>3–6 months</td></tr></tbody></table></div><p>These are typical, and scope and feedback speed set the real figure. A build in under a month is realistic only for something small.</p>",
+        "watch": null
+      },
+      {
+        "id": "data",
+        "label": "Moving your data",
+        "question": "What about my existing data?",
+        "topic": "build",
+        "body": "<p>Most projects start with data in spreadsheets, an old system or paper. Cleaning and moving it takes real time. Duplicates, missing fields and inconsistent names are common.</p><p>Share samples early. We tell you what needs cleaning, who does it, and whether it is in the price.</p>",
+        "watch": null
+      },
+      {
+        "id": "security",
+        "label": "Security and privacy",
+        "question": "How is custom software kept secure?",
+        "topic": "rules",
+        "body": "<ul class=\"g-list\"><li>Secure login with role-based access, so people see only what they need</li><li>Encrypted connections and backups, with a tested restore</li><li>An audit trail of who changed what</li><li>Updates to all components, and a record of what the system depends on</li><li>Data collection limited to what is needed, with consent and retention rules, in line with the DPDP Act, 2023</li></ul><p>The DPDP Rules were notified on 13 November 2025, and most business duties apply in stages, about 18 months later, around May 2027. Confirm the current position with a lawyer. Some organisations must also report cyber incidents to CERT-In within six hours.</p>",
+        "watch": null
+      },
+      {
+        "id": "ownership",
+        "label": "Who owns the software",
+        "question": "Who owns the code, and can I switch developer?",
+        "topic": "rules",
+        "body": "<p>Under the Indian Copyright Act, 1957, a developer who is not your employee generally keeps the copyright unless a written agreement assigns it to you. An assignment must be in writing, and where it is silent on duration or territory, the law assumes five years and India only.</p><p>Your agreement should say that you own the code on payment and receive the source code, database, documentation and the logins to the hosting and repositories. It should list third-party and open-source components and their licences. With those, you can move to another developer without starting over. This is general information, not legal advice.</p><p><strong>At MMDAI:</strong> On full payment we assign copyright in the code we write for you, in writing. Third-party and open-source parts keep their own licences.</p>",
+        "watch": null
+      },
+      {
+        "id": "brief",
+        "label": "How to brief a developer",
+        "question": "How do I brief a software developer?",
+        "topic": "plan",
+        "body": "<ol class=\"g-steps\"><li>Describe the problem and what it costs you today, in hours or rupees.</li><li>Show the process: sample forms, sheets, reports and screenshots.</li><li>List the users and what each must be able to do.</li><li>Name every system it must connect to.</li><li>Give a budget range and the date that matters.</li><li>Say who decides, who tests, and who will own it afterwards.</li></ol>",
+        "watch": "brief-reel"
+      },
+      {
+        "id": "support",
+        "label": "Support after delivery",
+        "question": "What support do I need after delivery?",
+        "topic": "after",
+        "body": "<p>Software needs ongoing care: security updates, bug fixes, small changes, and a person to call when something stops. Decide this before you start. Options are a monthly plan, a retainer for steady improvement, or support on request at an hourly rate.</p><p>Ask for documentation, a handover session, and a response-time promise in writing.</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Final checklist",
+        "question": "Final checklist before you start",
+        "topic": "after",
+        "body": "<ul class=\"g-list\"><li>The problem and what it costs you today</li><li>Sample forms, sheets and reports</li><li>A list of users and systems it must connect to</li><li>Budget range and target date</li><li>A decision maker and a tester</li><li>A plan for who supports it afterwards</li><li>A written agreement on ownership of the code</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "How much does custom software cost?",
+      "It depends on the scope. Small automations and integrations are quoted from ₹[__] after a short call, CRMs and operations tools often cost ₹2–5 lakh, scoping starts at ₹15,000, and our fixed-scope projects start from ₹1,50,000."
+    ],
+    [
+      "How long does it take?",
+      "Small integrations take 2–4 weeks, focused tools 6–10 weeks, CRMs and operations systems 3–5 months and mobile apps 3–6 months. We release in phases."
+    ],
+    [
+      "Should I buy ready-made software instead?",
+      "Often yes for common needs. We tell you when a product fits better. Build when your process is unusual or no product fits."
+    ],
+    [
+      "Can I start with a small automation instead of a full project?",
+      "Yes. A single report, data transfer or integration can often be done without full scoping. We quote it after a short call, from ₹[__]. Anything bigger starts with scoping."
+    ],
+    [
+      "Will I own the code?",
+      "On full payment we assign copyright in the code we write for you, in writing. Third-party and open-source parts keep their own licences. We hand over the source code, database and documents."
+    ],
+    [
+      "Can you connect software to Tally or my website?",
+      "Usually, through an API or import and export, depending on the product and version. We check during scoping."
+    ],
+    [
+      "Do you build mobile apps?",
+      "Yes, for customers and field teams on Android and iOS. We also tell you when a mobile-friendly web app is enough."
+    ],
+    [
+      "Can you add AI features?",
+      "Sometimes, such as reading documents or answering common questions. We scope them carefully and say when a simpler method works."
+    ],
+    [
+      "What if my requirements change?",
+      "They usually do. We handle changes through agreed change requests, or the monthly team plan when the scope keeps moving."
+    ],
+    [
+      "Who supports the software afterwards?",
+      "We can, under a monthly plan. You also get documentation, so another developer can take over if you choose."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Web application development",
+      "text": "Portals, dispatch tracking and dashboards people log into",
+      "href": "web-application-development.html"
+    },
+    {
+      "title": "Website maintenance and support",
+      "text": "Updates, backups and fixes every month",
+      "href": "website-maintenance-and-support.html"
+    },
+    {
+      "title": "Business website development",
+      "text": "Brochure sites that bring enquiries",
+      "href": "business-website-development.html"
+    },
+    {
+      "title": "E-commerce website development",
+      "text": "Sell products online with payments",
+      "href": "ecommerce-website-development.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for GST and ITR",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "Annual compliance for companies",
+      "text": "Yearly filings for your company",
+      "href": "annual-company-compliance.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Software brief template",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Integration checklist",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Build vs buy: a worked example",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Software support plans: what to ask",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Data migration: a practical guide",
+      "meta": "6 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Custom software development in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "CRM development",
+      "href": "#"
+    },
+    {
+      "title": "Business automation",
+      "href": "#"
+    },
+    {
+      "title": "Software company in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Software developer in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Mobile app development",
+      "href": "#"
+    },
+    {
+      "title": "API integration",
+      "href": "#"
+    },
+    {
+      "title": "Tally integration",
+      "href": "#"
+    },
+    {
+      "title": "Dashboard for business",
+      "href": "#"
+    },
+    {
+      "title": "Software cost in India",
+      "href": "#"
+    },
+    {
+      "title": "Software company in Bokaro",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start with a scoping call.",
+    "text": "Tell us the problem you want solved. Our Ranchi development team calls you back within one working day."
+  },
+  "form": {
+    "title": "Book a scoping call",
+    "sub": "Your name and number. Our development team calls you within one working day.",
+    "business_types": [
+      [
+        "sme",
+        "Small or medium business"
+      ],
+      [
+        "corporate",
+        "Larger company"
+      ],
+      [
+        "startup",
+        "Startup"
+      ],
+      [
+        "industry",
+        "Trading or industry"
+      ],
+      [
+        "not-yet",
+        "Idea stage"
+      ]
+    ],
+    "service_options": [
+      "Scoping and specification",
+      "Fixed-scope project",
+      "Monthly development team",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Written scope you can keep",
+      "Copyright assigned to you on full payment",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your business files and credentials, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about custom software",
+    "sub": "Answers about custom software. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      2,
+      3,
+      4
+    ]
+  }
+}

@@ -1,0 +1,862 @@
+{
+  "slug": "alternative-investment-funds",
+  "service": "Alternative investment funds (AIF)",
+  "category": {
+    "name": "Financial Services",
+    "href": "../index.html#division-financial",
+    "url": "https://mmdai.in/financial-services/"
+  },
+  "seo": {
+    "title": "AIF Access for Eligible Investors in India | MMDAI",
+    "description": "Learn how alternative investment funds work, with categories, minimums and risks. For eligible investors only. MMDAI is a distributor, not a fund manager.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Check eligibility",
+  "team": "our financial services team",
+  "price": {
+    "fee": "No separate fee",
+    "suffix": "",
+    "summary": "Any distribution fee is paid by the manager out of fund charges, which you bear. Shown in writing."
+  },
+  "hero": {
+    "title": "Alternative investment funds",
+    "title_muted": "explained for eligible investors.",
+    "promise": "MMDAI does not run AIFs. We explain how AIFs work and, if you are eligible and ask, introduce you to SEBI-registered AIF managers and help with the paperwork. The manager is responsible for the fund. AIF units are offered only by private placement to eligible investors. Nothing on this page is an offer or an invitation to invest.",
+    "facts": [
+      [
+        "Our fee",
+        "No separate fee <small>any distribution fee shown in writing</small>"
+      ],
+      [
+        "Minimum commitment",
+        "₹1 crore, unless exempt"
+      ],
+      [
+        "Onboarding time",
+        "2–4 weeks <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "KYC, bank and demat accounts, agreement"
+      ]
+    ],
+    "urgency": "AIFs carry high risk, limited liquidity and no assured return. The minimum is ₹1 crore unless you are an accredited investor. A direct plan with no distributor is also available. We offer only the managers we are empanelled with."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "AIF applications supported"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Lead name]",
+        "reviews every client file, [qualification], [AMFI ARN-000000]"
+      ]
+    ],
+    "note": "Replace with your real figures and registrations.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Is an AIF open to you?",
+    "intro": "Three quick questions to see whether an AIF fits the rules. This is not advice on whether to invest.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "amount",
+        "legend": "1. How much could you commit to a single AIF?",
+        "options": [
+          [
+            "u25",
+            "Under ₹25 lakh"
+          ],
+          [
+            "25-100",
+            "₹25 lakh to 1 crore"
+          ],
+          [
+            "o100",
+            "₹1 crore or more"
+          ]
+        ],
+        "summary_prefix": "commitment"
+      },
+      {
+        "name": "accredited",
+        "legend": "2. Do you hold an accredited investor certificate?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "No"
+          ],
+          [
+            "unsure",
+            "Not sure"
+          ]
+        ],
+        "summary_prefix": "accredited investor"
+      },
+      {
+        "name": "lock",
+        "legend": "3. Can you leave the money untouched for at least 3 years?",
+        "options": [
+          [
+            "yes",
+            "Yes, and I can meet cash calls"
+          ],
+          [
+            "partly",
+            "Maybe"
+          ],
+          [
+            "no",
+            "No"
+          ]
+        ],
+        "summary_prefix": "3 years or more"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "lock": [
+            "no"
+          ]
+        },
+        "result": "no",
+        "verdict": "An AIF is unlikely to fit.",
+        "text": "Most AIFs lock your money for three years or more, with no easy exit. Mutual funds allow redemptions and may fit better."
+      },
+      {
+        "when": {
+          "amount": [
+            "o100"
+          ],
+          "lock": [
+            "yes"
+          ]
+        },
+        "result": "yes",
+        "verdict": "You meet the minimum, and you say you can hold for 3 years.",
+        "text": "Book a call. We explain the categories, risks, costs and drawdowns, and how our role works. We do not recommend a fund."
+      },
+      {
+        "when": {
+          "amount": [
+            "o100"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "You meet the minimum. Think about the lock-in.",
+        "text": "Check how long the fund runs and whether you can meet capital calls. A call helps you see the terms."
+      },
+      {
+        "when": {
+          "accredited": [
+            "yes"
+          ],
+          "lock": [
+            "yes"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Accreditation can exempt you from the ₹1 crore minimum.",
+        "text": "Funds decide how they apply it, and some schemes are only for accredited investors. Book a call and we go through your certificate."
+      },
+      {
+        "when": {
+          "accredited": [
+            "yes"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Accreditation may help. Think about the lock-in.",
+        "text": "We explain the terms so you can judge whether you can wait for the full life of the fund."
+      },
+      {
+        "when": {
+          "accredited": [
+            "unsure"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "You may qualify as accredited.",
+        "text": "The criteria are set by SEBI and the accreditation agencies. We explain the process, and you check your own status."
+      },
+      {
+        "when": {},
+        "result": "no",
+        "verdict": "Below the usual AIF minimum.",
+        "text": "The usual AIF minimum is ₹1 crore. Mutual funds are open at smaller amounts, and our team can explain them. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+      }
+    ],
+    "yes_button": "Check eligibility",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies.",
+    "note": "General information, not investment advice. We do not recommend funds or managers."
+  },
+  "video": {
+    "key": "aif-explained",
+    "title": "AIFs explained: categories, minimums and risks",
+    "hook": "Full explainer",
+    "length": "9:50",
+    "image": "divisions/financial-services.webp",
+    "heading": "Understand AIFs,",
+    "heading_muted": "before you decide anything.",
+    "kicker": "MMDAI financial services team · Explainer",
+    "cta_lead": "Want to check your eligibility?",
+    "chapters": [
+      [
+        "0:00",
+        "What an AIF is, and MMDAI's role"
+      ],
+      [
+        "1:30",
+        "Category I, II and III"
+      ],
+      [
+        "3:20",
+        "The ₹1 crore minimum and accreditation"
+      ],
+      [
+        "5:00",
+        "Commitments, drawdowns and lock-in"
+      ],
+      [
+        "6:50",
+        "Fees and the direct plan"
+      ],
+      [
+        "8:20",
+        "Risks and the PPM"
+      ]
+    ],
+    "ladder_text": "How AIFs work, who can invest and what to read first."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents by investor type",
+    "group_label": "Investor type",
+    "groups": [
+      {
+        "key": "resident",
+        "label": "Resident individual",
+        "items": [
+          "PAN, Aadhaar and photograph",
+          "Bank account proof in your name",
+          "Demat account details (or help to open one)",
+          "Proof you meet the minimum, or an accreditation certificate",
+          "Signed contribution agreement and PPM acknowledgement"
+        ]
+      },
+      {
+        "key": "nri",
+        "label": "NRI",
+        "items": [
+          "PAN, passport and overseas address proof",
+          "NRE or NRO account proof",
+          "Demat account details",
+          "FATCA and tax-residency details",
+          "Any approvals the fund asks for"
+        ]
+      },
+      {
+        "key": "huf",
+        "label": "HUF",
+        "items": [
+          "PAN of the HUF",
+          "HUF declaration and KYC of the Karta",
+          "Bank and demat accounts in the HUF's name"
+        ]
+      },
+      {
+        "key": "company-trust",
+        "label": "Company, LLP or trust",
+        "items": [
+          "PAN and incorporation or trust papers",
+          "Resolution authorising the investment",
+          "KYC of signatories and beneficial owners",
+          "Bank and demat accounts in the entity's name"
+        ]
+      }
+    ],
+    "foot": "Photos or scans are enough to begin. The fund may ask for originals."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. Nothing is signed without your approval.",
+    "items": [
+      [
+        "Free call",
+        "Your goal, amount, time frame and eligibility."
+      ],
+      [
+        "Understand AIFs",
+        "We explain categories, risks and costs, and give you the PPMs of funds you ask about."
+      ],
+      [
+        "Choose",
+        "You choose a fund, through us or directly."
+      ],
+      [
+        "Paperwork",
+        "KYC, agreement and demat details, with our help."
+      ],
+      [
+        "Drawdowns and reports",
+        "You pay as the manager calls money, and receive reports."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "Access and explanation, handled.",
+    "heading_muted": "The manager runs the fund. You decide.",
+    "rows": [
+      [
+        "Eligibility check",
+        "Minimum, accreditation and your account set-up."
+      ],
+      [
+        "Plain-English explanation",
+        "Categories, drawdowns, lock-in, fees, tax and risks."
+      ],
+      [
+        "Introduction to managers",
+        "PPMs and meetings with SEBI-registered AIF managers you ask about."
+      ],
+      [
+        "Paperwork support",
+        "KYC, agreement and a demat account with Bajaj Broking, through our broking desk."
+      ]
+    ],
+    "not_included": [
+      "Running or managing any fund (the AIF manager does this)",
+      "Recommending a fund, or promising returns",
+      "Fee-based investment advice (needs a SEBI Registered Investment Adviser)",
+      "Tax filing"
+    ],
+    "figures": [
+      [
+        "₹1 crore",
+        "usual AIF minimum, unless exempt"
+      ],
+      [
+        "3 years",
+        "minimum tenure of closed-ended Category I and II funds"
+      ],
+      [
+        "3",
+        "SEBI categories of AIF"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick how to start.",
+    "heading_muted": "No separate fee. Any distribution fee is paid by the manager out of fund charges, which you bear, and is shown in writing.",
+    "items": [
+      {
+        "name": "Eligibility check",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Minimum and accreditation check",
+          "Explanation of AIFs and our role",
+          "Direct plan compared"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Guided application",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Everything in Eligibility check",
+          "PPMs of funds you ask about",
+          "KYC, agreement and account help",
+          "Distribution fee shown in writing"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Review of an existing AIF",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Reading your reports and notices",
+          "Explanation of drawdowns, fees and tax statements",
+          "Exit terms explained"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "aif-60",
+      "title": "AIF in 60 seconds",
+      "hook": "What it is and what it is not",
+      "length": "0:58",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "min-sizes",
+      "title": "₹50 lakh, ₹1 crore, ₹10 lakh",
+      "hook": "The minimums for PMS, AIF and SIF",
+      "length": "0:55",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "categories",
+      "title": "Category I, II, III",
+      "hook": "The three kinds of AIF",
+      "length": "0:50",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "drawdowns",
+      "title": "What is a drawdown?",
+      "hook": "How capital calls work",
+      "length": "0:48",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "lockin",
+      "title": "Lock-in and exit",
+      "hook": "Why you cannot just sell",
+      "length": "0:45",
+      "image": "divisions/broking.webp"
+    },
+    {
+      "key": "aif-steps",
+      "title": "Your AIF application",
+      "hook": "From call to first drawdown",
+      "length": "0:52",
+      "image": "intro-image.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "AIF categories explained",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to read a private placement memorandum",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "Capital calls: what to plan for",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "How AIFs are taxed",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Accredited investors: what they get",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "AIF, PMS or SIF: the differences",
+      "read_time": "6 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on categories, the PPM and tax, and the complete guide.",
+  "guide": {
+    "title": "Everything about alternative investment funds",
+    "intro": "What AIFs are, MMDAI's role, eligibility, costs, tax and risks. Tap a question to open it. AIFs carry high risk and no return is assured.",
+    "reviewed": "Reviewed by [Lead name, qualification, registration] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. drawdown",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics and our role"
+      },
+      {
+        "key": "eligibility",
+        "label": "Eligibility"
+      },
+      {
+        "key": "how",
+        "label": "How AIFs work"
+      },
+      {
+        "key": "costs",
+        "label": "Fees and tax"
+      },
+      {
+        "key": "risk",
+        "label": "Risks"
+      },
+      {
+        "key": "process",
+        "label": "Process"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-aif",
+        "label": "What is an AIF?",
+        "question": "What is an alternative investment fund (AIF)?",
+        "topic": "basics",
+        "body": "<p>An alternative investment fund (AIF) is a privately pooled investment vehicle, set up in India and registered with SEBI under the AIF Regulations, 2012. It collects money from investors and invests it in assets that mutual funds usually do not hold, such as unlisted companies, start-ups, real estate, private credit or complex listed strategies.</p><p>AIFs are for eligible investors who can accept higher risk, higher minimums and limited liquidity. They are not sold to the general public through advertisements.</p><p class=\"key-fact\"><strong>Key fact:</strong> AIFs carry high risk, and no return is promised or assured. Past performance does not indicate future results.</p>",
+        "watch": "aif-60"
+      },
+      {
+        "id": "role",
+        "label": "MMDAI's role",
+        "question": "What is MMDAI's role in AIFs?",
+        "topic": "basics",
+        "body": "<p><strong>MMDAI does not run AIFs.</strong> Each fund is set up and managed by a SEBI-registered manager, a separate company that is responsible for it. We are an introducer and distributor: we explain how AIFs work, check whether you are eligible and, if you ask, help with the application for a fund you choose. AIF units are offered only by private placement to eligible investors.</p><p>Distribution of AIFs needs the certification that SEBI and the industry body require for distributors (NISM Series XIX-A for Category I and II, XIX-B for Category III). Ours: [NISM Series XIX-A or XIX-B certificate no.] and [AMFI ARN-000000]. We may earn a distribution fee from the fund, and we tell you the amount in writing before you commit.</p><p>AIFs must offer a direct plan too, with no distributor. We show you the difference in cost. We offer only the managers we are empanelled with, not every manager in the market.</p>",
+        "watch": null
+      },
+      {
+        "id": "categories",
+        "label": "Categories",
+        "question": "What are Category I, II and III AIFs?",
+        "topic": "basics",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Category</th><th scope=\"col\">What it invests in</th><th scope=\"col\">Notes</th></tr></thead><tbody><tr><td>Category I</td><td>Start-ups, small businesses, social ventures, infrastructure</td><td>Seen as having a social or economic benefit; includes venture capital and angel funds</td></tr><tr><td>Category II</td><td>Private equity, private debt and similar funds</td><td>Not allowed to borrow, except for short-term needs. The largest group</td></tr><tr><td>Category III</td><td>Strategies that trade in listed markets, sometimes with leverage or derivatives, such as long-short funds</td><td>Can be open-ended; risk can be high</td></tr></tbody></table></div><p>Within each category, funds follow very different strategies. The fund's private placement memorandum (PPM) describes the one you are looking at.</p>",
+        "watch": null
+      },
+      {
+        "id": "minimum",
+        "label": "Minimum investment",
+        "question": "What is the minimum investment in an AIF?",
+        "topic": "eligibility",
+        "body": "<p>The minimum commitment is <strong>₹1 crore</strong> per investor, under the SEBI AIF Regulations. It is ₹25 lakh for employees and directors of the AIF or its manager. Accredited investors are not bound by the ₹1 crore minimum, and funds can run schemes only for accredited investors.</p><p>Large value funds for accredited investors have a much higher minimum, which SEBI cut to ₹25 crore in 2025. Rules and amounts change, so we check the current text with you.</p><p class=\"key-fact\"><strong>Key fact:</strong> The minimum is for the commitment, not what you pay at once. Money is usually called in stages.</p>",
+        "watch": "min-sizes"
+      },
+      {
+        "id": "accredited",
+        "label": "Accredited investors",
+        "question": "Who is an accredited investor?",
+        "topic": "eligibility",
+        "body": "<p>An accredited investor meets SEBI's income, net-worth or other criteria and holds a certificate from an accreditation agency. The certificate is valid for a set period and must be kept current.</p><p>In November 2026 SEBI revised the framework, including accreditation by the fund manager in some cases. The criteria and amounts change, so we check the current ones with you and do not rely on a figure on this page.</p>",
+        "watch": null
+      },
+      {
+        "id": "commit",
+        "label": "Commitment and drawdowns",
+        "question": "What are commitment and capital calls?",
+        "topic": "how",
+        "body": "<p>You sign a contribution agreement that states your total <strong>commitment</strong>. The manager then asks for money in instalments, called <strong>drawdowns</strong> or capital calls, as it finds investments. You usually get a notice period to pay.</p><p>Missing a call can lead to penalties under the agreement, including loss of part of your holding. Plan your cash flow before you commit.</p>",
+        "watch": null
+      },
+      {
+        "id": "lockin",
+        "label": "Lock-in and liquidity",
+        "question": "Can I withdraw from an AIF early?",
+        "topic": "how",
+        "body": "<p>Usually not. Category I and II funds are closed-ended, with a minimum tenure of three years, and many run for longer. Category III funds can be open-ended, but may have lock-ins or exit charges.</p><p>There is rarely a ready market for AIF units. If you must sell early, it may be at a discount or not possible. Invest only money you will not need during the fund's life.</p><p class=\"key-fact\"><strong>Key fact:</strong> Read the fund's term, extensions and exit rules in the PPM before you commit.</p>",
+        "watch": null
+      },
+      {
+        "id": "fees",
+        "label": "Fees",
+        "question": "What fees does an AIF charge?",
+        "topic": "costs",
+        "body": "<ul class=\"g-list\"><li><strong>Management fee:</strong> a yearly percentage of the commitment or of invested capital.</li><li><strong>Performance fee (carry):</strong> a share of profits above a hurdle, if the fund has one.</li><li><strong>Set-up and operating costs:</strong> legal, audit, trustee and custody charges.</li><li><strong>Distribution fee:</strong> paid to a distributor in the regular plan, within SEBI's rules.</li></ul><p>All of these reduce your net result. The PPM lists them. Ask for a worked example of the total cost before you commit.</p>",
+        "watch": null
+      },
+      {
+        "id": "direct",
+        "label": "Direct plan",
+        "question": "Is there a direct plan?",
+        "topic": "costs",
+        "body": "<p>Yes. SEBI requires AIFs to offer a direct plan, with no distribution cost, alongside the regular plan. Fees are lower in the direct plan by the amount of the distribution fee.</p><p>What a distributor offers is help with choosing, paperwork and follow-up. You decide whether that is worth the cost.</p>",
+        "watch": null
+      },
+      {
+        "id": "tax",
+        "label": "Tax",
+        "question": "How are AIFs taxed?",
+        "topic": "costs",
+        "body": "<p>Tax depends on the category. In general, Category I and II funds pass the income through to investors, who are taxed on it as the type of income it is, such as capital gains. Category III funds are generally taxed at the fund level, with the investor receiving income after tax.</p><p>The Income-tax Act, 2025 took effect on 1 April 2026. The detailed treatment differs by fund, so ask for the fund's tax note and confirm with your chartered accountant before committing.</p><p class=\"inline-cta\">Need your AIF income reported correctly? <a href=\"#enquire\">Talk to our financial services team</a>, it is free.</p>",
+        "watch": null
+      },
+      {
+        "id": "risk",
+        "label": "Risks",
+        "question": "What are the risks of AIFs?",
+        "topic": "risk",
+        "body": "<ul class=\"g-list\"><li>You can lose part or all of the amount.</li><li>Investments can be unlisted and hard to value.</li><li>There may be no exit before the fund ends.</li><li>Concentrated holdings and borrowing can raise losses.</li><li>Fees apply whether or not the fund gains.</li><li>Past performance does not indicate future results.</li></ul><p>Read the PPM, the contribution agreement and the risk factors in full.</p>",
+        "watch": null
+      },
+      {
+        "id": "ppm",
+        "label": "The PPM",
+        "question": "What is a private placement memorandum?",
+        "topic": "risk",
+        "body": "<p>The PPM is the main disclosure document of an AIF. It describes the strategy, the manager and its team, fees, risks, term, valuation and conflicts of interest. It also lists the fund's tax position and redemption rules.</p><p>Read it in full. Do not rely on a presentation or a brochure alone. We can sit with you and explain the terms, but you decide.</p>",
+        "watch": null
+      },
+      {
+        "id": "docs",
+        "label": "Documents",
+        "question": "What documents do I need?",
+        "topic": "process",
+        "body": "<ul class=\"g-list\"><li>KYC: PAN, Aadhaar, photograph</li><li>Bank account in your name</li><li>Demat account (AIF units are held in demat form), which we can help you open with Bajaj Broking, through our broking desk</li><li>Signed contribution agreement and PPM acknowledgement</li><li>FATCA and risk declarations</li><li>Proof that you meet the minimum or an accreditation certificate</li><li>For companies, trusts and HUFs: constitution papers, resolutions and signatory KYC</li><li>For NRIs: NRE or NRO account and the relevant approvals</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "process",
+        "label": "The process",
+        "question": "How do I start?",
+        "topic": "process",
+        "body": "<ol class=\"g-steps\"><li>Free call. We check your goal, amount, time frame and eligibility.</li><li>We explain the categories, risks and costs, and give you the PPMs of funds you ask about.</li><li>You choose a fund, through us or directly. You decide, and nothing is signed before you approve it.</li><li>We help with KYC, the agreement and demat details.</li><li>You pay drawdowns as the manager calls them, and receive reports and statements.</li></ol>",
+        "watch": "aif-steps"
+      },
+      {
+        "id": "sif",
+        "label": "SIF and other options",
+        "question": "What other options exist?",
+        "topic": "how",
+        "body": "<p>Specialised investment funds (SIFs) are mutual fund products launched under SEBI rules in 2025, with a ₹10 lakh minimum per investor per PAN. Some AIF-like strategies are now available there, within mutual fund rules.</p><p>A mutual fund or SIF can fit smaller amounts. Ask us about the differences.</p><p class=\"key-fact\"><strong>Key fact:</strong> Mutual fund investments are subject to market risks, read all scheme related documents carefully.</p>",
+        "watch": null
+      },
+      {
+        "id": "reports",
+        "label": "Reports",
+        "question": "What reports will I receive?",
+        "topic": "process",
+        "body": "<p>Managers send periodic reports with the fund's holdings, valuation, fees and your capital account. AIFs publish performance using SEBI's benchmark approach. Review them, and ask the manager about anything unclear.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI to access AIFs?",
+        "topic": "process",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> Our office is on Argora-Kathal More Road.</li><li><strong>We state our role plainly.</strong> We are a distributor, not the manager.</li><li><strong>Commission disclosed in writing.</strong> The direct plan is shown too.</li><li><strong>No promise of returns and no pressure.</strong></li><li><strong>Account help.</strong> Demat accounts with Bajaj Broking, through our broking desk.</li></ul><p>Registrations: [NISM Series XIX-A or XIX-B certificate no.], [AMFI ARN-000000]. We offer only the managers we are empanelled with.</p><p>MMDAI is not a SEBI Registered Investment Adviser. For advice on your own plan, consult one. We will never ask you to move provident or pension money, or sell you insurance or an annuity.</p><p>If you have a complaint, write to us first. You can also file it on SEBI's SCORES portal (scores.sebi.gov.in).</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Checklist",
+        "question": "Final checklist before you commit",
+        "topic": "process",
+        "body": "<ul class=\"g-list\"><li>A commitment of ₹1 crore or more, or an accreditation certificate</li><li>Money you will not need for the fund's full term</li><li>Cash available for drawdowns on short notice</li><li>KYC, bank and demat accounts in your name</li><li>The PPM and agreement read in full</li><li>The fee schedule and a worked example of total cost</li><li>Your tax adviser's view</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Does MMDAI run AIFs?",
+      "No. Each AIF is run by a SEBI-registered manager. We give access, explain and help with paperwork."
+    ],
+    [
+      "What is the minimum for an AIF?",
+      "₹1 crore per investor, with ₹25 lakh for employees and directors of the AIF or manager. Accredited investors are not bound by it."
+    ],
+    [
+      "Do I pay you?",
+      "No separate fee. The fund may pay us a distribution fee out of charges you bear, and we tell you the amount in writing before you commit."
+    ],
+    [
+      "Can I withdraw early?",
+      "Usually not. Closed-ended funds run for several years, with a minimum of three years for Category I and II."
+    ],
+    [
+      "Is a return assured?",
+      "No. AIFs carry high risk, and past performance does not indicate future results."
+    ],
+    [
+      "Do I invest the whole amount at once?",
+      "Usually not. You commit an amount, and the manager calls it in stages."
+    ],
+    [
+      "Is there a direct plan?",
+      "Yes. SEBI requires AIFs to offer one, with no distributor."
+    ],
+    [
+      "Can an NRI invest?",
+      "Often yes, through NRE or NRO accounts. Each fund has its own terms."
+    ],
+    [
+      "What is an accredited investor?",
+      "A person or body that meets SEBI's criteria and holds an accreditation certificate. It can exempt you from the ₹1 crore minimum."
+    ],
+    [
+      "Is an AIF better than a mutual fund?",
+      "Neither is better by definition. They differ in risk, liquidity, minimums and disclosure."
+    ],
+    [
+      "What if I have a complaint?",
+      "If you have a complaint, write to us first. You can also file it on SEBI's SCORES portal (scores.sebi.gov.in). MMDAI is not a SEBI Registered Investment Adviser. For advice on your own plan, consult one."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Portfolio management services (PMS)",
+      "text": "Access to SEBI-registered portfolio managers for eligible investors",
+      "href": "portfolio-management-services.html"
+    },
+    {
+      "title": "Mutual fund investment",
+      "text": "Open a folio and start investing, with KYC handled",
+      "href": "mutual-fund-investment.html"
+    },
+    {
+      "title": "SIP investment",
+      "text": "Invest a fixed amount every month",
+      "href": "sip-investment.html"
+    },
+    {
+      "title": "Retirement planning",
+      "text": "Understand EPF, PPF, NPS and mutual funds, and set up accounts",
+      "href": "retirement-planning.html"
+    },
+    {
+      "title": "Demat account opening",
+      "text": "Hold shares and bonds in your name",
+      "href": "demat-account-opening.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "AIF vs PMS vs mutual fund",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Reading a PPM",
+      "meta": "8 min",
+      "href": "#"
+    },
+    {
+      "title": "Accredited investor accreditation",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "How AIF income is reported",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "SIF: the basics",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "AIF in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "AIF minimum investment",
+      "href": "#"
+    },
+    {
+      "title": "AIF vs mutual fund",
+      "href": "#"
+    },
+    {
+      "title": "AIF in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "AIF in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "AIF in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "Category II AIF meaning",
+      "href": "#"
+    },
+    {
+      "title": "AIF distributor",
+      "href": "#"
+    },
+    {
+      "title": "AIF for NRI",
+      "href": "#"
+    },
+    {
+      "title": "Accredited investor India",
+      "href": "#"
+    },
+    {
+      "title": "Capital call meaning",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start with an eligibility check.",
+    "text": "Tell us a little about your amount and goal. Our Ranchi financial services team calls you back within one working day."
+  },
+  "form": {
+    "title": "Check AIF eligibility",
+    "sub": "Your name and number. Our Ranchi financial services team calls you within one working day.",
+    "business_types": [
+      [
+        "resident",
+        "Resident individual"
+      ],
+      [
+        "nri",
+        "NRI"
+      ],
+      [
+        "huf",
+        "HUF"
+      ],
+      [
+        "company-trust",
+        "Company, LLP or trust"
+      ],
+      [
+        "not-sure",
+        "Not sure yet"
+      ]
+    ],
+    "service_options": [
+      "Eligibility check",
+      "Guided application",
+      "Review of an existing AIF",
+      "Something else"
+    ],
+    "submit": "Send, and get a call back",
+    "promises": [
+      "Nothing signed until you approve it",
+      "Any distribution fee shown in writing",
+      "No fund is pushed"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about AIFs",
+    "sub": "Answers about AIF basics and our role. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      4
+    ]
+  }
+}

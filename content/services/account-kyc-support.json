@@ -1,0 +1,846 @@
+{
+  "slug": "account-kyc-support",
+  "service": "Account KYC and support",
+  "category": {
+    "name": "Broking",
+    "href": "../index.html#division-broking",
+    "url": "https://mmdai.in/broking/"
+  },
+  "seo": {
+    "title": "Demat Account KYC Update Support in India | MMDAI",
+    "description": "KYC, nominee and bank changes for Bajaj Broking demat and trading accounts. MMDAI, its authorised partner, helps from our Ranchi office, across India.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Ask for help",
+  "team": "our broking desk",
+  "price": {
+    "fee": "₹0",
+    "suffix": "from MMDAI",
+    "summary": "Charges by Bajaj Broking: [As per Bajaj Broking's tariff]"
+  },
+  "hero": {
+    "title": "Account KYC and support",
+    "title_muted": "for your demat and trading account.",
+    "promise": "We tell you what a change needs, prepare the request and follow it up. Your account stays with Bajaj Broking, which holds your funds and executes your trades.",
+    "facts": [
+      [
+        "Our fee",
+        "₹0 <small>from MMDAI</small>"
+      ],
+      [
+        "Broker charges",
+        "[As per Bajaj Broking's tariff]"
+      ],
+      [
+        "Time to finish",
+        "1–5 working days, by request <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "PAN, Aadhaar, proof for the change"
+      ]
+    ],
+    "urgency": "If your KYC is on hold or your PAN is not linked to Aadhaar, your account can be restricted. Check your status first."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "accounts and applications we have helped with"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Name]",
+        "reviews every file, [qualification and registration no.]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "What does your account need?",
+    "intro": "Three quick questions. See the route and papers that apply.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "need",
+        "legend": "1. What do you need?",
+        "options": [
+          [
+            "update",
+            "Update details or nominee"
+          ],
+          [
+            "frozen",
+            "Fix a frozen account or KYC on hold"
+          ],
+          [
+            "move",
+            "Move shares to Bajaj Broking"
+          ],
+          [
+            "close",
+            "Close an account"
+          ],
+          [
+            "died",
+            "A holder has died"
+          ]
+        ]
+      },
+      {
+        "name": "access",
+        "legend": "2. Can you use the registered mobile and email?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "No"
+          ]
+        ],
+        "summary_prefix": "registered mobile and email"
+      },
+      {
+        "name": "where",
+        "legend": "3. Where is the account now?",
+        "options": [
+          [
+            "bajaj",
+            "With Bajaj Broking"
+          ],
+          [
+            "other",
+            "With another broker (we can only help you move it to Bajaj Broking)"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "need": [
+            "update",
+            "frozen",
+            "close",
+            "died"
+          ],
+          "where": [
+            "other"
+          ]
+        },
+        "result": "no",
+        "verdict": "That is done with your current broker.",
+        "text": "MMDAI is an Authorised Person of Bajaj Broking only, so we cannot change, unfreeze, close or claim an account held at another broker. We can tell you what papers to expect. If you want your shares at Bajaj Broking, choose Move shares."
+      },
+      {
+        "when": {
+          "need": [
+            "died"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "This is a transmission claim.",
+        "text": "The papers depend on whether there is a nominee, a joint holder or a will. We list them for your case."
+      },
+      {
+        "when": {
+          "access": [
+            "no"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Update your mobile or email first.",
+        "text": "OTPs go to the registered number. Without it, you may need a paper form or an in-person check. We tell you which."
+      },
+      {
+        "when": {
+          "need": [
+            "frozen"
+          ]
+        },
+        "result": "yes",
+        "verdict": "We find the cause and fix it.",
+        "text": "We read your KYC status, find the reason for the freeze and prepare the request to lift it."
+      },
+      {
+        "when": {
+          "need": [
+            "move"
+          ],
+          "where": [
+            "other"
+          ]
+        },
+        "result": "yes",
+        "verdict": "An off-market transfer fits.",
+        "text": "Open an account with Bajaj Broking, then move holdings without selling. The old broker's charges apply."
+      },
+      {
+        "when": {
+          "need": [
+            "move"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Check whether you need a move.",
+        "text": "If your shares are already with Bajaj Broking, you may only need a change inside the same account. Tell us what you want."
+      },
+      {
+        "when": {
+          "need": [
+            "close"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Move or sell holdings first.",
+        "text": "An account closes once holdings are zero and dues are paid. We help you move holdings out and file the closure form."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "We can handle this change.",
+        "text": "A change to your KYC, address, bank or nominee is made through Bajaj Broking. We list the proof and prepare the request."
+      }
+    ],
+    "yes_button": "Ask for help",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies to you.",
+    "note": "General guidance. Each change is decided by Bajaj Broking or the depository. Investments in securities market are subject to market risks, read all the related documents carefully before investing."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Keeping your demat and trading account in order",
+    "hook": "Full walkthrough",
+    "length": "9:50",
+    "image": "divisions/broking.webp",
+    "heading": "Watch how to keep your account healthy,",
+    "heading_muted": "from KYC status to nominee and bank changes.",
+    "kicker": "MMDAI broking desk · Tutorial",
+    "cta_lead": "Rather have us handle it?",
+    "chapters": [
+      [
+        "0:00",
+        "Check your KYC status on the KRA site"
+      ],
+      [
+        "1:30",
+        "Update mobile, email and address"
+      ],
+      [
+        "3:20",
+        "Change your bank account"
+      ],
+      [
+        "5:00",
+        "Add or change a nominee"
+      ],
+      [
+        "6:40",
+        "If your account is frozen"
+      ],
+      [
+        "8:15",
+        "Moving or closing an account"
+      ]
+    ],
+    "ladder_text": "Every routine change to a demat and trading account."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents for your request",
+    "group_label": "Request",
+    "groups": [
+      {
+        "key": "update",
+        "label": "Update details",
+        "items": [
+          "PAN and Aadhaar",
+          "Proof for the change: address proof, cancelled cheque or bank statement",
+          "Registered mobile or email for OTPs",
+          "Nominee's name, relationship, date of birth and address",
+          "Signature for the form"
+        ]
+      },
+      {
+        "key": "frozen",
+        "label": "Frozen or on hold",
+        "items": [
+          "PAN, linked to Aadhaar",
+          "KRA status screenshot",
+          "Proof for the missing detail",
+          "BO ID or client ID",
+          "Signature for the request"
+        ]
+      },
+      {
+        "key": "move",
+        "label": "Switch brokers",
+        "items": [
+          "Old account details: DP ID and client ID",
+          "Client master list or a recent holding statement",
+          "Delivery instruction slip or online access",
+          "Bajaj Broking account details",
+          "PAN and KYC"
+        ]
+      },
+      {
+        "key": "close",
+        "label": "Closure",
+        "items": [
+          "Closure form signed by every holder",
+          "Zero holdings and no dues",
+          "Bank details for any balance",
+          "PAN, KYC",
+          "Derivatives positions closed"
+        ]
+      },
+      {
+        "key": "claim",
+        "label": "Claim after death",
+        "items": [
+          "Death certificate",
+          "Claimant's KYC and demat account",
+          "Transmission request form",
+          "Nominee, will or succession papers",
+          "Indemnity or NOC, if asked"
+        ]
+      }
+    ],
+    "foot": "Photos or scans on WhatsApp are enough for review. Bajaj Broking may need originals or an e-sign."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Free call",
+        "We find out what has changed or gone wrong."
+      ],
+      [
+        "Status check",
+        "We read your KRA status and the account's state."
+      ],
+      [
+        "Papers ready",
+        "We list the proof and prepare the forms."
+      ],
+      [
+        "You sign or verify",
+        "You give an OTP or signature. We never ask for it."
+      ],
+      [
+        "We follow up",
+        "We track the request with Bajaj Broking and tell you the outcome."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We prepare it and follow it up.",
+    "heading_muted": "Bajaj Broking makes the change.",
+    "rows": [
+      [
+        "Status and cause",
+        "We check KYC status and find why an account is frozen or on hold."
+      ],
+      [
+        "Papers prepared",
+        "We tell you the exact proof and fill the forms with you."
+      ],
+      [
+        "Follow-up",
+        "We track the request with Bajaj Broking and the depository."
+      ],
+      [
+        "Transfers and claims",
+        "We take you through moving shares into Bajaj Broking, closing your Bajaj Broking account, and claims after a holder's death on it."
+      ]
+    ],
+    "not_included": [
+      "Making the change: Bajaj Broking and the depository do this",
+      "Executing trades or holding funds: Bajaj Broking does this",
+      "Advice on what to hold or sell: we do not give it",
+      "Accepting money or securities in MMDAI's name: not allowed"
+    ],
+    "figures": [
+      [
+        "3",
+        "nominees allowed per demat account"
+      ],
+      [
+        "₹0",
+        "charged by MMDAI for this help"
+      ],
+      [
+        "24 Dec 2026",
+        "SEBI's eased KYC steps take effect"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "What our help costs.",
+    "heading_muted": "Nothing. Broker charges are Bajaj Broking's.",
+    "items": [
+      {
+        "name": "What we do for you",
+        "price": "₹0",
+        "suffix": "from MMDAI",
+        "items": [
+          "KRA status check and the cause of a freeze found",
+          "Proof listed and forms prepared for address, bank, mobile or nominee changes",
+          "Moving shares into Bajaj Broking, closing a Bajaj Broking account, and claims after a holder's death",
+          "Follow-up with Bajaj Broking and the depository"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "kyc-status",
+      "title": "Is your KYC valid?",
+      "hook": "Validated, registered or on hold",
+      "length": "0:55",
+      "image": "divisions/broking.webp"
+    },
+    {
+      "key": "frozen",
+      "title": "Frozen account: why and how to fix it",
+      "hook": "Three common causes",
+      "length": "1:00",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "nominee",
+      "title": "Change a nominee",
+      "hook": "Up to three, with percentages",
+      "length": "0:50",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "bank-change",
+      "title": "Change your bank account",
+      "hook": "What proof is needed",
+      "length": "0:45",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "switch",
+      "title": "Switching brokers",
+      "hook": "Move your shares without selling",
+      "length": "0:58",
+      "image": "intro-image.webp"
+    },
+    {
+      "key": "after-death",
+      "title": "After a holder's death",
+      "hook": "Transmission, in plain words",
+      "length": "0:52",
+      "image": "hero-image.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "KYC on hold: what it means and how to fix it",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to change the nominee in your demat account",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Moving shares between brokers: the full process",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Transmission of shares after death: a checklist",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "PAN-Aadhaar linking and your demat account",
+      "read_time": "4 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to close a demat account",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on KYC and account changes, and the complete guide.",
+  "guide": {
+    "title": "Everything about account KYC and support",
+    "intro": "KYC status, changes of details and nominee, frozen accounts, switching brokers and closing an account. Tap a question to open it.",
+    "reviewed": "Reviewed by [Compliance officer name, qualification] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. nominee",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "kyc",
+        "label": "KYC"
+      },
+      {
+        "key": "changes",
+        "label": "Changing details"
+      },
+      {
+        "key": "freeze",
+        "label": "Freezes"
+      },
+      {
+        "key": "transfer",
+        "label": "Transfers and claims"
+      },
+      {
+        "key": "closure",
+        "label": "Closure and complaints"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-support",
+        "label": "What this covers",
+        "question": "What does account KYC and support cover?",
+        "topic": "basics",
+        "body": "<p>It covers the upkeep of an existing Bajaj Broking demat or trading account: KYC updates, changes to mobile, email, address and bank details, nominee changes, re-KYC, frozen accounts, closing the account and claims after a holder's death. It also covers moving your holdings from another broker into Bajaj Broking.</p><p>Each change is made by Bajaj Broking. MMDAI tells you what is needed, prepares your request and follows it up. We cannot act on an account at another broker.</p>",
+        "watch": "kyc-status"
+      },
+      {
+        "id": "who-opens",
+        "label": "Who does what",
+        "question": "Who opens my account and holds my money, MMDAI or Bajaj Broking?",
+        "topic": "basics",
+        "body": "<p>Bajaj Broking holds your account, makes every change and decides each request. MMDAI does neither, and we never hold your money or shares. Pay only into Bajaj Broking's own bank account.</p><p><strong>Check us.</strong> Bajaj Broking Ltd, SEBI Reg. [INZ000000000], DP ID [IN-DP-000-0000], [CDSL/NSDL]. MMDAI is an Authorised Person of Bajaj Broking, NSE registration AP3054006333, which you can look up on the exchange website.</p><p>MMDAI is paid by Bajaj Broking for introducing and servicing clients. You pay MMDAI nothing.</p>",
+        "watch": null
+      },
+      {
+        "id": "kyc-status",
+        "label": "Checking KYC status",
+        "question": "How do I check my KYC status?",
+        "topic": "kyc",
+        "body": "<ol class=\"g-steps\"><li>Go to any SEBI-registered KYC Registration Agency (KRA) website.</li><li>Search by your PAN.</li><li>Read the status: <strong>validated</strong> (cross-checked with government records), <strong>registered</strong> (accepted, not yet validated) or <strong>on hold</strong> (something is missing or fails a check).</li></ol><p>A record that is on hold, or a PAN that is not linked to Aadhaar, can lead to restrictions on your accounts. We check it for you and say what is missing.</p>",
+        "watch": "kyc-status"
+      },
+      {
+        "id": "re-kyc",
+        "label": "Re-KYC",
+        "question": "When am I asked to do KYC again?",
+        "topic": "kyc",
+        "body": "<p>You may be asked to update your KYC when the KRA marks the record on hold, when your details have changed, when the broker finds a mismatch in a check, or when SEBI changes what it needs. It is not a fresh account. It is a correction to the existing record.</p><p>SEBI's eased KYC framework takes effect from 24 December 2026. For example, an intermediary may skip re-verifying a mobile number that the KRA already shows as verified through Aadhaar. Your own record may still need updating, so check the status.</p>",
+        "watch": null
+      },
+      {
+        "id": "contact",
+        "label": "Mobile and email",
+        "question": "How do I change my mobile number or email ID?",
+        "topic": "changes",
+        "body": "<p>Both are part of your KYC and are used for OTPs and statements. To change them you verify the new number or email with an OTP and then update the KRA and the depository records. The broker may ask for an Aadhaar OTP or an in-person form if the old number is no longer in use.</p><p>Keep these in your own name and control. Contact details shared with another person can lead to missed alerts and are a security risk.</p>",
+        "watch": null
+      },
+      {
+        "id": "address",
+        "label": "Address change",
+        "question": "How do I change my address?",
+        "topic": "changes",
+        "body": "<p>The usual route is e-KYC with Aadhaar or DigiLocker, or a proof such as a passport, driving licence or utility bill in your name. The change goes to the broker, the KRA and the depository. Under SEBI's rules, you can change it online with an OTP in many cases.</p><p>A change of address does not need a new account. Ask us for the list of proofs that Bajaj Broking accepts.</p>",
+        "watch": null
+      },
+      {
+        "id": "bank",
+        "label": "Bank change",
+        "question": "How do I change my bank account?",
+        "topic": "changes",
+        "body": "<p>Submit the new bank account details with proof, usually a cancelled cheque or a bank statement showing your name, account number and IFSC. The broker verifies it, often with a small test credit. Your old bank can then be removed.</p><p>Payouts and dividends go to the bank on record, so make the change before you sell or expect a payout. The bank account must be in your name. Third-party accounts are not allowed.</p>",
+        "watch": null
+      },
+      {
+        "id": "nominee",
+        "label": "Nominee changes",
+        "question": "How do I add or change a nominee?",
+        "topic": "changes",
+        "body": "<p>You can add or change a nominee online with an e-sign, or on paper. A joint account needs every holder to agree. Only you can do it, not a power of attorney holder.</p><p>The number of nominees and the opt-out rule are explained in <a href=\"demat-account-opening.html\">Demat account opening</a>. We prepare the form and follow it up.</p>",
+        "watch": "nominee"
+      },
+      {
+        "id": "frozen",
+        "label": "Frozen accounts",
+        "question": "My account is frozen. What can I do?",
+        "topic": "freeze",
+        "body": "<p>A depository participant can freeze a demat account for missing or failed KYC, a PAN not linked to Aadhaar, an unverified mobile or email, a court or regulatory order, or an unpaid dues issue. A freeze can stop debits only, or debits and credits.</p><p>The fix depends on the cause. Find the reason code with Bajaj Broking, correct the KYC record on the KRA site and ask for the freeze to be lifted. This often takes a couple of working days. Your shares remain yours.</p><p class=\"key-fact\"><strong>Key fact:</strong> do not pay anyone who offers to 'unfreeze' your account quickly. Only Bajaj Broking and the depository can do it, and the only payments are to Bajaj Broking's own bank account.</p>",
+        "watch": "frozen"
+      },
+      {
+        "id": "pan",
+        "label": "PAN and Aadhaar",
+        "question": "What if my PAN is not linked to Aadhaar?",
+        "topic": "freeze",
+        "body": "<p>A PAN that is not linked to Aadhaar is treated as inoperative. KYC records using it can be marked on hold, and demat accounts have been restricted for this reason. To fix it, link the PAN to Aadhaar on the income tax portal, pay any fee due, and then update the KRA.</p><p>Linking is a tax department process. We can guide you, and our <a href=\"income-tax-return-filing.html\">tax team</a> can help.</p>",
+        "watch": null
+      },
+      {
+        "id": "switch",
+        "label": "Switching brokers",
+        "question": "How do I move my shares from another broker to Bajaj Broking?",
+        "topic": "transfer",
+        "body": "<p>You do not need to sell. Moving shares from one demat account to another is called an off-market transfer. Open a demat account with Bajaj Broking first. Then, from the old account, you give a delivery instruction for each security, by a physical Delivery Instruction Slip (DIS) from the old DP, or online through the depository's facility (CDSL Easiest or NSDL SPEED-e), where your old DP offers it.</p><p>The instruction needs the new account's DP ID and client ID, the ISIN and the quantity. Moves within CDSL are often finished the same or next working day, and across CDSL and NSDL may take a little longer.</p>",
+        "watch": "switch"
+      },
+      {
+        "id": "transfer-rules",
+        "label": "Transfer rules and cost",
+        "question": "What should I know before transferring?",
+        "topic": "transfer",
+        "body": "<ul class=\"g-list\"><li><strong>Names and order of holders</strong> must match when moving between your own accounts. A transfer to someone else is a gift or a sale, with its own tax and stamp duty treatment</li><li><strong>Locked-in or pledged shares</strong> cannot move until they are released</li><li><strong>The old DP charges</strong> a fee to debit each security. That is its own tariff, not MMDAI's. Bajaj Broking's charges are [As per Bajaj Broking's tariff]</li><li><strong>Stamp duty</strong> can apply when the transfer is a sale off-market</li><li><strong>Tax:</strong> moving to your own account is not a sale. Ask a tax professional about transfers to others</li></ul><p>Check the amounts in each DP's tariff before you move.</p>",
+        "watch": null
+      },
+      {
+        "id": "transmission",
+        "label": "After a holder's death",
+        "question": "How are shares in a Bajaj Broking account claimed after a holder dies?",
+        "topic": "transfer",
+        "body": "<p>This is called transmission. The claimant, a nominee, a surviving joint holder or a legal heir, applies to the DP with a transmission request form, a death certificate, their own KYC and a demat account. A nominee or joint holder has the simplest route.</p><p>If there is no nominee, a will, a legal heir certificate, a succession certificate, an indemnity or a no-objection from other heirs may be needed. SEBI allows a simpler set of papers for small-value holdings. The exact list depends on the case, and Bajaj Broking decides what it accepts.</p>",
+        "watch": "after-death"
+      },
+      {
+        "id": "closure",
+        "label": "Closing an account",
+        "question": "How do I close my Bajaj Broking demat or trading account?",
+        "topic": "closure",
+        "body": "<ol class=\"g-steps\"><li>Move or sell all your holdings, and settle any dues.</li><li>Fill the account closure form and sign it. If there is a joint account, every holder signs.</li><li>Tell the broker where to transfer any remaining balance.</li><li>Ask for a closure confirmation in writing.</li></ol><p>Closure itself is generally free, but you pay the usual transfer and DP charges on moving holdings out. If you hold derivatives, close the positions and withdraw the margin first. A closure of the demat account is separate from a closure of the trading account.</p><p>An account at another broker is closed with that broker.</p>",
+        "watch": null
+      },
+      {
+        "id": "complaints",
+        "label": "Complaints",
+        "question": "What if I have a problem that is not fixed?",
+        "topic": "closure",
+        "body": "<p>Write first to Bajaj Broking's customer care and keep the reply. If it is not solved, raise it on SEBI's SCORES portal, and then use the online dispute resolution route and the exchange's investor grievance process.</p><p>We help you write the complaint and follow up. We cannot override the broker's decision.</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Final checklist",
+        "question": "Final checklist before you ask for a change",
+        "topic": "changes",
+        "body": "<ul class=\"g-list\"><li>PAN and Aadhaar, linked</li><li>Your registered mobile and email, with access</li><li>Proof for what you are changing: address, bank, or name</li><li>Client ID or BO ID of the account</li><li>For a transfer: DP ID and client ID of the other account</li><li>For a claim after death: death certificate and claimant KYC</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Does MMDAI handle my account?",
+      "MMDAI is an authorised partner (Authorised Person, NSE registration AP3054006333) of Bajaj Broking. Your account is held by Bajaj Broking, which also executes trades and holds your funds. MMDAI tells you what is needed, prepares your request and follows it up."
+    ],
+    [
+      "How do I check if my KYC is valid?",
+      "Search your PAN on any SEBI-registered KRA website. The status shows validated, registered or on hold."
+    ],
+    [
+      "My account is frozen. Will I lose my shares?",
+      "No. A freeze limits the account until the cause is fixed. The shares stay in your name."
+    ],
+    [
+      "How many nominees can I add?",
+      "Up to three, under SEBI's circular of 29 May 2026 effective 1 September 2026. For a new single-holder account, add one or file an opt-out declaration."
+    ],
+    [
+      "Can I move my shares to Bajaj Broking without selling?",
+      "Yes, by an off-market transfer using a delivery instruction from your old account. Charges are set by the old DP."
+    ],
+    [
+      "How long does a transfer take?",
+      "Often one working day within the same depository, and a little longer across depositories. It depends on the old DP."
+    ],
+    [
+      "What is needed after the holder dies?",
+      "A transmission request, a death certificate and the claimant's KYC and demat account. A nominee has the simplest route."
+    ],
+    [
+      "Is there a fee for MMDAI's help?",
+      "MMDAI charges nothing. Bajaj Broking's own fees are [As per Bajaj Broking's tariff]."
+    ],
+    [
+      "Can I send money or documents to a person at MMDAI to speed things up?",
+      "Send documents through our official channels only. Never send money to MMDAI or its staff. Pay only into Bajaj Broking's bank account."
+    ],
+    [
+      "Can you tell me which shares to keep or sell?",
+      "No. We do not give tips or recommendations. Investments in securities market are subject to market risks, read all the related documents carefully before investing."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Demat account opening",
+      "text": "Open the account that holds your shares",
+      "href": "demat-account-opening.html"
+    },
+    {
+      "title": "Trading account opening",
+      "text": "The account you use to place orders",
+      "href": "trading-account-opening.html"
+    },
+    {
+      "title": "Dematerialisation of physical shares",
+      "text": "Convert paper certificates into demat form",
+      "href": "dematerialisation-of-shares.html"
+    },
+    {
+      "title": "Futures and options activation",
+      "text": "Add the derivatives segment to your account",
+      "href": "futures-and-options-activation.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "Mutual fund investment",
+      "text": "Direct and regular plans, explained and set up",
+      "href": "mutual-fund-investment.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "How to check and fix KYC status",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Demat account frozen: causes and fixes",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Off-market transfer: step by step",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Nomination rules from September 2026",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Shares of a deceased holder: how to claim",
+      "meta": "8 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Demat KYC update in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Change nominee in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Demat account frozen in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "KYC on hold in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "Change bank in demat account",
+      "href": "#"
+    },
+    {
+      "title": "Transfer shares between brokers",
+      "href": "#"
+    },
+    {
+      "title": "Close demat account",
+      "href": "#"
+    },
+    {
+      "title": "Transmission of shares",
+      "href": "#"
+    },
+    {
+      "title": "Change address in demat",
+      "href": "#"
+    },
+    {
+      "title": "PAN Aadhaar link demat",
+      "href": "#"
+    },
+    {
+      "title": "Check KYC status online",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Ask about your account today.",
+    "text": "Tell us what you need. Our Ranchi broking desk calls you back within one working day."
+  },
+  "form": {
+    "title": "Ask for help with your account",
+    "sub": "Your name and number. Our Ranchi broking desk calls you within one working day.",
+    "business_label": "What do you need?",
+    "business_types": [
+      [
+        "update",
+        "Update details"
+      ],
+      [
+        "frozen",
+        "Frozen or KYC on hold"
+      ],
+      [
+        "move",
+        "Move shares"
+      ],
+      [
+        "close",
+        "Close account"
+      ],
+      [
+        "claim",
+        "Claim after death"
+      ]
+    ],
+    "service_options": [
+      "KYC or detail update",
+      "Move shares to Bajaj Broking",
+      "Account closure",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing opened until you sign",
+      "No fee taken by MMDAI",
+      "Charges shown by Bajaj Broking up front"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about my account",
+    "sub": "Answers about KYC and account support. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

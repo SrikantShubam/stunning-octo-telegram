@@ -1,0 +1,899 @@
+{
+  "slug": "gst-return-filing",
+  "service": "GST return filing",
+  "category": {
+    "name": "Taxation",
+    "href": "../index.html#division-taxation",
+    "url": "https://mmdai.in/taxation/"
+  },
+  "seo": {
+    "title": "GST Return Filing Online: GSTR-1, 3B | Ranchi, India | MMDAI",
+    "description": "File GST returns online from anywhere in India: GSTR-1, GSTR-3B, QRMP and composition. Due dates, late fees and plans from MMDAI's Ranchi tax office.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Start filing",
+  "team": "our tax team",
+  "price": {
+    "fee": "₹1,499",
+    "suffix": "a month + GST",
+    "summary": "Nil returns ₹499 · Govt fee nil if on time · Filed before the due date"
+  },
+  "hero": {
+    "title": "GST return filing",
+    "title_muted": "in Ranchi, on time every month.",
+    "promise": "We prepare your GSTR-1 and GSTR-3B, match your input tax credit with GSTR-2B and file before the due date. You send your bills and approve the return.",
+    "facts": [
+      [
+        "Our fee",
+        "₹1,499 <small>a month + GST</small> (nil returns ₹499)"
+      ],
+      [
+        "Government fee",
+        "Nil, if filed on time"
+      ],
+      [
+        "Filed",
+        "2–3 working days before the due date <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "Sales and purchase bills, GST portal login"
+      ]
+    ],
+    "urgency": "GSTR-9 for 2025-26 is due on <strong>31 December 2026</strong> if your turnover was above ₹2 crore. Returns more than three years overdue can no longer be filed at all."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "GST returns filed each month"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[CA name]",
+        "reviews every return, ICAI no. [000000]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Which returns do you file?",
+    "intro": "Three quick questions. See which GST returns apply to you and how often.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "scheme",
+        "legend": "1. How are you registered?",
+        "options": [
+          [
+            "regular",
+            "Regular GST"
+          ],
+          [
+            "composition",
+            "Composition"
+          ],
+          [
+            "none",
+            "Not registered yet"
+          ]
+        ]
+      },
+      {
+        "name": "turnover",
+        "legend": "2. Turnover last financial year",
+        "options": [
+          [
+            "u2",
+            "Up to ₹2 crore"
+          ],
+          [
+            "2-5",
+            "₹2 to 5 crore"
+          ],
+          [
+            "o5",
+            "Over ₹5 crore"
+          ]
+        ]
+      },
+      {
+        "name": "activity",
+        "legend": "3. Any sales or purchases this month or quarter?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "No"
+          ]
+        ],
+        "summary_prefix": "sales or purchases"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "scheme": [
+            "none"
+          ]
+        },
+        "result": "no",
+        "verdict": "No returns until you register.",
+        "text": "GST returns start from the date of registration. Check first whether you need to register: we can tell you on a free call."
+      },
+      {
+        "when": {
+          "scheme": [
+            "composition"
+          ],
+          "turnover": [
+            "2-5",
+            "o5"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "You may need to leave composition.",
+        "text": "Composition is open only up to ₹1.5 crore turnover (₹50 lakh for services). Above it you must move to the regular scheme and file GSTR-1 and GSTR-3B. Talk to us before your next return."
+      },
+      {
+        "when": {
+          "scheme": [
+            "composition"
+          ],
+          "activity": [
+            "no"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, file nil CMP-08 and GSTR-4.",
+        "text": "File a nil CMP-08 by the 18th after each quarter, which can be done by SMS, and GSTR-4 by 30 June each year."
+      },
+      {
+        "when": {
+          "scheme": [
+            "composition"
+          ]
+        },
+        "result": "yes",
+        "verdict": "CMP-08 every quarter, GSTR-4 once a year.",
+        "text": "Pay tax with CMP-08 by the 18th after each quarter and file GSTR-4 by 30 June. This works while your turnover stays within ₹1.5 crore."
+      },
+      {
+        "when": {
+          "activity": [
+            "no"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, nil returns are still due.",
+        "text": "File nil GSTR-1 and GSTR-3B every month, or every quarter under QRMP. A missed nil return costs ₹20 a day and can lead to cancellation."
+      },
+      {
+        "when": {
+          "turnover": [
+            "o5"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Monthly returns, plus GSTR-9 and 9C.",
+        "text": "Above ₹5 crore you file GSTR-1 by the 11th and GSTR-3B by the 20th every month. QRMP is not open to you. GSTR-9 and GSTR-9C are due by 31 December."
+      },
+      {
+        "when": {
+          "turnover": [
+            "2-5"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Monthly or quarterly returns, plus GSTR-9.",
+        "text": "File GSTR-1 and GSTR-3B monthly, or quarterly under QRMP with tax paid monthly. Above ₹2 crore, GSTR-9 is compulsory by 31 December."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "Monthly or quarterly GSTR-1 and GSTR-3B.",
+        "text": "You can file monthly or choose QRMP: returns every quarter, tax every month. GSTR-9 is optional up to ₹2 crore turnover."
+      }
+    ],
+    "yes_button": "Start filing",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see which returns apply to you.",
+    "note": "General guidance based on the GST law, not tax advice. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Filing GSTR-1 and GSTR-3B on the portal, step by step",
+    "hook": "Full walkthrough",
+    "length": "14:20",
+    "image": "intro-image.webp",
+    "heading": "Watch a full month's filing,",
+    "heading_muted": "from sales bills to GSTR-3B.",
+    "kicker": "MMDAI tax team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "Before you start: records to collect"
+      ],
+      [
+        "1:40",
+        "GSTR-1: B2B invoices, B2C totals and HSN summary"
+      ],
+      [
+        "5:10",
+        "IMS: accepting and rejecting supplier invoices"
+      ],
+      [
+        "7:30",
+        "Matching purchases with GSTR-2B"
+      ],
+      [
+        "10:05",
+        "GSTR-3B: checking auto-filled figures"
+      ],
+      [
+        "12:15",
+        "Paying the tax and filing with EVC"
+      ]
+    ],
+    "ladder_text": "A full month's GSTR-1 and GSTR-3B on the GST portal."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Records for your type of filing",
+    "group_label": "Filing type",
+    "groups": [
+      {
+        "key": "monthly",
+        "label": "Monthly",
+        "items": [
+          "Sales invoices, with buyer GSTIN for B2B sales",
+          "Credit and debit notes issued and received",
+          "Purchase bills and expense bills with GST",
+          "Bank statement for the month",
+          "Import bills of entry, if any",
+          "GST portal login, or OTP access for us"
+        ]
+      },
+      {
+        "key": "qrmp",
+        "label": "Quarterly (QRMP)",
+        "items": [
+          "Sales invoices for each month of the quarter",
+          "B2B invoices for IFF, if your buyers want monthly credit",
+          "Purchase and expense bills with GST",
+          "Bank statements for the quarter",
+          "Monthly tax payment challans (PMT-06), if already paid",
+          "GST portal login, or OTP access for us"
+        ]
+      },
+      {
+        "key": "composition",
+        "label": "Composition",
+        "items": [
+          "Sales register or total sales for the quarter",
+          "Purchase bills, including from unregistered suppliers",
+          "Details of any reverse-charge purchases",
+          "Bank statement for the quarter",
+          "Previous CMP-08 filings, for GSTR-4",
+          "GST portal login, or OTP access for us"
+        ]
+      },
+      {
+        "key": "pending",
+        "label": "Pending returns",
+        "items": [
+          "List of months or quarters not filed (we can check this on the portal)",
+          "Sales and purchase records for those periods",
+          "Bank statements for those periods",
+          "Any notices received from the GST department",
+          "Cancellation order, if the GSTIN was cancelled",
+          "GST portal login, or OTP access for us"
+        ]
+      }
+    ],
+    "foot": "Photos, Excel sheets or a Tally export on WhatsApp or email are enough. Nothing to courier."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps each month. You do two of them.",
+    "items": [
+      [
+        "Reminder from us",
+        "We message you a week before each due date with what we need."
+      ],
+      [
+        "Send your bills",
+        "Share sales and purchase bills on WhatsApp, email or as a Tally export."
+      ],
+      [
+        "We prepare and match",
+        "We draft GSTR-1, match your credit with GSTR-2B and work out the tax."
+      ],
+      [
+        "You approve and pay",
+        "You check the summary and pay the tax challan we create."
+      ],
+      [
+        "Filed and confirmed",
+        "We file the returns and send you the acknowledgements."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We handle it from bills to acknowledgement.",
+    "heading_muted": "You approve and pay the tax.",
+    "rows": [
+      [
+        "Return preparation",
+        "We prepare GSTR-1 (or IFF) from your sales and check GSTINs, tax rates and HSN codes before anything is filed."
+      ],
+      [
+        "Credit matching",
+        "We match your purchase bills with GSTR-2B and IMS every period and list the supplier bills that are missing."
+      ],
+      [
+        "Tax and filing",
+        "We work out the tax, create the challan for you to pay, and file GSTR-3B before the due date."
+      ],
+      [
+        "Records and reminders",
+        "You get the filed returns, challans and a short summary each period, plus a reminder before every due date."
+      ]
+    ],
+    "not_included": [
+      "Annual return GSTR-9 and GSTR-9C (quoted separately)",
+      "Filing returns that are already overdue (quoted after we see the records)",
+      "Replies to GST notices, audits or appeals",
+      "Bookkeeping and e-invoicing (separate services)"
+    ],
+    "figures": [
+      [
+        "11th",
+        "GSTR-1 due date for monthly filers"
+      ],
+      [
+        "20th",
+        "GSTR-3B due date for monthly filers"
+      ],
+      [
+        "3 years",
+        "after the due date, a return can no longer be filed"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "The government fee is nil if you file on time.",
+    "items": [
+      {
+        "name": "Nil returns",
+        "price": "₹499",
+        "suffix": "+ GST a month",
+        "items": [
+          "Nil GSTR-1 and GSTR-3B",
+          "Reminder before each due date",
+          "Acknowledgements on WhatsApp"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Monthly returns",
+        "price": "₹1,499",
+        "suffix": "+ GST a month",
+        "items": [
+          "GSTR-1 and GSTR-3B every month",
+          "GSTR-2B and IMS matching",
+          "Up to 100 invoices a month ([₹000 for each extra 50 invoices])",
+          "Tax challan prepared for you"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Quarterly returns (QRMP)",
+        "price": "₹2,499",
+        "suffix": "+ GST a quarter",
+        "items": [
+          "GSTR-1 and GSTR-3B every quarter",
+          "Monthly tax payments (PMT-06)",
+          "IFF if your buyers need it",
+          "GSTR-2B matching"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "returns-60",
+      "title": "GST returns in 60 seconds",
+      "hook": "GSTR-1, GSTR-3B and why both",
+      "length": "0:58",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "due-dates",
+      "title": "Every due date, one calendar",
+      "hook": "11th, 13th, 18th, 20th, 24th",
+      "length": "0:50",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "nil-sms",
+      "title": "File a nil return by SMS",
+      "hook": "No sales? Two minutes on your phone",
+      "length": "0:42",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "gstr2b",
+      "title": "Matching credit with GSTR-2B",
+      "hook": "Why your credit is lower than your bills",
+      "length": "1:05",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "late-fee",
+      "title": "What one late return costs",
+      "hook": "Late fee and interest, worked out",
+      "length": "0:55",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "qrmp",
+      "title": "Monthly or quarterly?",
+      "hook": "Is QRMP right for your business",
+      "length": "0:48",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "GSTR-1 vs GSTR-3B: what each return is for",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Why your GSTR-3B credit does not match GSTR-2B",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Invoice Management System (IMS): accept, reject or keep pending",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "QRMP for small traders: is quarterly filing worth it?",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Behind on GST returns? How to catch up",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "GST rates after September 2025: updating your invoices",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on credit matching, QRMP and catching up, and the complete guide.",
+  "guide": {
+    "title": "Everything about GST return filing",
+    "intro": "Which returns you file, when they are due, how input tax credit is matched and what happens if you miss one. Tap a question to open it.",
+    "reviewed": "Reviewed by [Tax lead name, qualification] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. late fee",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "regular",
+        "label": "GSTR-1 and GSTR-3B"
+      },
+      {
+        "key": "small",
+        "label": "QRMP and composition"
+      },
+      {
+        "key": "credit",
+        "label": "Input tax credit"
+      },
+      {
+        "key": "late",
+        "label": "Late and missed returns"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-a-return",
+        "label": "What is a GST return?",
+        "question": "What is a GST return?",
+        "topic": "basics",
+        "body": "<p>A GST return is a statement you file on the GST portal, gst.gov.in, that reports your sales, your purchases, the GST you charged and the GST you paid. The tax department uses it to work out how much tax you owe for the period.</p><p>Every business with a GSTIN must file returns, whether or not it made any sales. Most small businesses file two returns: <strong>GSTR-1</strong>, the list of sales invoices, and <strong>GSTR-3B</strong>, the summary on which the tax is paid. Composition taxpayers file different, simpler forms.</p><p>Returns are filed per GSTIN. A business registered in two states files a separate set of returns in each.</p>",
+        "watch": "returns-60"
+      },
+      {
+        "id": "which-returns",
+        "label": "Which returns you file",
+        "question": "Which GST returns do I have to file?",
+        "topic": "basics",
+        "body": "<p>It depends on how you are registered and on your turnover.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">You are</th><th scope=\"col\">Returns you file</th><th scope=\"col\">How often</th></tr></thead><tbody><tr><td>Regular taxpayer, monthly</td><td>GSTR-1 and GSTR-3B</td><td>Every month</td></tr><tr><td>Regular taxpayer under QRMP (turnover up to ₹5 crore)</td><td>GSTR-1 and GSTR-3B, plus optional IFF and a monthly tax payment (PMT-06)</td><td>Returns every quarter, tax every month</td></tr><tr><td>Composition taxpayer</td><td>CMP-08 (tax payment) and GSTR-4</td><td>CMP-08 every quarter, GSTR-4 once a year</td></tr><tr><td>Regular taxpayer, turnover above ₹2 crore</td><td>GSTR-9 annual return</td><td>Once a year</td></tr><tr><td>Regular taxpayer, turnover above ₹5 crore</td><td>GSTR-9 and GSTR-9C reconciliation</td><td>Once a year</td></tr></tbody></table></div><p>Other forms exist for special cases, such as GSTR-5 for non-residents, GSTR-7 for TDS deductors and GSTR-8 for e-commerce operators. Most small businesses never need them.</p><p class=\"inline-cta\">Not sure which row is yours? <a href=\"#enquire\">Tell us your scheme and turnover</a> and we will say.</p>",
+        "watch": null
+      },
+      {
+        "id": "due-dates",
+        "label": "Due dates",
+        "question": "What are the GST return due dates?",
+        "topic": "basics",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Return</th><th scope=\"col\">Who files it</th><th scope=\"col\">Due date</th></tr></thead><tbody><tr><td>GSTR-1</td><td>Monthly filers</td><td>11th of the next month</td></tr><tr><td>IFF (optional)</td><td>QRMP filers, for months 1 and 2 of the quarter</td><td>1st–13th of the next month</td></tr><tr><td>GSTR-1</td><td>QRMP filers</td><td>13th of the month after the quarter</td></tr><tr><td>GSTR-3B</td><td>Monthly filers</td><td>20th of the next month</td></tr><tr><td>PMT-06 (tax payment)</td><td>QRMP filers, for months 1 and 2 of the quarter</td><td>25th of the next month</td></tr><tr><td>GSTR-3B</td><td>QRMP filers in Jharkhand, Bihar, West Bengal, Odisha and other northern and eastern states</td><td>24th of the month after the quarter</td></tr><tr><td>GSTR-3B</td><td>QRMP filers in southern and western states</td><td>22nd of the month after the quarter</td></tr><tr><td>CMP-08</td><td>Composition taxpayers</td><td>18th of the month after the quarter</td></tr><tr><td>GSTR-4</td><td>Composition taxpayers</td><td>30 June after the financial year</td></tr><tr><td>GSTR-9 and GSTR-9C</td><td>Regular taxpayers above the turnover limits</td><td>31 December after the financial year</td></tr></tbody></table></div><p>When a due date falls on a holiday, the date does not move automatically. The government sometimes extends dates by notification, usually at short notice, so it is safest to file a few days early.</p><p class=\"key-fact\"><strong>Key fact:</strong> a Ranchi business under QRMP files GSTR-3B by the 24th, not the 22nd. The date depends on the state of registration.</p>",
+        "watch": "due-dates"
+      },
+      {
+        "id": "nil-returns",
+        "label": "Nil returns",
+        "question": "Do I have to file a return if I had no sales?",
+        "topic": "basics",
+        "body": "<p>Yes. A registered business must file every return, even for a month or quarter with no sales, no purchases and no tax. This is called a nil return.</p><p>Nil GSTR-1, GSTR-3B and CMP-08 can be filed on the portal in a few clicks, or by SMS from the mobile number registered on the portal. A nil return filed late still attracts a late fee, at a lower rate of ₹20 a day, up to ₹500 per return.</p><p>If your business has stopped for good, it is cheaper to cancel the registration than to keep filing nil returns. Until it is cancelled, the returns stay due.</p>",
+        "watch": "nil-sms"
+      },
+      {
+        "id": "annual-return",
+        "label": "Annual return: GSTR-9 and 9C",
+        "question": "What are GSTR-9 and GSTR-9C?",
+        "topic": "basics",
+        "body": "<p><strong>GSTR-9</strong> is the annual return. It brings together everything reported in the year's GSTR-1 and GSTR-3B returns, and lets you report anything that was missed. It is due on <strong>31 December</strong> after the financial year ends.</p><p>It is optional if your aggregate turnover for the year was up to ₹2 crore, and compulsory above that. <strong>GSTR-9C</strong> is a reconciliation between your audited accounts and GSTR-9. It is self-certified by the taxpayer and is required only above ₹5 crore turnover.</p><p>Composition taxpayers do not file GSTR-9. Their annual return is GSTR-4.</p><p class=\"key-fact\"><strong>Key fact:</strong> GSTR-9 for 2025-26 is due on 31 December 2026. The late fee runs per day from 1 January.</p>",
+        "watch": null
+      },
+      {
+        "id": "gstr-1",
+        "label": "What is GSTR-1?",
+        "question": "What is GSTR-1?",
+        "topic": "regular",
+        "body": "<p>GSTR-1 is the statement of your outward supplies: every sale you made in the period. It includes:</p><ul class=\"g-list\"><li>Invoice-wise details of sales to registered buyers (B2B), with each buyer's GSTIN</li><li>Summary of sales to consumers (B2C), by state and tax rate</li><li>Exports, credit notes and debit notes</li><li>Advances received and HSN-wise summary of goods and services sold</li></ul><p>Your B2B buyers see these invoices in their own GSTR-2B and claim input tax credit on them. If you file late or leave an invoice out, your buyer loses the credit until you report it. That is why larger customers chase suppliers who file late.</p><p>The tax you report in GSTR-1 also flows automatically into your GSTR-3B, so GSTR-1 must be filed first.</p>",
+        "watch": null
+      },
+      {
+        "id": "gstr-3b",
+        "label": "What is GSTR-3B?",
+        "question": "What is GSTR-3B?",
+        "topic": "regular",
+        "body": "<p>GSTR-3B is the summary return on which you actually pay tax. It reports, in totals rather than invoice by invoice:</p><ul class=\"g-list\"><li>Tax on your sales, filled in automatically from GSTR-1</li><li>Tax payable under reverse charge</li><li>Input tax credit you are claiming, filled in from GSTR-2B</li><li>Interest and late fee, if any</li><li>Tax paid in cash and through credit</li></ul><p>The tax due after setting off input tax credit is paid in cash from your electronic cash ledger before the return is filed. A GSTR-3B cannot be filed until the tax shown in it is paid.</p><p>Since 22 September 2025, most goods and services are taxed at 5% or 18%, with 40% on a short list of luxury and harmful goods. Check that your invoicing software uses the current rate for each item, or GSTR-1 and GSTR-3B will carry the error forward.</p>",
+        "watch": null
+      },
+      {
+        "id": "hard-lock",
+        "label": "Can I edit GSTR-3B?",
+        "question": "Can I change the figures filled in GSTR-3B?",
+        "topic": "regular",
+        "body": "<p>Not the tax on your sales. From the July 2025 tax period, the tax liability that is filled in from GSTR-1, GSTR-1A or IFF (Table 3 of GSTR-3B) is locked and cannot be edited in GSTR-3B.</p><p>If a sale was reported wrongly in GSTR-1, you correct it through <strong>GSTR-1A</strong> for the same period, before filing GSTR-3B. The corrected figures then flow into GSTR-3B. After GSTR-3B is filed, corrections go into the next period's GSTR-1.</p><p>From the January 2026 period, the portal also works out the interest on late-reported tax and fills it in GSTR-3B. You can pay more than this figure but not less.</p><p class=\"key-fact\"><strong>Key fact:</strong> check GSTR-1 carefully before filing it. It now fixes the tax you pay in GSTR-3B.</p>",
+        "watch": null
+      },
+      {
+        "id": "how-to-file",
+        "label": "How to file online",
+        "question": "How do you file GSTR-1 and GSTR-3B online?",
+        "topic": "regular",
+        "body": "<ol class=\"g-steps\"><li><strong>Collect the period's records:</strong> sales invoices, credit and debit notes, purchase bills and the bank statement.</li><li><strong>File GSTR-1:</strong> enter or upload B2B invoices, B2C totals, notes and the HSN summary at <strong>Returns › Returns Dashboard</strong>, preview and file with EVC or DSC.</li><li><strong>Review GSTR-2B and IMS:</strong> accept, reject or keep pending your suppliers' invoices in the Invoice Management System, and match GSTR-2B against your purchase register.</li><li><strong>Prepare GSTR-3B:</strong> check the auto-filled sales tax and credit, add reverse charge and any credit to reverse.</li><li><strong>Pay the tax:</strong> create a challan (PMT-06) and pay by net banking, UPI, card or over the counter, then offset the liability.</li><li><strong>File GSTR-3B:</strong> file with EVC or DSC and download the acknowledgement.</li></ol><p>Companies and LLPs must sign with a digital signature (DSC). Proprietors and partners can use an OTP (EVC) sent to the authorised signatory.</p>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "corrections",
+        "label": "Fixing mistakes",
+        "question": "Can I revise a GST return after filing it?",
+        "topic": "regular",
+        "body": "<p>No. A filed GSTR-1 or GSTR-3B cannot be revised. Mistakes are corrected in a later return:</p><ul class=\"g-list\"><li><strong>Wrong sale details:</strong> amend the invoice in the next GSTR-1, or in GSTR-1A before that period's GSTR-3B is filed</li><li><strong>Tax underpaid:</strong> pay it in the next GSTR-3B, with interest</li><li><strong>Credit missed:</strong> claim it in a later GSTR-3B, within the time limit</li><li><strong>Credit claimed wrongly:</strong> reverse it in a later GSTR-3B, with interest if it was used</li></ul><p>Corrections for a financial year can be made only up to <strong>30 November</strong> after the year ends, or until you file the annual return, if earlier. After that, errors can only be explained to the department, usually in reply to a notice.</p>",
+        "watch": null
+      },
+      {
+        "id": "qrmp",
+        "label": "QRMP and IFF",
+        "question": "What is the QRMP scheme?",
+        "topic": "small",
+        "body": "<p>QRMP (Quarterly Return Monthly Payment) lets businesses with aggregate turnover up to <strong>₹5 crore</strong> file GSTR-1 and GSTR-3B once a quarter instead of every month. Tax is still paid monthly.</p><ol class=\"g-steps\"><li><strong>Months 1 and 2:</strong> pay the tax by the 25th of the next month using PMT-06. You can pay a fixed amount worked out by the portal from the last quarter (35% of the cash tax), or work out the actual tax due.</li><li><strong>IFF, optional:</strong> upload B2B invoices for months 1 and 2 by the 13th of the next month, so your buyers get their credit without waiting for the quarter to end. IFF is limited to ₹50 lakh of invoices a month.</li><li><strong>Quarter end:</strong> file GSTR-1 by the 13th and GSTR-3B by the 22nd or 24th of the month after the quarter.</li></ol><p>QRMP suits small traders and service providers with few B2B buyers. If your buyers are large companies that want monthly invoices in their GSTR-2B, use IFF or file monthly.</p><p>The choice can be changed for a coming quarter on the portal. The window opens on the 1st of the second month of the previous quarter and closes on the last day of the quarter's first month.</p>",
+        "watch": "qrmp"
+      },
+      {
+        "id": "composition",
+        "label": "Composition: CMP-08 and GSTR-4",
+        "question": "Which returns does a composition taxpayer file?",
+        "topic": "small",
+        "body": "<p>Composition taxpayers pay a flat rate on turnover, commonly 1% for traders and manufacturers, 5% for restaurants and 6% for eligible service providers. They issue a bill of supply, not a tax invoice, and cannot claim input tax credit.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Form</th><th scope=\"col\">What it is</th><th scope=\"col\">Due date</th></tr></thead><tbody><tr><td>CMP-08</td><td>Quarterly statement and payment of tax</td><td>18th of the month after the quarter</td></tr><tr><td>GSTR-4</td><td>Annual return of sales and purchases</td><td>30 June after the financial year</td></tr></tbody></table></div><p>A nil CMP-08 can be filed by SMS. GSTR-4 is due even if every CMP-08 was nil.</p><p>If your turnover crosses the composition limit (₹1.5 crore for goods in most states, ₹50 lakh for services) during the year, you must move to the regular scheme and start filing GSTR-1 and GSTR-3B. Tell us as soon as you get close.</p>",
+        "watch": null
+      },
+      {
+        "id": "itc-basics",
+        "label": "Input tax credit",
+        "question": "What is input tax credit and who can claim it?",
+        "topic": "credit",
+        "body": "<p>Input tax credit (ITC) is the GST you paid on business purchases, which you set off against the GST you owe on sales. You pay only the difference in cash.</p><p>You can claim it only when all of these are true:</p><ul class=\"g-list\"><li>You have a tax invoice or debit note from a registered supplier</li><li>The invoice appears in your GSTR-2B, because the supplier reported it in their GSTR-1</li><li>You have received the goods or services</li><li>The supplier has paid the tax to the government</li><li>You pay the supplier within 180 days of the invoice date, or reverse the credit until you do</li></ul><p>Some purchases are blocked from credit whatever the paperwork, such as most motor cars, food and beverages, club memberships, personal-use items and construction of immovable property on your own account.</p>",
+        "watch": null
+      },
+      {
+        "id": "gstr-2b",
+        "label": "Matching with GSTR-2B",
+        "question": "How do I match input tax credit with GSTR-2B?",
+        "topic": "credit",
+        "body": "<p>GSTR-2B is a statement the portal prepares for you on the <strong>14th of every month</strong> (once a quarter for QRMP filers). It lists the invoices your suppliers reported and the credit available on them. The credit you claim in GSTR-3B should not exceed what GSTR-2B shows.</p><p>Since October 2024, GSTR-2B is built from the <strong>Invoice Management System (IMS)</strong>. Each supplier invoice appears in IMS, where you can accept it, reject it or keep it pending. Invoices you take no action on are treated as accepted.</p><ol class=\"g-steps\"><li>Download GSTR-2B and your purchase register for the month.</li><li>Match them invoice by invoice: GSTIN, invoice number, date and tax.</li><li>Reject invoices you never received, and keep pending those you have not yet received in full.</li><li>Follow up with suppliers whose bills are missing from GSTR-2B. You cannot claim that credit until they report it.</li><li>Claim only the matched credit in GSTR-3B.</li></ol><p class=\"key-fact\"><strong>Key fact:</strong> most GST notices to small businesses start with credit in GSTR-3B that is higher than GSTR-2B. Monthly matching prevents them.</p>",
+        "watch": "gstr2b"
+      },
+      {
+        "id": "itc-time-limit",
+        "label": "Deadline to claim credit",
+        "question": "Is there a time limit to claim input tax credit?",
+        "topic": "credit",
+        "body": "<p>Yes. Credit on an invoice must be claimed in a GSTR-3B filed by <strong>30 November</strong> after the end of the financial year the invoice belongs to, or by the date you file the annual return, if that is earlier.</p><p>For example, credit on a bill dated December 2026 (financial year 2026-27) must be claimed by 30 November 2027. After that it is lost for good, even if the supplier reports the invoice later.</p><p>Credit can be claimed only after the supplier reports the invoice, so suppliers who file late can cost you money. Keep a list of missing bills and chase them every month.</p>",
+        "watch": null
+      },
+      {
+        "id": "late-fees",
+        "label": "Late fees",
+        "question": "What is the late fee for GST returns?",
+        "topic": "late",
+        "body": "<p>Late fees are charged for each day a return is filed after the due date, and must be paid in cash. They cannot be paid from input tax credit.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Return</th><th scope=\"col\">Late fee per day</th><th scope=\"col\">Maximum per return</th></tr></thead><tbody><tr><td>GSTR-1 or GSTR-3B, nil return</td><td>₹20</td><td>₹500</td></tr><tr><td>GSTR-1 or GSTR-3B, turnover up to ₹1.5 crore</td><td>₹50</td><td>₹2,000</td></tr><tr><td>GSTR-1 or GSTR-3B, turnover ₹1.5–5 crore</td><td>₹50</td><td>₹5,000</td></tr><tr><td>GSTR-1 or GSTR-3B, turnover above ₹5 crore</td><td>₹50</td><td>₹10,000</td></tr><tr><td>GSTR-4</td><td>₹50 (₹20 if nil)</td><td>₹2,000 (₹500 if nil)</td></tr><tr><td>GSTR-9, turnover up to ₹5 crore</td><td>₹50</td><td>0.04% of turnover</td></tr></tbody></table></div><p>Amounts are the total of central and state late fee. Larger businesses pay a higher daily rate for a late GSTR-9. Late fees for GSTR-1 are added to your next GSTR-3B.</p><p>The GST Council has recommended waiving late fees for businesses up to ₹5 crore turnover that file within the month the return was due. Until that is notified, the fees above apply.</p>",
+        "watch": "late-fee"
+      },
+      {
+        "id": "interest",
+        "label": "Interest",
+        "question": "How is interest charged on late GST payment?",
+        "topic": "late",
+        "body": "<p>Interest at <strong>18% a year</strong> is charged on tax paid after the due date, counted from the day after the due date to the day of payment. It applies only to the part of the tax paid in cash, not to the part set off with input tax credit.</p><p>For example, ₹50,000 of tax paid 30 days late costs about ₹740 in interest (₹50,000 × 18% × 30 ÷ 365), plus the late fee for the return.</p><p>Credit that was claimed wrongly and used to pay tax also carries interest at 18% until it is reversed. From the January 2026 period, the portal works out interest on late-reported tax and fills it in GSTR-3B.</p>",
+        "watch": null
+      },
+      {
+        "id": "missed-returns",
+        "label": "If you miss returns",
+        "question": "What happens if I do not file GST returns?",
+        "topic": "late",
+        "body": "<p>The cost grows month by month:</p><ul class=\"g-list\"><li><strong>Late fee and interest</strong> build up on every pending return</li><li><strong>You cannot file GSTR-1</strong> if the previous period's GSTR-3B is pending</li><li><strong>E-way bills are blocked</strong> once returns are pending for two tax periods in a row</li><li><strong>Your buyers lose credit</strong> because your sales do not reach their GSTR-2B, and many stop buying from non-filers</li><li><strong>Notices and best-judgement assessment:</strong> the officer can assess the tax due on their own estimate</li><li><strong>Cancellation:</strong> the registration can be cancelled for non-filing</li></ul><p>Cancellation can follow if a monthly filer files no returns for six months in a row, a QRMP filer misses two quarters in a row, or a composition taxpayer's annual return is more than three months overdue. New rules due from 1 April 2027 are set to let the portal suspend such registrations automatically and give 30 days to file before cancelling them.</p><p class=\"inline-cta\">Behind on returns? <a href=\"#enquire\">Ask for a catch-up plan</a>: we check the portal and quote after seeing your records.</p>",
+        "watch": null
+      },
+      {
+        "id": "three-year-bar",
+        "label": "Old returns: the 3-year limit",
+        "question": "Can I still file GST returns that are years old?",
+        "topic": "late",
+        "body": "<p>Only for three years. Since late 2025, the GST portal blocks filing of a return once <strong>three years have passed from its due date</strong>. This applies to GSTR-1, GSTR-3B, GSTR-4, GSTR-9 and GSTR-9C, among others.</p><p>For example, a GSTR-3B for November 2023, due on 20 December 2023, can no longer be filed after 20 December 2026.</p><p>A time-barred return does not wipe out the tax. The department can still assess and recover the tax, interest and penalty, and you lose the chance to report credit or sales properly. If you have old pending returns, file the oldest ones first.</p>",
+        "watch": null
+      },
+      {
+        "id": "revocation",
+        "label": "Restoring a cancelled GSTIN",
+        "question": "How do I restore a GST registration cancelled for not filing returns?",
+        "topic": "late",
+        "body": "<ol class=\"g-steps\"><li>File every pending return up to the date of cancellation, and pay the tax, interest and late fee.</li><li>Apply for revocation of cancellation in form GST REG-21 on the portal, within the time allowed after the cancellation order (currently 90 days, which the officer can extend).</li><li>Reply to any query from the officer. Once the order revoking cancellation is issued, the same GSTIN becomes active again.</li></ol><p>If the deadline has passed, the options are an appeal or a fresh registration with a new GSTIN, which means new invoices, new bank and customer records and the loss of the old history. From 1 April 2027, revocation for non-filing cases is set to become a system-driven process once returns and dues are cleared.</p>",
+        "watch": null
+      },
+      {
+        "id": "cost",
+        "label": "Cost",
+        "question": "How much does GST return filing cost?",
+        "topic": "basics",
+        "body": "<p>The government charges nothing to file a return on time. You pay only the tax due, plus late fee and interest if you file late.</p><p>MMDAI's fee starts at ₹499 a month plus GST for nil returns and ₹1,499 a month plus GST for regular monthly GSTR-1 and GSTR-3B, including GSTR-2B matching. Quarterly QRMP filing is ₹2,499 a quarter. Composition returns, the annual return and catching up on pending returns are quoted after we see your records.</p><p>Plans are shown above. The fee depends mainly on the number of invoices you issue and receive each month.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for GST return filing?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>Filed before the due date.</strong> We remind you a week ahead and file 2–3 working days early once your bills reach us.</li><li><strong>Credit checked every month.</strong> We match your purchases with GSTR-2B and list the supplier bills that are missing.</li><li><strong>One person to call.</strong> Our office is on Argora-Kathal More Road, Ranchi, and we file for clients across India.</li><li><strong>Books and annual return.</strong> If you want these too, they are separate services handled by the same team.</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "What happens if I do not file GST returns?",
+      "Late fee and 18% interest build up, e-way bills get blocked, your buyers lose credit and, after six months of non-filing (two quarters under QRMP), your registration can be cancelled."
+    ],
+    [
+      "Do I have to file a return if I had no sales?",
+      "Yes. Nil GSTR-1 and GSTR-3B are due every period until the registration is cancelled. They can be filed on the portal or by SMS."
+    ],
+    [
+      "What is the late fee for GSTR-3B?",
+      "₹50 a day, capped at ₹2,000 for turnover up to ₹1.5 crore. For a nil return it is ₹20 a day, capped at ₹500. Interest at 18% a year is extra on tax paid late."
+    ],
+    [
+      "Can I revise a GST return after filing it?",
+      "No. Mistakes are corrected in the next period's return, or through GSTR-1A before GSTR-3B is filed. Corrections for a year are allowed until 30 November after it ends."
+    ],
+    [
+      "What is the difference between GSTR-1 and GSTR-3B?",
+      "GSTR-1 lists your sales invoice by invoice. GSTR-3B is the summary on which you claim credit and pay the tax. GSTR-1 is filed first and fills in GSTR-3B."
+    ],
+    [
+      "Should I file monthly or quarterly?",
+      "If your turnover is up to ₹5 crore you can choose QRMP: returns every quarter, tax every month. It suits businesses with few B2B buyers. Buyers who want monthly credit can be covered through IFF."
+    ],
+    [
+      "Why is my input tax credit lower than my purchase bills?",
+      "You can claim only the credit that appears in GSTR-2B. If a supplier has not reported your bill in their GSTR-1, it will not show until they do."
+    ],
+    [
+      "Is GSTR-9 compulsory for small businesses?",
+      "No. It is optional for aggregate turnover up to ₹2 crore. Above ₹2 crore it is compulsory, and above ₹5 crore GSTR-9C is also required."
+    ],
+    [
+      "Can I file GST returns that are years old?",
+      "Only within three years of the due date. After that the portal blocks filing, but the department can still recover the tax, interest and penalty."
+    ],
+    [
+      "My GSTIN was cancelled for not filing. Can it be restored?",
+      "Yes, usually. File all pending returns, pay the dues and apply for revocation in REG-21 within the time allowed. We handle this regularly."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "GST registration",
+      "text": "New GSTIN, done for you",
+      "href": "gst-registration-improved.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for GST and ITR",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "TDS return filing",
+      "text": "Quarterly TDS returns and corrections",
+      "href": "tds-return-filing.html"
+    },
+    {
+      "title": "Udyam registration",
+      "text": "MSME registration for small businesses",
+      "href": "udyam-registration.html"
+    },
+    {
+      "title": "Private limited company registration",
+      "text": "Incorporate your company",
+      "href": "private-limited-company-registration.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "GST due dates calendar for 2026-27",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "How to file a nil GST return by SMS",
+      "meta": "3 min",
+      "href": "#"
+    },
+    {
+      "title": "GSTR-9 annual return: who must file and how",
+      "meta": "8 min",
+      "href": "#"
+    },
+    {
+      "title": "Revoking a cancelled GST registration",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Composition scheme returns: CMP-08 and GSTR-4",
+      "meta": "6 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "GST return filing in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "GST return filing in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "GSTR-3B due date",
+      "href": "#"
+    },
+    {
+      "title": "GSTR-1 late fee",
+      "href": "#"
+    },
+    {
+      "title": "Nil GST return by SMS",
+      "href": "#"
+    },
+    {
+      "title": "GSTR-2B vs GSTR-3B mismatch",
+      "href": "#"
+    },
+    {
+      "title": "QRMP scheme eligibility",
+      "href": "#"
+    },
+    {
+      "title": "CMP-08 due date",
+      "href": "#"
+    },
+    {
+      "title": "GSTR-9 for small business",
+      "href": "#"
+    },
+    {
+      "title": "GST interest calculator",
+      "href": "#"
+    },
+    {
+      "title": "GST registration cancelled for non-filing",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Get your GST returns filed on time.",
+    "text": "Tell us a little about your business. Our Ranchi tax team calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your GST return filing",
+    "sub": "Your name and number. Our Ranchi tax team calls you within one working day.",
+    "business_types": [
+      [
+        "proprietor",
+        "Proprietor"
+      ],
+      [
+        "partnership",
+        "Partnership"
+      ],
+      [
+        "llp",
+        "LLP"
+      ],
+      [
+        "company",
+        "Company"
+      ],
+      [
+        "not-yet",
+        "Not set up yet"
+      ]
+    ],
+    "service_options": [
+      "Monthly GST returns",
+      "Quarterly (QRMP) or composition returns",
+      "Pending returns or annual return",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Reminder before every due date",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your GST login and records, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about GST returns",
+    "sub": "Answers about GST returns. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      3,
+      5
+    ]
+  }
+}

@@ -1,0 +1,892 @@
+{
+  "slug": "private-limited-company-registration",
+  "service": "Private limited company registration",
+  "category": {
+    "name": "Business Consulting",
+    "href": "../index.html#division-consulting",
+    "url": "https://mmdai.in/business-consulting/"
+  },
+  "seo": {
+    "title": "Private Limited Company Registration in India | MMDAI",
+    "description": "Register a private limited company online from anywhere in India. MMDAI's Ranchi company law team files SPICe+, MOA and AOA. See fees, documents and time.",
+    "noindex": true
+  },
+  "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
+  "cta": "Start registration",
+  "team": "our company law team",
+  "price": {
+    "fee": "₹6,999",
+    "suffix": "+ GST",
+    "summary": "Govt fees and stamp duty at cost · Incorporated in 10–15 working days"
+  },
+  "hero": {
+    "title": "Private limited company registration",
+    "title_muted": "in Ranchi, done for you.",
+    "promise": "We reserve the name, draft the MOA and AOA, and file SPICe+. You get the certificate of incorporation with the company's PAN and TAN.",
+    "facts": [
+      [
+        "Our fee",
+        "₹6,999 <small>+ GST</small>"
+      ],
+      [
+        "Government fees",
+        "₹1,000 name fee, stamp duty and DSCs, at cost. Typical [₹__ all-in]"
+      ],
+      [
+        "Time to incorporate",
+        "10–15 working days <em class=\"m-sample\">Sample</em>"
+      ],
+      [
+        "You will need",
+        "PAN, Aadhaar, photo and address proof of each director, office proof"
+      ]
+    ],
+    "urgency": "After incorporation, the company must file <strong>INC-20A within 180 days</strong> before it can start business. Missing it costs ₹50,000, plus a daily penalty on directors."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "companies incorporated"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[CS name]",
+        "checks every filing, ICSI membership no. [00000]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Is a private limited company right for you?",
+    "intro": "Three quick questions. See which structure usually fits a business like yours.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "owners",
+        "legend": "1. Who will own the business?",
+        "options": [
+          [
+            "one",
+            "Just me"
+          ],
+          [
+            "two",
+            "Two or more people"
+          ]
+        ]
+      },
+      {
+        "name": "invest",
+        "legend": "2. Will you raise money from investors or give shares to staff?",
+        "options": [
+          [
+            "yes",
+            "Yes, soon"
+          ],
+          [
+            "later",
+            "Maybe later"
+          ],
+          [
+            "no",
+            "No"
+          ]
+        ],
+        "summary_prefix": "investors or staff shares"
+      },
+      {
+        "name": "turnover",
+        "legend": "3. Expected turnover in the first two years",
+        "options": [
+          [
+            "small",
+            "Under ₹40 lakh"
+          ],
+          [
+            "mid",
+            "₹40 lakh to ₹5 crore"
+          ],
+          [
+            "large",
+            "Over ₹5 crore"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "owners": [
+            "one"
+          ],
+          "invest": [
+            "no"
+          ],
+          "turnover": [
+            "small"
+          ]
+        },
+        "result": "no",
+        "verdict": "A proprietorship is probably enough for now.",
+        "text": "For a solo owner with modest turnover and no investors, a company's yearly audit and filings may cost more than they are worth. If you want limited liability, look at a One Person Company."
+      },
+      {
+        "when": {
+          "owners": [
+            "one"
+          ],
+          "invest": [
+            "yes",
+            "later"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "A company, but you need a second shareholder.",
+        "text": "Investors need a private limited company. A family member or co-founder can hold a few shares. If there is no one, start as a One Person Company and convert before you raise money."
+      },
+      {
+        "when": {
+          "owners": [
+            "one"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Consider a One Person Company.",
+        "text": "An OPC gives a solo owner limited liability with a single shareholder. If someone else can hold a few shares, a private limited company gives more room to grow."
+      },
+      {
+        "when": {
+          "invest": [
+            "yes"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, a private limited company fits.",
+        "text": "It is the only common structure that can issue shares to investors and staff. Starting as a company now avoids converting later."
+      },
+      {
+        "when": {
+          "invest": [
+            "later"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Probably a private limited company.",
+        "text": "If investors or employee shares are likely, a private limited company saves you a conversion later. If it stays a small, self-funded business, an LLP costs less to run."
+      },
+      {
+        "when": {
+          "turnover": [
+            "large"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Yes, a private limited company fits.",
+        "text": "At this size, limited liability, a separate legal identity and a company's standing with banks and large buyers usually justify the yearly compliance."
+      },
+      {
+        "when": {},
+        "result": "maybe",
+        "verdict": "A company or an LLP. Both work.",
+        "text": "An LLP gives the same limited liability with lighter yearly compliance. Choose a private limited company if you may want investors, ESOPs or startup recognition later."
+      }
+    ],
+    "yes_button": "Start registration",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what usually fits.",
+    "note": "General guidance, not legal or tax advice. We confirm the right structure free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Registering a private limited company on the MCA portal, step by step",
+    "hook": "Full walkthrough",
+    "length": "14:20",
+    "image": "intro-image.webp",
+    "heading": "Watch the whole incorporation,",
+    "heading_muted": "from name to certificate.",
+    "kicker": "MMDAI company law team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "Before you start: directors, capital and documents"
+      ],
+      [
+        "1:40",
+        "DSCs and DINs"
+      ],
+      [
+        "3:20",
+        "SPICe+ Part A: reserving the name"
+      ],
+      [
+        "5:30",
+        "SPICe+ Part B: capital, office and directors"
+      ],
+      [
+        "8:15",
+        "e-MOA, e-AOA and AGILE-PRO-S"
+      ],
+      [
+        "11:00",
+        "Signing, paying and the certificate of incorporation"
+      ]
+    ],
+    "ladder_text": "Every step on the MCA portal, from name approval to certificate."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents for your company",
+    "group_label": "Documents for",
+    "groups": [
+      {
+        "key": "director",
+        "label": "Indian directors",
+        "items": [
+          "PAN card",
+          "Aadhaar",
+          "Passport-size photograph",
+          "Bank statement or utility bill not older than 2 months, as address proof",
+          "Personal email and mobile number for the DSC and OTPs"
+        ]
+      },
+      {
+        "key": "foreign",
+        "label": "NRI or foreign directors",
+        "items": [
+          "Passport",
+          "A second ID, such as a driving licence or residence card",
+          "Address proof not older than 2 months",
+          "Notarisation or apostille, as required",
+          "Passport-size photograph"
+        ]
+      },
+      {
+        "key": "office",
+        "label": "Registered office",
+        "items": [
+          "Electricity, water or gas bill not older than 2 months",
+          "NOC from the owner of the premises",
+          "Rent or lease agreement, if rented",
+          "A photo of the premises with the address visible"
+        ]
+      },
+      {
+        "key": "company",
+        "label": "Company details",
+        "items": [
+          "Two proposed names, with what each word means",
+          "Main business activity",
+          "Authorised and paid-up capital",
+          "Shareholding of each subscriber"
+        ]
+      }
+    ],
+    "foot": "Photos or scans on WhatsApp are enough. Nothing to courier."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Free structure call",
+        "We confirm a private limited company is right for you, and agree the name, capital and shareholding."
+      ],
+      [
+        "Share documents",
+        "Send PAN, Aadhaar, photos and office proof on WhatsApp or email."
+      ],
+      [
+        "DSCs and name approval",
+        "We arrange a DSC for each director and reserve the name through SPICe+ Part A."
+      ],
+      [
+        "Sign the forms",
+        "You approve the MOA and AOA, and each director signs digitally."
+      ],
+      [
+        "Certificate of incorporation",
+        "The Central Registration Centre approves the company and issues the certificate with PAN and TAN."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We handle it from name to certificate.",
+    "heading_muted": "You approve and sign.",
+    "rows": [
+      [
+        "Structure and name check",
+        "We confirm the right structure, search MCA and trademark records, and suggest names that are likely to pass."
+      ],
+      [
+        "DSCs and DINs",
+        "Digital signatures for two directors, and DINs for new directors through SPICe+."
+      ],
+      [
+        "MOA, AOA and SPICe+",
+        "We draft the objects clause and articles, and file SPICe+ with e-MOA, e-AOA, AGILE-PRO-S, INC-9 and DIR-2."
+      ],
+      [
+        "Certificate and first steps",
+        "You receive the certificate, PAN, TAN, EPFO and ESIC numbers, plus a checklist for the first 180 days."
+      ]
+    ],
+    "not_included": [
+      "Government fees and stamp duty (paid at cost, shown before filing)",
+      "DSCs for a third or later director, and trademark registration",
+      "INC-20A, first board meeting and annual filings (available as plans below)",
+      "Statutory audit, which must be done by the company's appointed auditor"
+    ],
+    "figures": [
+      [
+        "21",
+        "characters in your CIN, used on letterheads, invoices and filings"
+      ],
+      [
+        "₹0",
+        "MCA filing fee for authorised capital up to ₹15 lakh"
+      ],
+      [
+        "180 days",
+        "to file INC-20A and start business"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "Government fees are paid at cost.",
+    "items": [
+      {
+        "name": "Incorporation",
+        "price": "₹6,999",
+        "items": [
+          "Name approval and SPICe+ filing",
+          "DSCs for two directors",
+          "MOA, AOA and certificate of incorporation"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Incorporation + first 180 days",
+        "price": "₹11,999",
+        "items": [
+          "Everything in Incorporation",
+          "First board meeting minutes and auditor appointment",
+          "Share certificates, statutory registers and INC-20A"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Incorporation + first year",
+        "price": "₹29,999",
+        "items": [
+          "Everything in the 180-day plan",
+          "AOC-4, MGT-7 and ADT-1 for the first year",
+          "Board meeting minutes and a due-date calendar"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "pvt-60",
+      "title": "Private limited in 60 seconds",
+      "hook": "What it is and why founders choose it",
+      "length": "0:58",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "structure",
+      "title": "Company, LLP or OPC?",
+      "hook": "Pick the right structure in a minute",
+      "length": "1:02",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "docs",
+      "title": "The documents list",
+      "hook": "What each director keeps ready",
+      "length": "0:50",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "din-dsc",
+      "title": "DIN and DSC, explained",
+      "hook": "Two codes every director needs",
+      "length": "0:45",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "name",
+      "title": "Names that get rejected",
+      "hook": "And how to pick one that passes",
+      "length": "0:55",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "first-steps",
+      "title": "Your first 180 days",
+      "hook": "Bank account, auditor and INC-20A",
+      "length": "1:05",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "LLP or private limited: which suits a small business?",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Authorised vs paid-up capital, in plain words",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "INC-20A: what to file within 180 days",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Your company's first year of compliance, month by month",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to write an objects clause banks will accept",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "DPIIT startup recognition: who qualifies and what you get",
+      "read_time": "6 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on choosing a structure and the first year after incorporation, and the complete guide.",
+  "guide": {
+    "title": "Everything about private limited company registration",
+    "intro": "What a private limited company is, how it compares with other structures, the documents, the steps, the cost and what comes after. Tap a question to open it.",
+    "reviewed": "Reviewed by [Company secretary name, qualification] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. INC-20A",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "structure",
+        "label": "Choosing a structure"
+      },
+      {
+        "key": "process",
+        "label": "Documents and process"
+      },
+      {
+        "key": "cost",
+        "label": "Cost and time"
+      },
+      {
+        "key": "after",
+        "label": "After incorporation"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-pvt-ltd",
+        "label": "What is a private limited company?",
+        "question": "What is a private limited company?",
+        "topic": "basics",
+        "body": "<p>A private limited company is a business registered with the Ministry of Corporate Affairs (MCA) under the Companies Act, 2013. Once registered, it is a separate legal person: it owns its assets, signs contracts, borrows and can be sued in its own name, apart from the people who own it.</p><p>The owners are shareholders. Their liability is limited to the amount they agreed to pay for their shares, so their personal property is normally safe if the company runs into debt. The company is run by its directors, who in a small business are often the same people as the shareholders.</p><p>A private company cannot invite the public to buy its shares, restricts the transfer of its shares in its articles, and can have at most 200 members. Its name ends with \"Private Limited\".</p>",
+        "watch": "pvt-60"
+      },
+      {
+        "id": "benefits",
+        "label": "Benefits",
+        "question": "What are the benefits of a private limited company?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>Limited liability:</strong> shareholders risk only their share capital, not their homes or savings.</li><li><strong>Raising money:</strong> you can issue shares to investors and offer employee stock options (ESOPs). Angel and venture investors almost always ask for a private limited company.</li><li><strong>Continuity:</strong> the company carries on when a shareholder or director leaves or dies. Shares can be transferred.</li><li><strong>Credibility:</strong> banks, large customers and government tenders often prefer a registered company.</li><li><strong>Startup benefits:</strong> a private limited company can apply for DPIIT startup recognition and the tax and funding schemes linked to it.</li></ul><p>The trade-off is compliance. A company must keep proper books, get them audited every year and file annual returns with the MCA, whatever its turnover.</p>",
+        "watch": null
+      },
+      {
+        "id": "requirements",
+        "label": "Minimum requirements",
+        "question": "What do you need to start a private limited company?",
+        "topic": "basics",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Requirement</th><th scope=\"col\">Rule</th></tr></thead><tbody><tr><td>Directors</td><td>At least 2, at most 15 (more with a special resolution)</td></tr><tr><td>Resident director</td><td>At least one director must have stayed in India for 182 days or more in the financial year</td></tr><tr><td>Shareholders</td><td>At least 2, at most 200. The same people can be both directors and shareholders</td></tr><tr><td>Share capital</td><td>No legal minimum. Most small companies start with ₹1–10 lakh of authorised capital</td></tr><tr><td>Registered office</td><td>An address in India where the company can receive post. A home address is fine</td></tr><tr><td>Name</td><td>A unique name, not too similar to an existing company or a registered trademark</td></tr></tbody></table></div><p>Every director needs a Director Identification Number (DIN) and a digital signature certificate (DSC). Both are explained below.</p><p class=\"key-fact\"><strong>Key fact:</strong> the old ₹1 lakh minimum paid-up capital was removed in 2015. You can start with any amount that suits the business.</p>",
+        "watch": null
+      },
+      {
+        "id": "small-company",
+        "label": "Small company status",
+        "question": "What is a small company, and what changed in 2025?",
+        "topic": "basics",
+        "body": "<p>Most new private limited companies are also \"small companies\" under the Companies Act. A small company gets lighter compliance: only two board meetings a year, a shorter annual return, no cash flow statement, and no need to rotate auditors.</p><p>From 1 December 2025 the MCA raised the limits. A private company is now a small company if:</p><ul class=\"g-list\"><li>its paid-up share capital is <strong>₹10 crore or less</strong> (earlier ₹4 crore), and</li><li>its turnover is <strong>₹100 crore or less</strong> (earlier ₹40 crore).</li></ul><p>A holding or subsidiary company, a Section 8 company and a company governed by a special act cannot be a small company, whatever its size.</p>",
+        "watch": null
+      },
+      {
+        "id": "compare",
+        "label": "Compare business structures",
+        "question": "Private limited vs proprietorship, partnership, LLP and OPC",
+        "topic": "structure",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\"></th><th scope=\"col\">Proprietorship</th><th scope=\"col\">Partnership</th><th scope=\"col\">LLP</th><th scope=\"col\">OPC</th><th scope=\"col\">Private limited</th></tr></thead><tbody><tr><td>Owners</td><td>1</td><td>2–50</td><td>2 or more</td><td>1</td><td>2–200</td></tr><tr><td>Liability</td><td>Unlimited</td><td>Unlimited</td><td>Limited</td><td>Limited</td><td>Limited</td></tr><tr><td>Registered with</td><td>No central registration</td><td>Registrar of Firms (optional)</td><td>MCA</td><td>MCA</td><td>MCA</td></tr><tr><td>Raise equity from investors</td><td>No</td><td>No</td><td>Difficult</td><td>No, must convert first</td><td>Yes</td></tr><tr><td>Statutory audit</td><td>Only under tax rules</td><td>Only under tax rules</td><td>Above ₹40 lakh turnover or ₹25 lakh contribution</td><td>Always</td><td>Always</td></tr><tr><td>Income tax rate</td><td>Slab rates</td><td>30%</td><td>30%</td><td>22% or 25% option</td><td>22% or 25% option</td></tr><tr><td>Yearly compliance cost</td><td>Lowest</td><td>Low</td><td>Medium</td><td>High</td><td>High</td></tr></tbody></table></div><p>Tax rates are before surcharge and cess. A company can choose the concessional 22% rate (about 25.17% with surcharge and cess) if it gives up most deductions and incentives. Profits paid out as dividends are then taxed again in the shareholders' hands.</p><p class=\"inline-cta\">Not sure which structure fits? <a href=\"#enquire\">Ask our company law team</a>, it is free.</p>",
+        "watch": "structure"
+      },
+      {
+        "id": "which-structure",
+        "label": "Pvt Ltd, LLP or OPC: which fits?",
+        "question": "Private limited company, LLP or OPC: which fits me?",
+        "topic": "structure",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Private limited</th><th scope=\"col\">LLP</th><th scope=\"col\">OPC</th></tr></thead><tbody><tr><td>Owners</td><td>2 or more shareholders</td><td>2 or more partners</td><td>1 person, an Indian citizen resident in India</td></tr><tr><td>Investors or employee shares (ESOPs)</td><td>Yes</td><td>No</td><td>No, convert to a company first</td></tr><tr><td>Yearly audit</td><td>Always</td><td>Only above ₹40 lakh turnover or ₹25 lakh contribution</td><td>Always</td></tr><tr><td>Yearly filings</td><td>Heaviest: AGM, AOC-4, MGT-7</td><td>Lightest: Form 11 and Form 8</td><td>Medium: AOC-4 and MGT-7A, no AGM</td></tr><tr><td>Our fee, plus GST</td><td>From ₹6,999</td><td>From ₹9,999 with agreement and Form 3 (₹6,999 incorporation only)</td><td>From ₹7,499</td></tr><tr><td>Typical all-in with government fees</td><td>[₹__ all-in]</td><td>[₹__ all-in]</td><td>[₹__ all-in]</td></tr></tbody></table></div><p><strong>The tiebreaker:</strong> if you plan to raise investor money or give employees shares (ESOPs), choose a private limited company. Two or more partners funding the business themselves usually suit an LLP. A solo founder with no investors suits an OPC, or a proprietorship if turnover will stay small.</p><p>Read the full pages: <a href=\"private-limited-company-registration.html\">private limited company registration</a>, <a href=\"llp-registration.html\">LLP registration</a> and <a href=\"opc-registration.html\">OPC registration</a>.</p><p class=\"inline-cta\">Still unsure? <a href=\"#enquire\">Ask our company law team</a>, it is free.</p>"
+      },
+      {
+        "id": "llp-vs-pvt",
+        "label": "LLP or private limited?",
+        "question": "Should I choose an LLP or a private limited company?",
+        "topic": "structure",
+        "body": "<p>Both give limited liability and a separate legal identity. The difference is what you plan to do with the business.</p><ul class=\"g-list\"><li><strong>Choose an LLP</strong> if the partners will run it themselves, you do not plan to bring in equity investors, and you want lower yearly costs. An LLP needs an audit only above ₹40 lakh turnover or ₹25 lakh contribution.</li><li><strong>Choose a private limited company</strong> if you may raise money from investors, want to give shares to employees, want startup recognition, or deal with customers who prefer a company.</li></ul><p>Converting an LLP into a company later is possible but involves fresh filings and approvals. If investment is likely, starting as a company saves that step.</p>",
+        "watch": null
+      },
+      {
+        "id": "opc",
+        "label": "One Person Company",
+        "question": "What about a One Person Company (OPC)?",
+        "topic": "structure",
+        "body": "<p>An OPC is a company with a single shareholder. It gives a solo founder limited liability without needing a second person. The founder must be a natural person who is an Indian citizen, and must name a nominee who takes over if the founder dies.</p><p>Since 2021 there is no turnover or capital limit that forces an OPC to convert, and it can convert to a private limited company at any time. But it cannot issue shares to investors while it is an OPC, and its compliance is close to that of a private limited company.</p><p>If a family member or co-founder can hold even a few shares, most founders go straight to a private limited company.</p>",
+        "watch": null
+      },
+      {
+        "id": "convert",
+        "label": "Converting an existing business",
+        "question": "Can I convert my proprietorship or partnership into a company?",
+        "topic": "structure",
+        "body": "<p>Yes. There are two common routes:</p><ul class=\"g-list\"><li><strong>Partnership firm or LLP:</strong> the Companies Act has a conversion route that carries the existing firm, its assets and its contracts into a new company, with the partners becoming shareholders.</li><li><strong>Proprietorship:</strong> a new company is incorporated, and the proprietor transfers the business to it under a business transfer agreement, usually in exchange for shares.</li></ul><p>In both cases licences, GST registration, bank accounts and contracts usually have to be taken afresh or transferred into the company's name. Plan the date with your accountant so that books and tax returns close cleanly.</p>",
+        "watch": null
+      },
+      {
+        "id": "documents",
+        "label": "Documents required",
+        "question": "What documents are needed to register a private limited company?",
+        "topic": "process",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">For</th><th scope=\"col\">Documents</th></tr></thead><tbody><tr><td>Each Indian director and shareholder</td><td>PAN, Aadhaar, passport-size photo, a recent bank statement or utility bill as address proof, email and mobile number</td></tr><tr><td>Each foreign or NRI director</td><td>Passport, a second ID and address proof, notarised or apostilled as required, and a photo</td></tr><tr><td>Registered office</td><td>Electricity, water or gas bill not older than 2 months, plus rent agreement and NOC from the owner if rented</td></tr><tr><td>The company</td><td>Two proposed names, the main business activity and the authorised and paid-up capital</td></tr></tbody></table></div><p>Directors and subscribers also sign a few declarations that we prepare: consent to act as director (DIR-2) and the subscriber and director declaration (INC-9). They are signed digitally, so nothing needs to be couriered.</p>",
+        "watch": "docs"
+      },
+      {
+        "id": "din-dsc",
+        "label": "DIN and DSC",
+        "question": "What are a DIN and a DSC?",
+        "topic": "process",
+        "body": "<p>A <strong>digital signature certificate (DSC)</strong> is an electronic signature stored on a USB token. Every proposed director and subscriber needs one, because the incorporation forms are signed digitally. A DSC is issued by a licensed certifying authority after online identity verification, usually within a day, and is valid for one to three years.</p><p>A <strong>Director Identification Number (DIN)</strong> is a unique number for each director, valid for life. For a new company, DINs for up to three directors are allotted through the SPICe+ form itself. A person who already has a DIN uses the same one.</p><p class=\"key-fact\"><strong>Key fact:</strong> since 31 March 2026, directors confirm their KYC with form DIR-3 KYC once every three financial years, by 30 June, instead of every year. A change in mobile number, email or address still has to be reported within 30 days.</p>",
+        "watch": "din-dsc"
+      },
+      {
+        "id": "name",
+        "label": "Name approval",
+        "question": "How do you get the company name approved?",
+        "topic": "process",
+        "body": "<p>The name is reserved through <strong>SPICe+ Part A</strong> on the MCA portal. You can propose two names, with a short note on what each word means. The government fee for name reservation is ₹1,000.</p><p>A name is rejected if it is identical or too similar to an existing company or LLP, matches a registered trademark, or uses words like Bank, Insurance, National or Government without approval. A good name is distinctive and ends with a word that describes the business, for example Kanke Agro Foods Private Limited.</p><p>Once approved, the name is held for 20 days, within which Part B must be filed. You can also file Part A and Part B together, so that the name and the incorporation are approved in one go.</p>",
+        "watch": "name"
+      },
+      {
+        "id": "spice-b",
+        "label": "SPICe+ Part B and AGILE-PRO-S",
+        "question": "How does SPICe+ Part B work?",
+        "topic": "process",
+        "body": "<p>SPICe+ is the single web form for incorporating a company on the MCA V3 portal. Part B carries everything else and is filed with its linked forms:</p><ol class=\"g-steps\"><li><strong>SPICe+ Part B:</strong> capital, registered office, directors, subscribers and their shareholding, and DIN applications for new directors.</li><li><strong>e-MOA (INC-33) and e-AOA (INC-34):</strong> the company's constitution, explained below.</li><li><strong>AGILE-PRO-S (INC-35):</strong> applications for GSTIN (optional), EPFO and ESIC registration, and opening the company's bank account with a participating bank.</li><li><strong>INC-9 and DIR-2:</strong> declarations by subscribers and directors.</li><li><strong>Signing and payment:</strong> the forms are signed with the DSCs of the directors and a practising professional, fees and stamp duty are paid online, and the application goes to the Central Registration Centre.</li></ol><p>PAN and TAN for the company are applied for automatically through SPICe+. There is no separate form. EPFO and ESIC numbers are issued at incorporation, but contributions start only when the company crosses the employee thresholds.</p>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "moa-aoa",
+        "label": "MOA and AOA",
+        "question": "What are the MOA and AOA?",
+        "topic": "process",
+        "body": "<p>The <strong>Memorandum of Association (MOA)</strong> sets out the company's name, the state of its registered office, its main objects, the liability of members and its authorised capital. The objects clause matters: the company should not carry on a business outside it, and banks often read it before opening accounts or lending.</p><p>The <strong>Articles of Association (AOA)</strong> are the internal rules: how shares are issued and transferred, how directors are appointed, how meetings are held and how decisions are taken. Most small companies adopt standard articles and add clauses on share transfers and directors' powers.</p><p>Both are filed online as e-MOA and e-AOA with SPICe+ and signed digitally by every subscriber. Stamp duty on them is paid online at the same time.</p>",
+        "watch": null
+      },
+      {
+        "id": "registered-office",
+        "label": "Registered office",
+        "question": "What proof is needed for the registered office?",
+        "topic": "process",
+        "body": "<p>Every company must have a registered office in India where it can receive letters and notices. It can be a rented office, a shared space, or a director's or relative's home.</p><ul class=\"g-list\"><li>A utility bill (electricity, water, gas or telephone) for the address, not older than two months</li><li>A no-objection certificate (NOC) from the owner allowing the company to use the address</li><li>The rent or lease agreement, if the premises are rented</li></ul><p>The owner's name and address on the bill should match the NOC. The Registrar can physically verify the registered office, and the company must display its name and address outside it, so use an address you actually work from or can be reached at.</p>",
+        "watch": null
+      },
+      {
+        "id": "certificate",
+        "label": "Certificate of incorporation",
+        "question": "What do you receive when the company is registered?",
+        "topic": "process",
+        "body": "<p>When the Central Registration Centre approves the application, it emails the <strong>certificate of incorporation</strong>. It shows:</p><ul class=\"g-list\"><li>The company's name and date of incorporation</li><li>The Corporate Identity Number (CIN), a 21-character number used on letterheads, invoices and filings</li><li>The company's PAN and TAN</li></ul><p>You also receive the DINs of new directors, the EPFO and ESIC registration numbers, the GSTIN if you applied for it, and the approved MOA and AOA. The company exists from the date on the certificate.</p>",
+        "watch": null
+      },
+      {
+        "id": "cost",
+        "label": "Cost",
+        "question": "How much does it cost to register a private limited company?",
+        "topic": "cost",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Cost</th><th scope=\"col\">Typical amount</th></tr></thead><tbody><tr><td>MCA filing fee for SPICe+</td><td>Nil for authorised capital up to ₹15 lakh</td></tr><tr><td>Name reservation (SPICe+ Part A)</td><td>₹1,000</td></tr><tr><td>Stamp duty on MOA and AOA</td><td>Set by the state and linked to authorised capital. Modest for a small company in Jharkhand; we confirm the exact amount before filing</td></tr><tr><td>PAN and TAN</td><td>A small processing fee, paid with SPICe+</td></tr><tr><td>DSC for each director</td><td>Charged by the certifying agency, usually ₹1,000–2,000 per person</td></tr><tr><td>MMDAI professional fee</td><td>From ₹6,999 + GST, including DSCs for two directors</td></tr></tbody></table></div><p>Authorised capital above ₹15 lakh attracts an MCA registration fee and higher stamp duty, so most small companies start at ₹1–15 lakh and increase it later if needed. We show you the exact government cost before filing, and you pay it at cost, with no mark-up. A typical all-in total for a small company, with DSCs for two directors, is [₹__ all-in].</p>",
+        "watch": null
+      },
+      {
+        "id": "time",
+        "label": "Time taken",
+        "question": "How long does company registration take?",
+        "topic": "cost",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Stage</th><th scope=\"col\">Typical time</th></tr></thead><tbody><tr><td>DSCs for directors</td><td>1–2 working days</td></tr><tr><td>Drafting MOA, AOA and forms, collecting signatures</td><td>2–3 working days</td></tr><tr><td>Processing by the Central Registration Centre</td><td>3–7 working days</td></tr><tr><td>If the name or a document is sent back for resubmission</td><td>Add 3–5 working days</td></tr></tbody></table></div><p>Most companies are incorporated in <strong>10–15 working days</strong> from the day the documents are ready. The usual causes of delay are a rejected name and an address proof that does not match the NOC.</p>",
+        "watch": null
+      },
+      {
+        "id": "diy",
+        "label": "Can I do it myself?",
+        "question": "Can I register a company myself?",
+        "topic": "cost",
+        "body": "<p>You can fill the forms yourself on the MCA portal, but SPICe+ has to be certified by a practising company secretary, chartered accountant or cost accountant, so you will need one in any case.</p><p>The common problems are names that get rejected, objects clauses that are too narrow, capital figures that raise the stamp duty for no reason, and mismatched address proofs. Each resubmission adds days.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI to register your company?",
+        "topic": "cost",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> Our office is on Argora-Kathal More Road, and you can call or WhatsApp the person handling your file.</li><li><strong>Right structure first.</strong> We tell you plainly if an LLP, OPC or proprietorship suits you better.</li><li><strong>Checked before it is filed.</strong> Names, objects and address proofs are checked so the application is not sent back.</li><li><strong>One firm for what comes next.</strong> Bookkeeping, GST, income tax, TDS and the company's annual filings are handled by the same team.</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "after",
+        "label": "After incorporation",
+        "question": "What must you do after the company is registered?",
+        "topic": "after",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Task</th><th scope=\"col\">Deadline</th></tr></thead><tbody><tr><td>First board meeting</td><td>Within 30 days of incorporation</td></tr><tr><td>Appoint the first statutory auditor</td><td>By the board within 30 days (or by members within 90 days if the board does not)</td></tr><tr><td>Open the bank account and deposit the share capital</td><td>As soon as possible, before INC-20A</td></tr><tr><td>Issue share certificates to subscribers</td><td>Within 60 days of incorporation</td></tr><tr><td>File INC-20A, declaration of commencement of business</td><td>Within 180 days of incorporation</td></tr><tr><td>Set up statutory registers (members, directors, charges)</td><td>From incorporation</td></tr><tr><td>Register for GST, professional tax and a trade licence, as needed</td><td>Before you start trading</td></tr></tbody></table></div><p class=\"key-fact\"><strong>Key fact:</strong> the company cannot start business or borrow until INC-20A is filed with proof that the subscribers have paid for their shares. Missing it costs the company ₹50,000 and each officer in default ₹1,000 a day, up to ₹1 lakh, and the Registrar can strike the company off.</p><p class=\"inline-cta\">Want us to handle these? <a href=\"#enquire\">Ask our company law team</a>, it is free.</p>",
+        "watch": "first-steps"
+      },
+      {
+        "id": "annual",
+        "label": "Annual compliance",
+        "question": "What annual filings does a private limited company have?",
+        "topic": "after",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Filing</th><th scope=\"col\">What it is</th><th scope=\"col\">Due date</th></tr></thead><tbody><tr><td>Statutory audit</td><td>Accounts audited by the company's auditor</td><td>Before the AGM</td></tr><tr><td>Annual general meeting (AGM)</td><td>Members adopt the accounts</td><td>By 30 September (first AGM within 9 months of the end of the first financial year)</td></tr><tr><td>AOC-4</td><td>Financial statements filed with the MCA</td><td>Within 30 days of the AGM</td></tr><tr><td>MGT-7 or MGT-7A</td><td>Annual return (MGT-7A for small companies and OPCs)</td><td>Within 60 days of the AGM</td></tr><tr><td>ITR-6</td><td>Company income tax return</td><td>31 October for companies needing an audit</td></tr><tr><td>DIR-3 KYC</td><td>Director KYC</td><td>Once every three financial years, by 30 June</td></tr><tr><td>Board meetings</td><td>4 a year, or 2 for a small company (one in each half of the calendar year)</td><td>Through the year</td></tr></tbody></table></div><p>Depending on the business, there may also be ADT-1 (auditor appointment at the AGM), DPT-3 (return of deposits and loans), MSME-1 (dues to MSME suppliers), and GST and TDS returns. A company that has not started trading still has to file AOC-4, MGT-7 and its income tax return.</p>",
+        "watch": null
+      },
+      {
+        "id": "ongoing-cost",
+        "label": "Ongoing costs",
+        "question": "What does it cost to run a private limited company each year?",
+        "topic": "after",
+        "body": "<p>Plan for these yearly costs, even in a year with little or no business:</p><ul class=\"g-list\"><li>Bookkeeping, monthly or quarterly</li><li>Statutory audit fee, agreed with the auditor</li><li>MCA filings (AOC-4, MGT-7, ADT-1), with small government fees that rise with share capital</li><li>The company's income tax return, and GST and TDS returns if registered</li><li>Renewal of directors' DSCs every one to three years</li></ul><p>MMDAI's first-year plan covers the MCA filings and board meeting minutes for a fixed fee. If the yearly cost looks heavy for the size of your business, an LLP or proprietorship may be the better choice.</p>",
+        "watch": null
+      },
+      {
+        "id": "penalties",
+        "label": "Penalties and closure",
+        "question": "What happens if a company does not file its returns?",
+        "topic": "after",
+        "body": "<p>Late filing of AOC-4 or MGT-7 attracts an additional fee of <strong>₹100 a day per form</strong>, with no upper limit. Penalties on the company and its directors can follow on top of that.</p><p>If a company does not file its financial statements or annual returns for three consecutive financial years, its directors are disqualified for five years from all companies, and the Registrar can strike off the company. A company that will not do business should be closed properly rather than left without filings.</p>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "What is the minimum capital to start a private limited company?",
+      "There is no legal minimum. Most small companies start with ₹1–10 lakh of authorised capital and a smaller paid-up amount, and raise it later if needed."
+    ],
+    [
+      "How many days does company registration take?",
+      "Usually 10–15 working days once documents are ready. A rejected name or a mismatched address proof can add a few days."
+    ],
+    [
+      "Can I register a company at my home address?",
+      "Yes. Use a recent utility bill for the home and an NOC from the owner. If it is rented, add the rent agreement."
+    ],
+    [
+      "What is the government fee for registering a company?",
+      "For authorised capital up to ₹15 lakh, the MCA filing fee is nil. You pay ₹1,000 for name reservation, state stamp duty on the MOA and AOA, and small PAN and TAN charges."
+    ],
+    [
+      "Can one person register a private limited company?",
+      "No. It needs at least two directors and two shareholders, who can be the same two people. A single owner can form a One Person Company instead."
+    ],
+    [
+      "Can an NRI or foreigner be a director or shareholder?",
+      "Yes, subject to the foreign investment rules for the sector. At least one director must have stayed in India for 182 days or more in the financial year."
+    ],
+    [
+      "Is GST registration automatic with a company?",
+      "No. You can apply for GST through AGILE-PRO-S during incorporation, or later. Whether you need it depends on your turnover and what you sell."
+    ],
+    [
+      "Does a private limited company need an audit every year?",
+      "Yes. Every company must have its accounts audited by a chartered accountant every year, whatever its turnover, even with no sales."
+    ],
+    [
+      "What happens if we do not file INC-20A within 180 days?",
+      "The company is fined ₹50,000 and each officer in default ₹1,000 a day up to ₹1 lakh, and the Registrar can strike the company off."
+    ],
+    [
+      "How do I close a private limited company I no longer use?",
+      "If it has no liabilities, it can apply to the Registrar for strike-off in form STK-2 after filing pending returns. We handle closures too."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "GST registration",
+      "text": "GSTIN for your new company",
+      "href": "gst-registration-improved.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for audit and ROC filings",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "LLP registration",
+      "text": "Lighter yearly compliance for partners",
+      "href": "llp-registration.html"
+    },
+    {
+      "title": "One person company",
+      "text": "Limited liability for a solo founder",
+      "href": "opc-registration.html"
+    },
+    {
+      "title": "Udyam registration",
+      "text": "MSME registration for small businesses",
+      "href": "udyam-registration.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "INC-20A: commencement of business explained",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Annual ROC filings: AOC-4 and MGT-7 due dates",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "How to convert a partnership firm into a company",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Board meetings for small companies: the rules",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "How to close a company with STK-2",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Company registration in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Company registration in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Private limited company registration fees in Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "Company registration documents list",
+      "href": "#"
+    },
+    {
+      "title": "One Person Company registration",
+      "href": "#"
+    },
+    {
+      "title": "LLP registration in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "How to check company name availability",
+      "href": "#"
+    },
+    {
+      "title": "DIN and DSC for directors",
+      "href": "#"
+    },
+    {
+      "title": "Convert a proprietorship to private limited",
+      "href": "#"
+    },
+    {
+      "title": "INC-20A filing",
+      "href": "#"
+    },
+    {
+      "title": "Annual compliance for private limited companies",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start your company registration today.",
+    "text": "Tell us a little about your plans. Our Ranchi company law team calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your company registration",
+    "sub": "Your name and number. Our Ranchi company law team calls you within one working day.",
+    "business_types": [
+      [
+        "new",
+        "New business"
+      ],
+      [
+        "proprietor",
+        "Existing proprietorship"
+      ],
+      [
+        "partnership",
+        "Existing partnership or LLP"
+      ],
+      [
+        "other",
+        "Other"
+      ]
+    ],
+    "service_options": [
+      "Private limited company registration",
+      "Registration + first-year compliance",
+      "Help choosing a structure",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Government fees at cost",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about company registration",
+    "sub": "Answers about registering a private limited company. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      3,
+      4
+    ]
+  }
+}
