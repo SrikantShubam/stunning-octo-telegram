@@ -137,9 +137,20 @@
     // Autoplay on every screen size. Pausing only happens while a real mouse
     // hovers or the keyboard is inside the hero, so taps never stop it.
     var canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+    // The green line under the header fills while a slide shows, and starts again when the next one comes in.
+    var bar = reduceMotion ? null : document.querySelector(".site-header");
+    if (bar) { bar.classList.add("hero-progress"); bar.style.setProperty("--hero-delay", DELAY + "ms"); }
+    var pause = function () { clearInterval(timer); if (bar) bar.classList.add("is-paused"); };
     var restart = function () {
       clearInterval(timer);
-      timer = setInterval(function () { show(current + 1); }, DELAY);
+      timer = setInterval(function () { show(current + 1); runBar(); }, DELAY);
+      runBar();
+    };
+    var runBar = function () {
+      if (!bar) return;
+      bar.classList.remove("is-running", "is-paused");
+      void bar.offsetWidth;
+      bar.classList.add("is-running");
     };
 
     tabs.forEach(function (t) {
@@ -153,11 +164,11 @@
       if (e.key === "ArrowLeft") { show(current - 1); tabs[current].focus(); restart(); }
     });
     if (canHover) {
-      hero.addEventListener("mouseenter", function () { clearInterval(timer); });
+      hero.addEventListener("mouseenter", pause);
       hero.addEventListener("mouseleave", restart);
     }
     hero.addEventListener("focusin", function (e) {
-      if (e.target.matches(":focus-visible")) clearInterval(timer);
+      if (e.target.matches(":focus-visible")) pause();
     });
     hero.addEventListener("focusout", function (e) {
       if (!hero.contains(e.relatedTarget)) restart();

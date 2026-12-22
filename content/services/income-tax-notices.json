@@ -1,0 +1,848 @@
+{
+  "slug": "income-tax-notices",
+  "service": "Income tax notices",
+  "category": {
+    "name": "Taxation",
+    "href": "../index.html#division-taxation",
+    "url": "https://mmdai.in/taxation/"
+  },
+  "seo": {
+    "title": "Income Tax Notice Reply Consultant | Ranchi, India | MMDAI",
+    "description": "Got an income tax notice? We read it, prepare the reply and file it online on the portal. India-wide service from MMDAI's Ranchi office. Free first check.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Get my notice checked",
+  "team": "our tax team",
+  "price": {
+    "fee": "₹2,999",
+    "suffix": "+ GST per notice",
+    "summary": "Intimation, defective return and mismatch notices · Scrutiny and reassessment quoted after we read them"
+  },
+  "hero": {
+    "title": "Income tax notice reply",
+    "title_muted": "from Ranchi, for all India.",
+    "promise": "Send us the notice. We read it, tell you what it means in plain words, collect the papers, prepare the reply and file it on the income-tax portal before the reply date.",
+    "facts": [
+      [
+        "Our fee",
+        "₹2,999 <small>+ GST per notice, for intimation, defective and mismatch notices</small>"
+      ],
+      [
+        "First check",
+        "Free, on a call or WhatsApp"
+      ],
+      [
+        "Scrutiny and reassessment",
+        "Quoted after we read the notice"
+      ],
+      [
+        "You will need",
+        "The notice, your PAN, portal login, the return and proofs it asks about"
+      ]
+    ],
+    "urgency": "Every notice has a <strong>reply date printed on it</strong>. Do not wait for the last day. Send it to us as soon as you see it, and we will tell you if it is genuine."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "Income tax notices handled"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[CA name]",
+        "reviews every reply, ICAI no. [000000]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 2 questions",
+    "title": "How serious is your notice?",
+    "intro": "Two quick questions. See what usually happens next. This is general guidance, not a reply.",
+    "open_label": "Check in 2 taps",
+    "questions": [
+      {
+        "name": "kind",
+        "legend": "1. What does the notice say?",
+        "options": [
+          [
+            "intimation",
+            "Return processed: a refund, a demand or an adjustment (intimation under 143(1))"
+          ],
+          [
+            "defective",
+            "Return defective, or an error or missing information to fix"
+          ],
+          [
+            "mismatch",
+            "Income or tax in AIS or Form 26AS does not match my return"
+          ],
+          [
+            "scrutiny",
+            "Return selected for scrutiny, or asking for documents"
+          ],
+          [
+            "reassess",
+            "Income escaped tax in an earlier year (reassessment)"
+          ]
+        ]
+      },
+      {
+        "name": "date",
+        "legend": "2. What about the reply date on the notice?",
+        "options": [
+          [
+            "open",
+            "It has not passed yet"
+          ],
+          [
+            "passed",
+            "It has passed"
+          ],
+          [
+            "unsure",
+            "I cannot find a date"
+          ]
+        ],
+        "summary_prefix": "reply date"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "date": [
+            "passed"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Act today.",
+        "text": "A missed reply date does not always end the matter. Many notices can still be answered, and some allow a fresh chance. Send us the notice now and we tell you your options."
+      },
+      {
+        "when": {
+          "kind": [
+            "scrutiny"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Prepare a full reply with papers.",
+        "text": "A scrutiny notice asks for documents and explanations through the faceless system. A short, wrong reply can lead to an addition to your income. We prepare the reply and the document set with you."
+      },
+      {
+        "when": {
+          "kind": [
+            "reassess"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Treat this as urgent and get it read.",
+        "text": "A reassessment notice says the department believes income escaped tax in an earlier year. The first reply decides how the case goes. We read the reasons given and prepare the response."
+      },
+      {
+        "when": {
+          "kind": [
+            "defective"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Fix it within the time allowed.",
+        "text": "A defective return notice gives a short time to correct the error. If you miss it, the return can be treated as not filed. We find the error and file the corrected return."
+      },
+      {
+        "when": {
+          "kind": [
+            "mismatch"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Usually a matching job.",
+        "text": "We compare your return with AIS and the tax statement, then either explain the difference or file a revised or updated return. The reply depends on which side is wrong."
+      },
+      {
+        "when": {},
+        "result": "maybe",
+        "verdict": "Often routine, but read it closely.",
+        "text": "An intimation shows the result of processing. If you agree, you pay any demand or wait for the refund. If you do not agree, you can ask for rectification or file an appeal. We check the figures with you."
+      }
+    ],
+    "yes_button": "Get my notice checked",
+    "other_button": "Get a free check",
+    "wait": "Answer both to see what usually happens next.",
+    "note": "General guidance based on the Income-tax Act, 2025 and the older Act for earlier years. It is not tax advice. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "How to read and reply to an income tax notice, step by step",
+    "hook": "Full walkthrough",
+    "length": "12:40",
+    "image": "intro-image.webp",
+    "heading": "Watch how a notice is read,",
+    "heading_muted": "checked and answered.",
+    "kicker": "MMDAI tax team · Tutorial",
+    "cta_lead": "Rather not reply yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "Is the notice genuine? Checking the DIN"
+      ],
+      [
+        "1:30",
+        "Finding the notice on the e-filing portal"
+      ],
+      [
+        "3:10",
+        "Reading the section, the year and the reply date"
+      ],
+      [
+        "5:20",
+        "Collecting the documents it asks for"
+      ],
+      [
+        "8:00",
+        "Writing and uploading the reply"
+      ],
+      [
+        "10:45",
+        "Tracking the case after you reply"
+      ]
+    ],
+    "ladder_text": "Every step of replying to an income tax notice, from checking it to the final order."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents for your notice",
+    "group_label": "Notice type",
+    "groups": [
+      {
+        "key": "all",
+        "label": "For every notice",
+        "items": [
+          "The notice or intimation, as a PDF or a clear photo",
+          "PAN and e-filing portal login, or we help you reset it",
+          "The return you filed and its acknowledgement",
+          "Form 26AS or the new tax statement, and your AIS",
+          "Aadhaar-linked mobile or digital signature for e-verification"
+        ]
+      },
+      {
+        "key": "intimation",
+        "label": "Intimation or defective return",
+        "items": [
+          "The intimation or the defect notice",
+          "Computation of income and tax paid challans",
+          "Form 16, interest certificates and TDS details",
+          "Proofs for any deduction that was disallowed",
+          "Bank account details, if the refund failed"
+        ]
+      },
+      {
+        "key": "mismatch",
+        "label": "Mismatch or scrutiny",
+        "items": [
+          "Bank statements for the year",
+          "Invoices, sale and purchase records, books of account",
+          "Capital gains statements, sale and purchase deeds",
+          "Loan, gift or cash deposit proofs, if asked",
+          "Any earlier notice and your earlier replies"
+        ]
+      },
+      {
+        "key": "reassess",
+        "label": "Reassessment",
+        "items": [
+          "The notice and the reasons recorded, if supplied",
+          "The return and papers for the year named",
+          "Proof of the transaction the notice is about",
+          "Any information received from the department",
+          "Power of attorney, so we can act for you"
+        ]
+      }
+    ],
+    "foot": "An Excel sheet or photos on WhatsApp are enough. Nothing to courier."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Free first check",
+        "Send the notice. We tell you what kind it is, the reply date and whether it looks genuine."
+      ],
+      [
+        "Share the papers",
+        "Send what the notice asks for, on WhatsApp or email."
+      ],
+      [
+        "We prepare the reply",
+        "We match your return to the records and write the reply, with proofs attached."
+      ],
+      [
+        "You approve, we file",
+        "You read the reply. We upload it on the portal and send you the receipt."
+      ],
+      [
+        "We follow up",
+        "We track the case, answer further questions and explain the final order."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We read it, answer it and follow it up.",
+    "heading_muted": "You send the papers once.",
+    "rows": [
+      [
+        "Notice check",
+        "We confirm the notice is on the portal, which year and section it covers, and the reply date."
+      ],
+      [
+        "Reply and proofs",
+        "We prepare the reply in simple language and attach the proofs the officer needs."
+      ],
+      [
+        "Filing on the portal",
+        "We upload the reply, revised return or rectification request before the date and share the receipt."
+      ],
+      [
+        "Follow-up",
+        "We watch the case, handle questions on the portal and explain the order when it comes."
+      ]
+    ],
+    "not_included": [
+      "Any tax, interest or fee the order asks you to pay",
+      "Appeals and hearings in person (quoted separately)",
+      "Scrutiny and reassessment replies, which are quoted after we read the notice",
+      "Notices that are not from the income-tax department"
+    ],
+    "figures": [
+      [
+        "Date",
+        "printed on the notice, the reply date to meet"
+      ],
+      [
+        "DIN",
+        "number that shows a notice is genuine"
+      ],
+      [
+        "Portal",
+        "where most notices are sent and answered"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "Fees are shown before we start.",
+    "items": [
+      {
+        "name": "Simple notice",
+        "price": "₹2,999",
+        "suffix": "+ GST",
+        "items": [
+          "Intimation, defective return or mismatch notice",
+          "One reply, filed on the portal",
+          "Revised or updated return, if needed",
+          "Replies to up to two follow-up questions"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Scrutiny or reassessment",
+        "price": "On quote",
+        "suffix": "after we read the notice",
+        "items": [
+          "Full reply with a document set",
+          "Replies to every question in the case",
+          "Support through the case on the portal",
+          "Fixed fee shown before we start"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Notice plus return filing",
+        "price": "[₹____]",
+        "suffix": "+ GST",
+        "items": [
+          "Reply to the notice",
+          "Return for the year filed by us",
+          "Records checked against AIS",
+          "Ask us for a quote"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "notice-60",
+      "title": "Got a tax notice?",
+      "hook": "What to do in the first hour",
+      "length": "0:55",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "genuine",
+      "title": "Is the notice genuine?",
+      "hook": "Check the DIN on the portal",
+      "length": "0:48",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "intimation",
+      "title": "Reading an intimation",
+      "hook": "Refund, demand or adjustment",
+      "length": "0:58",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "defective",
+      "title": "Defective return notice",
+      "hook": "Fix it within the time allowed",
+      "length": "0:44",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "scrutiny-reel",
+      "title": "Scrutiny, step by step",
+      "hook": "Faceless, online and on the portal",
+      "length": "1:02",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "missed-date",
+      "title": "Missed the reply date?",
+      "hook": "What you can still do",
+      "length": "0:50",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Income tax notices under the Income-tax Act, 2025: what changed from April 2026",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to check a notice is genuine with its DIN",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Reading an intimation under section 143(1)",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "AIS mismatch: how to explain or correct it",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "What happens in a faceless scrutiny case",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Reassessment notices: what the reasons recorded tell you",
+      "read_time": "6 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on reading and answering income tax notices, and the complete guide.",
+  "guide": {
+    "title": "Everything about income tax notices",
+    "intro": "The kinds of notice, how to check one, how to reply, faceless cases and what happens if you miss a date. Tap a question to open it.",
+    "reviewed": "Reviewed by [Tax lead name, qualification] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. 143(1)",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "kinds",
+        "label": "Kinds of notice"
+      },
+      {
+        "key": "reply",
+        "label": "Replying"
+      },
+      {
+        "key": "faceless",
+        "label": "Scrutiny and faceless"
+      },
+      {
+        "key": "risk",
+        "label": "Dates and risks"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-notice",
+        "label": "What is a notice?",
+        "question": "What is an income tax notice?",
+        "topic": "basics",
+        "body": "<p>An income tax notice is a letter from the income-tax department. It tells you something about your return or your tax, and often asks you to reply by a date.</p><p>Most notices are sent by email and also show on your e-filing portal. Not every notice means trouble. Many are routine messages, such as a processed return. Others ask for proof, and a few start a detailed check.</p><p class=\"inline-cta\">Not sure what yours means? <a href=\"#enquire\">Send it to us</a></p>",
+        "watch": "notice-60"
+      },
+      {
+        "id": "new-act",
+        "label": "What changed in April 2026",
+        "question": "How do notices work under the Income-tax Act, 2025?",
+        "topic": "basics",
+        "body": "<p>The Income-tax Act, 2025 replaced the Income-tax Act, 1961 from 1 April 2026. Section numbers are new, but the kinds of notice are much the same.</p><ul class=\"g-list\"><li>Notices and assessments for years up to 2025-26 continue under the 1961 Act, even if they arrive after April 2026. You will still see section numbers such as 143(1) and 148 on them.</li><li>Returns for income earned from 1 April 2026 fall under the new Act, as tax year 2026-27, and are filed in 2027.</li><li>The department uses a single tax year instead of a financial year and assessment year.</li></ul><p>We match your notice to the law that applies to that year.</p>",
+        "watch": null
+      },
+      {
+        "id": "genuine",
+        "label": "Is it genuine?",
+        "question": "How do I know a tax notice is genuine?",
+        "topic": "basics",
+        "body": "<p>Fake notices are common. Check these before you reply or pay anything.</p><ol class=\"g-steps\"><li>Look for a Document Identification Number, the DIN, on the notice.</li><li>Log in to the e-filing portal and look under pending actions or e-Proceedings. A genuine notice appears there.</li><li>The department does not ask you to pay to a personal account or to click a link in an email.</li><li>Do not share your OTP or portal password with anyone, including us. We ask you to share the notice, not your password.</li></ol><p>If you are not sure, send us the notice and we check it with you.</p>",
+        "watch": "genuine"
+      },
+      {
+        "id": "kinds",
+        "label": "Kinds of notice",
+        "question": "What are the common kinds of income tax notice?",
+        "topic": "kinds",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Notice (1961 Act)</th><th scope=\"col\">What it means</th><th scope=\"col\">Usual action</th></tr></thead><tbody><tr><td>Intimation under 143(1)</td><td>Your return was processed. It shows a refund, a demand or an adjustment.</td><td>Check the figures, pay or wait for the refund</td></tr><tr><td>Defective return, 139(9)</td><td>Something is wrong or missing, such as the wrong form.</td><td>Correct it within the time allowed</td></tr><tr><td>Rectification, 154</td><td>You or the department asks to fix a mistake in an order.</td><td>Apply online with proofs</td></tr><tr><td>Scrutiny, 143(2)</td><td>Your return is picked for a detailed check.</td><td>Reply with documents</td></tr><tr><td>Reassessment, 148A and 148</td><td>The department thinks income escaped tax in an earlier year.</td><td>Reply to the reasons, then the notice</td></tr><tr><td>Adjustment, 245</td><td>The department plans to set off a refund against an old demand.</td><td>Agree or dispute online</td></tr></tbody></table></div><p>Under the 2025 Act the section numbers change. The notice states the section, and we explain it in plain words.</p>",
+        "watch": "intimation"
+      },
+      {
+        "id": "intimation",
+        "label": "Intimation under 143(1)",
+        "question": "What is an intimation under section 143(1)?",
+        "topic": "kinds",
+        "body": "<p>After you file and verify your return, the department processes it with a computer. The result comes to you as an intimation. It compares your return with the department's records and shows the tax, any refund and any demand.</p><ul class=\"g-list\"><li>If the figures match, you do nothing, and the refund comes to your bank account.</li><li>If there is a demand, you can pay it, ask for correction, or file an appeal.</li><li>If you do not agree with an adjustment, reply to the proposal online before the date it gives.</li></ul><p class=\"key-fact\"><strong>Key fact:</strong> an intimation is not a scrutiny notice. It is the usual result of filing, but a demand in it is still real and carries interest.</p>",
+        "watch": "intimation"
+      },
+      {
+        "id": "defective",
+        "label": "Defective return",
+        "question": "What is a defective return notice?",
+        "topic": "kinds",
+        "body": "<p>The department can call a return defective if something needed is missing, for example the wrong form, no balance sheet, or tax not paid in full before filing. It sends a notice under section 139(9) of the old Act. The notice gives you 15 days, which can be extended, to fix the defect.</p><p>If you do not fix it in time, the return can be treated as invalid, as if it was never filed. You may then face a late fee and interest for a late return.</p>",
+        "watch": "defective"
+      },
+      {
+        "id": "mismatch",
+        "label": "AIS and tax statement mismatch",
+        "question": "What if my return does not match AIS or Form 26AS?",
+        "topic": "kinds",
+        "body": "<p>The department matches your return to what others report about you: your employer, banks, buyers and sellers of shares or property. These records show in your Annual Information Statement, the AIS, and in the tax statement, Form 26AS, which Form 168 replaces under the new Act.</p><p>When your return is lower than the records, you can get an intimation or a notice. The reply is one of two things.</p><ul class=\"g-list\"><li>The record is wrong or does not belong to you. You give feedback on the AIS and explain with proof.</li><li>The record is right and your return missed it. You file a revised or updated return and pay the extra tax.</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "scrutiny",
+        "label": "Scrutiny notices",
+        "question": "What is a scrutiny notice, and what happens in it?",
+        "topic": "faceless",
+        "body": "<p>A scrutiny notice says your return has been picked for a detailed check. The main notice is under section 143(2) of the old Act. After it, you get a questionnaire asking for documents.</p><ol class=\"g-steps\"><li>You get the notice on the portal and by email.</li><li>You upload your reply, with proofs, by the date asked. Extra time can be requested.</li><li>The officer may ask more questions, and may send a show cause notice if an addition is planned.</li><li>The case ends with an order, with the tax and any penalty.</li></ol><p>A short or careless reply can lead to additions to income. Proper books and proofs make the reply stronger.</p>",
+        "watch": "scrutiny-reel"
+      },
+      {
+        "id": "faceless",
+        "label": "Faceless system",
+        "question": "What does faceless mean?",
+        "topic": "faceless",
+        "body": "<p>Most scrutiny and many reassessment cases are faceless. You do not meet the officer. Notices, replies and orders all move on the e-filing portal, under e-Proceedings, through a central system that assigns the case.</p><p>This means every reply must be in writing and uploaded on time. We handle the upload and track the case.</p>",
+        "watch": null
+      },
+      {
+        "id": "reassess",
+        "label": "Reassessment",
+        "question": "What is a reassessment notice?",
+        "topic": "faceless",
+        "body": "<p>Reassessment means the department reopens an earlier year because it believes income escaped tax. Under the 1961 Act, the steps are a notice under section 148A, a chance to reply with your reasons, a decision, and then a notice under section 148.</p><p>The reply must deal with the reasons given, not with the whole year. Time limits for reopening a year depend on the size of income that escaped. We check the limits for your year when we read the notice.</p><p class=\"inline-cta\">Got a reassessment notice? <a href=\"#enquire\">Send it today</a></p>",
+        "watch": null
+      },
+      {
+        "id": "how-reply",
+        "label": "How to reply",
+        "question": "How do I reply to an income tax notice?",
+        "topic": "reply",
+        "body": "<ol class=\"g-steps\"><li>Log in to the e-filing portal and open the notice under pending actions.</li><li>Read the section, year and reply date. Note what is asked.</li><li>Gather the documents that answer each point.</li><li>Write a reply that answers the questions asked, point by point.</li><li>Upload the reply and attachments, and e-verify if the portal asks.</li><li>Keep the acknowledgement and watch for follow-up.</li></ol><p>For simple notices, you can do this yourself. For scrutiny and reassessment, a wrong reply is hard to undo.</p>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "rectify",
+        "label": "Rectification",
+        "question": "What is a rectification request?",
+        "topic": "reply",
+        "body": "<p>If an intimation or order has a clear mistake, such as a payment not counted or a wrong figure, you can ask for rectification. Under the 1961 Act this is section 154. You file it on the portal with proof of the mistake.</p><p>This is the fix for errors on the face of the record. It is not for arguing a different view of the law. For that, an appeal is the way.</p>",
+        "watch": null
+      },
+      {
+        "id": "revised",
+        "label": "Revised and updated returns",
+        "question": "Can I file a revised or updated return after a notice?",
+        "topic": "reply",
+        "body": "<p>Often yes. A revised return fixes errors in a return you filed. An updated return, under section 139(8A) of the old Act, lets you declare income you missed, with extra tax. Whether either is open to you depends on the year, the type of notice and the time left.</p><p>If a scrutiny notice has already been issued, the choices are narrower. We check this before you file anything.</p>",
+        "watch": null
+      },
+      {
+        "id": "demand",
+        "label": "Tax demand",
+        "question": "What if the notice shows a tax demand?",
+        "topic": "reply",
+        "body": "<p>If you agree with the demand, pay it online using e-Pay Tax and keep the challan. If you do not agree, reply on the portal under outstanding demand, with your reason: already paid, rectification needed, or disputed.</p><p>You can also file an appeal against the order. A demand can lead to refunds being set off against it, so do not leave it open.</p>",
+        "watch": null
+      },
+      {
+        "id": "missed",
+        "label": "Missed the date",
+        "question": "What if I miss the reply date?",
+        "topic": "risk",
+        "body": "<p>Reply dates matter. If you do not reply, the officer can decide the case on what the department has. This often means an addition to income and a larger demand, and possibly a penalty.</p><p>Do not give up if the date has passed. You may be able to reply late, ask for time, file for rectification or appeal. Act the day you find the notice.</p>",
+        "watch": "missed-date"
+      },
+      {
+        "id": "interest-penalty",
+        "label": "Interest and penalty",
+        "question": "What interest and penalty can follow a notice?",
+        "topic": "risk",
+        "body": "<ul class=\"g-list\"><li><strong>Interest</strong> on unpaid tax runs every month or part of a month until you pay.</li><li><strong>Late filing fee</strong> applies if the return was filed late or treated as invalid, under section 234F of the old Act or section 428 of the 2025 Act.</li><li><strong>Penalty</strong> can be added in scrutiny or reassessment for under-reporting or misreporting income. The rate depends on the facts and the Act that applies to the year.</li></ul><p>We do not guess amounts. We work out the exact figures from your notice and your records.</p>",
+        "watch": null
+      },
+      {
+        "id": "limits",
+        "label": "Time limits",
+        "question": "How long does the department have to send a notice?",
+        "topic": "risk",
+        "body": "<p>The department can send notices only within time limits, which depend on the type of notice and the year. A scrutiny notice has a limit counted from the year the return was filed. A reassessment notice has longer limits, which depend on the amount of income that escaped.</p><p>A notice sent after the limit can be challenged. We check the date on your notice against the limit for your year.</p>",
+        "watch": null
+      },
+      {
+        "id": "diy",
+        "label": "Can I do it myself?",
+        "question": "Can I reply to a notice myself?",
+        "topic": "reply",
+        "body": "<p>Yes, for a simple intimation or a defective return notice you can. The portal guides you step by step.</p><p>For mismatch, scrutiny and reassessment, getting help usually pays. The reply becomes part of the record. A weak or contradictory reply can be used against you later.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for income tax notices?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>Notice read first.</strong> We tell you the kind, year, section and reply date before we quote.</li><li><strong>Plain-language reply.</strong> We explain what we file and why.</li><li><strong>Records matched.</strong> We check your return against AIS and the tax statement.</li><li><strong>One person to call.</strong> Our office is on Argora-Kathal More Road, Ranchi, and we reply for clients across India.</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Notice checklist",
+        "question": "Checklist when a notice arrives",
+        "topic": "reply",
+        "body": "<ul class=\"g-list\"><li>Notice saved as PDF, with the DIN noted</li><li>Reply date written down</li><li>Portal login working</li><li>Return and acknowledgement for the year</li><li>AIS and tax statement downloaded</li><li>Proofs for the points raised</li><li>Any earlier notice or reply for the same year</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "What should I do first when I get an income tax notice?",
+      "Check the DIN and the portal, note the reply date and send the notice to us. Do not ignore it, and do not pay anyone who asks for money outside the portal."
+    ],
+    [
+      "Is an intimation under 143(1) a notice for scrutiny?",
+      "No. It shows the result of processing your return. It can show a refund, a demand or an adjustment. Check the figures and reply if you disagree."
+    ],
+    [
+      "Can you reply to a notice from another city?",
+      "Yes. We work online for clients across India from our Ranchi office. You share the notice and papers by WhatsApp or email."
+    ],
+    [
+      "I got a notice about a mismatch with AIS. What now?",
+      "We compare your return with AIS and the tax statement, then either explain the difference or file a revised return. Which one depends on whether the record is right."
+    ],
+    [
+      "Do the old section numbers still apply?",
+      "For years up to 2025-26, yes. The 2025 Act applies from 1 April 2026, with new section numbers. Your notice states the section."
+    ],
+    [
+      "What if I missed the reply date?",
+      "Send the notice to us at once. Some notices can still be answered late, and other routes such as rectification or appeal may remain open."
+    ],
+    [
+      "Will I have to go to an income tax office?",
+      "Usually not. Most cases are faceless and online. We upload replies on the portal for you."
+    ],
+    [
+      "How much does it cost to reply to a notice?",
+      "Intimation, defective return and mismatch notices start at ₹2,999 plus GST. Scrutiny and reassessment are quoted after we read the notice."
+    ],
+    [
+      "Can you guarantee the notice will be dropped?",
+      "No. We cannot promise an outcome. We prepare a correct, complete reply and file it on time."
+    ],
+    [
+      "How do I know a notice is not fake?",
+      "A genuine notice has a DIN and shows on your e-filing portal. The department does not ask for payment to a personal account."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "TDS return filing",
+      "text": "Quarterly TDS returns and certificates",
+      "href": "tds-return-filing.html"
+    },
+    {
+      "title": "TDS and TCS corrections",
+      "text": "Fix PAN, challan and TRACES defaults",
+      "href": "tds-tcs-corrections.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Books ready for scrutiny and ITR",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Monthly and quarterly returns, filed on time",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "Udyam registration",
+      "text": "MSME registration for small businesses",
+      "href": "udyam-registration.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "How to check a notice is genuine",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "Old and new section numbers for notices",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Reading your AIS and tax statement",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "How to reply to a 143(1) intimation",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Preparing for a scrutiny reply",
+      "meta": "7 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Income tax notice reply in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Income tax notice consultant in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Income tax notice reply in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Intimation under 143(1) explained",
+      "href": "#"
+    },
+    {
+      "title": "Defective return notice 139(9)",
+      "href": "#"
+    },
+    {
+      "title": "Notice under section 143(2) reply",
+      "href": "#"
+    },
+    {
+      "title": "Income tax scrutiny notice help",
+      "href": "#"
+    },
+    {
+      "title": "Reassessment notice 148 reply",
+      "href": "#"
+    },
+    {
+      "title": "AIS mismatch notice",
+      "href": "#"
+    },
+    {
+      "title": "Faceless assessment reply",
+      "href": "#"
+    },
+    {
+      "title": "Income tax notice missed reply date",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Got an income tax notice? Send it to us.",
+    "text": "Tell us a little about your notice. Our Ranchi tax team calls you back within one working day."
+  },
+  "form": {
+    "title": "Get your notice checked",
+    "sub": "Your name and number. Our Ranchi tax team calls you within one working day.",
+    "business_types": [
+      [
+        "proprietor",
+        "Proprietor"
+      ],
+      [
+        "partnership",
+        "Partnership"
+      ],
+      [
+        "llp",
+        "LLP"
+      ],
+      [
+        "company",
+        "Company"
+      ],
+      [
+        "other",
+        "Trust or other"
+      ]
+    ],
+    "service_options": [
+      "Intimation or defective return notice",
+      "Mismatch notice (AIS or 26AS)",
+      "Scrutiny or reassessment notice",
+      "Missed reply date",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Notice read before we quote",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your notice and tax records, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about notices",
+    "sub": "Answers about income tax notices. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      3,
+      5
+    ]
+  }
+}

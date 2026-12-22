@@ -1,0 +1,34 @@
+/* Thank-you and 404 pages (tools/build_misc.py) */
+.ms-hero { padding-block: clamp(48px, 7vw, 104px) clamp(32px, 4vw, 56px); }
+.ms-hero h1 { margin: 0; max-width: 18ch; font-size: clamp(38px, 5.2vw, 72px); font-weight: 500; letter-spacing: -.035em; line-height: 1.03; }
+.ms-tick { display: grid; place-items: center; width: 64px; height: 64px; margin-bottom: 28px; border-radius: 50%; background: var(--green); animation: ms-pop .5s var(--ease) both; }
+.ms-tick svg { width: 30px; height: 30px; fill: none; stroke: #fff; stroke-width: 2.4; stroke-dasharray: 24; stroke-dashoffset: 24; animation: ms-draw .5s .3s var(--ease) forwards; }
+@keyframes ms-pop { from { transform: scale(.6); opacity: 0; } }
+@keyframes ms-draw { to { stroke-dashoffset: 0; } }
+.ms-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); align-items: start; padding-block: clamp(28px, 4vw, 48px); border-top: 1px solid var(--line); }
+.ms-steps { display: grid; gap: 22px; margin: 0; padding: 0; list-style: none; }
+.ms-steps li { display: flex; gap: 18px; }
+.ms-steps span { flex: none; font: 500 14px var(--mono); color: var(--green-dark); padding-top: 4px; }
+.ms-steps strong { font-size: 20px; font-weight: 500; }
+.ms-steps p { margin: 4px 0 0; color: var(--muted-dark); line-height: 1.55; }
+.ms-card { display: grid; gap: 14px; justify-items: start; padding: 28px; border-radius: var(--radius-md); background: var(--charcoal); color: rgba(255,255,255,.75); }
+.ms-card .dv-label { margin: 0; color: #7fe3bd; }
+.ms-card p { margin: 0; }
+.ms-card-foot { font-size: 14px; }
+.ms-card-foot a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.ms-links { padding-block: 0 var(--section); }
+.ms-links div { display: flex; flex-wrap: wrap; gap: 10px; }
+.ms-links a, .ms-pop a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 999px; font-size: 15px; }
+.ms-links a:hover, .ms-pop a:hover { border-color: var(--ink); }
+.ms-links .arrow, .ms-pop .arrow { width: 11px; height: 11px; fill: none; stroke: currentColor; stroke-width: 2; }
+
+.ms-404 { position: relative; }
+.ms-code { margin: 0 0 8px; font: 500 clamp(96px, 16vw, 220px)/.9 var(--font); letter-spacing: -.06em; color: transparent; -webkit-text-stroke: 1.5px var(--green); }
+.ms-grid-404 { padding-bottom: var(--section); }
+.ms-pop { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.ms-divs { display: grid; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.ms-divs a { display: grid; gap: 2px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.ms-divs strong { font-weight: 500; }
+.ms-divs span { font-size: 14px; color: var(--muted-dark); }
+.ms-divs a:hover strong { color: var(--green-dark); }
+@media (max-width: 960px) { .ms-grid { grid-template-columns: minmax(0, 1fr); } }

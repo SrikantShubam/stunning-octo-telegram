@@ -468,7 +468,7 @@ address { font-style: normal; }
 .footer-bottom { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; border-top: 1.5px solid #8a8a8a; padding-top: 50px; }
 .copyright { font-size: 18px; font-weight: 600; }
 .legal-ids { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 20px; font-size: 15px; }
-.legal-links { display: flex; gap: 60px; }
+.legal-links { display: flex; flex-wrap: wrap; gap: 10px 32px; }
 .site-footer ul.legal-links li { font-size: 15px; }
 .legal-links a { text-decoration: underline; text-underline-offset: 3px; }
 .legal-links a:hover { color: var(--green); }
@@ -577,7 +577,7 @@ address { font-style: normal; }
   .footer-grid { grid-template-columns: 1fr; }
   .footer-brand .footer-follow { margin-top: 40px; }
   .footer-grid ul:not(.socials) li, .site-footer address, .footer-brand p { font-size: 19px; }
-  .legal-links { gap: 28px; }
+  .legal-links { gap: 10px 24px; }
 }
 
 /* =========================================================
@@ -749,3 +749,10 @@ address { font-style: normal; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
   .trusted-track { animation: none !important; }
 }
+
+/* Home: the header's green line doubles as the hero slide timer (js/main.js) */
+.site-header.hero-progress { border-bottom-color: rgba(11, 173, 119, .22); }
+.site-header.hero-progress::after { content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 4px; background: var(--green); transform: scaleX(0); transform-origin: left; }
+.site-header.hero-progress.is-running::after { animation: hero-progress var(--hero-delay, 7s) linear forwards; }
+.site-header.hero-progress.is-paused::after { animation-play-state: paused; }
+@keyframes hero-progress { to { transform: scaleX(1); } }

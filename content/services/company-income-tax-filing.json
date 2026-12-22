@@ -1,0 +1,753 @@
+{
+  "slug": "company-income-tax-filing",
+  "service": "Company income tax filing",
+  "category": {
+    "name": "Taxation",
+    "href": "../index.html#division-taxation",
+    "url": "https://mmdai.in/taxation/"
+  },
+  "seo": {
+    "title": "Company Income Tax Return (ITR-6) Filing | MMDAI",
+    "description": "Company income tax return filing in India: ITR-6, tax audit, MAT, concessional 22% regime and transfer pricing check. MMDAI's Ranchi tax office.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "File my company's ITR",
+  "team": "our tax team",
+  "price": {
+    "fee": "₹9,999",
+    "suffix": "+ GST",
+    "summary": "Late fee ₹5,000 if filed after the due date (a company's income is usually above ₹5 lakh) · filed in 5–7 working days"
+  },
+  "hero": {
+    "title": "Company income tax filing",
+    "title_muted": "in Ranchi, done for you.",
+    "promise": "We prepare your company's ITR-6, check if tax audit and transfer pricing apply, compare the concessional 22% regime with the normal one, work out MAT, and file with your digital signature.",
+    "facts": [
+      [
+        "Our fee",
+        "From ₹9,999 <small>+ GST</small>"
+      ],
+      [
+        "Government fee",
+        "Nil if filed by the due date. After it: ₹5,000 late fee, or ₹1,000 if income is up to ₹5 lakh"
+      ],
+      [
+        "Time to file",
+        "5–7 working days after accounts are final"
+      ],
+      [
+        "You will need",
+        "Audited financial statements, trial balance, TDS data, digital signature of a director"
+      ]
+    ],
+    "urgency": "Company return for FY 2025-26 not filed? The due date has passed, but a belated return can be filed until <strong>31 December 2026</strong> with a late fee and interest. Business losses cannot be carried forward from a late return. For other taxpayers, see our general <a href=\"income-tax-return-filing.html\">income tax return filing</a> page."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "company returns filed"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[CA name]",
+        "signs tax audit reports, ICAI no. [000000]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "What does your company's return need?",
+    "intro": "Three quick questions about your company. See what usually applies besides ITR-6.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "turnover",
+        "legend": "1. Turnover of the company in the year",
+        "options": [
+          [
+            "u1",
+            "Under ₹1 crore"
+          ],
+          [
+            "1-10",
+            "₹1 crore to ₹10 crore"
+          ],
+          [
+            "o10",
+            "Over ₹10 crore"
+          ]
+        ]
+      },
+      {
+        "name": "rpt",
+        "legend": "2. Any dealings with foreign group companies or related parties?",
+        "options": [
+          [
+            "foreign",
+            "Yes, with foreign related parties"
+          ],
+          [
+            "domestic",
+            "Yes, with Indian related parties only"
+          ],
+          [
+            "none",
+            "None"
+          ]
+        ]
+      },
+      {
+        "name": "profit",
+        "legend": "3. Did the company make a profit?",
+        "options": [
+          [
+            "profit",
+            "Yes"
+          ],
+          [
+            "loss",
+            "No, a loss"
+          ]
+        ],
+        "summary_prefix": "result"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "rpt": [
+            "foreign"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Transfer pricing applies. Plan for Form 3CEB.",
+        "text": "International transactions with related parties need an accountant's report in Form 3CEB, with arm's length documentation, filed before the return. Penalties for missing it are heavy, so start early."
+      },
+      {
+        "when": {
+          "turnover": [
+            "o10"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Tax audit applies. Plan for the audit and MAT.",
+        "text": "A company with this turnover is audited under the Companies Act, and the tax audit report is filed with the return. Compare the 22% regime with the normal one, and check MAT if you stay on the normal one."
+      },
+      {
+        "when": {
+          "profit": [
+            "loss"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "File on time to keep the loss.",
+        "text": "A company must file ITR-6 even with a loss. The loss can be carried forward for eight years only if the return is filed by the due date. Losses also affect the choice of regime and MAT credit."
+      },
+      {
+        "when": {
+          "rpt": [
+            "domestic"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Check specified domestic transactions.",
+        "text": "Transfers with related parties in India can fall under transfer pricing if they cross the limit set in the law. We check your related-party list against it."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "ITR-6 and the usual filings.",
+        "text": "Every company files ITR-6 yearly, with a director's digital signature. We check regime choice, TDS credit and ROC consistency before filing."
+      }
+    ],
+    "yes_button": "File my company's ITR",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies to you.",
+    "note": "General guidance based on the income tax law, not tax advice. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Filing a company's ITR-6, step by step",
+    "hook": "Full walkthrough",
+    "length": "16:30",
+    "image": "intro-image.webp",
+    "heading": "Watch a company return being filed,",
+    "heading_muted": "from trial balance to digital signature.",
+    "kicker": "MMDAI tax team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "What to keep ready: accounts, TDS data and the DSC"
+      ],
+      [
+        "2:00",
+        "Choosing the regime and filing Form 10-IC"
+      ],
+      [
+        "4:30",
+        "Tax computation: book profit, disallowances and depreciation"
+      ],
+      [
+        "8:00",
+        "Checking MAT and carried-forward losses"
+      ],
+      [
+        "11:30",
+        "Schedules, TDS credit and advance tax"
+      ],
+      [
+        "14:30",
+        "Submitting with a digital signature"
+      ]
+    ],
+    "ladder_text": "Every step of an ITR-6, from trial balance to digital signature."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents for your company's return",
+    "group_label": "Your company",
+    "groups": [
+      {
+        "key": "all",
+        "label": "Every company",
+        "items": [
+          "Certificate of incorporation, PAN and TAN of the company",
+          "Audited financial statements, or the trial balance if the audit is not finished",
+          "Bank statements and loan statements",
+          "Form 26AS and TDS certificates for income received",
+          "Advance tax and self-assessment challans",
+          "Digital signature certificate (DSC) of a director, valid and registered on the portal"
+        ]
+      },
+      {
+        "key": "audit",
+        "label": "Tax audit",
+        "items": [
+          "Everything in the every-company list",
+          "Fixed asset register with purchase dates and additions",
+          "Details of payments to MSME suppliers and the dates paid",
+          "Details of cash payments, loans and deposits taken or repaid",
+          "GST reconciliation for the year",
+          "Stock records and quantitative details"
+        ]
+      },
+      {
+        "key": "tp",
+        "label": "Transfer pricing",
+        "items": [
+          "List of related parties, in India and abroad",
+          "Agreements and invoices for each related-party transaction",
+          "Pricing basis and any benchmarking study",
+          "Loan and interest details with group companies",
+          "Foreign remittance details (Form 15CA and 15CB)"
+        ]
+      },
+      {
+        "key": "loss",
+        "label": "Loss or carry-forward",
+        "items": [
+          "Last year's return and computation",
+          "Details of unabsorbed depreciation and business losses brought forward",
+          "MAT credit statement from earlier years",
+          "Shareholding details, as changes can affect loss set-off"
+        ]
+      }
+    ],
+    "foot": "PDFs or downloads on WhatsApp or email are enough. Nothing to courier."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Free call",
+        "We ask about turnover, related parties, losses and the regime you use."
+      ],
+      [
+        "Share accounts",
+        "Send the financial statements, TDS data and bank details."
+      ],
+      [
+        "We compute and check",
+        "We prepare the computation, MAT, audit and transfer pricing checks."
+      ],
+      [
+        "You approve",
+        "Your director sees the tax, the regime comparison and the carry-forwards."
+      ],
+      [
+        "File with DSC",
+        "We file ITR-6, a director signs with the DSC, and you get the acknowledgement."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "From trial balance to acknowledgement,",
+    "heading_muted": "a director approves and signs.",
+    "rows": [
+      [
+        "ITR-6 and tax computation",
+        "We prepare the computation from your accounts, with depreciation, disallowances and schedule details, and file ITR-6."
+      ],
+      [
+        "Regime and MAT check",
+        "We compare the concessional regime under section 115BAA with the normal regime, and work out MAT and MAT credit where they apply."
+      ],
+      [
+        "Tax audit coordination",
+        "We tell you whether a tax audit applies, and coordinate the audit report with our audit partner when it does."
+      ],
+      [
+        "Transfer pricing flag",
+        "We list your related-party transactions and tell you if Form 3CEB is needed. The study itself is quoted separately."
+      ]
+    ],
+    "not_included": [
+      "The tax audit and transfer pricing study (quoted separately)",
+      "Replies to scrutiny or reassessment notices (quoted separately)",
+      "ROC annual filings (see our annual company compliance page)"
+    ],
+    "figures": [
+      [
+        "22%",
+        "base tax rate under the concessional regime in section 115BAA, plus surcharge and cess"
+      ],
+      [
+        "30 Sep",
+        "usual date for the tax audit report"
+      ],
+      [
+        "31 Oct",
+        "usual due date for a company's return"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "If you are past the due date, the late fee goes to the government.",
+    "items": [
+      {
+        "name": "Small company, no audit issues",
+        "price": "₹9,999",
+        "items": [
+          "ITR-6 with computation",
+          "Regime comparison and Form 10-IC if you choose 115BAA",
+          "TDS credit checked against Form 26AS"
+        ],
+        "recommended": true,
+        "suffix": "+ GST"
+      },
+      {
+        "name": "Operating company with tax audit",
+        "price": "₹19,999",
+        "items": [
+          "Everything in Small company",
+          "Tax audit coordination and Form 3CD data",
+          "MAT and carried-forward loss workings"
+        ],
+        "recommended": false,
+        "suffix": "+ GST"
+      },
+      {
+        "name": "Transfer pricing cases",
+        "price": "On quote",
+        "items": [
+          "Everything in Operating company",
+          "Form 3CEB and related-party documentation",
+          "Quoted after a look at your transactions"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "itr6",
+      "title": "ITR-6 in one minute",
+      "hook": "What a company files and when",
+      "length": "0:58",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "115baa",
+      "title": "The 22% company tax regime",
+      "hook": "What you gain and what you give up",
+      "length": "1:05",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "mat",
+      "title": "What is MAT?",
+      "hook": "Minimum Alternate Tax in plain words",
+      "length": "1:00",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "audit",
+      "title": "Tax audit for companies",
+      "hook": "Who signs and by when",
+      "length": "0:52",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "tp",
+      "title": "Transfer pricing basics",
+      "hook": "Related-party deals and Form 3CEB",
+      "length": "1:02",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "loss",
+      "title": "Company losses",
+      "hook": "Why the due date matters",
+      "length": "0:50",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Section 115BAA: should your company opt for 22%?",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "MAT explained with a worked example",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Tax audit for companies: Form 3CA, 3CD and dates",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Transfer pricing for small companies",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Company losses: carry-forward and change in shareholding",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Advance tax for companies: a worked example",
+      "read_time": "6 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on the 22% regime, MAT and transfer pricing, and the complete guide.",
+  "guide": {
+    "title": "Everything about company income tax filing",
+    "intro": "ITR-6, tax rates, MAT, tax audit, transfer pricing and due dates for companies. Tap a question to open it.",
+    "reviewed": "Reviewed by [Tax lead name, qualification] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. MAT",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics and forms"
+      },
+      {
+        "key": "regime",
+        "label": "Tax rates and MAT"
+      },
+      {
+        "key": "audit",
+        "label": "Audit and transfer pricing"
+      },
+      {
+        "key": "dates",
+        "label": "Due dates and late filing"
+      },
+      {
+        "key": "after",
+        "label": "Losses and notices"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "company-must-file",
+        "label": "Must a company file?",
+        "question": "Does every company have to file an income tax return?",
+        "topic": "basics",
+        "body": "<p>Yes. Every company, private or public, must file a return every year, even with no income or a loss. The form is <strong>ITR-6</strong>, filed online on the e-filing portal and verified with a director's digital signature (DSC).</p><p>This is separate from the annual filings with the Registrar of Companies. See our <a href=\"annual-company-compliance.html\">annual company compliance</a> page for those. For other taxpayers, our <a href=\"income-tax-return-filing.html\">income tax return filing</a> page covers ITR-1 to ITR-5 and ITR-7.</p>",
+        "watch": "itr6"
+      },
+      {
+        "id": "rates-regimes",
+        "label": "Tax rates",
+        "question": "What income tax rate does a company pay?",
+        "topic": "regime",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Regime</th><th scope=\"col\">Base rate</th><th scope=\"col\">Who can use it</th></tr></thead><tbody><tr><td>Section 115BAA (concessional)</td><td>22%</td><td>Any domestic company that gives up many deductions and incentives, and does not pay MAT</td></tr><tr><td>Normal regime</td><td>25% if turnover in the earlier year is within ₹400 crore, otherwise 30%</td><td>Companies that keep deductions or have large carried-forward incentives</td></tr><tr><td>Section 115BAB</td><td>15%</td><td>Only manufacturers set up before 31 March 2024 that already opted in. It is not open to new companies</td></tr></tbody></table></div><p>Surcharge and 4% cess are added on top. Under 115BAA the surcharge is a flat 10%, so the effective rate is about 25.17%. The same regimes continue under the Income-tax Act, 2025, under new section numbers.</p><p class=\"key-fact\"><strong>Key fact:</strong> the 22% regime usually pays when your company claims few deductions or has used up its incentives. We compare both on your numbers.</p>",
+        "watch": "115baa"
+      },
+      {
+        "id": "opt-115baa",
+        "label": "Opting for 115BAA",
+        "question": "How does a company opt for the 22% regime?",
+        "topic": "regime",
+        "body": "<p>File <strong>Form 10-IC</strong> on or before the due date of the return for the first year you choose it. The choice is for that year and every later year, and it cannot be undone.</p><p>You give up deductions such as 80-IA, 80-IB and the additional depreciation claim, and you cannot set off earlier losses or deductions that these claims created. MAT does not apply. Newly set up companies and companies with a deduction holiday running out should compare before choosing.</p>",
+        "watch": "115baa"
+      },
+      {
+        "id": "mat",
+        "label": "MAT",
+        "question": "What is MAT and who pays it?",
+        "topic": "regime",
+        "body": "<p>Minimum Alternate Tax (section 115JB) ensures a company that shows book profit pays at least a minimum tax. If your normal tax is lower than 15% of book profit (for FY 2025-26), you pay 15% of book profit, plus surcharge and cess.</p><ul class=\"g-list\"><li>The extra tax paid as MAT becomes a <strong>MAT credit</strong>, which can be set off against normal tax in later years</li><li>The credit can be carried forward for 15 years</li><li>Companies on the 22% regime (115BAA) do not pay MAT and cannot use earlier MAT credit</li></ul><p>The Income-tax Act, 2025 carries MAT forward under a new section number from tax year 2026-27. We confirm the rate for each year before we work it out.</p>",
+        "watch": "mat"
+      },
+      {
+        "id": "company-tax-audit",
+        "label": "Tax audit",
+        "question": "Does a company need a tax audit?",
+        "topic": "audit",
+        "body": "<p>A tax audit under section 44AB applies to a business with turnover above ₹1 crore (₹10 crore if cash receipts and cash payments are each within 5%). A company that is already audited under the Companies Act files the audit report in Form 3CA with the details in Form 3CD. Others file Form 3CB.</p><p>The report is filed on the portal by 30 September, a month before the return. A company with turnover below ₹1 crore usually has no tax audit but may still have a statutory audit under the Companies Act, depending on its type and size. The penalty for missing a required tax audit is 0.5% of turnover, up to ₹1.5 lakh.</p>",
+        "watch": "audit"
+      },
+      {
+        "id": "transfer-pricing",
+        "label": "Transfer pricing",
+        "question": "What is transfer pricing, and does it apply to my company?",
+        "topic": "audit",
+        "body": "<p>Transfer pricing rules require transactions between related parties to be priced as if between strangers (the arm's length price). They apply to international transactions with related parties, such as a foreign parent or group company, and to specified domestic transactions above the limit set in the law.</p><ul class=\"g-list\"><li>An accountant's report in <strong>Form 3CEB</strong> is filed before the return</li><li>You keep documents that support your pricing</li><li>Failure to furnish the report carries a penalty, and wrong pricing can lead to an adjustment of income</li></ul><p>If your company pays royalty, interest or fees to a foreign group company, or imports from one, tell us early. The transfer pricing study is quoted separately.</p>",
+        "watch": "tp"
+      },
+      {
+        "id": "company-due-dates",
+        "label": "Due dates",
+        "question": "What are the due dates for a company's return?",
+        "topic": "dates",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Step</th><th scope=\"col\">FY 2025-26 (filed in 2026)</th><th scope=\"col\">Tax year 2026-27 (filed in 2027)</th></tr></thead><tbody><tr><td>Tax audit report</td><td>30 September 2026</td><td>30 September 2027</td></tr><tr><td>ITR-6</td><td>31 October 2026, extended to 21 November 2026</td><td>31 October 2027</td></tr><tr><td>Belated return</td><td>31 December 2026</td><td>31 December 2027</td></tr><tr><td>Revised return</td><td>31 March 2027</td><td>31 March 2028</td></tr></tbody></table></div><p>Returns where a transfer pricing report is needed have a later due date under the law. Check the portal for the current date, as extensions happen. Advance tax for companies is due on 15 June (15%), 15 September (45%), 15 December (75%) and 15 March (100%). There is no presumptive scheme for companies.</p><p>A late return costs ₹5,000 (₹1,000 if income is up to ₹5 lakh), 1% a month on unpaid tax, and the loss of carry-forward of business losses.</p>",
+        "watch": null
+      },
+      {
+        "id": "company-losses",
+        "label": "Losses",
+        "question": "Can a company carry forward its losses?",
+        "topic": "after",
+        "body": "<p>Business losses can be carried forward for eight years, and unabsorbed depreciation without a time limit, but only if the return is filed by the due date.</p><p>For a closely held company, business losses are lost if the shareholders holding at least 51% of voting power change between the year of the loss and the year you use it, with limited exceptions for some start-ups. This does not affect unabsorbed depreciation. We check your shareholding history before setting off a loss.</p>",
+        "watch": "loss"
+      },
+      {
+        "id": "why-mmdai-company",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for your company's return?",
+        "topic": "after",
+        "body": "<ul class=\"g-list\"><li><strong>Regime compared.</strong> We work out tax under the 22% regime and the normal regime, with MAT, before you choose.</li><li><strong>Audit and transfer pricing known early.</strong> We tell you what applies before the dates.</li><li><strong>Matches your ROC filings.</strong> We check the return against your financial statements.</li><li><strong>One person to call.</strong> Our office is on Argora-Kathal More Road, Ranchi, and we file for companies across India.</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Is it compulsory for a private limited company to file an income tax return?",
+      "Yes. Every company must file ITR-6 each year, even if it has no income, no business or a loss."
+    ],
+    [
+      "What is the income tax rate for a company in India?",
+      "22% under section 115BAA (plus surcharge and cess) if the company opts in. Otherwise 25% if turnover is within ₹400 crore, or 30% above that, plus surcharge and cess."
+    ],
+    [
+      "How do I opt for the 22% regime?",
+      "File Form 10-IC on or before the due date of the return for the first year. The choice cannot be reversed."
+    ],
+    [
+      "Does MAT apply to a company under section 115BAA?",
+      "No. MAT does not apply to a company that opts for the 22% regime, and its earlier MAT credit cannot be used."
+    ],
+    [
+      "When is a tax audit needed for a company?",
+      "When turnover is above ₹1 crore (₹10 crore if cash is within 5% of receipts and payments). Companies audited under the Companies Act file Form 3CA with Form 3CD."
+    ],
+    [
+      "What is Form 3CEB?",
+      "It is the accountant's report on transactions with related parties, needed when international transactions or specified domestic transactions cross the limit in the law."
+    ],
+    [
+      "Can a company file its return without a digital signature?",
+      "No. Companies must verify the return with a director's digital signature."
+    ],
+    [
+      "Can I still file my company's return for FY 2025-26?",
+      "Yes, as a belated return until 31 December 2026, with a late fee and interest. Business losses cannot be carried forward from it."
+    ],
+    [
+      "Does the Income-tax Act, 2025 change my company's return for FY 2025-26?",
+      "No. FY 2025-26 returns are filed under the 1961 Act. The new Act applies from income earned on 1 April 2026."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Income tax return filing",
+      "text": "All ITR forms, due dates and late filing",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "Annual company compliance",
+      "text": "ROC filings, board meetings and statutory registers",
+      "href": "annual-company-compliance.html"
+    },
+    {
+      "title": "Business and professional ITR",
+      "text": "For proprietors, partners and freelancers",
+      "href": "business-itr-filing.html"
+    },
+    {
+      "title": "Tax planning",
+      "text": "Plan regimes, deductions and advance tax",
+      "href": "tax-planning.html"
+    },
+    {
+      "title": "TDS return filing",
+      "text": "Quarterly TDS returns and corrections",
+      "href": "tds-return-filing.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for audit and ITR",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "Private limited company registration",
+      "text": "Incorporate your company",
+      "href": "private-limited-company-registration.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Section 115BAA: 22% or the normal regime?",
+      "meta": "8 min",
+      "href": "#"
+    },
+    {
+      "title": "MAT and MAT credit, simply",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Tax audit for companies",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Transfer pricing basics for small companies",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Advance tax for companies",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Company ITR filing in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "ITR-6 filing online",
+      "href": "#"
+    },
+    {
+      "title": "Private limited company income tax return",
+      "href": "#"
+    },
+    {
+      "title": "Income tax filing for a company in Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "CA for company tax audit in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Section 115BAA 22% tax rate",
+      "href": "#"
+    },
+    {
+      "title": "Form 10-IC filing",
+      "href": "#"
+    },
+    {
+      "title": "MAT calculation",
+      "href": "#"
+    },
+    {
+      "title": "Form 3CEB transfer pricing",
+      "href": "#"
+    },
+    {
+      "title": "Company tax audit limit",
+      "href": "#"
+    },
+    {
+      "title": "Belated return for a company",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "File your company's income tax return.",
+    "text": "Tell us your turnover and whether you have related-party deals. Our Ranchi tax team calls you back within one working day."
+  },
+  "form": {
+    "title": "File your company's income tax return",
+    "sub": "Your name and number. Our Ranchi tax team calls you within one working day.",
+    "business_types": [
+      [
+        "pvt",
+        "Private limited company"
+      ],
+      [
+        "opc",
+        "One person company"
+      ],
+      [
+        "public",
+        "Public company"
+      ],
+      [
+        "foreign",
+        "Subsidiary of a foreign company"
+      ],
+      [
+        "other",
+        "Other"
+      ]
+    ],
+    "service_options": [
+      "ITR-6 filing for this year",
+      "Belated or revised return",
+      "Tax audit",
+      "Transfer pricing check",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until a director approves it",
+      "22% and normal regime compared",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your PAN, accounts and bank details, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about company tax",
+    "sub": "Answers about company income tax returns. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      4
+    ]
+  }
+}

@@ -1,0 +1,787 @@
+{
+  "slug": "startup-india-recognition",
+  "service": "Startup India recognition help",
+  "category": {
+    "name": "Business Consulting",
+    "href": "../index.html#division-consulting",
+    "url": "https://mmdai.in/business-consulting/"
+  },
+  "seo": {
+    "title": "Startup India Recognition (DPIIT) Help, India | MMDAI",
+    "description": "DPIIT Startup India recognition help across India. MMDAI's Ranchi team checks eligibility, files your application and explains the tax benefits.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Apply for DPIIT recognition",
+  "team": "our business consulting team",
+  "price": {
+    "fee": "₹5,999",
+    "suffix": "+ GST",
+    "summary": "Eligibility check, DPIIT application and certificate · No government fee for recognition [confirm] · [__ working days] (₹12,999 with the tax holiday application)"
+  },
+  "hero": {
+    "title": "Startup India recognition",
+    "title_muted": "in Ranchi, done for you.",
+    "promise": "We check whether your business qualifies, prepare the DPIIT application and explain which benefits you can claim, from the tax holiday to easier public tenders.",
+    "facts": [
+      [
+        "Our fee",
+        "₹5,999 + GST <small>(₹12,999 with tax holiday)</small>"
+      ],
+      [
+        "Government fee",
+        "None for DPIIT recognition [confirm]"
+      ],
+      [
+        "Time to certificate",
+        "[__ working days]"
+      ],
+      [
+        "You will need",
+        "Incorporation papers, PAN, a short description of your product"
+      ]
+    ],
+    "urgency": "Only a private limited company, an LLP or a registered partnership can apply, and it must be within the age and turnover limits. Check early, because the tax holiday needs the business to be incorporated before a cut-off date."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "startups recognised"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Name]",
+        "checks every application, [qualification and membership no.]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Can your business get DPIIT recognition?",
+    "intro": "Three quick questions. See whether your business is likely to qualify for Startup India recognition.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "entity",
+        "legend": "1. How is your business registered?",
+        "options": [
+          [
+            "company",
+            "Private limited company"
+          ],
+          [
+            "llp",
+            "LLP or registered partnership"
+          ],
+          [
+            "prop",
+            "Sole proprietorship or not registered yet"
+          ]
+        ]
+      },
+      {
+        "name": "age",
+        "legend": "2. How long ago was it incorporated or registered?",
+        "options": [
+          [
+            "u10",
+            "Less than 10 years"
+          ],
+          [
+            "o10",
+            "10 years or more"
+          ]
+        ],
+        "summary_prefix": "age"
+      },
+      {
+        "name": "innovation",
+        "legend": "3. Is your product, service or model new or scalable?",
+        "options": [
+          [
+            "yes",
+            "Yes, it solves a problem in a new way or can grow fast"
+          ],
+          [
+            "no",
+            "No, it is an ordinary trading or service business"
+          ],
+          [
+            "unsure",
+            "Not sure"
+          ]
+        ],
+        "summary_prefix": "innovation"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "entity": [
+            "prop"
+          ]
+        },
+        "result": "no",
+        "verdict": "Not yet. You need a company, LLP or partnership first.",
+        "text": "DPIIT recognition is open to private limited companies, LLPs and registered partnership firms. A sole proprietorship cannot apply. Register one of these first."
+      },
+      {
+        "when": {
+          "age": [
+            "o10"
+          ]
+        },
+        "result": "no",
+        "verdict": "Probably not eligible.",
+        "text": "The general age limit is 10 years from incorporation. A longer limit may apply to deep tech startups [confirm current notification]. We check your case on a free call."
+      },
+      {
+        "when": {
+          "innovation": [
+            "no"
+          ]
+        },
+        "result": "no",
+        "verdict": "Probably not eligible.",
+        "text": "The business must work towards innovation, improvement of a product or service, or a scalable model. Ordinary trading or service businesses are usually not accepted."
+      },
+      {
+        "when": {
+          "innovation": [
+            "unsure"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "You may qualify. We check the innovation test.",
+        "text": "The DPIIT looks at what is new or scalable in your business. We help you describe it truthfully and tell you honestly if it falls short."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "Yes, you are likely to qualify.",
+        "text": "A company, LLP or partnership within the age limit, with an innovative or scalable model, can apply. The turnover limit [₹__ crore, confirm] and other conditions are checked on the application."
+      }
+    ],
+    "yes_button": "Apply for DPIIT recognition",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what fits.",
+    "note": "General guidance based on the DPIIT startup notification, not legal advice. The DPIIT decides each application. We confirm eligibility free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "DPIIT recognition on the Startup India portal, step by step",
+    "hook": "Full walkthrough",
+    "length": "10:30",
+    "image": "intro-image.webp",
+    "heading": "Watch the whole application,",
+    "heading_muted": "from login to certificate.",
+    "kicker": "MMDAI business consulting team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "Before you start: what to keep ready"
+      ],
+      [
+        "1:20",
+        "Registering on the Startup India portal"
+      ],
+      [
+        "3:10",
+        "Describing your business and innovation"
+      ],
+      [
+        "5:30",
+        "Uploading the documents"
+      ],
+      [
+        "7:45",
+        "After you apply: how long and what next"
+      ],
+      [
+        "9:00",
+        "Applying for the tax exemption"
+      ]
+    ],
+    "ladder_text": "Every step on the Startup India portal."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "What we need from you",
+    "group_label": "Your situation",
+    "groups": [
+      {
+        "key": "company",
+        "label": "Company or LLP",
+        "items": [
+          "Certificate of incorporation",
+          "PAN of the company or LLP",
+          "Director or partner details",
+          "Website link or a pitch deck, if you have one"
+        ]
+      },
+      {
+        "key": "firm",
+        "label": "Registered partnership",
+        "items": [
+          "Registration certificate from the Registrar of Firms",
+          "Partnership deed",
+          "PAN of the firm",
+          "Partner details"
+        ]
+      },
+      {
+        "key": "about",
+        "label": "About the business",
+        "items": [
+          "A short description of the product or service",
+          "What problem it solves and how it is new or scalable",
+          "Your business model and customers",
+          "Funding received so far, if any"
+        ]
+      },
+      {
+        "key": "extra",
+        "label": "For the tax holiday",
+        "items": [
+          "Audited or reviewed accounts and the business plan",
+          "Details of the innovation and the jobs or wealth it creates",
+          "Proof the business was not formed by splitting up or reconstructing an existing business",
+          "Any patents, awards or grants"
+        ]
+      }
+    ],
+    "foot": "Photos or scans on WhatsApp are enough. We write the application with you and never invent a claim."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You approve each one.",
+    "items": [
+      [
+        "Free call",
+        "We check eligibility: entity type, age, turnover and the innovation test."
+      ],
+      [
+        "Share documents",
+        "Send the incorporation papers, PAN and a short description of the business."
+      ],
+      [
+        "We prepare the application",
+        "We write the business and innovation answers with you, and you approve them."
+      ],
+      [
+        "We submit on the portal",
+        "We file it on the Startup India portal and answer any question the DPIIT raises."
+      ],
+      [
+        "Certificate and next steps",
+        "You get the DPIIT recognition certificate, with advice on the benefits you can claim."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We handle it from eligibility to certificate.",
+    "heading_muted": "You describe the business and approve.",
+    "rows": [
+      [
+        "Eligibility check",
+        "We check the entity, age, turnover and innovation test against the current DPIIT notification, and tell you honestly if you do not qualify."
+      ],
+      [
+        "The application",
+        "We prepare the Startup India portal application and a clear description of what is new about your business."
+      ],
+      [
+        "Follow-up",
+        "We reply to questions from the DPIIT until the application is decided."
+      ],
+      [
+        "Benefits guidance",
+        "We explain the tax holiday, the angel tax position and other benefits, and which ones need a separate application."
+      ]
+    ],
+    "not_included": [
+      "The tax holiday application to the inter-ministerial board (₹12,999 plan only)",
+      "Incorporation of a company or LLP (separate services)",
+      "Funding, grants or investor introductions",
+      "Trademark, patent or other IP filings"
+    ],
+    "figures": [
+      [
+        "10 years",
+        "general age limit from incorporation [confirm current notification]"
+      ],
+      [
+        "₹0",
+        "government fee for DPIIT recognition [confirm]"
+      ],
+      [
+        "3 years",
+        "of tax holiday out of ten, for eligible startups [confirm]"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "DPIIT recognition itself has no government fee [confirm].",
+    "items": [
+      {
+        "name": "Recognition only",
+        "price": "₹5,999",
+        "items": [
+          "Eligibility check",
+          "DPIIT application on the portal",
+          "Reply to DPIIT queries"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Recognition + tax holiday application",
+        "price": "₹12,999",
+        "items": [
+          "Everything in Recognition",
+          "Application for the tax holiday certificate",
+          "Business plan and documents help"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Recognition + incorporation",
+        "price": "₹14,999",
+        "items": [
+          "Private company incorporation",
+          "DPIIT recognition",
+          "PAN, TAN and checklist for bank account"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "su-60",
+      "title": "Startup India in 60 seconds",
+      "hook": "What DPIIT recognition is",
+      "length": "0:58",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "su-elig",
+      "title": "Who is eligible?",
+      "hook": "Age, turnover and innovation",
+      "length": "0:55",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "su-tax",
+      "title": "The startup tax holiday",
+      "hook": "Three years out of ten",
+      "length": "0:47",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "su-angel",
+      "title": "Angel tax: what changed",
+      "hook": "Why it no longer applies",
+      "length": "1:02",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "su-docs",
+      "title": "Papers for DPIIT recognition",
+      "hook": "What to keep ready",
+      "length": "0:41",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "su-benefit",
+      "title": "Other benefits",
+      "hook": "Tenders, patents and easier compliance",
+      "length": "0:52",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "DPIIT recognition: who is eligible?",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "The startup tax holiday under the Income-tax Act, 2025",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "Angel tax: what it was and what changed",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to describe your innovation to the DPIIT",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Benefits of Startup India recognition",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Private limited, LLP or partnership for a startup",
+      "read_time": "6 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on eligibility and the startup tax holiday, and the complete guide.",
+  "guide": {
+    "title": "Everything about Startup India recognition",
+    "intro": "What DPIIT recognition is, who qualifies, what the tax holiday gives and where angel tax stands. Tap a question to open it.",
+    "reviewed": "Reviewed by [Name, qualification] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. tax holiday",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "elig",
+        "label": "Eligibility"
+      },
+      {
+        "key": "process",
+        "label": "Application"
+      },
+      {
+        "key": "tax",
+        "label": "Tax benefits"
+      },
+      {
+        "key": "cost",
+        "label": "Cost and time"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is",
+        "label": "What is DPIIT recognition?",
+        "question": "What is Startup India recognition?",
+        "topic": "basics",
+        "body": "<p>Startup India is a government scheme run by the Department for Promotion of Industry and Internal Trade (DPIIT). A business that meets its definition can apply on the Startup India portal and get a <strong>recognition certificate</strong>.</p><p>The certificate lets the startup apply for benefits such as a tax holiday, relaxed norms for public tenders, support with patents and access to schemes meant for recognised startups. It is not a licence to trade, and it does not bring funding by itself.</p>",
+        "watch": "su-60"
+      },
+      {
+        "id": "benefits",
+        "label": "Benefits",
+        "question": "What benefits does recognition give?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>Tax holiday:</strong> an eligible startup may claim a deduction of its profit for three years, after a separate approval. See the tax chapters below.</li><li><strong>Angel tax:</strong> the old tax on money raised from investors above fair value has been abolished from 1 April 2025.</li><li><strong>Public tenders:</strong> relaxed rules on prior experience and turnover in many government purchases [confirm for each tender].</li><li><strong>IP support:</strong> faster examination of patent applications and a rebate on fees, as the rules provide.</li><li><strong>Easier compliance:</strong> self-certification under some labour and environment laws [confirm current list].</li></ul>",
+        "watch": "su-benefit"
+      },
+      {
+        "id": "who",
+        "label": "Who can apply",
+        "question": "Which entities can apply for DPIIT recognition?",
+        "topic": "elig",
+        "body": "<p>A private limited company, an LLP or a registered partnership firm can apply. A sole proprietorship, a public company or a branch of a foreign company cannot [confirm for cooperative societies under the 2026 notification].</p><p>If you are a proprietor, first register a company or LLP, see <a href=\"private-limited-company-registration.html\">private limited company registration</a>, <a href=\"llp-registration.html\">LLP registration</a> or <a href=\"partnership-registration.html\">partnership firm registration</a>.</p>",
+        "watch": null
+      },
+      {
+        "id": "conditions",
+        "label": "Eligibility conditions",
+        "question": "What are the conditions for recognition?",
+        "topic": "elig",
+        "body": "<ul class=\"g-list\"><li>The business is a private limited company, LLP or registered partnership.</li><li>It is within <strong>10 years</strong> of incorporation or registration [confirm current limit, and the longer limit for deep tech].</li><li>Its turnover has not gone above the DPIIT limit in any financial year [₹__ crore, confirm the current limit].</li><li>It works towards innovation, development or improvement of a product, service or process, or has a scalable business model with high potential for jobs or wealth.</li><li>It was not formed by splitting up or reconstructing an existing business.</li></ul><p>The DPIIT decides each application. Meeting the conditions does not guarantee approval.</p>",
+        "watch": "su-elig"
+      },
+      {
+        "id": "innovation",
+        "label": "The innovation test",
+        "question": "What does the DPIIT mean by innovation?",
+        "topic": "elig",
+        "body": "<p>You do not need a patent. You need to show in plain words what is new or better about your product, service or business model, or why it can grow fast. Examples are a new technology, a new way to deliver an old service, or a large untapped market.</p><p>Ordinary trading, contracting or a copy of an existing business is usually not accepted. We help you describe your business truthfully, and tell you if it will not meet the test.</p>",
+        "watch": null
+      },
+      {
+        "id": "documents",
+        "label": "Documents",
+        "question": "What documents are needed for DPIIT recognition?",
+        "topic": "process",
+        "body": "<p>You need the certificate of incorporation or registration, the PAN, details of the directors or partners and a short description of the business and its innovation. A website, a pitch deck or a patent filing helps but is not always needed. The portal has the full list, and we confirm it for your case.</p>",
+        "watch": "su-docs"
+      },
+      {
+        "id": "process",
+        "label": "The process",
+        "question": "How do I apply for recognition?",
+        "topic": "process",
+        "body": "<ol class=\"g-steps\"><li><strong>Register on the Startup India portal</strong> with the company or LLP details.</li><li><strong>Fill in the application</strong>, with a clear description of the business, the problem it solves and how it is new or scalable.</li><li><strong>Upload the documents</strong> and submit.</li><li><strong>Answer any query</strong> the DPIIT raises.</li><li><strong>Receive the certificate</strong> with a recognition number.</li></ol><p class=\"inline-cta\">Want us to file it? <a href=\"#enquire\">Ask our business consulting team</a>, it is free.</p>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "holiday",
+        "label": "The tax holiday",
+        "question": "What is the startup tax holiday (80-IAC)?",
+        "topic": "tax",
+        "body": "<p>Section 80-IAC of the Income-tax Act, 1961 let an eligible startup deduct <strong>100% of its profit</strong> for any three consecutive years out of its first ten. The startup first needed a certificate from the inter-ministerial board.</p><p>The scheme covers startups incorporated before <strong>1 April 2030</strong>. It continues under the Income-tax Act, 2025, which applies from 1 April 2026, reportedly in section 140 [confirm the section number and current conditions]. DPIIT recognition is the first step. The deduction needs its own application and approval.</p>",
+        "watch": "su-tax"
+      },
+      {
+        "id": "holiday-claim",
+        "label": "Who can claim it",
+        "question": "Who is eligible for the tax holiday?",
+        "topic": "tax",
+        "body": "<ul class=\"g-list\"><li>A private limited company or LLP. A partnership firm is not eligible for this deduction.</li><li>DPIIT recognition, and incorporation before the cut-off date [1 April 2030, confirm].</li><li>A turnover below the limit in the year of the claim [₹__ crore, confirm: the older limit was ₹100 crore, and the 2026 changes may have raised it].</li><li>An innovative or scalable business, as approved by the inter-ministerial board.</li><li>Not formed by splitting up or reconstructing an existing business, nor by transfer of old plant.</li></ul><p>Approval is not automatic. The profit deduction is claimed in the tax return, and only after the board has issued its certificate.</p>",
+        "watch": null
+      },
+      {
+        "id": "angel",
+        "label": "Angel tax",
+        "question": "What is the position on angel tax?",
+        "topic": "tax",
+        "body": "<p>Angel tax was a tax under section 56(2)(viib) of the Income-tax Act, 1961 on money a private company took from an investor at a price above fair market value. The excess was taxed as income of the company.</p><p>The Finance Act, 2024 <strong>abolished it from 1 April 2025</strong> for all kinds of investors. Startups no longer need a DPIIT exemption for this. We check the Income-tax Act, 2025 text for any change [confirm].</p>",
+        "watch": "su-angel"
+      },
+      {
+        "id": "other-tax",
+        "label": "Other tax points",
+        "question": "Are there other tax benefits for startups?",
+        "topic": "tax",
+        "body": "<p>Eligible startups may also get a longer carry-forward of losses even if the shareholding changes, and a deferral of tax on employee stock options in certain cases. The conditions are detailed and change, so we confirm them for you before you claim [confirm current rules].</p>",
+        "watch": null
+      },
+      {
+        "id": "cost-time",
+        "label": "Cost and time",
+        "question": "How much does it cost and how long does it take?",
+        "topic": "cost",
+        "body": "<p>MMDAI's fee is ₹5,999 plus GST for recognition, and ₹12,999 with the tax holiday application. The DPIIT charges no fee for recognition [confirm]. The time depends on the DPIIT: [__ working days]. A typical all-in total is [₹__ all-in].</p>",
+        "watch": null
+      },
+      {
+        "id": "rejected",
+        "label": "If refused",
+        "question": "What if the DPIIT rejects my application?",
+        "topic": "cost",
+        "body": "<p>The DPIIT may ask for more detail or reject an application if the business does not meet the test, or the description is weak. You can usually reply with more detail or apply again. We tell you honestly before you apply if we think your case is weak.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for Startup India recognition?",
+        "topic": "cost",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> Our office is on Argora-Kathal More Road, and you can call or WhatsApp the person handling your file.</li><li><strong>Honest eligibility check.</strong> We tell you before you pay if you are unlikely to qualify.</li><li><strong>Fees shown in full.</strong> Our fee and any government charges are listed separately before you pay.</li><li><strong>One firm for what comes next.</strong> Incorporation, tax returns and bookkeeping are handled by the same team.</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Final checklist",
+        "question": "Final checklist before you apply",
+        "topic": "process",
+        "body": "<ul class=\"g-list\"><li>Company, LLP or registered partnership, not a proprietorship</li><li>Incorporated within the age limit</li><li>Turnover within the limit</li><li>A short note on what is new or scalable in your business</li><li>Certificate of incorporation and PAN</li><li>Time to approve the application before we submit it</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "What is DPIIT recognition?",
+      "It is a certificate from the Department for Promotion of Industry and Internal Trade that a business is a recognised startup. It lets you apply for benefits such as the tax holiday."
+    ],
+    [
+      "Who can apply for Startup India recognition?",
+      "A private limited company, LLP or registered partnership within the age and turnover limits, with an innovative or scalable business. A sole proprietorship cannot apply."
+    ],
+    [
+      "How old can a startup be to apply?",
+      "The general limit is 10 years from incorporation [confirm current notification, as a longer limit may apply to deep tech startups]."
+    ],
+    [
+      "Is there a government fee for recognition?",
+      "No fee is charged by the DPIIT for recognition [confirm]. Our fee is shown separately."
+    ],
+    [
+      "Does recognition give a tax exemption automatically?",
+      "No. The tax holiday needs a separate application and approval after recognition."
+    ],
+    [
+      "What is the tax holiday under the Income-tax Act, 2025?",
+      "It is the old 80-IAC deduction of 100% of profit for three consecutive years out of ten, carried into the new Act [confirm section and conditions]."
+    ],
+    [
+      "Is angel tax still charged?",
+      "No. It was abolished from 1 April 2025. We confirm the position under the Income-tax Act, 2025 for you."
+    ],
+    [
+      "Does recognition bring funding?",
+      "No. It is a certificate and a set of benefits. It does not give money or guarantee investment."
+    ],
+    [
+      "Can a partnership firm get the tax holiday?",
+      "No. The deduction is for a private limited company or LLP. A partnership can be recognised, but cannot claim it."
+    ],
+    [
+      "Can I apply before I have incorporated?",
+      "No. You need a registered company, LLP or partnership first. We can incorporate it for you."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Private limited company registration",
+      "text": "Incorporate your company",
+      "href": "private-limited-company-registration.html"
+    },
+    {
+      "title": "LLP registration",
+      "text": "Limited liability for partners",
+      "href": "llp-registration.html"
+    },
+    {
+      "title": "Annual compliance for companies",
+      "text": "ROC filings, audit and meetings each year",
+      "href": "annual-company-compliance.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "File your return and claim deductions",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "Udyam registration",
+      "text": "MSME registration for small businesses",
+      "href": "udyam-registration.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for audit",
+      "href": "bookkeeping-and-accounting.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Startup India recognition: step by step",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "The startup tax holiday explained",
+      "meta": "8 min",
+      "href": "#"
+    },
+    {
+      "title": "Angel tax: what changed",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Private company or LLP for a startup?",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Benefits of DPIIT recognition",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Startup India registration in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Startup India registration in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Startup India registration in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "DPIIT recognition online",
+      "href": "#"
+    },
+    {
+      "title": "Startup India registration eligibility",
+      "href": "#"
+    },
+    {
+      "title": "DPIIT certificate benefits",
+      "href": "#"
+    },
+    {
+      "title": "80-IAC tax exemption",
+      "href": "#"
+    },
+    {
+      "title": "Startup India tax holiday",
+      "href": "#"
+    },
+    {
+      "title": "Angel tax for startups",
+      "href": "#"
+    },
+    {
+      "title": "Startup India registration fees",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Apply for DPIIT recognition today.",
+    "text": "Tell us a little about your business. Our Ranchi business consulting team calls you back within one working day."
+  },
+  "form": {
+    "title": "Apply for Startup India recognition",
+    "sub": "Your name and number. Our Ranchi business consulting team calls you within one working day.",
+    "business_types": [
+      [
+        "company",
+        "Private limited company"
+      ],
+      [
+        "llp",
+        "LLP or registered partnership"
+      ],
+      [
+        "new",
+        "Not incorporated yet"
+      ],
+      [
+        "not-sure",
+        "Not sure if I qualify"
+      ]
+    ],
+    "service_options": [
+      "Recognition only",
+      "Recognition + tax holiday application",
+      "Recognition + incorporation",
+      "Eligibility check",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Government fee shown separately",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about Startup India",
+    "sub": "Answers about DPIIT recognition. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      4,
+      6
+    ]
+  }
+}

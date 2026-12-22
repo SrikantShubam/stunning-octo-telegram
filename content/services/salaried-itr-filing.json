@@ -1,0 +1,735 @@
+{
+  "slug": "salaried-itr-filing",
+  "service": "ITR filing for salaried",
+  "category": {
+    "name": "Taxation",
+    "href": "../index.html#division-taxation",
+    "url": "https://mmdai.in/taxation/"
+  },
+  "seo": {
+    "title": "ITR Filing for Salaried Employees | Ranchi | MMDAI",
+    "description": "Salaried ITR filing online across India: Form 16, HRA, old or new regime, AIS and 26AS match and refund follow-up, by MMDAI's Ranchi tax office.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "File my salaried ITR",
+  "team": "our tax team",
+  "price": {
+    "fee": "₹999",
+    "suffix": "+ GST",
+    "summary": "Late fee ₹5,000 (₹1,000 up to ₹5 lakh income) if past the due date · filed in 1–2 working days"
+  },
+  "hero": {
+    "title": "ITR filing for salaried employees",
+    "title_muted": "in Ranchi, done for you.",
+    "promise": "Send your Form 16. We check HRA and deductions, compare the old and new regime, match your salary to AIS and Form 26AS, and file. You approve and e-verify.",
+    "facts": [
+      [
+        "Our fee",
+        "From ₹999 <small>+ GST</small>"
+      ],
+      [
+        "Government fee",
+        "Nil if filed by the due date. After it: ₹5,000 late fee (₹1,000 if income is up to ₹5 lakh)"
+      ],
+      [
+        "Time to file",
+        "1–2 working days after Form 16"
+      ],
+      [
+        "You will need",
+        "PAN, Aadhaar, Form 16, bank account, rent or loan proofs if any"
+      ]
+    ],
+    "urgency": "Salaried and not filed for FY 2025-26? The belated return window closes on <strong>31 December 2026</strong>. A late fee applies, interest runs on unpaid tax, and the old regime is no longer open to you. Our general <a href=\"income-tax-return-filing.html\">income tax return filing</a> page covers every form and due date."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "salaried returns filed"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[CA name]",
+        "checks every return, ICAI no. [000000]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Which form and regime for you?",
+    "intro": "Three quick questions about your salary year. See which ITR form fits and what to compare.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "jobs",
+        "legend": "1. How many employers did you have in the year?",
+        "options": [
+          [
+            "one",
+            "One employer"
+          ],
+          [
+            "many",
+            "Two or more, or I changed jobs"
+          ]
+        ]
+      },
+      {
+        "name": "claims",
+        "legend": "2. What do you pay for or invest in?",
+        "options": [
+          [
+            "rent",
+            "I pay rent (HRA)"
+          ],
+          [
+            "loan",
+            "Home loan"
+          ],
+          [
+            "none",
+            "Neither, or only basic savings"
+          ]
+        ]
+      },
+      {
+        "name": "gains",
+        "legend": "3. Did you sell shares, funds or property?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "No"
+          ]
+        ],
+        "summary_prefix": "sold investments"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "gains": [
+            "yes"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Likely ITR-2, not ITR-1.",
+        "text": "Capital gains usually need ITR-2. ITR-1 works only if your sole gain is long-term gain on listed shares or equity funds up to ₹1.25 lakh. We check your broker statement against AIS."
+      },
+      {
+        "when": {
+          "jobs": [
+            "many"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Watch for short TDS.",
+        "text": "Each employer deducts tax as if you earn only from them, so the total can fall short. Send every Form 16. We add the salaries together and tell you if tax is still due."
+      },
+      {
+        "when": {
+          "claims": [
+            "rent",
+            "loan"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Compare both regimes.",
+        "text": "HRA, home loan interest and 80C are allowed only in the old regime. We work out the tax both ways on your figures. The new regime often wins unless these claims are large."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "ITR-1 and the new regime usually fit.",
+        "text": "With one employer and simple savings, ITR-1 is the usual form. We still match your return to AIS and Form 26AS before filing."
+      }
+    ],
+    "yes_button": "File my salaried ITR",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies to you.",
+    "note": "General guidance based on the income tax law, not tax advice. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Filing a salaried ITR-1, step by step",
+    "hook": "Full walkthrough",
+    "length": "11:40",
+    "image": "intro-image.webp",
+    "heading": "Watch a salaried return being filed,",
+    "heading_muted": "from Form 16 to e-verification.",
+    "kicker": "MMDAI tax team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "What to keep ready: Form 16, payslips, proofs"
+      ],
+      [
+        "1:10",
+        "Downloading AIS and Form 26AS"
+      ],
+      [
+        "3:00",
+        "Matching Form 16 to Form 26AS"
+      ],
+      [
+        "5:20",
+        "Choosing the regime and entering HRA and deductions"
+      ],
+      [
+        "8:00",
+        "Checking tax paid and the refund account"
+      ],
+      [
+        "10:00",
+        "Submitting and e-verifying"
+      ]
+    ],
+    "ladder_text": "Every step of an ITR-1, from Form 16 to e-verification."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents for a salaried return",
+    "group_label": "Your situation",
+    "groups": [
+      {
+        "key": "one",
+        "label": "One employer",
+        "items": [
+          "PAN and Aadhaar (linked to each other)",
+          "Form 16 (Part A and Part B) from your employer",
+          "Interest certificates for savings accounts and FDs",
+          "Bank account details for the refund",
+          "Login for the e-filing portal, or we help you create one"
+        ]
+      },
+      {
+        "key": "hra",
+        "label": "Rent or home loan",
+        "items": [
+          "Everything in the one-employer list",
+          "Rent receipts or rent agreement, and the landlord's PAN if yearly rent is above ₹1 lakh",
+          "Home loan interest certificate from the lender",
+          "Proofs for 80C, 80D and NPS, if using the old regime"
+        ]
+      },
+      {
+        "key": "job",
+        "label": "Job change",
+        "items": [
+          "Form 16 from every employer in the year",
+          "Last payslip of each employer, if a Form 16 is missing",
+          "Form 12B or leave and gratuity details from the old employer",
+          "Proof of any notice-pay or leave encashment received"
+        ]
+      },
+      {
+        "key": "gains",
+        "label": "Shares or property",
+        "items": [
+          "Everything in the one-employer list",
+          "Capital gains statement from your broker or CAMS/KFintech",
+          "Sale and purchase deeds for property",
+          "Details of ESOPs or foreign shares from your employer"
+        ]
+      }
+    ],
+    "foot": "Photos, PDFs or downloads on WhatsApp are enough. Nothing to courier."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Free call",
+        "We ask about your employers, rent, loans and investments."
+      ],
+      [
+        "Send Form 16",
+        "Share Form 16 and proofs on WhatsApp or email."
+      ],
+      [
+        "We match and compute",
+        "We match Form 16 to AIS and Form 26AS, then compute tax both ways."
+      ],
+      [
+        "You approve",
+        "You see the regime we recommend, the tax or refund, and approve."
+      ],
+      [
+        "File and e-verify",
+        "We file, you e-verify with an Aadhaar OTP, and you get the acknowledgement."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "From Form 16 to refund, we handle it.",
+    "heading_muted": "You approve and e-verify.",
+    "rows": [
+      [
+        "Form 16 and payslip check",
+        "We read your Form 16 line by line, check the perquisites and exemptions your employer allowed, and catch anything missing."
+      ],
+      [
+        "HRA and deduction claims",
+        "We work out the HRA exemption and your 80C, 80D and home loan claims, and tell you if the old regime is worth it."
+      ],
+      [
+        "AIS and Form 26AS match",
+        "Salary, interest, dividends and share sales are matched to your return, the main cause of notices for salaried people."
+      ],
+      [
+        "Refund follow-up",
+        "We check the refund bank account, track processing and read the 143(1) intimation with you."
+      ]
+    ],
+    "not_included": [
+      "Replies to scrutiny or reassessment notices (quoted separately)",
+      "Business, freelance or professional income (see our business and professional ITR page)",
+      "Year-round tax planning and advance tax (see our tax planning page)"
+    ],
+    "figures": [
+      [
+        "15 June",
+        "usual date for Form 16 from your employer"
+      ],
+      [
+        "₹75,000",
+        "standard deduction for salaried people in the new regime"
+      ],
+      [
+        "₹12.75 lakh",
+        "salary with no tax in the new regime, after rebate and standard deduction"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "If you are past the due date, the late fee goes to the government.",
+    "items": [
+      {
+        "name": "One employer",
+        "price": "₹999",
+        "items": [
+          "ITR-1 for salary, pension and interest",
+          "Old vs new regime comparison",
+          "AIS and Form 26AS matched"
+        ],
+        "recommended": true,
+        "suffix": "+ GST"
+      },
+      {
+        "name": "HRA, home loan or job change",
+        "price": "₹1,499",
+        "items": [
+          "Everything in One employer",
+          "HRA and home loan claims worked out",
+          "Form 16 from several employers added together"
+        ],
+        "recommended": false,
+        "suffix": "+ GST"
+      },
+      {
+        "name": "Shares, funds or property",
+        "price": "₹2,499",
+        "items": [
+          "Everything in HRA, home loan or job change",
+          "ITR-2 with capital gains and set-off",
+          "Foreign shares or ESOPs reported"
+        ],
+        "recommended": false,
+        "suffix": "+ GST"
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "form16",
+      "title": "Read your Form 16",
+      "hook": "Part A, Part B and what to check",
+      "length": "0:58",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "hra",
+      "title": "HRA in one minute",
+      "hook": "Who can claim it and how much",
+      "length": "1:02",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "regime",
+      "title": "Old or new regime?",
+      "hook": "A quick way to compare",
+      "length": "1:05",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "mismatch",
+      "title": "Form 16 vs 26AS",
+      "hook": "Why the numbers differ",
+      "length": "0:50",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "refund",
+      "title": "Where is my refund?",
+      "hook": "Why salaried refunds get stuck",
+      "length": "0:45",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "jobchange",
+      "title": "Changed jobs this year?",
+      "hook": "Two Form 16s and one tax bill",
+      "length": "0:55",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Old or new regime for a ₹15 lakh salary: a worked example",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "HRA exemption: how it is worked out, with an example",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Changed jobs? How to avoid short TDS",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Form 16 vs Form 26AS vs AIS: which one wins?",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Perquisites, ESOPs and bonuses on your Form 16",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Refund not received? A checklist",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on HRA, regimes and Form 16, and the complete salaried ITR guide.",
+  "guide": {
+    "title": "Everything about ITR filing for salaried employees",
+    "intro": "Which form, which regime, HRA, Form 16, AIS and your refund. Tap a question to open it.",
+    "reviewed": "Reviewed by [Tax lead name, qualification] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. HRA",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "regime",
+        "label": "Regime and deductions"
+      },
+      {
+        "key": "match",
+        "label": "Form 16, AIS and 26AS"
+      },
+      {
+        "key": "dates",
+        "label": "Due dates"
+      },
+      {
+        "key": "after",
+        "label": "Refunds and notices"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "must-salaried-file",
+        "label": "Must you file?",
+        "question": "Does a salaried person have to file an ITR?",
+        "topic": "basics",
+        "body": "<p>Yes, if your total income before deductions is above ₹4 lakh in the new regime (₹2.5 lakh in the old regime). Salary, pension, interest and rent all count. You must file even if the rebate makes your tax nil.</p><p>You must also file if you have a foreign asset, deposits of ₹50 lakh or more in savings accounts, foreign travel spend over ₹2 lakh, or electricity spend over ₹1 lakh. Many salaried people also file to claim a refund of TDS.</p><p class=\"inline-cta\">Not sure? <a href=\"#enquire\">Send us your Form 16</a> and we will say. Our general <a href=\"income-tax-return-filing.html\">income tax return filing</a> page lists every case.</p>",
+        "watch": null
+      },
+      {
+        "id": "itr1-or-itr2",
+        "label": "ITR-1 or ITR-2",
+        "question": "Which ITR form is for salaried people?",
+        "topic": "basics",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Form</th><th scope=\"col\">Fits you if</th></tr></thead><tbody><tr><td>ITR-1 (Sahaj)</td><td>Resident, income up to ₹50 lakh, salary or pension, up to two house properties, interest, and long-term gain on listed shares or equity funds up to ₹1.25 lakh</td></tr><tr><td>ITR-2</td><td>Income over ₹50 lakh, larger capital gains, foreign assets or income, director in a company, or unlisted shares</td></tr><tr><td>ITR-3 or ITR-4</td><td>Any business, freelance or professional income on the side. See our business and professional ITR page</td></tr></tbody></table></div><p>The wrong form makes the return defective, and you are asked to file again.</p>",
+        "watch": null
+      },
+      {
+        "id": "form16",
+        "label": "Form 16",
+        "question": "What is Form 16 and what should you check in it?",
+        "topic": "match",
+        "body": "<p>Form 16 is the certificate your employer gives for the tax deducted on your salary. Part A shows TDS deposited against your PAN. Part B shows your salary, exemptions, deductions and tax. Employers issue it by 15 June each year. From tax year 2026-27 it is renamed Form 130.</p><ul class=\"g-list\"><li>Your PAN, name and the employer's TAN are correct</li><li>Gross salary matches your payslips and annual statement</li><li>TDS in Part A matches Form 26AS</li><li>Exemptions such as HRA and LTA are as you declared</li><li>The regime used by your employer is the one you want</li></ul><p>Form 16 is a help, not a must. If you do not have it, the return can be built from payslips, AIS and Form 26AS.</p>",
+        "watch": "form16"
+      },
+      {
+        "id": "regime-choice",
+        "label": "Old vs new regime",
+        "question": "Old or new tax regime for a salaried person?",
+        "topic": "regime",
+        "body": "<p>The new regime is the default. It has lower rates and a ₹75,000 standard deduction, and the rebate makes income up to ₹12 lakh tax-free (₹12.75 lakh for salary). The old regime has higher rates and a ₹50,000 standard deduction, but allows HRA, 80C, 80D and home loan interest.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Claim</th><th scope=\"col\">New regime</th><th scope=\"col\">Old regime</th></tr></thead><tbody><tr><td>Standard deduction</td><td>₹75,000</td><td>₹50,000</td></tr><tr><td>HRA exemption</td><td>No</td><td>Yes</td></tr><tr><td>80C (PPF, ELSS, EPF, life insurance), up to ₹1.5 lakh</td><td>No</td><td>Yes</td></tr><tr><td>80D health insurance</td><td>No</td><td>Yes</td></tr><tr><td>Home loan interest, self-occupied, up to ₹2 lakh</td><td>No</td><td>Yes</td></tr><tr><td>Employer NPS contribution, 80CCD(2)</td><td>Up to 14% of salary</td><td>Up to 10% of salary</td></tr></tbody></table></div><p class=\"key-fact\"><strong>Key fact:</strong> the old regime usually pays only when total deductions are large, such as rent or a home loan plus full 80C. We compare both on your figures, and you decide.</p>",
+        "watch": "regime"
+      },
+      {
+        "id": "hra-exemption",
+        "label": "HRA",
+        "question": "How is the HRA exemption worked out?",
+        "topic": "regime",
+        "body": "<p>HRA exemption is available only in the old regime, and only if you pay rent. It is the least of these three amounts:</p><ul class=\"g-list\"><li>The HRA your employer actually paid</li><li>Rent paid minus 10% of salary (basic plus dearness allowance)</li><li>50% of salary if you live in a city the rules list as a metro, otherwise 40%</li></ul><p>Keep rent receipts, and the landlord's PAN if your yearly rent is above ₹1 lakh. Rent paid to a parent is allowed if it is real, paid by bank, and the parent shows it as income. If you pay rent but get no HRA, section 80GG may help.</p><p>Ranchi is not a metro city for this purpose, so the 40% limit applies to rent paid there. Check the current metro list for other cities.</p>",
+        "watch": "hra"
+      },
+      {
+        "id": "two-employers",
+        "label": "Job change",
+        "question": "What if I changed jobs or had two employers?",
+        "topic": "match",
+        "body": "<p>Each employer deducts TDS as if you earn only from them. The total can therefore fall short, and the gap is due as tax when you file. Standard deduction is allowed once in the year, not once per employer.</p><ol class=\"g-steps\"><li>Collect Form 16 from every employer</li><li>Add the salaries and standard deduction once</li><li>Check total TDS against Form 26AS</li><li>Report any leave encashment or notice pay, and any gratuity above the exempt limit</li><li>Pay any balance tax before you submit</li></ol><p>Interest for short advance tax may apply if the balance is large. Tell your new employer your earlier salary so TDS is worked out on the full year.</p>",
+        "watch": "jobchange"
+      },
+      {
+        "id": "ais-26as",
+        "label": "AIS and Form 26AS",
+        "question": "How do AIS and Form 26AS matter for a salaried return?",
+        "topic": "match",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Document</th><th scope=\"col\">What it shows</th></tr></thead><tbody><tr><td>Form 26AS (Form 168 from tax year 2026-27)</td><td>TDS, TCS and tax paid against your PAN</td></tr><tr><td>AIS</td><td>Salary, interest, dividends, share sales, rent and more, as reported by others</td></tr><tr><td>TIS</td><td>A summary of the AIS, used to pre-fill your return</td></tr></tbody></table></div><p>The department compares your return to AIS. The commonest salaried mismatches are savings interest, FD interest, dividends and share sales left out. Check them before filing, and use the feedback option on the portal if an entry is wrong.</p>",
+        "watch": "mismatch"
+      },
+      {
+        "id": "due-dates-salaried",
+        "label": "Due dates",
+        "question": "What are the due dates for salaried returns?",
+        "topic": "dates",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Return</th><th scope=\"col\">FY 2025-26 (filed in 2026)</th><th scope=\"col\">Tax year 2026-27 (filed in 2027)</th></tr></thead><tbody><tr><td>Original, ITR-1 or ITR-2</td><td>31 July 2026</td><td>31 July 2027</td></tr><tr><td>Belated</td><td>31 December 2026</td><td>31 December 2027</td></tr><tr><td>Revised</td><td>31 March 2027</td><td>31 March 2028</td></tr></tbody></table></div><p>A belated return carries a ₹5,000 late fee (₹1,000 if income is up to ₹5 lakh), 1% a month interest on unpaid tax, and no old regime. After the belated window, only an updated return is possible, with extra tax. Returns for FY 2025-26 are still filed under the Income-tax Act, 1961. The Income-tax Act, 2025 applies from income earned on or after 1 April 2026.</p>",
+        "watch": null
+      },
+      {
+        "id": "salaried-refund",
+        "label": "Refunds",
+        "question": "Why is my salaried refund delayed?",
+        "topic": "after",
+        "body": "<p>A refund arises when TDS is more than your tax. It is paid to your bank account after the return is processed, often within a few weeks of e-verification.</p><ul class=\"g-list\"><li>The bank account is not pre-validated on the portal, or the name does not match PAN</li><li>PAN is not linked to Aadhaar</li><li>An old demand is outstanding and the refund is adjusted against it</li><li>The return was held for a mismatch with AIS</li></ul><p>Check the status under <strong>e-File › Income Tax Returns › View Filed Returns</strong>. Remember to e-verify within 30 days, or the return is not complete.</p>",
+        "watch": "refund"
+      },
+      {
+        "id": "why-mmdai-salaried",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for a salaried return?",
+        "topic": "after",
+        "body": "<ul class=\"g-list\"><li><strong>Both regimes compared.</strong> We show the tax both ways on your Form 16 before you choose.</li><li><strong>HRA and loans worked out.</strong> We do the sums and tell you if the old regime is worth it.</li><li><strong>Mismatches caught.</strong> AIS and Form 26AS are checked before filing.</li><li><strong>One person to call.</strong> Our office is on Argora-Kathal More Road, Ranchi, and we file for salaried clients across India.</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Which ITR form should a salaried person file?",
+      "ITR-1 for most, if income is up to ₹50 lakh and capital gains are limited to ₹1.25 lakh of long-term gain on listed shares or funds. Otherwise ITR-2."
+    ],
+    [
+      "Do I need Form 16 to file my ITR?",
+      "It helps, but it is not essential. Salary and TDS can be built from payslips, Form 26AS and AIS if your employer has not issued Form 16."
+    ],
+    [
+      "Can I claim HRA in the new regime?",
+      "No. HRA exemption, 80C and 80D are available only in the old regime."
+    ],
+    [
+      "Should a salaried person choose the old or new regime?",
+      "It depends on your deductions. The new regime has lower rates and the old regime has more deductions. We compare both on your figures before filing."
+    ],
+    [
+      "I changed jobs. Do I add both Form 16s?",
+      "Yes. Add the salaries from both employers, take the standard deduction once, and check that the total TDS covers your tax."
+    ],
+    [
+      "Can I still file my return for FY 2025-26?",
+      "Yes, as a belated return until 31 December 2026, with a late fee. After that, only an updated return with extra tax is possible."
+    ],
+    [
+      "How long does a salaried refund take?",
+      "Often a few weeks after e-verification. Delays usually come from an unvalidated bank account, an unlinked PAN or an AIS mismatch."
+    ],
+    [
+      "Can I change my regime after telling my employer?",
+      "Yes. What you tell your employer only decides the TDS during the year. You can choose differently in your return, if filed by the due date."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Income tax return filing",
+      "text": "All ITR forms, due dates and late filing",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "Tax planning",
+      "text": "Compare regimes and plan deductions",
+      "href": "tax-planning.html"
+    },
+    {
+      "title": "Business and professional ITR",
+      "text": "If you also have freelance or business income",
+      "href": "business-itr-filing.html"
+    },
+    {
+      "title": "TDS return filing",
+      "text": "If you also run a business that deducts TDS",
+      "href": "tds-return-filing.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books for your side business",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "Mutual fund investment",
+      "text": "Open or review a mutual fund account",
+      "href": "mutual-fund-investment.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Old vs new tax regime: how to compare",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "HRA exemption with an example",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "How to read Form 16",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "How to download and read AIS",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Changing jobs and TDS",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "ITR filing for salaried employees in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "ITR filing for salaried in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "ITR-1 filing online",
+      "href": "#"
+    },
+    {
+      "title": "Form 16 ITR filing",
+      "href": "#"
+    },
+    {
+      "title": "HRA exemption calculation",
+      "href": "#"
+    },
+    {
+      "title": "Old vs new tax regime for salaried",
+      "href": "#"
+    },
+    {
+      "title": "ITR for two employers",
+      "href": "#"
+    },
+    {
+      "title": "Belated ITR last date",
+      "href": "#"
+    },
+    {
+      "title": "Income tax refund status",
+      "href": "#"
+    },
+    {
+      "title": "How to download AIS",
+      "href": "#"
+    },
+    {
+      "title": "CA for salaried ITR in Ranchi",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "File your salaried ITR today.",
+    "text": "Send us your Form 16. Our Ranchi tax team calls you back within one working day."
+  },
+  "form": {
+    "title": "File your salaried ITR",
+    "sub": "Your name and number. Our Ranchi tax team calls you within one working day.",
+    "business_types": [
+      [
+        "one",
+        "One employer"
+      ],
+      [
+        "many",
+        "Changed jobs or two employers"
+      ],
+      [
+        "rent",
+        "Pay rent or home loan"
+      ],
+      [
+        "gains",
+        "Sold shares or property"
+      ],
+      [
+        "other",
+        "Other"
+      ]
+    ],
+    "service_options": [
+      "ITR filing for this year",
+      "Belated or revised return",
+      "Refund not received",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Both regimes compared",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your PAN, Form 16 and bank details, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about salaried ITR",
+    "sub": "Answers about salaried returns. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

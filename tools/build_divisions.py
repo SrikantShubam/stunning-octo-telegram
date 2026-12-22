@@ -13,20 +13,23 @@ Run this first, then build_services.py:
     python tools/build_services.py
 """
 import datetime
+import loader_bits
 import json
 import os
+
+import links
 import re
 
 from build_services import ARROW, CONTENT, ICON, IMG, OUT, ROOT, TEL, TEL_LABEL, WA, attr, partial
 
-CSS_V = "?v=14"
-JS_V = "?v=2"
+CSS_V = "?v=21"
+JS_V = "?v=6"
 CHEVRON = '<svg class="mm-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>'
 PIN = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 18s6-5.6 6-10A6 6 0 0 0 4 8c0 4.4 6 10 6 10z"/><circle cx="10" cy="8" r="2.2"/></svg>'
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 SITE = "https://mmdai.in"
 ADDRESS = {"street": "202, Sulakshana by Maurya Homes, Argora-Kathal More Road", "city": "Ranchi", "pin": "835303", "region": "Jharkhand"}
-TEAM_URL = "../about/leadership.html"
+TEAM_URL = "../about/index.html#team"
 CALC_PAGES = {"taxation": ("tax-calculators.html", "Tax calculators"),
               "financial-services": ("investment-calculators.html", "Investment calculators"),
               "coal-trading": ("coal-calculators.html", "Coal calculators")}
@@ -84,21 +87,84 @@ def fee_line(s):
 
 
 # ---------------------------------------------------------------- menu
+
+# Line icons for the six divisions, shown in the phone menu (24px, stroke drawn in the text colour)
+def _ico(paths):
+    return f'<i class="mm-ico" aria-hidden="true"><svg viewBox="0 0 24 24">{paths}</svg></i>'
+DIV_ICONS = {
+    "taxation": _ico('<path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/>'),
+    "business-consulting": _ico('<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/>'),
+    "software-web": _ico('<path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/>'),
+    "coal-trading": _ico('<path d="M3 17h18l-2-6H5z"/><path d="M8 11l2-4 3 2 2-3 2 5"/><circle cx="7" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/>'),
+    "financial-services": _ico('<path d="M3 20h18"/><path d="m4 15 5-5 4 3 7-7"/><path d="M15 6h5v5"/>'),
+    "broking": _ico('<path d="M7 3v18M17 3v18"/><rect x="5" y="7" width="4" height="8" rx="1"/><rect x="15" y="9" width="4" height="6" rx="1"/>'),
+}
+
+# Social links at the end of the phone menu (only the confirmed accounts; add X once it is confirmed)
+SOCIALS = [
+    ("LinkedIn", "https://www.linkedin.com/company/mmd-anaalytics-india-private-limited/",
+     '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-7M12 13a3 3 0 0 1 6 0v4"/>'),
+    ("Instagram", "https://www.instagram.com/mmdai.in/",
+     '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5v.01"/>'),
+    ("WhatsApp", None,
+     '<path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-2-2l.8-1-1-2z"/>'),
+]
+
+
+def socials_row():
+    items = "".join(
+        f'<li><a href="{url or WA}" target="_blank" rel="noopener" aria-label="MMDAI on {name}"><svg viewBox="0 0 24 24" aria-hidden="true">{paths}</svg></a></li>'
+        for name, url, paths in SOCIALS)
+    return f'<div class="mm-social"><p>Follow MMDAI</p><ul>{items}</ul></div>'
+
+SEARCH_ICON = '<svg class="mm-sico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>'
+
+
+# Short forms people type, added as hidden search words when a title contains the long form
+SEARCH_ALIASES = {
+    "income tax": "itr", "tax deducted": "tds", "tcs": "tax collected", "gst": "goods and services tax",
+    "mutual fund": "mf", "sip": "mutual fund", "portfolio management": "pms", "alternative investment": "aif",
+    "futures and options": "f&o fno derivatives", "limited liability": "llp", "one person": "opc",
+    "private limited": "pvt ltd company registration", "udyam": "msme", "website": "web site", "demat": "dp",
+}
+
+
+def search_box(entries):
+    """The menu's service search: a box, an empty results list, and the index nav.js searches.
+    Index rows are [title, href (relative to /services/), division, group]."""
+    for e in entries:
+        low = (e[0] + " " + e[3]).lower()
+        e.append(" ".join(v for k, v in SEARCH_ALIASES.items() if k in low))
+    data = json.dumps(entries, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return (f'<div class="mm-search" role="search">{SEARCH_ICON}'
+            f'<input type="search" placeholder="Search services, e.g. GST or demat" aria-label="Search services" autocomplete="off" data-mm-search>'
+            f'<ul class="mm-results" data-mm-results hidden></ul></div>'
+            f'<script type="application/json" data-mm-index>{data}</script>')
+
+
 def menu(current=""):
     divs = ""
+    entries = []
     for d in DIVS:
         active = d["slug"] == (current or DIVS[0]["slug"])
         groups = ""
         for g in d["groups"]:
             # planned services link to the division page until their own page is written
+            for s_ in map(svc, g["services"]):
+                href = s_["href"] if s_["slug"] in SVC else div_href(d) + "#services"
+                if not any(e[0] == s_["title"] and e[2] == d["name"] for e in entries):
+                    entries.append([s_["title"], href, d["name"], g["label"]])
             items = "".join(f'<li><a href="{s["href"] if s["slug"] in SVC else div_href(d) + "#services"}">{s["title"]}</a></li>' for s in map(svc, g["services"]))
             groups += f'<div class="mm-group"><p class="mm-glabel">{g["label"]}</p><ul>{items}</ul></div>'
-        img = (f'<a class="mm-pane-img" href="{div_href(d)}"><img src="{IMG}{d["image"]}" alt="" loading="lazy">'
+        # a wide banner from assets/img/mega/ when there is one (see briefs/mega-menu-images.md), else the division photo
+        wide = "mega/" + os.path.basename(d["image"])
+        has_wide = os.path.exists(os.path.join(ROOT, "assets", "img", wide))
+        img = (f'<a class="mm-pane-img{" is-wide" if has_wide else ""}" href="{div_href(d)}"><img src="{IMG}{wide if has_wide else d["image"]}" alt="" loading="lazy">'
                f'<span class="mm-pane-img-copy"><strong>{d["name"]}</strong><em>{d["tagline"]}</em></span>'
                f'<span class="mm-pane-img-cta">See {d["name"]} services {ARROW}</span></a>')
         divs += f'''
           <div class="mm-div{' is-active' if active else ''}" data-div="{d["slug"]}">
-            <button class="mm-div-btn" type="button" aria-expanded="{'true' if active else 'false'}" aria-controls="mm-a-{d["slug"]}"><strong>{d["name"]}</strong><span>{d["tagline"]}</span>{CHEVRON}</button>
+            <button class="mm-div-btn" type="button" aria-expanded="{'true' if active else 'false'}" aria-controls="mm-a-{d["slug"]}">{DIV_ICONS.get(d["slug"], "")}<strong>{d["name"]}</strong><span>{d["tagline"]}</span>{CHEVRON}</button>
             <div class="mm-pane{' is-active' if active else ''}" id="mm-a-{d["slug"]}">{img}
               <div class="mm-pane-head"><p class="mm-pane-intro">{d["intro"]}</p><a class="mm-overview" href="{div_href(d)}">{d["name"]} overview {ARROW}</a></div>
               <div class="mm-groups">{groups}</div>
@@ -118,17 +184,21 @@ def menu(current=""):
             <button class="mm-trigger" type="button" aria-expanded="false" aria-controls="mm-panel">Our services {CHEVRON}</button>
             <div class="mm-panel mm-va" id="mm-panel" data-mm-variant="a">
               <div class="mm-inner">
+                {search_box([[d["name"] + " overview", div_href(d), d["name"], ""] for d in DIVS] + entries)}
                 <div class="mm-divs">{divs}
                 </div>
                 <div class="mm-foot"><a href="index.html">All services, A to Z {ARROW}</a><span>Not sure where to start? <a href="{WA}" target="_blank" rel="noopener">Ask us on WhatsApp</a></span></div>
               </div>
             </div>
           </li>
-          <li><a href="../index.html#about">Company</a></li>
-          <li><a href="../index.html#press">Press &amp; Insights</a></li>
-          <li><a href="../index.html#contact">Contact us</a></li>
+          <li><a href="../about/index.html">Company</a></li>
+          <li><a href="../guides/index.html">Press &amp; Insights</a></li>
+          <li><a href="../contact/index.html">Contact us</a></li>
+          <li class="mm-search-item"><button class="mm-search-btn" type="button" aria-label="Search services" aria-expanded="false">{SEARCH_ICON}</button></li>
         </ul>
-        <a class="btn btn-green mm-cta" href="../index.html#contact">Talk to our team {ARROW}</a>
+        <div class="mm-hsearch" data-mm-hsearch hidden><div class="mm-search">{SEARCH_ICON}<input type="search" placeholder="Search services, e.g. GST, demat, coal supply" aria-label="Search services" autocomplete="off" data-mm-search><ul class="mm-results" data-mm-results hidden></ul></div><button class="mm-hsearch-close" type="button" aria-label="Close search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+        {socials_row()}
+        <a class="btn btn-green mm-cta" href="../contact/index.html">Talk to our team {ARROW}</a>
       </nav>
     </div>
   </header>'''
@@ -146,7 +216,7 @@ def head(title, desc, extra=""):
   <meta name="robots" content="noindex">
   <link rel="icon" href="../assets/img/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/styles.css?v=21">
+  <link rel="stylesheet" href="../css/styles.css?v=23">{loader_bits.HEAD}
   <link rel="stylesheet" href="../css/division.css{CSS_V}">{extra}
 </head>'''
 
@@ -154,12 +224,13 @@ def head(title, desc, extra=""):
 def page(title, desc, body, current="", body_cls="dv", extra_head="", extra_js=""):
     return f'''{head(title, desc, extra_head)}
 <body class="{body_cls}">
+{loader_bits.BODY}
   <a class="skip-link" href="#main">Skip to content</a>
 {menu(current)}
   <main id="main">{body}
   </main>
 {partial("footer.html")}
-  <script src="../js/main.js?v=4" defer></script>
+  <script src="../js/main.js?v=5" defer></script>
   <script src="../js/nav.js{JS_V}" defer></script>{extra_js}
 </body>
 </html>
@@ -185,7 +256,7 @@ def cta(d):
         <h2>Tell us about it. {team} calls you back within one working day.</h2>
       </div>
       <div class="dv-cta-actions">
-        <a class="btn btn-green" href="../index.html#contact">Book a free consultation {ARROW}</a>
+        <a class="btn btn-green" href="../contact/index.html">Book a free consultation {ARROW}</a>
         <a class="dv-icon-btn" href="{WA}" target="_blank" rel="noopener" aria-label="WhatsApp us" title="WhatsApp us"><img src="../assets/icons/whatsapp-icon.svg" alt="" width="22" height="22"></a>
         <a class="dv-icon-btn" href="{TEL}" aria-label="Call {TEL_LABEL}" title="Call {TEL_LABEL}">{phone}</a>
       </div>
@@ -223,7 +294,7 @@ def hero(d, n):
       <p class="dv-label">{d["name"]}</p>
       <h1>{h1}</h1>
       <p class="dv-lead">{d["intro"]}</p>
-      <div class="dv-actions"><a class="btn btn-dark" href="#services">See all {n} services {ARROW}</a><a class="btn dv-btn-ghost" href="../index.html#contact">Book a free consultation</a></div>
+      <div class="dv-actions"><a class="btn btn-dark" href="#services">See all {n} services {ARROW}</a><a class="btn dv-btn-ghost" href="../contact/index.html">Book a free consultation</a></div>
       <ul class="dv-trust">{trust}</ul>
     </div>
     <figure class="dv-hero-img"><img src="{IMG}{d["image"]}" alt="{d["name"]} team at work" width="640" height="480"></figure>
@@ -384,9 +455,9 @@ def blog(d):
                     posts.append((a, s))
     if not posts:
         return ""
-    cards = "".join(f'''<li><a class="dv-post" href="{a.get("href", "#")}"><span class="dv-post-tag">{s["title"]}</span><strong>{a["title"]}</strong><span class="dv-post-meta">{a.get("read_time", "")}</span></a></li>''' for a, s in posts)
+    cards = "".join(f'''<li><a class="dv-post" href="{a.get("href", "#") if a.get("href", "#") != "#" else links.guide_href(a["title"], d["slug"])}"><span class="dv-post-tag">{s["title"]}</span><strong>{a["title"]}</strong><span class="dv-post-meta">{a.get("read_time", "")}</span></a></li>''' for a, s in posts)
     return f'''<section class="dv-section container" aria-labelledby="dv-blog">
-    <div class="dv-head dv-head-row"><div><p class="dv-label">Read</p><h2 id="dv-blog">{b.get("title", "From the blog")}. <span>Plain-English guides on {d["name"].lower()}.</span></h2></div><a class="dv-more" href="../index.html#press">All articles {ARROW}</a></div>
+    <div class="dv-head dv-head-row"><div><p class="dv-label">Read</p><h2 id="dv-blog">{b.get("title", "From the blog")}. <span>Plain-English guides on {d["name"].lower()}.</span></h2></div><a class="dv-more" href="../guides/index.html">All articles {ARROW}</a></div>
     <ul class="dv-posts">{cards}</ul>
   </section>'''
 
@@ -572,8 +643,28 @@ def main():
     with open(header, "w", encoding="utf-8", newline="\n") as f:
         f.write(menu() + "\n")
     print("built tools/partials/header-mega.html")
+    update_home(menu())
     planned = sorted({s for d in DIVS for g in d["groups"] for s in g["services"]} - set(SVC))
     print(f"{len(planned)} planned services in the menu (they link to their division page until written)")
+
+
+def update_home(header_html):
+    """Put the mega-menu header into the hand-written home page, with links pointed from the site root."""
+    path = os.path.join(ROOT, "index.html")
+    with open(path, encoding="utf-8") as f:
+        home = f.read()
+    h = re.sub(r'(href|src)="\.\./', r'\1="', header_html)
+    h = re.sub(r'href="(?!https?:|#|mailto:|tel:|[a-z-]+/)([^"]+)"', r'href="services/\1"', h)
+    home = re.sub(r'  <header class="site-header[^"]*">.*?</header>', lambda m: h.rstrip("\n"), home, count=1, flags=re.S)
+    home = re.sub(r'\n  <link rel="stylesheet" href="css/division\.css[^"]*">', "", home)
+    home = home.replace('<link rel="stylesheet" href="css/styles.css?v=23">',
+                        f'<link rel="stylesheet" href="css/styles.css?v=23">\n  <link rel="stylesheet" href="css/division.css{CSS_V}">', 1)
+    home = re.sub(r'\n  <script src="js/nav\.js[^"]*" defer></script>', "", home)
+    home = home.replace('<script src="js/main.js?v=5" defer></script>',
+                        f'<script src="js/main.js?v=5" defer></script>\n  <script src="js/nav.js{JS_V}" defer></script>', 1)
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(home)
+    print("updated the header in index.html")
 
 
 if __name__ == "__main__":

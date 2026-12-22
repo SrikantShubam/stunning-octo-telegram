@@ -1,0 +1,775 @@
+{
+  "slug": "llp-annual-filing",
+  "service": "LLP annual filing",
+  "category": {
+    "name": "Business Consulting",
+    "href": "../index.html#division-consulting",
+    "url": "https://mmdai.in/business-consulting/"
+  },
+  "seo": {
+    "title": "LLP Annual Filing in India: Form 11, Form 8 | MMDAI",
+    "description": "LLP Form 11, Form 8 and ITR-5 filed for LLPs across India by MMDAI's Ranchi team. Plans by LLP size, clear fees, and catch-up help for missed years.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Start my LLP filing",
+  "team": "our LLP compliance team",
+  "price": {
+    "fee": "From ₹4,999",
+    "suffix": "a year + GST",
+    "summary": "Form 11, Form 8 and ITR-5 · Government fee and audit fee extra"
+  },
+  "hero": {
+    "title": "LLP annual filing",
+    "title_muted": "in Ranchi, on time every year.",
+    "promise": "We prepare your accounts, file Form 11 and Form 8 and file the LLP's income tax return. Your designated partners sign, and you get a receipt for each filing.",
+    "facts": [
+      [
+        "Our fee",
+        "From ₹4,999 <small>a year + GST</small>"
+      ],
+      [
+        "Government fee",
+        "By contribution, extra at cost"
+      ],
+      [
+        "Time to prepare",
+        "[__ working days] from your records"
+      ],
+      [
+        "You will need",
+        "Bank statements, books and partner details"
+      ]
+    ],
+    "urgency": "For a March 2026 year end, Form 11 was due on 30 May 2026 and Form 8 on 30 October 2026, so both may be late now. The additional fee grows the longer you wait, and is charged for each form. Missed filings also stay on the public MCA record."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "Filings completed"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Team lead name]",
+        "checks every file, [qualification and membership no.]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Which LLP filing plan fits you?",
+    "intro": "Three quick questions. See which plan suits your LLP, and whether an audit or a catch-up is likely.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "activity",
+        "legend": "1. What has the LLP done this year?",
+        "options": [
+          [
+            "active",
+            "Traded or earned income"
+          ],
+          [
+            "nil",
+            "No business yet, or no income"
+          ]
+        ]
+      },
+      {
+        "name": "turnover",
+        "legend": "2. Turnover in the last financial year",
+        "options": [
+          [
+            "u40",
+            "Under ₹40 lakh"
+          ],
+          [
+            "40-100",
+            "₹40 lakh to ₹1 crore"
+          ],
+          [
+            "o100",
+            "Over ₹1 crore"
+          ]
+        ],
+        "summary_prefix": "turnover"
+      },
+      {
+        "name": "missed",
+        "legend": "3. Has the LLP missed any Form 11 or Form 8 in earlier years?",
+        "options": [
+          [
+            "no",
+            "No, all filed"
+          ],
+          [
+            "yes",
+            "Yes, or I am not sure"
+          ]
+        ],
+        "summary_prefix": "earlier filings"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "missed": [
+            "yes"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Start with a catch-up review.",
+        "text": "The additional fee on Form 11 and Form 8 grows with the delay, and it is charged for each form and year. We check the MCA record first, then quote the catch-up and the yearly plan together."
+      },
+      {
+        "when": {
+          "activity": [
+            "nil"
+          ]
+        },
+        "result": "yes",
+        "verdict": "The Nil-activity plan fits.",
+        "text": "An LLP with no business still files Form 11, Form 8 and an income tax return. The accounts are simple and the cost is lower, but the duty is the same."
+      },
+      {
+        "when": {
+          "turnover": [
+            "u40"
+          ]
+        },
+        "result": "yes",
+        "verdict": "The Active LLP plan fits.",
+        "text": "Under ₹40 lakh of turnover, an audit under the LLP Act is usually not needed, unless the contribution is above ₹25 lakh. We confirm this from your figures."
+      },
+      {
+        "when": {
+          "turnover": [
+            "40-100"
+          ]
+        },
+        "result": "yes",
+        "verdict": "The LLP with audit plan fits.",
+        "text": "Above ₹40 lakh of turnover, the accounts need an audit under the LLP Act. This plan includes preparing the books for the auditor and coordinating the audit."
+      },
+      {
+        "when": {},
+        "result": "maybe",
+        "verdict": "We quote this one separately.",
+        "text": "Above ₹1 crore of turnover, a tax audit may also apply, and the work depends on your books. Tell us the details and we send a fixed quote."
+      }
+    ],
+    "yes_button": "Start with this plan",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what fits.",
+    "note": "General guidance based on the LLP Act, 2008, not legal advice. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "An LLP's year of filings, step by step",
+    "hook": "Full walkthrough",
+    "length": "12:40",
+    "image": "intro-image.webp",
+    "heading": "Watch the whole year,",
+    "heading_muted": "from Form 11 to the tax return.",
+    "kicker": "MMDAI LLP compliance team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "The LLP calendar at a glance"
+      ],
+      [
+        "1:30",
+        "Accounts and the solvency statement"
+      ],
+      [
+        "4:15",
+        "Filing Form 8 on the MCA portal"
+      ],
+      [
+        "7:00",
+        "Filing Form 11"
+      ],
+      [
+        "9:30",
+        "ITR-5 and the tax audit date"
+      ],
+      [
+        "11:20",
+        "DIR-3 KYC for designated partners"
+      ]
+    ],
+    "ladder_text": "Every filing in an LLP's year, with the forms and dates."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "What we need from you",
+    "group_label": "Your LLP",
+    "groups": [
+      {
+        "key": "every",
+        "label": "Every LLP",
+        "items": [
+          "Certificate of incorporation and the LLP agreement",
+          "LLPIN, PAN and the MCA portal login, or authority for us to work on it",
+          "Digital signatures of the two designated partners",
+          "List of partners, with contribution and profit share",
+          "Bank statements for the whole financial year"
+        ]
+      },
+      {
+        "key": "active",
+        "label": "LLP with business",
+        "items": [
+          "Sales and purchase records, or access to your accounting software",
+          "GST returns and TDS returns filed during the year",
+          "Fixed asset list and loan statements",
+          "Partners' remuneration and interest details",
+          "Previous year's accounts and ITR-5"
+        ]
+      },
+      {
+        "key": "nil",
+        "label": "LLP with no activity",
+        "items": [
+          "Bank statements, even with no transactions",
+          "Proof that no business was carried out",
+          "Previous year's accounts",
+          "Any expenses paid by partners on the LLP's behalf"
+        ]
+      },
+      {
+        "key": "audit",
+        "label": "LLP that needs an audit",
+        "items": [
+          "Name of the auditor, or let us help you appoint one",
+          "Ledgers, bank reconciliations and stock details",
+          "Loan confirmations and party balance confirmations",
+          "Fixed asset register and depreciation workings"
+        ]
+      }
+    ],
+    "foot": "Photos or scans on WhatsApp are enough. We tell you which items apply to your LLP after the first call."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Free review call",
+        "We check your LLP's MCA record, past filings and size, and tell you what is due."
+      ],
+      [
+        "Share records",
+        "Send your bank statements, books and partner details on WhatsApp or email."
+      ],
+      [
+        "We prepare the accounts",
+        "We draft the accounts and the solvency statement, and coordinate the auditor if one is needed."
+      ],
+      [
+        "You sign",
+        "The two designated partners sign with digital signatures."
+      ],
+      [
+        "We file and confirm",
+        "We file Form 8, Form 11 and the ITR-5, and send you each receipt."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We handle it from the first call to the last filing.",
+    "heading_muted": "You sign what we prepare.",
+    "rows": [
+      [
+        "Accounts and solvency statement",
+        "We prepare the balance sheet and profit and loss account from your books, and the Form 8 declaration."
+      ],
+      [
+        "Form 11 and Form 8",
+        "We file both with the Registrar before the due date, using your partner and contribution records."
+      ],
+      [
+        "Income tax return",
+        "We file the LLP's ITR-5 and the supporting schedules."
+      ],
+      [
+        "Reminders and records",
+        "You get a due-date calendar, a receipt for every filing and a list of what the LLP must do next year."
+      ]
+    ],
+    "not_included": [
+      "Statutory or tax auditor's fee (the auditor is independent and is paid separately)",
+      "Late fees and penalties already due from earlier years (charged at actual cost)",
+      "Event filings such as Form 3 and Form 4, which we quote when needed"
+    ],
+    "figures": [
+      [
+        "30 May",
+        "last date for Form 11, for a March year end"
+      ],
+      [
+        "30 Oct",
+        "last date for Form 8, for a March year end"
+      ],
+      [
+        "₹40 lakh",
+        "turnover above which an LLP audit is needed"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "Choose by your LLP's size.",
+    "items": [
+      {
+        "name": "Nil-activity LLP",
+        "price": "₹4,999 a year",
+        "items": [
+          "Form 8 and Form 11",
+          "Nil ITR-5",
+          "DIR-3 KYC reminder"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Active LLP, turnover under ₹40 lakh",
+        "price": "₹8,999 a year",
+        "items": [
+          "Everything in Nil-activity",
+          "Accounts from your books",
+          "ITR-5 with partner remuneration workings"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "LLP with audit, ₹40 lakh to ₹1 crore",
+        "price": "₹14,999 a year",
+        "items": [
+          "Everything in Active LLP",
+          "Books prepared for the auditor",
+          "Audit coordination and a half-yearly call"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "llp-60",
+      "title": "LLP filing in 60 seconds",
+      "hook": "The yearly list in one go",
+      "length": "0:56",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "form-11-8",
+      "title": "Form 11 and Form 8",
+      "hook": "The two forms every LLP files",
+      "length": "1:02",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "audit-limit",
+      "title": "Does your LLP need an audit?",
+      "hook": "The ₹40 lakh and ₹25 lakh tests",
+      "length": "0:49",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "late-llp",
+      "title": "The cost of filing late",
+      "hook": "Why the fee keeps growing",
+      "length": "0:44",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "itr5",
+      "title": "ITR-5 for an LLP",
+      "hook": "Who signs, and by when",
+      "length": "0:53",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "llp-kyc",
+      "title": "Partner KYC",
+      "hook": "What changed in 2026",
+      "length": "0:41",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "The annual compliance calendar for an LLP",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Does your LLP need an audit? The two limits",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "What to do when you have missed LLP filings",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Striking off an inactive LLP",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Form 8 and the solvency statement, in plain English",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "ITR-5 for an LLP: a plain-English walkthrough",
+      "read_time": "7 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on the yearly calendar and catching up, and the complete guide.",
+  "guide": {
+    "title": "Everything about LLP annual filing",
+    "intro": "The forms, dates and audit limits for an LLP, the income tax return, and the cost of filing late. Tap a question to open it.",
+    "reviewed": "Reviewed by [Team lead name, qualification] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. Form 8",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "filings",
+        "label": "The yearly filings"
+      },
+      {
+        "key": "late",
+        "label": "Late filing and catch-up"
+      },
+      {
+        "key": "cost",
+        "label": "Cost and plans"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is",
+        "label": "What is LLP annual filing?",
+        "question": "What does annual filing mean for an LLP?",
+        "topic": "basics",
+        "body": "<p>Every limited liability partnership registered in India files two forms with the Registrar each year, and an income tax return with the Income Tax Department. These are required by the Limited Liability Partnership Act, 2008 and are filed on the MCA portal, mca.gov.in.</p><p>The duty applies even if the LLP had no business or income during the year. Only the forms are simpler.</p>",
+        "watch": "llp-60"
+      },
+      {
+        "id": "who",
+        "label": "Who must file",
+        "question": "Which LLPs must file Form 11 and Form 8?",
+        "topic": "basics",
+        "body": "<p>Every registered LLP, whether it is active or dormant, whatever its size. An LLP that has not started business still files. The filing is by the LLP itself, signed by two designated partners.</p><p>A company follows a different set of forms. See our <a href=\"annual-company-compliance.html\">annual compliance for companies</a> page.</p>",
+        "watch": null
+      },
+      {
+        "id": "calendar",
+        "label": "The yearly calendar",
+        "question": "What are the due dates for an LLP?",
+        "topic": "filings",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Item</th><th scope=\"col\">What it is</th><th scope=\"col\">Due</th></tr></thead><tbody><tr><td>Form 11</td><td>Annual return of the LLP: partners, contribution and basic details</td><td>30 May, for the year ending 31 March</td></tr><tr><td>Form 8</td><td>Statement of Account and Solvency</td><td>30 October, for the year ending 31 March</td></tr><tr><td>ITR-5</td><td>Income tax return of the LLP</td><td>31 July, or 31 October if the LLP needs a tax audit</td></tr><tr><td>DIR-3 KYC</td><td>KYC of each designated partner</td><td>Once every three financial years</td></tr><tr><td>Form 3 and Form 4</td><td>Changes in partners or in the LLP agreement</td><td>Within 30 days of the change</td></tr></tbody></table></div><p>The MCA can extend dates in some years. We check each notice, and tell you if your date moves.</p>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "form11",
+        "label": "Form 11",
+        "question": "What is LLP Form 11?",
+        "topic": "filings",
+        "body": "<p>Form 11 is the annual return. It lists the LLP's partners and designated partners, the contribution received, and details of any change during the year. The figures are as on 31 March.</p><p>It is due by <strong>30 May</strong>, within 60 days of the year end. Two designated partners sign it with digital signatures. The government fee depends on the LLP's contribution, so we show it in your quote.</p>",
+        "watch": "form-11-8"
+      },
+      {
+        "id": "form8",
+        "label": "Form 8",
+        "question": "What is LLP Form 8?",
+        "topic": "filings",
+        "body": "<p>Form 8 is the Statement of Account and Solvency. It carries the balance sheet, the profit and loss account and a declaration by the designated partners that the LLP can pay its debts. It is due by <strong>30 October</strong>, within 30 days of six months from the year end.</p><p>Form 8 is filed even when the LLP had no business. The accounts then show nil or small figures.</p>",
+        "watch": "form-11-8"
+      },
+      {
+        "id": "audit",
+        "label": "Audit threshold",
+        "question": "When does an LLP need to get its accounts audited?",
+        "topic": "filings",
+        "body": "<p>An LLP must get its accounts audited by a chartered accountant if its <strong>turnover is more than ₹40 lakh</strong> or its <strong>contribution is more than ₹25 lakh</strong>, in any year. Below both limits, an audit is not required under the LLP Act. Please confirm the limits for the current year with us, as the MCA can change them.</p><p>Separately, the Income Tax Act can need a <strong>tax audit</strong>, where turnover crosses its own limits, and that has a different date. See our page on <a href=\"audit-preparation.html\">audit preparation support</a>.</p>",
+        "watch": null
+      },
+      {
+        "id": "itr",
+        "label": "ITR for an LLP",
+        "question": "Does an LLP file an income tax return?",
+        "topic": "filings",
+        "body": "<p>Yes. An LLP files <strong>ITR-5</strong> every year, even with no income. The usual due date is 31 July. It moves to 31 October if the LLP needs a tax audit. An LLP is taxed at a flat rate on its profit. The partners' share of profit is not taxed again in their hands, but their remuneration and interest follow set rules.</p><p>An LLP filing a return for tax year 2026-27 onward does so under the Income-tax Act, 2025. We use the form and date that applies to your year. See our <a href=\"income-tax-return-filing.html\">income tax return filing</a> page.</p>",
+        "watch": null
+      },
+      {
+        "id": "dir3",
+        "label": "Partner KYC",
+        "question": "Do designated partners need to file DIR-3 KYC?",
+        "topic": "filings",
+        "body": "<p>Every designated partner who holds a DIN files DIR-3 KYC. Under changes notified by the MCA, the KYC is now filed once every three financial years instead of every year. Check the portal for your own next date, as it depends on when you last filed.</p><p>A DIN that is deactivated for missing KYC blocks the partner from signing filings, so keep this one on the calendar.</p>",
+        "watch": null
+      },
+      {
+        "id": "changes",
+        "label": "Other LLP forms",
+        "question": "Which other forms does an LLP file during the year?",
+        "topic": "filings",
+        "body": "<p>Form 3 is filed within 30 days of signing or changing the LLP agreement. Form 4 is filed within 30 days of a change in partners or designated partners. Form 15 reports a change in a partner's details, and a change of registered office has its own form.</p><p>These are event-based, so they are not in the yearly plans. We quote them when they arise.</p>",
+        "watch": null
+      },
+      {
+        "id": "late",
+        "label": "Late fees",
+        "question": "What happens if an LLP files Form 11 or Form 8 late?",
+        "topic": "late",
+        "body": "<p>Late filing carries an additional fee, set by the MCA, on top of the normal filing fee. The fee rises the longer the filing is delayed, and it is charged for each form. The exact amount depends on the date you file and on the LLP's size, so we work it out from the MCA's fee schedule before you pay anything.</p><p>The Registrar can also impose penalties on the LLP and on each designated partner for default. A delay of a year or more can cost many times the normal fee, so do not wait.</p><p class=\"inline-cta\">Missed a year? <a href=\"#enquire\">Ask our team</a>, it is free.</p>",
+        "watch": null
+      },
+      {
+        "id": "missed",
+        "label": "Catching up",
+        "question": "How do you catch up on missed LLP filings?",
+        "topic": "late",
+        "body": "<ol class=\"g-steps\"><li>We check the LLP's master data and filing history on the MCA portal.</li><li>We list each missing form, the year and the late fee.</li><li>We prepare the accounts and the returns, oldest year first.</li><li>Two designated partners sign with digital signatures.</li><li>We file the forms, pay the fees and send you each receipt.</li></ol><p>The MCA has run a one-time LLP settlement scheme earlier to cut late fees. We check whether any scheme is open when we start, and tell you.</p>",
+        "watch": null
+      },
+      {
+        "id": "strike",
+        "label": "Striking off",
+        "question": "Can an LLP be struck off if it has no business?",
+        "topic": "late",
+        "body": "<p>An LLP that has done no business and has no assets or liabilities can apply to be struck off. All pending Form 11 and Form 8 filings must be completed first, and an income tax return must be filed. The Registrar can also strike off an LLP that files nothing for a long time.</p>",
+        "watch": null
+      },
+      {
+        "id": "cost",
+        "label": "Cost",
+        "question": "How much does LLP annual filing cost?",
+        "topic": "cost",
+        "body": "<p>MMDAI's fee starts at ₹4,999 a year for a nil-activity LLP, plus GST. An active LLP with turnover under ₹40 lakh is ₹8,999. The plans are shown above.</p><p>The government fee for Form 11 and Form 8, the auditor's fee where an audit is needed, and any late fees are extra. We show them in your quote.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for LLP annual filing?",
+        "topic": "cost",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> You can call or WhatsApp the person handling your file.</li><li><strong>Checked before it is filed.</strong> A senior team member reviews every filing.</li><li><strong>A calendar you can see.</strong> You get the dates for the year, with a reminder before each one.</li><li><strong>One firm for the full picture.</strong> Books, GST, TDS and income tax are handled by the same team.</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "What is the due date for LLP Form 11?",
+      "30 May, for the year ending 31 March."
+    ],
+    [
+      "What is the due date for LLP Form 8?",
+      "30 October, for the year ending 31 March."
+    ],
+    [
+      "Does an LLP with no business still file?",
+      "Yes. Form 11, Form 8 and the income tax return are filed even with no income."
+    ],
+    [
+      "When does an LLP need an audit?",
+      "When turnover is above ₹40 lakh or contribution is above ₹25 lakh. Tax audit rules are separate."
+    ],
+    [
+      "What is the late fee on Form 11 and Form 8?",
+      "It is an additional fee on top of the normal fee, and it rises with the delay. We calculate it from the MCA schedule before you pay."
+    ],
+    [
+      "Which income tax return does an LLP file?",
+      "ITR-5, by 31 July, or 31 October if a tax audit applies."
+    ],
+    [
+      "Who signs the LLP's forms?",
+      "Two designated partners, with digital signatures."
+    ],
+    [
+      "Can I file the forms myself?",
+      "Yes. The MCA portal is open to designated partners. Most owners use us for the accounts and the risk of a missed date."
+    ],
+    [
+      "Do I need a CA for the LLP's accounts?",
+      "An audit is needed only above the limits. The accounts themselves can be prepared by us."
+    ],
+    [
+      "Can the LLP be struck off if I stop trading?",
+      "Yes, on application, if it has no assets, liabilities or activity. Pending filings must be completed first."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Annual compliance for companies",
+      "text": "The same service for private limited companies",
+      "href": "annual-company-compliance.html"
+    },
+    {
+      "title": "Audit preparation support",
+      "text": "Books ready for the auditor",
+      "href": "audit-preparation.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for audit",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR-5 and returns for partners",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "LLP registration",
+      "text": "Start an LLP",
+      "href": "llp-registration.html"
+    },
+    {
+      "title": "TDS return filing",
+      "text": "Quarterly TDS returns and corrections",
+      "href": "tds-return-filing.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "LLP compliance calendar 2026–27",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Form 8: documents and steps",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Form 11: what the Registrar asks for",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "LLP audit limit explained",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "How to close an LLP",
+      "meta": "7 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "LLP annual filing in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "LLP compliance in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "LLP filing in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "LLP Form 11 due date",
+      "href": "#"
+    },
+    {
+      "title": "LLP Form 8 due date",
+      "href": "#"
+    },
+    {
+      "title": "LLP late filing fees",
+      "href": "#"
+    },
+    {
+      "title": "LLP annual compliance list",
+      "href": "#"
+    },
+    {
+      "title": "LLP audit limit",
+      "href": "#"
+    },
+    {
+      "title": "ITR-5 for LLP",
+      "href": "#"
+    },
+    {
+      "title": "LLP Form 8 and Form 11 in Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "LLP DIR-3 KYC",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start your LLP filing today.",
+    "text": "Tell us a little about your LLP. Our Ranchi team calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your LLP filing",
+    "sub": "Your name and number. Our Ranchi LLP team calls you within one working day.",
+    "business_types": [
+      [
+        "small",
+        "Active LLP, turnover under ₹40 lakh"
+      ],
+      [
+        "audit",
+        "LLP with turnover over ₹40 lakh"
+      ],
+      [
+        "nil",
+        "LLP with no business yet"
+      ],
+      [
+        "behind",
+        "Behind on filings"
+      ]
+    ],
+    "service_options": [
+      "Annual filing plan",
+      "Catch-up on missed filings",
+      "A single filing",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Late fees shown before you pay",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about LLP filing",
+    "sub": "Answers about LLP filing. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      3,
+      4
+    ]
+  }
+}

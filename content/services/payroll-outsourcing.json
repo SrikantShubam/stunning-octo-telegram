@@ -1,0 +1,778 @@
+{
+  "slug": "payroll-outsourcing",
+  "service": "Payroll outsourcing",
+  "category": {
+    "name": "Business Consulting",
+    "href": "../index.html#division-consulting",
+    "url": "https://mmdai.in/business-consulting/"
+  },
+  "seo": {
+    "title": "Payroll Outsourcing in Ranchi, India | MMDAI",
+    "description": "Monthly payroll, payslips, PF, ESI, Jharkhand professional tax, salary TDS and Form 16 for businesses across India. MMDAI, Ranchi. Plans by headcount.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Start my payroll",
+  "team": "our payroll team",
+  "price": {
+    "fee": "From ₹1,499",
+    "suffix": "a month + GST",
+    "summary": "Plans by headcount · PF, ESI and professional tax paid at cost"
+  },
+  "hero": {
+    "title": "Payroll outsourcing",
+    "title_muted": "in Ranchi, right every month.",
+    "promise": "We run your monthly payroll: payslips, PF, ESI, professional tax in Jharkhand, TDS on salary and Form 16. You approve the salary sheet, and we meet the dates.",
+    "facts": [
+      [
+        "Our fee",
+        "From ₹1,499 <small>a month + GST</small>"
+      ],
+      [
+        "Government dues",
+        "PF, ESI and PT, paid at cost"
+      ],
+      [
+        "Time to set up",
+        "[__ working days] from your records"
+      ],
+      [
+        "You will need",
+        "Employee list, salary details and attendance"
+      ]
+    ],
+    "urgency": "PF and ESI are due by the 15th of every month, and TDS on salary by the 7th. A missed date brings interest, and PF can also attract damages. If you have missed a month, we start with the pending list."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "Filings completed"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Team lead name]",
+        "checks every file, [qualification and membership no.]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Which payroll plan fits your business?",
+    "intro": "Three quick questions. See which plan suits your team and whether you have catching up to do.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "size",
+        "legend": "1. How many employees do you pay each month?",
+        "options": [
+          [
+            "u10",
+            "Up to 10"
+          ],
+          [
+            "11-30",
+            "11 to 30"
+          ],
+          [
+            "o30",
+            "More than 30"
+          ]
+        ],
+        "summary_prefix": "employees"
+      },
+      {
+        "name": "registered",
+        "legend": "2. Is the business registered for PF and ESI?",
+        "options": [
+          [
+            "yes",
+            "Yes, both"
+          ],
+          [
+            "no",
+            "No, or I am not sure"
+          ]
+        ],
+        "summary_prefix": "PF and ESI"
+      },
+      {
+        "name": "missed",
+        "legend": "3. Have any PF, ESI or TDS dates been missed?",
+        "options": [
+          [
+            "no",
+            "No, all on time"
+          ],
+          [
+            "yes",
+            "Yes, or I am not sure"
+          ]
+        ],
+        "summary_prefix": "earlier dues"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "missed": [
+            "yes"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Start with a catch-up review.",
+        "text": "Late PF, ESI and TDS carry interest, fees and sometimes damages. We list what is pending and the amount, then quote the catch-up and the monthly plan together."
+      },
+      {
+        "when": {
+          "registered": [
+            "no"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "We check registration first.",
+        "text": "Whether PF and ESI apply depends on your headcount and wages. We check this, register you if needed, and then quote the plan."
+      },
+      {
+        "when": {
+          "size": [
+            "u10"
+          ]
+        },
+        "result": "yes",
+        "verdict": "The Starter plan fits.",
+        "text": "For up to 10 employees, the plan covers payslips, the statutory deposits that apply to you and TDS on salary."
+      },
+      {
+        "when": {
+          "size": [
+            "11-30"
+          ]
+        },
+        "result": "yes",
+        "verdict": "The Growing team plan fits.",
+        "text": "At 11 to 30 employees, PF and ESI usually apply, and there is more to track each month, such as joiners, exits and leave. The plan includes these."
+      },
+      {
+        "when": {},
+        "result": "maybe",
+        "verdict": "We quote this one separately.",
+        "text": "Above 30 employees, the work depends on your pay structure, locations and systems. Tell us the details and we send a fixed quote."
+      }
+    ],
+    "yes_button": "Start with this plan",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what fits.",
+    "note": "General guidance, not legal advice. Labour rules vary by state and are still changing. We confirm what applies free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Running payroll every month, step by step",
+    "hook": "Full walkthrough",
+    "length": "14:20",
+    "image": "intro-image.webp",
+    "heading": "Watch the whole month,",
+    "heading_muted": "from attendance to Form 16.",
+    "kicker": "MMDAI payroll team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "The payroll calendar at a glance"
+      ],
+      [
+        "1:40",
+        "Salary structure and inputs"
+      ],
+      [
+        "4:10",
+        "PF and ESI: the monthly deposit"
+      ],
+      [
+        "7:00",
+        "Professional tax in Jharkhand"
+      ],
+      [
+        "9:30",
+        "TDS on salary and Form 24Q"
+      ],
+      [
+        "12:20",
+        "Form 16 and year-end"
+      ]
+    ],
+    "ladder_text": "The monthly payroll cycle, with the forms and dates."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "What we need from you",
+    "group_label": "Your business",
+    "groups": [
+      {
+        "key": "every",
+        "label": "Every business",
+        "items": [
+          "PAN and the registration papers of the business",
+          "Employee list with date of joining, PAN, Aadhaar and bank details",
+          "Salary structure for each employee",
+          "Monthly attendance and leave"
+        ]
+      },
+      {
+        "key": "pf",
+        "label": "PF and ESI",
+        "items": [
+          "PF code and the employer login, or authority for us to work on it",
+          "ESI code and the employer login",
+          "UAN and ESI numbers of the employees",
+          "Previous challans and the last ECR"
+        ]
+      },
+      {
+        "key": "tds",
+        "label": "TDS and professional tax",
+        "items": [
+          "TAN and the TRACES login",
+          "Employees' tax regime choice and investment proofs",
+          "Previous salary TDS returns and challans",
+          "Jharkhand professional tax registration"
+        ]
+      },
+      {
+        "key": "new",
+        "label": "New to payroll",
+        "items": [
+          "Offer letters or appointment letters",
+          "A list of benefits and allowances",
+          "Bank account for paying salaries",
+          "Details of any past salary payments this year"
+        ]
+      }
+    ],
+    "foot": "Photos or scans on WhatsApp are enough. We tell you which items apply to you after the first call."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Free review call",
+        "We check your headcount, pay structure and past filings, and tell you what applies."
+      ],
+      [
+        "Share records",
+        "Send your employee list, salary details and last payroll on WhatsApp or email."
+      ],
+      [
+        "We set up and calculate",
+        "We build the salary sheet with PF, ESI, professional tax and TDS."
+      ],
+      [
+        "You approve",
+        "You check the sheet and approve it before payslips go out."
+      ],
+      [
+        "We file and confirm",
+        "We prepare challans and returns, send payslips and give you each receipt."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We run the monthly cycle from inputs to returns.",
+    "heading_muted": "You approve the salary sheet.",
+    "rows": [
+      [
+        "Salary and payslips",
+        "We calculate pay from your attendance and leave, and send a payslip to each employee."
+      ],
+      [
+        "PF, ESI and professional tax",
+        "We work out the dues, prepare the ECR and challans, and track the dates."
+      ],
+      [
+        "TDS on salary",
+        "We calculate the monthly TDS, file the quarterly return and issue Form 16."
+      ],
+      [
+        "Reminders and records",
+        "You get a due-date calendar, a receipt for every filing and a salary register for the year."
+      ]
+    ],
+    "not_included": [
+      "The PF, ESI, professional tax and TDS paid to the government (paid at cost)",
+      "Late fees and interest already due from earlier months (charged at actual cost)",
+      "Legal advice on employment contracts and disputes"
+    ],
+    "figures": [
+      [
+        "7th",
+        "last date to deposit TDS on salary, each month"
+      ],
+      [
+        "15th",
+        "last date for PF and ESI, each month"
+      ],
+      [
+        "15 June",
+        "usual date for Form 16, after a March year end"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "Choose by your headcount.",
+    "items": [
+      {
+        "name": "Starter, up to 10 employees",
+        "price": "₹1,499 a month",
+        "items": [
+          "Salary sheet and payslips",
+          "PF, ESI and professional tax, where they apply",
+          "TDS on salary and Form 16"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Growing team, 11 to 30 employees",
+        "price": "₹2,999 a month",
+        "items": [
+          "Everything in Starter",
+          "Joiner, exit and leave tracking",
+          "Monthly review call"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Larger team, over 30 employees",
+        "price": "On quote",
+        "items": [
+          "Scope set after a payroll review",
+          "Multi-location support",
+          "Reports for the owner or finance team"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "payroll-60",
+      "title": "Payroll in 60 seconds",
+      "hook": "The monthly cycle in one go",
+      "length": "0:58",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "pf-esi",
+      "title": "PF and ESI due dates",
+      "hook": "The 15th of every month",
+      "length": "0:49",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "pt-jh",
+      "title": "Professional tax in Jharkhand",
+      "hook": "What the employer does",
+      "length": "0:52",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "form16",
+      "title": "Form 16 explained",
+      "hook": "What your employees get",
+      "length": "0:47",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "codes",
+      "title": "The new labour codes",
+      "hook": "What changes in payroll",
+      "length": "0:55",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "late-pf",
+      "title": "The cost of missing PF",
+      "hook": "Interest and damages",
+      "length": "0:43",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "The monthly payroll calendar",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "PF and ESI: who pays what",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Professional tax in Jharkhand, explained",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "TDS on salary: a plain-English guide",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "The new labour codes and your payroll",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Form 16: what is in it",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on the monthly calendar and the labour codes, and the complete guide.",
+  "guide": {
+    "title": "Everything about payroll outsourcing",
+    "intro": "The monthly payroll cycle, PF, ESI, professional tax, TDS on salary and Form 16, and what the new labour codes mean. Tap a question to open it.",
+    "reviewed": "Reviewed by [Team lead name, qualification] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. PF due date",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "filings",
+        "label": "The monthly and yearly work"
+      },
+      {
+        "key": "late",
+        "label": "Missed dates and switching"
+      },
+      {
+        "key": "cost",
+        "label": "Cost and plans"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is",
+        "label": "What is payroll outsourcing?",
+        "question": "What does payroll outsourcing mean?",
+        "topic": "basics",
+        "body": "<p>Payroll outsourcing means we run your monthly salary process: calculate pay from your attendance and leave data, prepare payslips, work out PF, ESI, professional tax and TDS, and file the returns and challans. You pay the salaries and the dues. We make sure the numbers are right and the dates are met.</p>",
+        "watch": "payroll-60"
+      },
+      {
+        "id": "who",
+        "label": "Who needs it",
+        "question": "Which businesses should consider payroll outsourcing?",
+        "topic": "basics",
+        "body": "<p>A business with a few employees and no HR team, or a growing business where the owner or accountant still does payroll by hand. It also suits a business that has missed PF or TDS dates and wants one team to own them. A business with fewer than the PF and ESI thresholds can still run payroll with us, with fewer filings.</p>",
+        "watch": null
+      },
+      {
+        "id": "monthly",
+        "label": "The monthly cycle",
+        "question": "How does the monthly payroll cycle work?",
+        "topic": "filings",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Step</th><th scope=\"col\">What happens</th></tr></thead><tbody><tr><td>1. You send inputs</td><td>Attendance, leave, new joiners, exits and any changes in pay, by an agreed date</td></tr><tr><td>2. We calculate</td><td>Gross pay, deductions, PF, ESI, professional tax and TDS</td></tr><tr><td>3. You approve</td><td>You check the salary sheet and approve it</td></tr><tr><td>4. Payslips</td><td>Payslips are sent to each employee</td></tr><tr><td>5. Payments and filings</td><td>You pay salaries and dues, and we prepare the challans and returns</td></tr></tbody></table></div>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "calendar",
+        "label": "Due dates",
+        "question": "What are the monthly and yearly payroll due dates?",
+        "topic": "filings",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Item</th><th scope=\"col\">What it is</th><th scope=\"col\">Due</th></tr></thead><tbody><tr><td>TDS on salary</td><td>Deposit of tax deducted from salaries</td><td>7th of the next month (30 April for March)</td></tr><tr><td>PF</td><td>Employer and employee provident fund contribution, with the ECR</td><td>15th of the next month</td></tr><tr><td>ESI</td><td>Employer and employee state insurance contribution</td><td>15th of the next month</td></tr><tr><td>Professional tax, Jharkhand</td><td>Deducted from salary each month and deposited to the state</td><td>[Confirm Jharkhand due date]</td></tr><tr><td>Salary TDS return (24Q)</td><td>Quarterly return of TDS on salary</td><td>31 July, 31 October, 31 January, 31 May</td></tr><tr><td>Form 16</td><td>Salary TDS certificate for each employee</td><td>15 June, after the year end</td></tr></tbody></table></div><p>Dates can be extended in some years. We check each notice and tell you.</p>",
+        "watch": null
+      },
+      {
+        "id": "pf",
+        "label": "PF",
+        "question": "How does provident fund (PF) work in payroll?",
+        "topic": "filings",
+        "body": "<p>The Employees' Provident Fund applies to establishments above a set number of employees, and to others that opt in. The employer and the employee each contribute 12% of PF wages, up to the wage ceiling unless a higher wage is chosen. The contribution and the monthly ECR are due by the <strong>15th of the next month</strong>.</p><p>We prepare the ECR, the challan and the UAN details for new joiners and exits. Late deposit leads to interest and damages, so the 15th matters.</p>",
+        "watch": null
+      },
+      {
+        "id": "esi",
+        "label": "ESI",
+        "question": "How does ESI work in payroll?",
+        "topic": "filings",
+        "body": "<p>The Employees' State Insurance scheme covers employees whose wages are within the ESI wage limit, in establishments above the headcount threshold. The employee pays 0.75% of wages and the employer pays 3.25%. The deposit is due by the <strong>15th of the next month</strong>.</p><p>An employee whose pay crosses the limit stays covered until the end of the contribution period, so we track that for you.</p>",
+        "watch": null
+      },
+      {
+        "id": "pt",
+        "label": "Professional tax",
+        "question": "How does professional tax work in Jharkhand?",
+        "topic": "filings",
+        "body": "<p>Professional tax in Jharkhand is a state tax on salaried employees, deducted from the salary each month under the Jharkhand State Tax on Professions, Trades, Callings and Employment Act, 2011. The employer deducts it, deposits it and files the returns. The slab depends on the monthly salary: [Jharkhand professional tax slab].</p><p>We check the current slab and the due date with the state department before each year, and tell you the amount for each employee. An employer must also hold a professional tax registration.</p>",
+        "watch": null
+      },
+      {
+        "id": "tds",
+        "label": "TDS on salary",
+        "question": "How is TDS on salary handled?",
+        "topic": "filings",
+        "body": "<p>An employer deducts income tax from salary each month, based on the employee's estimated tax for the year. The employee chooses the tax regime and gives investment proofs. We work out the monthly TDS, deposit it by the 7th and file the quarterly salary return, Form 24Q. See our <a href=\"tds-return-filing.html\">TDS return filing</a> page for the full return process.</p><p>Tax year 2026-27 onward falls under the Income-tax Act, 2025. We use the rate, form and section that applies to your year.</p>",
+        "watch": "form16"
+      },
+      {
+        "id": "form16",
+        "label": "Form 16",
+        "question": "What is Form 16 and when is it given?",
+        "topic": "filings",
+        "body": "<p>Form 16 is the certificate of salary TDS that the employer gives each employee after the year end, with the tax deducted and deposited during the year. For a March year end, it is due by <strong>15 June</strong>. Employees use it to file their income tax return. It is based on the quarterly TDS return, so the return must be correct and filed first.</p><p>Please note that the form numbers can change under the Income-tax Act, 2025 rules. We issue the certificate that applies to your year.</p>",
+        "watch": null
+      },
+      {
+        "id": "codes",
+        "label": "Labour codes",
+        "question": "Have the new labour codes changed payroll?",
+        "topic": "filings",
+        "body": "<p>The four labour codes on wages, social security, industrial relations and occupational safety were brought into force from <strong>21 November 2025</strong>. The central rules under the codes were notified in May 2026. State rules are still being notified, so the position varies by state. [Confirm Jharkhand rules status].</p><p>The codes change the way wages are defined, which can affect PF, gratuity and other amounts that are based on wages. We review your pay structure against the current rules and tell you what changes, if any. We update your payroll as each rule applies, and do not guess.</p>",
+        "watch": null
+      },
+      {
+        "id": "missed",
+        "label": "Missed dates",
+        "question": "What if PF, ESI or TDS dates have already been missed?",
+        "topic": "late",
+        "body": "<p>Late deposits carry interest, and late returns carry fees. PF can also attract damages. We first list what is pending and calculate the interest and fees, then deposit and file in the right order, oldest first. You see the full figure before you pay anything.</p><p class=\"inline-cta\">Missed a month or more? <a href=\"#enquire\">Ask our team</a>, it is free.</p>",
+        "watch": null
+      },
+      {
+        "id": "switch",
+        "label": "Switching to us",
+        "question": "Can we move payroll to MMDAI in the middle of the year?",
+        "topic": "late",
+        "body": "<p>Yes. We take the last payroll, the year-to-date figures and the TDS record, set up your employees and run the next month in parallel with yours before we take over. For TDS and PF, the year's totals carry forward so the annual returns remain correct.</p>",
+        "watch": null
+      },
+      {
+        "id": "cost",
+        "label": "Cost",
+        "question": "How much does payroll outsourcing cost?",
+        "topic": "cost",
+        "body": "<p>MMDAI's fee starts at ₹1,499 a month plus GST for up to 10 employees. The plans are shown above. The PF, ESI and professional tax you pay to the government, and any late fees, are extra and paid at cost.</p><p>There is no charge for Form 16 or the quarterly TDS return on the plans above. We tell you the full fee before we begin.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for payroll?",
+        "topic": "cost",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> You can call or WhatsApp the person handling your payroll.</li><li><strong>Checked before it goes out.</strong> A second person reviews each salary sheet.</li><li><strong>A calendar you can see.</strong> You get the dates for the month, with a reminder before each one.</li><li><strong>One firm for the full picture.</strong> Books, GST, TDS and income tax are handled by the same team.</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "What does payroll outsourcing include?",
+      "Salary calculation, payslips, PF, ESI, professional tax, TDS on salary and Form 16."
+    ],
+    [
+      "What is the PF due date?",
+      "The 15th of the next month, for both the deposit and the return."
+    ],
+    [
+      "What is the due date for TDS on salary?",
+      "The 7th of the next month. For March, it is 30 April."
+    ],
+    [
+      "Do I need to register for PF and ESI?",
+      "It depends on your headcount and wages. We check this and register you if needed."
+    ],
+    [
+      "How does professional tax work in Jharkhand?",
+      "The employer deducts it from salary each month and deposits it to the state. We confirm the current slab with you."
+    ],
+    [
+      "Do you give Form 16?",
+      "Yes, for each employee, after the year end, based on the TDS return."
+    ],
+    [
+      "Have the labour codes changed payroll?",
+      "The codes came into force on 21 November 2025, and rules are still being notified in states. We review your pay structure and tell you what changes."
+    ],
+    [
+      "Can we move payroll to you mid-year?",
+      "Yes. We carry forward the year's figures so the returns remain correct."
+    ],
+    [
+      "What if we missed a PF or TDS date?",
+      "We list what is pending, calculate interest and fees, and file in order. You see the full figure first."
+    ],
+    [
+      "Who pays the PF and ESI to the government?",
+      "You do, or we do from the funds you give us. The dues are paid at cost."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "TDS return filing",
+      "text": "Quarterly TDS returns and corrections",
+      "href": "tds-return-filing.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for audit",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "Audit preparation support",
+      "text": "Books ready for the auditor",
+      "href": "audit-preparation.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "Returns for you and your team",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Monthly and quarterly returns, filed on time",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "Annual compliance for companies",
+      "text": "ROC filings, every year",
+      "href": "annual-company-compliance.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Payroll calendar 2026–27",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "PF and ESI: documents and steps",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Professional tax in Jharkhand",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Salary TDS: regime and proofs",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Labour codes: a payroll checklist",
+      "meta": "7 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Payroll outsourcing in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Payroll services in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Payroll in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Payroll services in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "PF due date",
+      "href": "#"
+    },
+    {
+      "title": "ESI due date",
+      "href": "#"
+    },
+    {
+      "title": "Professional tax Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "TDS on salary due date",
+      "href": "#"
+    },
+    {
+      "title": "Form 16 due date",
+      "href": "#"
+    },
+    {
+      "title": "Payroll for small business",
+      "href": "#"
+    },
+    {
+      "title": "Payroll outsourcing in Jharkhand",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start your payroll today.",
+    "text": "Tell us a little about your team. Our Ranchi payroll team calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your payroll",
+    "sub": "Your name and number. Our Ranchi payroll team calls you within one working day.",
+    "business_types": [
+      [
+        "u10",
+        "Up to 10 employees"
+      ],
+      [
+        "mid",
+        "11 to 30 employees"
+      ],
+      [
+        "large",
+        "More than 30 employees"
+      ],
+      [
+        "new",
+        "Not yet registered for PF or ESI"
+      ],
+      [
+        "behind",
+        "Behind on PF, ESI or TDS"
+      ]
+    ],
+    "service_options": [
+      "Monthly payroll",
+      "Catch-up on missed dues",
+      "Form 16 only",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Late fees shown before you pay",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about payroll",
+    "sub": "Answers about payroll. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      4
+    ]
+  }
+}

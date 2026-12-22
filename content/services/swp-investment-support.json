@@ -1,0 +1,776 @@
+{
+  "slug": "swp-investment-support",
+  "service": "SWP investment support",
+  "category": {
+    "name": "Financial Services",
+    "href": "../index.html#division-financial",
+    "url": "https://mmdai.in/financial-services/"
+  },
+  "seo": {
+    "title": "SWP Investment Support, Systematic Withdrawal | MMDAI",
+    "description": "Systematic withdrawal plan explained and set up by our Ranchi team across India, with tax on withdrawals explained. Subject to market risks.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Book a call",
+  "team": "our financial services team",
+  "price": {
+    "fee": "No separate fee",
+    "suffix": "",
+    "summary": "Our commission is built into regular-plan costs, which you pay. Shown in writing."
+  },
+  "hero": {
+    "title": "SWP investment support",
+    "title_muted": "in Ranchi, explained and set up.",
+    "promise": "We explain how a systematic withdrawal plan works, how withdrawals are taxed in general terms, and help you set it up. You choose the scheme and the amount. Payments are not guaranteed.",
+    "facts": [
+      [
+        "Our fee",
+        "No separate fee <small>commission shown in writing</small>"
+      ],
+      [
+        "Set-up time",
+        "[__] working days"
+      ],
+      [
+        "Minimum SWP",
+        "Varies by scheme; the scheme document states it"
+      ],
+      [
+        "You will need",
+        "Existing folio, KYC, bank proof"
+      ]
+    ],
+    "urgency": "Mutual fund investments are subject to market risks, read all scheme related documents carefully. An SWP does not guarantee income. If withdrawals are larger than gains, the invested amount falls."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "SIPs set up"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Lead name]",
+        "reviews every client file, [qualification], [AMFI ARN-000000]"
+      ]
+    ],
+    "note": "Replace with your real figures and registrations.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Is your set-up ready for an SWP?",
+    "intro": "Three quick questions about the money and the need. This tells you what to look at first. It is not advice on what to buy.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "need",
+        "legend": "1. What is the monthly withdrawal for?",
+        "options": [
+          [
+            "core",
+            "Core living expenses"
+          ],
+          [
+            "extra",
+            "Extra spending, on top of other income"
+          ]
+        ],
+        "summary_prefix": "monthly withdrawal"
+      },
+      {
+        "name": "size",
+        "legend": "2. Is the monthly amount small against the money invested?",
+        "options": [
+          [
+            "small",
+            "Yes, a small part"
+          ],
+          [
+            "large",
+            "No, a large part"
+          ],
+          [
+            "unsure",
+            "Not sure"
+          ]
+        ],
+        "summary_prefix": "amount against corpus"
+      },
+      {
+        "name": "tax",
+        "legend": "3. Do you know how the gains in the units you would sell are taxed?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "Not yet"
+          ]
+        ],
+        "summary_prefix": "tax understanding"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "size": [
+            "large"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "A large withdrawal eats into the invested amount.",
+        "text": "If each withdrawal is large against the amount invested, the units can run out sooner than you expect. Book a call and we explain how this works in numbers."
+      },
+      {
+        "when": {
+          "need": [
+            "core"
+          ],
+          "size": [
+            "unsure"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Check what happens in a falling market.",
+        "text": "If the withdrawals pay for core expenses, a fall in unit value means more units are sold for the same amount. We explain this and the other options for regular income."
+      },
+      {
+        "when": {
+          "tax": [
+            "no"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Understand the tax first.",
+        "text": "Each withdrawal is a sale of units. Only the gain in the units sold is taxed, and the rate depends on the fund type and holding period. We explain this in general terms."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "Nothing here needs sorting first.",
+        "text": "On the call we check your folio and KYC, explain how withdrawals work, and set up the plan. You choose the scheme and the amount, and nothing is filed until you approve it."
+      }
+    ],
+    "yes_button": "Book a call",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see where you stand.",
+    "note": "General information, not investment advice. We do not recommend schemes. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+  },
+  "video": {
+    "key": "swp-setup",
+    "title": "Setting up an SWP, step by step",
+    "hook": "Full walkthrough",
+    "length": "9:10",
+    "image": "divisions/financial-services.webp",
+    "heading": "Watch an SWP being set up,",
+    "heading_muted": "from folio check to first payment.",
+    "kicker": "MMDAI financial services team · Tutorial",
+    "cta_lead": "Want us to set it up with you?",
+    "chapters": [
+      [
+        "0:00",
+        "What an SWP is, and what it is not"
+      ],
+      [
+        "1:30",
+        "Fixed and variable withdrawals"
+      ],
+      [
+        "3:10",
+        "Choosing the date and the amount"
+      ],
+      [
+        "4:50",
+        "How each withdrawal is taxed"
+      ],
+      [
+        "6:40",
+        "What happens in a falling market"
+      ],
+      [
+        "8:10",
+        "Reading your statement"
+      ]
+    ],
+    "ladder_text": "From the first instruction to the first payment."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents by investor type",
+    "group_label": "Investor type",
+    "groups": [
+      {
+        "key": "resident",
+        "label": "Resident individual",
+        "items": [
+          "PAN card",
+          "Existing folio number",
+          "Aadhaar, with the linked mobile number",
+          "Cancelled cheque or bank statement for the payments",
+          "Nominee details, if not already added"
+        ]
+      },
+      {
+        "key": "nri",
+        "label": "NRI",
+        "items": [
+          "PAN card and passport",
+          "Overseas and Indian address proofs",
+          "NRE or NRO account proof for the payments",
+          "FATCA and tax-residency declaration",
+          "Nominee details"
+        ]
+      },
+      {
+        "key": "minor",
+        "label": "Minor",
+        "items": [
+          "Child's birth certificate and PAN",
+          "Guardian's PAN, Aadhaar and KYC",
+          "Bank proof for the payments, as the fund house allows",
+          "Nominee details, if any"
+        ]
+      },
+      {
+        "key": "huf-company",
+        "label": "HUF or company",
+        "items": [
+          "PAN of the HUF or company",
+          "Constitution papers and authority letter or resolution",
+          "KYC of the Karta or authorised signatories",
+          "Bank proof in the entity's name"
+        ]
+      }
+    ],
+    "foot": "Scans or photos are enough to begin."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You choose each one.",
+    "items": [
+      [
+        "Free call",
+        "We understand your need, time frame and the amount."
+      ],
+      [
+        "Folio and KYC check",
+        "We check your KYC and folio, and the bank account for the payments."
+      ],
+      [
+        "Explanation",
+        "We explain withdrawal types, exit load, tax and the risk of the scheme."
+      ],
+      [
+        "SWP instruction",
+        "You choose the scheme, amount, date and period. We help with the form."
+      ],
+      [
+        "Payments and statements",
+        "Units are redeemed on your dates and the money reaches your bank. You get statements."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "Set-up and support, handled.",
+    "heading_muted": "The choice stays with you.",
+    "rows": [
+      [
+        "Folio and KYC",
+        "Check, complete and update the bank details."
+      ],
+      [
+        "SWP instruction",
+        "Scheme, amount, date and period set up correctly."
+      ],
+      [
+        "Plain-English explanation",
+        "Withdrawal types, exit load, tax on withdrawals and the risk-o-meter. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+      ],
+      [
+        "Changes and service",
+        "Help to change, pause or stop an SWP, and with statements."
+      ]
+    ],
+    "not_included": [
+      "Naming or recommending a scheme to buy or sell",
+      "Fee-based investment advice (needs a SEBI Registered Investment Adviser)",
+      "Tax filing (see our income tax return filing service)"
+    ],
+    "figures": [
+      [
+        "₹0",
+        "separate fee to you; our commission is built into regular-plan costs"
+      ],
+      [
+        "Not fixed",
+        "payments are not guaranteed; each one depends on the units available"
+      ],
+      [
+        "Only the gain",
+        "in the units sold is taxed, not the whole payment"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick how to start.",
+    "heading_muted": "No separate fee. Our commission is built into regular-plan costs, which you pay, and is shown in writing.",
+    "items": [
+      {
+        "name": "SWP set-up",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Folio and bank check",
+          "SWP instruction",
+          "Date and amount set-up"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "SWP with explanation",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Everything in SWP set-up",
+          "Plain-English session on tax, exit load and risk",
+          "Commission shown in writing"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Review of an existing SWP",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Check of units and payments",
+          "Change, pause or stop",
+          "Explanation of tax effects"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "swp-60",
+      "title": "SWP in 60 seconds",
+      "hook": "What it is and what it is not",
+      "length": "0:58",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "swp-tax",
+      "title": "Tax on an SWP",
+      "hook": "Only the gain is taxed",
+      "length": "0:55",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "swp-fall",
+      "title": "SWP in a falling market",
+      "hook": "More units are sold",
+      "length": "0:50",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "swp-types",
+      "title": "Fixed and variable SWP",
+      "hook": "Two ways to withdraw",
+      "length": "0:45",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "swp-vs-idcw",
+      "title": "SWP or IDCW option",
+      "hook": "How they differ",
+      "length": "1:00",
+      "image": "intro-image.webp"
+    },
+    {
+      "key": "swp-stop",
+      "title": "Stopping an SWP",
+      "hook": "What happens to your units",
+      "length": "0:40",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "How an SWP is taxed, withdrawal by withdrawal",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "SWP in a falling market: what happens",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "SWP or IDCW option: how they differ",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Fixed and variable SWP",
+      "read_time": "4 min read",
+      "href": "#"
+    },
+    {
+      "title": "How long can an SWP last: a worked example",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Exit load and your SWP",
+      "read_time": "4 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on SWP tax, falling markets, the IDCW option and exit load, and the complete guide.",
+  "guide": {
+    "title": "Everything about SWP investing",
+    "intro": "What an SWP is, how to set one up, how withdrawals are taxed, and the risks. Tap a question to open it. Mutual fund investments are subject to market risks, read all scheme related documents carefully.",
+    "reviewed": "Reviewed by [Lead name, qualification, registration] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. tax on withdrawal",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics and risk"
+      },
+      {
+        "key": "start",
+        "label": "Starting an SWP"
+      },
+      {
+        "key": "features",
+        "label": "Types and features"
+      },
+      {
+        "key": "costs",
+        "label": "Costs and tax"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-swp",
+        "label": "What is an SWP?",
+        "question": "What is a systematic withdrawal plan (SWP)?",
+        "topic": "basics",
+        "body": "<p>A systematic withdrawal plan (SWP) pays you a fixed amount at set intervals out of units you hold in a mutual fund scheme. People use it for regular money, for example in retirement.</p><p>An SWP is a method, not a product. The payments are not guaranteed. They come from selling your own units.</p><p class=\"key-fact\"><strong>Key fact:</strong> Mutual fund investments are subject to market risks, read all scheme related documents carefully.</p>",
+        "watch": "swp-60"
+      },
+      {
+        "id": "how-works",
+        "label": "How an SWP works",
+        "question": "How does an SWP work?",
+        "topic": "basics",
+        "body": "<ol class=\"g-steps\"><li>You hold units in a scheme.</li><li>You give a one-time instruction: the amount, the date and the period.</li><li>On each date, enough units are redeemed at that day's NAV to pay the amount.</li><li>The money goes to your bank account.</li><li>The balance units stay invested and keep rising or falling with the scheme.</li></ol>",
+        "watch": "swp-60"
+      },
+      {
+        "id": "principal",
+        "label": "Gains and capital",
+        "question": "Is an SWP paid from gains or from my capital?",
+        "topic": "basics",
+        "body": "<p>It is paid from the units, which hold both your capital and the gains. If the scheme gains more than you withdraw, your balance can stay the same or rise. If you withdraw more than the gains, your balance falls over time.</p><p>In a falling market, more units must be sold to pay the same amount, so the balance can fall faster.</p>",
+        "watch": "swp-fall"
+      },
+      {
+        "id": "types",
+        "label": "Types of SWP",
+        "question": "What types of SWP are there?",
+        "topic": "features",
+        "body": "<ul class=\"g-list\"><li><strong>Fixed amount:</strong> the same rupee amount each time.</li><li><strong>Variable amount:</strong> a fixed number of units, or the gain only, each time, where the fund house offers it.</li></ul><p>The scheme document or the fund house states what is available.</p>",
+        "watch": "swp-types"
+      },
+      {
+        "id": "swp-vs-idcw",
+        "label": "SWP or IDCW",
+        "question": "How is an SWP different from the IDCW option?",
+        "topic": "features",
+        "body": "<p>The IDCW (income distribution cum capital withdrawal) option pays out when the scheme decides to, in an amount it decides. It is not assured.</p><p>An SWP pays the amount and date you choose, out of units you hold. The scheme's NAV falls by the amount of an IDCW payout, so neither is free money.</p>",
+        "watch": "swp-vs-idcw"
+      },
+      {
+        "id": "start",
+        "label": "How to start",
+        "question": "How do I set up an SWP through MMDAI?",
+        "topic": "start",
+        "body": "<ol class=\"g-steps\"><li>Book a free call. We understand your need, time frame and the amount.</li><li>We check your KYC, folio and bank details.</li><li>We explain how withdrawals are taxed, the exit load and the risk. You choose.</li><li>We help you fill the SWP form.</li><li>Payments begin on your dates.</li></ol><p>Nothing is submitted until you approve it.</p>",
+        "watch": "swp-60"
+      },
+      {
+        "id": "minimum",
+        "label": "Minimum amount",
+        "question": "What is the minimum for an SWP?",
+        "topic": "start",
+        "body": "<p>The minimum amount, the minimum balance to start and the available dates differ by scheme and fund house. The scheme document states them.</p>",
+        "watch": null
+      },
+      {
+        "id": "stop",
+        "label": "Change or stop",
+        "question": "Can I change or stop an SWP?",
+        "topic": "features",
+        "body": "<p>Yes. You give the fund house or your distributor a request within the fund house's notice period before the next payment. Units you do not redeem stay invested.</p>",
+        "watch": "swp-stop"
+      },
+      {
+        "id": "costs",
+        "label": "Costs",
+        "question": "What does an SWP cost?",
+        "topic": "costs",
+        "body": "<ul class=\"g-list\"><li><strong>Exit load:</strong> may apply on units sold within the stated period. The scheme document states it.</li><li><strong>Expense ratio:</strong> charged inside the scheme. Direct plans cost less than regular plans.</li><li><strong>Our fee:</strong> no separate fee. As a mutual fund distributor, we earn a commission from the fund house on regular plans. It is built into the plan's expense ratio, so you bear it, and we show the amount in writing.</li></ul><p>Fee-based advice needs a SEBI Registered Investment Adviser and is not part of this service.</p>",
+        "watch": null
+      },
+      {
+        "id": "tax",
+        "label": "Tax on withdrawals",
+        "question": "How is tax charged on SWP withdrawals?",
+        "topic": "costs",
+        "body": "<p>Each withdrawal is a sale of units. The taxable amount is the gain in the units sold, not the whole payment. The earliest units are sold first, and the rate depends on the fund type and how long those units were held.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Fund type</th><th scope=\"col\">Holding period of the units</th><th scope=\"col\">Tax for a resident individual, FY 2026–27</th></tr></thead><tbody><tr><td>Equity-oriented</td><td>12 months or less</td><td>20% short-term capital gains</td></tr><tr><td>Equity-oriented</td><td>More than 12 months</td><td>12.5% on gains above ₹1.25 lakh a year</td></tr><tr><td>Debt-oriented (bought on or after 1 April 2023)</td><td>Any</td><td>At your slab rate</td></tr></tbody></table></div><p>These rates carry over to the Income-tax Act, 2025, which took effect on 1 April 2026. Rules for other fund types differ. Confirm with your chartered accountant.</p><p>You report the gains in your return. See our <a href=\"income-tax-return-filing.html\">income tax return filing</a> page.</p>",
+        "watch": "swp-tax"
+      },
+      {
+        "id": "risk",
+        "label": "Risks",
+        "question": "What are the risks of an SWP?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li>Unit value can fall below what you invested.</li><li>Equity schemes can swing sharply. Debt schemes have interest-rate and credit risk.</li><li>Nothing here guarantees a gain or a regular payment.</li><li>Check the risk-o-meter and read the scheme documents.</li></ul><p>Past performance does not indicate future results.</p><p>If withdrawals are larger than the gains, the invested amount falls and the units can run out.</p>",
+        "watch": null
+      },
+      {
+        "id": "regular-income",
+        "label": "Regular income",
+        "question": "Is an SWP the only way to get regular money?",
+        "topic": "basics",
+        "body": "<p>No. Fixed deposits, post office schemes, annuities and others also exist. Each has its own risk, tax and flexibility. See our <a href=\"regular-income-planning.html\">regular income planning</a> page for a neutral comparison.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for an SWP?",
+        "topic": "costs",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> Our office is on Argora-Kathal More Road.</li><li><strong>No separate fee.</strong> Our commission is built into regular-plan costs, which you pay. We show it in writing.</li><li><strong>We explain. You choose.</strong> We do not name a scheme to buy or promise a result.</li></ul><p>Registrations: [AMFI ARN-000000], [NISM Series V-A certificate no.]. We offer only the fund houses we are empanelled with, not every fund house or scheme in the market.</p><p>MMDAI is not a SEBI Registered Investment Adviser. For advice on your own plan, consult one.</p><p>We will never ask you to move provident or pension money, or sell you insurance or an annuity.</p><p>If you have a complaint, write to us first. You can also file it on SEBI's SCORES portal (scores.sebi.gov.in).</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Checklist",
+        "question": "Final checklist before you set up an SWP",
+        "topic": "start",
+        "body": "<ul class=\"g-list\"><li>Validated KYC and an existing folio</li><li>A bank account in your name for the payments</li><li>The amount you need, against the units you hold</li><li>The exit load and tax position of the scheme</li><li>The scheme documents and risk-o-meter</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "What is an SWP in a mutual fund?",
+      "A systematic withdrawal plan pays you a fixed amount at set intervals by selling units you hold. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+    ],
+    [
+      "Is an SWP income guaranteed?",
+      "No. The payments come from selling your own units. If withdrawals are larger than gains, the balance falls."
+    ],
+    [
+      "Is the whole SWP payment taxed?",
+      "No. Only the gain in the units sold is taxed. The rate depends on the fund type and the holding period."
+    ],
+    [
+      "How is SWP tax shown in my return?",
+      "Gains are reported as capital gains. Your chartered accountant or our income tax return filing service can help."
+    ],
+    [
+      "Is there exit load on an SWP?",
+      "It can apply on units sold within the scheme's exit load period. The scheme document states it."
+    ],
+    [
+      "Can I stop or change an SWP?",
+      "Yes, with a request within the fund house's notice period, before the next payment."
+    ],
+    [
+      "Do I pay you anything?",
+      "No separate fee. Our commission is built into regular-plan costs, which you pay. We show the amount in writing."
+    ],
+    [
+      "How long will my money last on an SWP?",
+      "It depends on the amount, the scheme's performance and the market. Nobody can promise a period. We can show a worked example on a call."
+    ],
+    [
+      "Can I run an SWP from more than one scheme?",
+      "Yes. Each scheme or folio has its own instruction."
+    ],
+    [
+      "What if I have a complaint?",
+      "If you have a complaint, write to us first. You can also file it on SEBI's SCORES portal (scores.sebi.gov.in). MMDAI is not a SEBI Registered Investment Adviser. For advice on your own plan, consult one."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Regular income planning",
+      "text": "Options for regular money, explained neutrally",
+      "href": "regular-income-planning.html"
+    },
+    {
+      "title": "Retirement planning",
+      "text": "Understand EPF, PPF, NPS and mutual funds",
+      "href": "retirement-planning.html"
+    },
+    {
+      "title": "STP investment support",
+      "text": "Move money between schemes in stages",
+      "href": "stp-investment-support.html"
+    },
+    {
+      "title": "SIP investment",
+      "text": "Invest every month, with set-up handled",
+      "href": "sip-investment.html"
+    },
+    {
+      "title": "Mutual fund investment",
+      "text": "KYC, folio and nominee, explained",
+      "href": "mutual-fund-investment.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "How SWP is taxed",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "SWP in a falling market",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "SWP vs IDCW option",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Direct vs regular plan",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Mutual fund KYC explained",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "SWP investment in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "SWP in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "SWP in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "SWP in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "What is SWP in mutual fund",
+      "href": "#"
+    },
+    {
+      "title": "SWP monthly income",
+      "href": "#"
+    },
+    {
+      "title": "SWP tax",
+      "href": "#"
+    },
+    {
+      "title": "SWP for retirement",
+      "href": "#"
+    },
+    {
+      "title": "SWP vs dividend",
+      "href": "#"
+    },
+    {
+      "title": "SWP exit load",
+      "href": "#"
+    },
+    {
+      "title": "How long will SWP last",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start with a free call.",
+    "text": "Tell us a little about yourself. Our Ranchi financial services team calls you back within one working day. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+  },
+  "form": {
+    "title": "Book an SWP call",
+    "sub": "Your name and number. Our Ranchi financial services team calls you within one working day.",
+    "business_types": [
+      [
+        "resident",
+        "Resident individual"
+      ],
+      [
+        "nri",
+        "NRI"
+      ],
+      [
+        "minor",
+        "Minor (through a guardian)"
+      ],
+      [
+        "huf-company",
+        "HUF or company"
+      ],
+      [
+        "not-sure",
+        "Not sure yet"
+      ]
+    ],
+    "service_options": [
+      "SWP set-up",
+      "SWP with explanation",
+      "Review of an existing SWP",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Commission disclosed in writing",
+      "No scheme is pushed"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about SWPs",
+    "sub": "Answers about how SWPs work. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      4
+    ]
+  }
+}

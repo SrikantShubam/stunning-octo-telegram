@@ -1,0 +1,762 @@
+{
+  "slug": "gst-amendment",
+  "service": "GST registration amendment",
+  "category": {
+    "name": "Taxation",
+    "href": "../index.html#division-taxation",
+    "url": "https://mmdai.in/taxation/"
+  },
+  "seo": {
+    "title": "GST Registration Amendment, REG-14 | Ranchi, India | MMDAI",
+    "description": "Change address, partners, name or contact details on your GST registration. REG-14 core and non-core amendments done online from MMDAI's Ranchi tax office.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Start my amendment",
+  "team": "our tax team",
+  "price": {
+    "fee": "₹999",
+    "suffix": "+ GST per amendment",
+    "summary": "Core changes ₹1,999 · Govt fee nil · REG-14 filed for you"
+  },
+  "hero": {
+    "title": "GST registration amendment",
+    "title_muted": "in Ranchi, filed within 15 days of the change.",
+    "promise": "We tell you if your change is core or non-core, collect the right documents, file REG-14 and answer the officer's questions. You approve the application before it goes.",
+    "facts": [
+      [
+        "Our fee",
+        "₹999 <small>+ GST per amendment</small>"
+      ],
+      [
+        "Government fee",
+        "Nil"
+      ],
+      [
+        "Timeline",
+        "REG-14 filed within [__ working days] of documents"
+      ],
+      [
+        "You will need",
+        "Proof for the change, GST portal login, ID of new partners or signatory"
+      ]
+    ],
+    "urgency": "Changes must be reported within <strong>15 days</strong> of happening. If you have already passed that, apply now and keep your proof of the change date."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "GST amendments filed"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[CA name]",
+        "reviews every file, ICAI no. [000000]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Which amendment do you need?",
+    "intro": "Three quick questions. See whether your change is core or non-core and what to prepare.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "change",
+        "legend": "1. What is changing?",
+        "options": [
+          [
+            "contact",
+            "Phone, email or bank"
+          ],
+          [
+            "address",
+            "Address or place"
+          ],
+          [
+            "people",
+            "Partner, director or signatory"
+          ],
+          [
+            "name",
+            "Legal name"
+          ],
+          [
+            "constitution",
+            "Business type or state"
+          ]
+        ]
+      },
+      {
+        "name": "when",
+        "legend": "2. When did the change happen?",
+        "options": [
+          [
+            "recent",
+            "Within 15 days"
+          ],
+          [
+            "late",
+            "More than 15 days ago"
+          ],
+          [
+            "planned",
+            "Not yet, it is planned"
+          ]
+        ]
+      },
+      {
+        "name": "docs",
+        "legend": "3. Do you have the documents ready?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "No"
+          ],
+          [
+            "some",
+            "Some"
+          ]
+        ],
+        "summary_prefix": "documents"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "change": [
+            "constitution"
+          ]
+        },
+        "result": "no",
+        "verdict": "This usually needs a new GSTIN.",
+        "text": "A change of PAN (proprietor to partnership, LLP or company) or a move to another state cannot be amended. You register afresh. We can help with that."
+      },
+      {
+        "when": {
+          "change": [
+            "contact"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Non-core change: approved automatically.",
+        "text": "Email, mobile and bank details are updated on the portal with OTP verification. No officer approval is needed."
+      },
+      {
+        "when": {
+          "change": [
+            "address"
+          ],
+          "docs": [
+            "no"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Core change: get your address proof first.",
+        "text": "You will need a rent agreement with the owner's NOC, or ownership proof with an electricity bill. Tell us and we list what is missing."
+      },
+      {
+        "when": {
+          "change": [
+            "address"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Core change: filed in REG-14, approved by the officer.",
+        "text": "Upload the address proof, file REG-14 and reply to any query on the portal. The old address stays until approval."
+      },
+      {
+        "when": {
+          "change": [
+            "people"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Add or remove people within 15 days.",
+        "text": "Photos, ID, Aadhaar authentication and the deed or resolution are needed for each person. The portal tab depends on the field, and we check it."
+      },
+      {
+        "when": {
+          "change": [
+            "name"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Legal name follows PAN.",
+        "text": "Update the name on PAN first, then file the GST amendment as a core change with proof."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "Tell us the change and we will say.",
+        "text": "We check the portal's current core and non-core list for your case on a free call."
+      }
+    ],
+    "yes_button": "Start my amendment",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies to your change.",
+    "note": "General guidance based on the GST law, not tax advice. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Amending your GST registration step by step",
+    "hook": "Full walkthrough",
+    "length": "10:30",
+    "image": "intro-image.webp",
+    "heading": "Watch a core and a non-core change,",
+    "heading_muted": "from login to approval.",
+    "kicker": "MMDAI tax team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "Core and non-core: which is yours"
+      ],
+      [
+        "1:40",
+        "Non-core: mobile, email and bank"
+      ],
+      [
+        "4:10",
+        "Core: new address and proof"
+      ],
+      [
+        "6:40",
+        "Adding a partner or director"
+      ],
+      [
+        "8:20",
+        "Answering an officer's query (REG-04)"
+      ],
+      [
+        "9:30",
+        "Downloading the new certificate"
+      ]
+    ],
+    "ladder_text": "Core and non-core amendments on the GST portal."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents for your type of change",
+    "group_label": "Type of change",
+    "groups": [
+      {
+        "key": "contact",
+        "label": "Contact and bank",
+        "items": [
+          "New mobile number or email, with OTP access",
+          "Bank statement or cancelled cheque with the business name",
+          "Authorisation letter for a new signatory, if relevant",
+          "Details of any new goods or services",
+          "GST portal login, or OTP access for us"
+        ]
+      },
+      {
+        "key": "address",
+        "label": "Address",
+        "items": [
+          "Rent agreement or ownership proof",
+          "Owner's NOC, if rented",
+          "Latest electricity bill or property tax receipt",
+          "Photos of the premises, if the officer asks",
+          "Address of any additional place",
+          "GST portal login, or OTP access for us"
+        ]
+      },
+      {
+        "key": "people",
+        "label": "Partners and directors",
+        "items": [
+          "Partnership deed or LLP agreement, as changed",
+          "Board resolution for companies",
+          "Photo, PAN and Aadhaar of each person added",
+          "Proof of retirement or resignation, with the date",
+          "Authorisation letter for the signatory",
+          "GST portal login, or OTP access for us"
+        ]
+      }
+    ],
+    "foot": "Photos or PDFs on WhatsApp or email are enough. Nothing to courier."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Tell us the change",
+        "Share what changed and the date. We say whether it is core or non-core."
+      ],
+      [
+        "Send the proof",
+        "Share the documents listed for your change."
+      ],
+      [
+        "We prepare REG-14",
+        "We fill the application and check names against PAN and proof."
+      ],
+      [
+        "You approve",
+        "You check the details. Nothing is filed until you approve it."
+      ],
+      [
+        "Filed and followed up",
+        "We file, answer any officer question and send the updated certificate."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We handle it from documents to the new certificate.",
+    "heading_muted": "You approve the application.",
+    "rows": [
+      [
+        "Core or non-core check",
+        "We decide which tab and application apply, and how many applications you need."
+      ],
+      [
+        "Document check",
+        "We review names, dates and proof so the officer has fewer reasons to query it."
+      ],
+      [
+        "Filing",
+        "We file REG-14 and sign with your EVC or DSC."
+      ],
+      [
+        "Officer follow-up",
+        "We answer REG-04 queries and download the updated certificate."
+      ]
+    ],
+    "not_included": [
+      "New registration where PAN or state changes (see GST registration)",
+      "Cancellation of GSTIN (a separate service)",
+      "Changes to the PAN record or Registrar of Companies filings",
+      "Notices raised against past returns"
+    ],
+    "figures": [
+      [
+        "15 days",
+        "to report a change"
+      ],
+      [
+        "Nil",
+        "government fee for an amendment"
+      ],
+      [
+        "1 per type",
+        "core and non-core files are filed separately"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "The government fee is nil.",
+    "items": [
+      {
+        "name": "Non-core change",
+        "price": "₹999",
+        "suffix": "+ GST per amendment",
+        "items": [
+          "Mobile, email, bank or signatory",
+          "REG-14 non-core filing",
+          "Updated certificate"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Core change",
+        "price": "₹1,999",
+        "suffix": "+ GST per amendment",
+        "items": [
+          "Address, place of business or name",
+          "Document check",
+          "REG-14 core filing"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Core change with follow-up",
+        "price": "₹2,999",
+        "suffix": "+ GST per amendment",
+        "items": [
+          "Everything in core change",
+          "Officer query replies (REG-04)",
+          "Follow-up until approval"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "amend-60",
+      "title": "GST amendment in 60 seconds",
+      "hook": "Core vs non-core",
+      "length": "0:58",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "address-change",
+      "title": "Changing your business address",
+      "hook": "Proof you need",
+      "length": "0:52",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "partner-change",
+      "title": "Adding or removing a partner",
+      "hook": "Within 15 days",
+      "length": "0:50",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "bank-change",
+      "title": "Updating bank details",
+      "hook": "Non-core, auto-approved",
+      "length": "0:42",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "reg04",
+      "title": "Answering REG-04",
+      "hook": "What the officer asks",
+      "length": "0:55",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "new-gstin",
+      "title": "When you need a new GSTIN",
+      "hook": "PAN or state change",
+      "length": "0:48",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Core and non-core fields on GST: the full list",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to change your GST address with documents",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Adding a partner to a GST registration",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "REG-04: replying to officer queries",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Changing from proprietor to company: GST steps",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Updating bank details on GST",
+      "read_time": "3 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on core and non-core fields and address changes, and the complete guide.",
+  "guide": {
+    "title": "Everything about GST registration amendment",
+    "intro": "What you can change, which changes need approval, what proof to give and when you need a new registration. Tap a question to open it.",
+    "reviewed": "Reviewed by [Tax lead name, qualification] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. address change",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "fields",
+        "label": "What you can change"
+      },
+      {
+        "key": "process",
+        "label": "Time and process"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-amendment",
+        "label": "What is an amendment?",
+        "question": "What is a GST registration amendment?",
+        "topic": "basics",
+        "body": "<p>An amendment updates the details on your GST registration when something about your business changes: address, partners, directors, name, phone number, bank account or authorised signatory. You apply on the GST portal in <strong>form REG-14</strong>.</p><p>The law requires you to report a change within <strong>15 days</strong> of it happening. Keeping the registration current also keeps your invoices, e-way bills and notices consistent.</p>",
+        "watch": "amend-60"
+      },
+      {
+        "id": "core-noncore",
+        "label": "Core and non-core fields",
+        "question": "What are core and non-core fields?",
+        "topic": "fields",
+        "body": "<p>The portal splits registration details into two kinds. The split decides who approves the change.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\"></th><th scope=\"col\">Core fields</th><th scope=\"col\">Non-core fields</th></tr></thead><tbody><tr><td>Examples</td><td>Legal name of business, address of the principal place of business, additional places of business</td><td>Email, mobile number, bank account details, authorised signatory, trade name and other details</td></tr><tr><td>Approval</td><td>Tax officer must approve</td><td>Approved automatically on filing</td></tr><tr><td>Documents</td><td>Needed as proof</td><td>Needed only for some changes</td></tr><tr><td>Time</td><td>Officer has [__ working days]; follow-up questions possible</td><td>Immediate once filed</td></tr></tbody></table></div><p>Changes to partners, directors and similar persons are handled under the core or non-core tab depending on the field. We check the portal's current listing before filing, because the portal's own guidance is the final word.</p><p>The portal does not let you file core and non-core amendments in the same application, so a mixed change takes two applications.</p>",
+        "watch": null
+      },
+      {
+        "id": "address",
+        "label": "Address and place of business",
+        "question": "How do I change my business address on GST?",
+        "topic": "fields",
+        "body": "<p>A change of principal place of business is a core change, and so is adding or closing an additional place. If the new address is in a different state, you cannot amend. You need a fresh registration in that state.</p><ol class=\"g-steps\"><li>Log in, go to <strong>Services › Registration › Amendment of Registration Core Fields</strong>.</li><li>Enter the new address and upload the proof: rent agreement and owner's NOC, or ownership proof with an electricity bill.</li><li>Sign with EVC or DSC and file the REG-14.</li><li>Reply to any question from the officer on the portal in REG-04.</li><li>The officer approves with an order in REG-15, and an updated certificate is generated.</li></ol><p>The old address stays on the certificate until approval, so do not stop using it before then.</p>",
+        "watch": null
+      },
+      {
+        "id": "partners",
+        "label": "Partners, directors and signatories",
+        "question": "How do I add or remove a partner, director or signatory?",
+        "topic": "fields",
+        "body": "<p>When a partner or director joins or leaves, update it on the portal within 15 days. The same applies when your authorised signatory changes.</p><ul class=\"g-list\"><li><strong>Partnership or LLP:</strong> the new partner's photo, ID, address proof, Aadhaar authentication and the partnership deed or LLP agreement or the changed partner details filed with the Registrar</li><li><strong>Company:</strong> board resolution, director details and Aadhaar authentication</li><li><strong>Authorised signatory:</strong> authorisation letter or board resolution, with the person's photo and ID</li><li><strong>Leaving partner or director:</strong> retirement or resignation document, and the date it took effect</li></ul><p>Keep the dates exact. The date of change entered on the portal should match the deed or resolution.</p>",
+        "watch": null
+      },
+      {
+        "id": "name",
+        "label": "Name changes",
+        "question": "Can I change the legal name on my GST registration?",
+        "topic": "fields",
+        "body": "<p>The legal name on GST comes from your PAN. If the name on PAN changes, update PAN first, and then the GST amendment is filed as a core change with proof, such as the revised PAN, a name-change certificate from the Registrar for companies or an updated deed for partnership firms.</p><p>The trade name can be updated more easily, but should match your bank records and invoices. We tell you which route fits your case.</p>",
+        "watch": null
+      },
+      {
+        "id": "constitution",
+        "label": "When you cannot amend",
+        "question": "When do I need a new registration instead?",
+        "topic": "fields",
+        "body": "<ul class=\"g-list\"><li><strong>Change of PAN:</strong> moving from proprietorship to partnership, LLP or company means a different PAN, so a new GSTIN is needed</li><li><strong>Shifting to another state:</strong> a GSTIN belongs to one state. You register afresh in the new state</li><li><strong>Taking over a business:</strong> the buyer registers as a new taxpayer, and the old registration is cancelled by the seller</li><li><strong>Merger or demerger:</strong> new registrations and a transfer of credit through the proper forms</li></ul><p>Do not amend your way around these cases. The officer will refuse the change, and invoices raised in the meantime may be questioned.</p>",
+        "watch": null
+      },
+      {
+        "id": "non-core",
+        "label": "Non-core changes",
+        "question": "How do I change email, mobile or bank details?",
+        "topic": "fields",
+        "body": "<p>Non-core changes are made at <strong>Services › Registration › Amendment of Registration Non-Core Fields</strong>. They are approved automatically on filing.</p><ul class=\"g-list\"><li><strong>Email and mobile:</strong> the new number or email is verified with an OTP</li><li><strong>Bank account:</strong> add the new account, with a bank statement or cancelled cheque, and mark it as the account for your business</li><li><strong>Authorised signatory contact details:</strong> update and verify</li><li><strong>Goods or services you deal in:</strong> add HSN or SAC codes when you start something new</li></ul><p>Keep your mobile number updated. All OTPs and notices reach it.</p>",
+        "watch": null
+      },
+      {
+        "id": "timeline",
+        "label": "Time and fee",
+        "question": "How long does a registration amendment take?",
+        "topic": "process",
+        "body": "<p>Non-core changes are effective on filing. For core changes the officer reviews your application. The law gives the officer [__ working days] to approve or ask a question. If the officer does not act in the time allowed, the change is treated as approved.</p><p>There is <strong>no government fee</strong> for an amendment. Our fee is ₹999 plus GST for non-core changes and ₹1,999 plus GST for core changes. A core change with officer questions and follow-up is ₹2,999 plus GST.</p>",
+        "watch": null
+      },
+      {
+        "id": "after",
+        "label": "After approval",
+        "question": "What do I do after the amendment is approved?",
+        "topic": "process",
+        "body": "<ul class=\"g-list\"><li>Download the updated registration certificate (REG-06) and display it at the place of business</li><li>Update your invoices, letterhead, website and bank records</li><li>Tell your customers and suppliers, so e-invoices and credit notes carry the right details</li><li>Update e-way bill and e-invoice login details, if you use them</li><li>Update the Udyam and other registrations that use the same address</li></ul><p class=\"inline-cta\">Not sure what to update? <a href=\"#enquire\">Ask our team</a></p>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "How do I change the address on my GST registration?",
+      "File REG-14 under core fields with address proof. The officer approves it. The new address applies once approved."
+    ],
+    [
+      "What are core and non-core fields in GST?",
+      "Core fields, such as legal name and place of business, need officer approval. Non-core fields, such as mobile, email and bank details, are approved automatically."
+    ],
+    [
+      "How many days do I have to report a change?",
+      "15 days from the date of the change."
+    ],
+    [
+      "Is there a government fee for amending GST registration?",
+      "No. The government charges nothing for REG-14."
+    ],
+    [
+      "Can I add a new partner to my GST registration?",
+      "Yes, within 15 days, with the partner's photo, ID, Aadhaar authentication and the deed."
+    ],
+    [
+      "Can I change my GSTIN to a new state?",
+      "No. A GSTIN belongs to one state. If you move to another state you register there afresh."
+    ],
+    [
+      "Can a proprietorship become a partnership on the same GSTIN?",
+      "No, because the PAN changes. A new registration is needed."
+    ],
+    [
+      "Do you file GST amendments in Ranchi and across India?",
+      "Yes. Our tax office is in Ranchi and amendments are filed online for clients across India."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "GST registration",
+      "text": "New GSTIN, done for you",
+      "href": "gst-registration-improved.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Monthly and quarterly GSTR-1 and 3B",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "GST cancellation and revocation",
+      "text": "REG-16, GSTR-10 and REG-21",
+      "href": "gst-cancellation-revocation.html"
+    },
+    {
+      "title": "GST notices and replies",
+      "text": "ASMT-10, DRC-01, SCN replies and appeals",
+      "href": "gst-notices.html"
+    },
+    {
+      "title": "Udyam registration",
+      "text": "MSME registration for small businesses",
+      "href": "udyam-registration.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for GST and ITR",
+      "href": "bookkeeping-and-accounting.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Core and non-core fields: a checklist",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Address proof for GST: what officers accept",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "REG-04 reply format",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "Change of partners on GST: documents",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "GST certificate download after amendment",
+      "meta": "3 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "GST registration amendment",
+      "href": "#"
+    },
+    {
+      "title": "REG-14 GST amendment",
+      "href": "#"
+    },
+    {
+      "title": "change address in GST",
+      "href": "#"
+    },
+    {
+      "title": "GST core and non-core fields",
+      "href": "#"
+    },
+    {
+      "title": "add partner GST registration",
+      "href": "#"
+    },
+    {
+      "title": "change GST mobile number",
+      "href": "#"
+    },
+    {
+      "title": "GST amendment in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "GST amendment in Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "change bank details GST",
+      "href": "#"
+    },
+    {
+      "title": "GST legal name change",
+      "href": "#"
+    },
+    {
+      "title": "GST amendment documents",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Update your GST registration in time.",
+    "text": "Tell us a little about your business. Our Ranchi tax team calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your GST amendment",
+    "sub": "Your name and number. Our Ranchi tax team calls you within one working day.",
+    "business_types": [
+      [
+        "proprietor",
+        "Proprietor"
+      ],
+      [
+        "partnership",
+        "Partnership"
+      ],
+      [
+        "llp",
+        "LLP"
+      ],
+      [
+        "company",
+        "Company"
+      ],
+      [
+        "not-yet",
+        "Not set up yet"
+      ]
+    ],
+    "service_options": [
+      "Address or place of business",
+      "Partner, director or signatory",
+      "Mobile, email or bank details",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Core and non-core explained",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your GST login and records, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about GST amendment",
+    "sub": "Answers about GST amendment. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      3,
+      5
+    ]
+  }
+}

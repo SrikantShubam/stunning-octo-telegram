@@ -1,0 +1,783 @@
+{
+  "slug": "nominee-update",
+  "service": "Nominee update",
+  "category": {
+    "name": "Broking",
+    "href": "../index.html#division-broking",
+    "url": "https://mmdai.in/broking/"
+  },
+  "seo": {
+    "title": "Nominee Update in Demat Account, India | MMDAI",
+    "description": "Add or change a nominee in your Bajaj Broking demat and trading account. MMDAI, its authorised person, prepares the form from Ranchi, across India.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Update my nominee",
+  "team": "our broking desk",
+  "price": {
+    "fee": "₹0",
+    "suffix": "from MMDAI",
+    "summary": "Charges by Bajaj Broking: [As per Bajaj Broking's tariff]"
+  },
+  "hero": {
+    "title": "Nominee update",
+    "title_muted": "for your demat and trading account.",
+    "promise": "We explain the current nomination rules, fill the form with you and follow it up. Your account stays with Bajaj Broking, which records the nominee.",
+    "facts": [
+      [
+        "Our fee",
+        "₹0 <small>from MMDAI</small>"
+      ],
+      [
+        "Broker charges",
+        "[As per Bajaj Broking's tariff]"
+      ],
+      [
+        "Time to finish",
+        "1–5 working days, by request"
+      ],
+      [
+        "You will need",
+        "PAN, client ID, nominee's details"
+      ]
+    ],
+    "urgency": "A new single-holder account needs a nominee or a signed opt-out. Without either, the account can be restricted."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "accounts and applications we have helped with"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Name]",
+        "reviews every file, [qualification and registration no.]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "What does your nomination need?",
+    "intro": "Three quick questions. See the route and papers that apply.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "need",
+        "legend": "1. What do you want to do?",
+        "options": [
+          [
+            "add",
+            "Add a nominee for the first time"
+          ],
+          [
+            "change",
+            "Change or remove a nominee"
+          ],
+          [
+            "optout",
+            "Opt out of nomination"
+          ],
+          [
+            "unsure",
+            "Not sure what is on my account"
+          ]
+        ]
+      },
+      {
+        "name": "holders",
+        "legend": "2. How many holders does the account have?",
+        "options": [
+          [
+            "single",
+            "One holder"
+          ],
+          [
+            "joint",
+            "Two or more holders"
+          ]
+        ],
+        "summary_prefix": "holders"
+      },
+      {
+        "name": "where",
+        "legend": "3. Where is the account?",
+        "options": [
+          [
+            "bajaj",
+            "With Bajaj Broking"
+          ],
+          [
+            "other",
+            "With another broker (we cannot change it)"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "where": [
+            "other"
+          ]
+        },
+        "result": "no",
+        "verdict": "That is done with your current broker.",
+        "text": "MMDAI is an Authorised Person of Bajaj Broking only, so we cannot change a nominee on an account held elsewhere. We can tell you what papers to expect."
+      },
+      {
+        "when": {
+          "need": [
+            "optout"
+          ],
+          "holders": [
+            "joint"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Nomination is optional on joint accounts.",
+        "text": "A joint account does not need an opt-out declaration. Every holder must still sign any change. Tell us what you want to do."
+      },
+      {
+        "when": {
+          "need": [
+            "optout"
+          ]
+        },
+        "result": "yes",
+        "verdict": "You sign an opt-out declaration.",
+        "text": "For a single-holder account, you either name a nominee or sign the SEBI opt-out declaration. We prepare it. With no nominee, your family needs more papers later."
+      },
+      {
+        "when": {
+          "need": [
+            "unsure"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "We check what is on record first.",
+        "text": "Bajaj Broking can tell you whether a nominee is recorded and who it is. We ask for you and tell you what to update."
+      },
+      {
+        "when": {
+          "holders": [
+            "joint"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Every holder signs the change.",
+        "text": "For a joint account, all holders must agree to a new or changed nominee. We list the details and prepare one form for everyone."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "We can prepare the nomination.",
+        "text": "You give the nominee's details and verify with an e-sign or signature. We fill the form and follow it up with Bajaj Broking."
+      }
+    ],
+    "yes_button": "Update my nominee",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies to you.",
+    "note": "General guidance based on SEBI's circular of 29 May 2026. Bajaj Broking and the depository record each nomination. Investments in securities market are subject to market risks, read all the related documents carefully before investing."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Adding or changing a nominee, step by step",
+    "hook": "Full walkthrough",
+    "length": "7:20",
+    "image": "divisions/broking.webp",
+    "heading": "Watch how a nominee is added,",
+    "heading_muted": "from the form to the confirmation.",
+    "kicker": "MMDAI broking desk · Tutorial",
+    "cta_lead": "Rather have us prepare the form?",
+    "chapters": [
+      [
+        "0:00",
+        "Why a nominee matters"
+      ],
+      [
+        "1:10",
+        "Who can be a nominee"
+      ],
+      [
+        "2:30",
+        "Splitting shares between nominees"
+      ],
+      [
+        "4:00",
+        "Filling the nomination form"
+      ],
+      [
+        "5:30",
+        "Opting out: what you sign"
+      ],
+      [
+        "6:30",
+        "Checking the record afterwards"
+      ]
+    ],
+    "ladder_text": "Every step of adding, changing or opting out of a nominee."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents for your nomination",
+    "group_label": "Request",
+    "groups": [
+      {
+        "key": "add",
+        "label": "Add a nominee",
+        "items": [
+          "Your PAN and client ID or BO ID",
+          "Nominee's full name, relationship and date of birth",
+          "Nominee's address and, if you wish, PAN or other ID",
+          "Share of each nominee, if more than one",
+          "E-sign or your signature on the form"
+        ]
+      },
+      {
+        "key": "change",
+        "label": "Change or remove",
+        "items": [
+          "Your PAN and client ID or BO ID",
+          "Details of the new nominee",
+          "Name of the nominee being replaced",
+          "Share of each nominee, if more than one",
+          "E-sign or your signature on the form"
+        ]
+      },
+      {
+        "key": "minor",
+        "label": "Nominee is a minor",
+        "items": [
+          "Minor's name, date of birth and proof of age",
+          "Guardian's name, relationship, address and ID",
+          "Guardian's signature or e-sign where asked",
+          "Your PAN and client ID",
+          "E-sign or your signature on the form"
+        ]
+      },
+      {
+        "key": "optout",
+        "label": "Opt out",
+        "items": [
+          "Your PAN and client ID or BO ID",
+          "SEBI's opt-out declaration, signed by you",
+          "Registered mobile for the OTP",
+          "Your e-sign or signature",
+          "Witness details, if the form asks for them"
+        ]
+      },
+      {
+        "key": "joint",
+        "label": "Joint account",
+        "items": [
+          "PAN and client ID of the account",
+          "Nominee's details",
+          "Signature or e-sign of every holder",
+          "KYC of each holder",
+          "Share of each nominee, if more than one"
+        ]
+      }
+    ],
+    "foot": "Photos or scans on WhatsApp are enough for review. Bajaj Broking may ask for an e-sign or an original signature."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do one of them.",
+    "items": [
+      [
+        "Free call",
+        "We ask what is on your account and what you want to change."
+      ],
+      [
+        "Details collected",
+        "You send the nominee's details. We check the names, relationship and shares."
+      ],
+      [
+        "Form prepared",
+        "We fill the nomination or opt-out form for you."
+      ],
+      [
+        "You e-sign or sign",
+        "You sign or verify with an OTP. We never ask for the OTP."
+      ],
+      [
+        "We follow up",
+        "We track the request with Bajaj Broking and tell you when the nominee is recorded."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We prepare it and follow it up.",
+    "heading_muted": "Bajaj Broking records the nominee.",
+    "rows": [
+      [
+        "Rules explained",
+        "We tell you who can be a nominee, how many, and what an opt-out means."
+      ],
+      [
+        "Form filled",
+        "We fill the nomination or opt-out form with you, share by share."
+      ],
+      [
+        "Follow-up",
+        "We track the request with Bajaj Broking and the depository."
+      ],
+      [
+        "Record checked",
+        "We ask you to read the confirmation and check each name and share."
+      ]
+    ],
+    "not_included": [
+      "Recording the nominee: Bajaj Broking and the depository do this",
+      "Choosing your nominee: that is your decision",
+      "Legal advice on wills or succession: we do not give it",
+      "Accepting money or securities in MMDAI's name: not allowed"
+    ],
+    "figures": [
+      [
+        "3",
+        "nominees allowed per account"
+      ],
+      [
+        "₹0",
+        "charged by MMDAI for this help"
+      ],
+      [
+        "1 Sep 2026",
+        "SEBI's nomination rules apply"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "What our help costs.",
+    "heading_muted": "Nothing. Broker charges are Bajaj Broking's.",
+    "items": [
+      {
+        "name": "What we do for you",
+        "price": "₹0",
+        "suffix": "from MMDAI",
+        "items": [
+          "Nomination rules explained for your account",
+          "Nomination or opt-out form filled with you",
+          "Names, relationship and shares checked",
+          "Follow-up with Bajaj Broking until the nominee is recorded"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "why-nominee",
+      "title": "Why you need a nominee",
+      "hook": "Without one, claims take longer",
+      "length": "0:55",
+      "image": "divisions/broking.webp"
+    },
+    {
+      "key": "who",
+      "title": "Who can be a nominee",
+      "hook": "Family, friends, even a minor",
+      "length": "1:00",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "shares",
+      "title": "Splitting shares among nominees",
+      "hook": "Percentages must total 100",
+      "length": "0:50",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "optout",
+      "title": "Opting out of nomination",
+      "hook": "What you sign and what changes",
+      "length": "0:45",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "joint",
+      "title": "Nominee on a joint account",
+      "hook": "Every holder agrees",
+      "length": "0:58",
+      "image": "intro-image.webp"
+    },
+    {
+      "key": "check",
+      "title": "Check the record",
+      "hook": "Read the confirmation",
+      "length": "0:40",
+      "image": "hero-image.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Why every demat account needs a nominee",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Nomination rules from 1 September 2026",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Opt-out declaration: what it means for your family",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "A nominee is not the owner: what that means",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Nominating a minor: the guardian's role",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to check the nominee on your demat account",
+      "read_time": "4 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on nomination and the complete guide.",
+  "guide": {
+    "title": "Everything about nominee update",
+    "intro": "Who a nominee is, how many you can add, how to change or remove one, and what an opt-out means. Tap a question to open it.",
+    "reviewed": "Reviewed by [Compliance officer name, qualification] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. opt-out",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "rules",
+        "label": "Current rules"
+      },
+      {
+        "key": "process",
+        "label": "How to update"
+      },
+      {
+        "key": "after",
+        "label": "Special cases"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-nominee",
+        "label": "What a nominee is",
+        "question": "What is a nominee in a demat account?",
+        "topic": "basics",
+        "body": "<p>A nominee is the person you name to receive the securities in your demat account if you die. Naming one lets your family claim the shares with fewer papers.</p><p>A nominee is not the owner while you are alive. You keep full control of the account.</p>",
+        "watch": "why-nominee"
+      },
+      {
+        "id": "why",
+        "label": "Why it matters",
+        "question": "Why should I add a nominee?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>A faster claim.</strong> A nominee's claim needs fewer papers than a claim without one</li><li><strong>Fewer disputes.</strong> Your choice is on record</li><li><strong>One account, one record.</strong> Check the nominee on every demat account and mutual fund folio you hold</li></ul><p>See <a href=\"transmission-of-shares.html\">Transmission of shares</a> for what the claimant does later.</p>",
+        "watch": null
+      },
+      {
+        "id": "who-opens",
+        "label": "Who does what",
+        "question": "Who records the nominee, MMDAI or Bajaj Broking?",
+        "topic": "basics",
+        "body": "<p>Bajaj Broking, as your depository participant, records the nominee. MMDAI explains the rules, prepares your form and follows it up. We never hold your money or shares.</p><p><strong>Check us.</strong> Bajaj Broking Ltd, SEBI Reg. [INZ000000000], DP ID [IN-DP-000-0000], [CDSL/NSDL]. MMDAI is an Authorised Person of Bajaj Broking, NSE registration AP3054006333, which you can look up on the exchange website.</p><p>MMDAI is paid by Bajaj Broking for introducing and servicing clients. You pay MMDAI nothing.</p>",
+        "watch": null
+      },
+      {
+        "id": "how-many",
+        "label": "How many nominees",
+        "question": "How many nominees can I add?",
+        "topic": "rules",
+        "body": "<p>Under SEBI's circular of 29 May 2026, you can name up to <strong>three</strong> nominees for a demat account. If you name more than one, you state the share of each, and the shares must total 100%.</p><p>An earlier SEBI circular allowed up to ten. The 2026 circular replaced that limit, so ignore older articles that say ten. The new requirements apply from 1 September 2026.</p>",
+        "watch": null
+      },
+      {
+        "id": "mandatory",
+        "label": "Nominate or opt out",
+        "question": "Is a nominee compulsory?",
+        "topic": "rules",
+        "body": "<p>For a single-holder account opened on or after the effective date, you must either name a nominee or sign SEBI's opt-out declaration. For a joint account, nomination is optional.</p><p>SEBI's circular covers mutual fund folios too. How it applies to older accounts depends on the circular and Bajaj Broking's process. We check it for your account.</p>",
+        "watch": null
+      },
+      {
+        "id": "who-can",
+        "label": "Who can be a nominee",
+        "question": "Who can I name as a nominee?",
+        "topic": "rules",
+        "body": "<p>Usually any individual you choose: a spouse, child, parent, sibling or someone else. A minor can be named, with a guardian. The form lists what it needs for each nominee, such as name, relationship, date of birth and address.</p><p>A power of attorney holder cannot make or change your nomination. Only you can.</p>",
+        "watch": null
+      },
+      {
+        "id": "optout",
+        "label": "Opting out",
+        "question": "What happens if I opt out?",
+        "topic": "rules",
+        "body": "<p>You sign a declaration in SEBI's format that you do not wish to nominate. Your account then has no nominee. After your death, your family claims the shares through the longer route, with a will or succession papers.</p><p>You can add a nominee later. We prepare the form for you. We do not tell you which choice to make.</p>",
+        "watch": null
+      },
+      {
+        "id": "process",
+        "label": "The process",
+        "question": "How do I add or change a nominee?",
+        "topic": "process",
+        "body": "<ol class=\"g-steps\"><li>Tell us your client ID and what you want to do.</li><li>Send the nominee's details: name, relationship, date of birth and address.</li><li>We fill the form. You e-sign it or sign it on paper.</li><li>Bajaj Broking records the nominee and confirms.</li><li>You read the confirmation and check each name and share.</li></ol><p>A joint account needs every holder to sign.</p>",
+        "watch": "check"
+      },
+      {
+        "id": "share",
+        "label": "Splitting shares",
+        "question": "How do I split shares between two or three nominees?",
+        "topic": "process",
+        "body": "<p>You give each nominee a percentage. The total must be 100%. We help you read the form so that it says what you mean. You can change the split later by submitting a fresh nomination.</p>",
+        "watch": null
+      },
+      {
+        "id": "minor",
+        "label": "Minor nominee",
+        "question": "Can I name my child as a nominee?",
+        "topic": "after",
+        "body": "<p>Yes. You also name a guardian to act for the child. The guardian's details and signature are needed on the form. When the child turns 18, the shares can be claimed in their own name.</p>",
+        "watch": null
+      },
+      {
+        "id": "joint",
+        "label": "Joint accounts",
+        "question": "What about a joint account?",
+        "topic": "after",
+        "body": "<p>Nomination is optional on a joint account. If you add one, every holder signs. If one holder dies, the surviving holder gets the shares first. The nominee comes in after the last holder dies.</p>",
+        "watch": null
+      },
+      {
+        "id": "mf",
+        "label": "Mutual funds",
+        "question": "Does this also cover my mutual fund folios?",
+        "topic": "after",
+        "body": "<p>SEBI's circular covers mutual fund folios as well. A nominee on your demat account is not automatically a nominee on your mutual fund folios. Check each one. MMDAI is a mutual fund distributor, ARN [ARN-xxxxx]. Mutual fund investments are subject to market risks, read all scheme related documents carefully.</p><p>See <a href=\"mutual-fund-investment.html\">Mutual fund investment</a>.</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Final checklist",
+        "question": "Final checklist before you ask for an update",
+        "topic": "process",
+        "body": "<ul class=\"g-list\"><li>Your PAN and client ID or BO ID</li><li>The nominee's full name, relationship, date of birth and address</li><li>The share of each nominee, totalling 100%</li><li>A guardian's details, if the nominee is a minor</li><li>Your registered mobile, for the OTP</li><li>Every holder, if the account is joint</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Does MMDAI change the nominee on my account?",
+      "MMDAI is an authorised person of Bajaj Broking (NSE registration AP3054006333). Bajaj Broking records the nominee. MMDAI explains the rules, prepares your form and follows it up."
+    ],
+    [
+      "How many nominees can I add to my demat account?",
+      "Up to three, under SEBI's circular of 29 May 2026, which applies from 1 September 2026. Older articles that say ten refer to an earlier circular."
+    ],
+    [
+      "Do I have to add a nominee?",
+      "For a new single-holder account, you either name a nominee or sign SEBI's opt-out declaration. On a joint account, nomination is optional."
+    ],
+    [
+      "How do I opt out of nomination?",
+      "You sign the opt-out declaration in SEBI's format. We prepare it for you. You can add a nominee later."
+    ],
+    [
+      "Can I change my nominee later?",
+      "Yes. You submit a fresh nomination. On a joint account, every holder signs."
+    ],
+    [
+      "Can I name a minor as a nominee?",
+      "Yes, with a guardian. The form asks for the guardian's details."
+    ],
+    [
+      "How long does a nominee update take?",
+      "Often one to five working days, depending on Bajaj Broking. We follow up and tell you."
+    ],
+    [
+      "Is there a fee for MMDAI's help?",
+      "MMDAI charges nothing. Bajaj Broking's own fees are [As per Bajaj Broking's tariff]."
+    ],
+    [
+      "Does my nominee own the shares now?",
+      "No. A nominee receives the shares only after the holder's death. You keep full control."
+    ],
+    [
+      "Can you tell me who to nominate or which shares to keep?",
+      "No. That is your decision, and we do not give investment advice. Investments in securities market are subject to market risks, read all the related documents carefully before investing."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Account KYC and support",
+      "text": "KYC updates, bank changes, transfers and closure",
+      "href": "account-kyc-support.html"
+    },
+    {
+      "title": "Transmission of shares",
+      "text": "Claim shares after a holder's death",
+      "href": "transmission-of-shares.html"
+    },
+    {
+      "title": "Demat account opening",
+      "text": "Open the account that holds your shares",
+      "href": "demat-account-opening.html"
+    },
+    {
+      "title": "Trading account opening",
+      "text": "The account you use to place orders",
+      "href": "trading-account-opening.html"
+    },
+    {
+      "title": "Mutual fund investment",
+      "text": "Direct and regular plans, explained and set up",
+      "href": "mutual-fund-investment.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Nomination rules from September 2026",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Opt-out declaration, explained",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Nominee and legal heir: the difference",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "How to claim shares as a nominee",
+      "meta": "8 min",
+      "href": "#"
+    },
+    {
+      "title": "Check the nominee on your folios",
+      "meta": "4 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Nominee update in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Add nominee in demat account",
+      "href": "#"
+    },
+    {
+      "title": "Change nominee in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Nominee in demat in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Nominee opt-out declaration",
+      "href": "#"
+    },
+    {
+      "title": "Nominee for mutual fund folio",
+      "href": "#"
+    },
+    {
+      "title": "Nominee in Bokaro demat",
+      "href": "#"
+    },
+    {
+      "title": "Nomination form demat account",
+      "href": "#"
+    },
+    {
+      "title": "Remove nominee demat",
+      "href": "#"
+    },
+    {
+      "title": "Minor nominee demat",
+      "href": "#"
+    },
+    {
+      "title": "How many nominees in demat",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Update your nominee today.",
+    "text": "Tell us what you want to change. Our Ranchi broking desk calls you back within one working day."
+  },
+  "form": {
+    "title": "Update your nominee",
+    "sub": "Your name and number. Our Ranchi broking desk calls you within one working day.",
+    "business_label": "What do you want to do?",
+    "business_types": [
+      [
+        "add",
+        "Add a nominee"
+      ],
+      [
+        "change",
+        "Change a nominee"
+      ],
+      [
+        "optout",
+        "Opt out"
+      ],
+      [
+        "joint",
+        "Joint account"
+      ],
+      [
+        "unsure",
+        "Not sure"
+      ]
+    ],
+    "service_options": [
+      "Nominee update",
+      "Nominee and KYC update",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing changed until you sign",
+      "No fee taken by MMDAI",
+      "Charges shown by Bajaj Broking up front"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about nominee update",
+    "sub": "Answers about nominations. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

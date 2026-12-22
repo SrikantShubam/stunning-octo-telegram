@@ -1,0 +1,175 @@
+/* MMDAI chat widget (js/chat-widget.js). Shared parts first, then the four designs .cw-v1 to .cw-v4.
+   On the site it is fixed bottom-right; in review/chat-widget.html each sits inside a .cw-stage. */
+.cw { position: fixed; right: 20px; bottom: 20px; z-index: 45; font-family: var(--font, "Geist", system-ui, sans-serif); color: var(--ink, #0a0a0a); }
+.cw-stage .cw { position: absolute; }
+.cw *, .cw *::before, .cw *::after { box-sizing: border-box; }
+.cw [hidden] { display: none !important; }
+:where(.cw) button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+:where(.cw) a { color: inherit; text-decoration: none; }
+:where(.cw) ul { margin: 0; padding: 0; list-style: none; }
+.cw-i { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.cw-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* launcher */
+.cw-launch { position: relative; display: flex; align-items: center; justify-content: center; gap: 10px; margin-left: auto; transition: transform .2s, background-color .2s; }
+.cw-launch:hover { transform: translateY(-2px); }
+.cw-launch .cw-shut { display: none; }
+.cw.is-open .cw-launch .cw-open, .cw.is-dial .cw-launch .cw-open { display: none; }
+.cw.is-open .cw-launch .cw-shut, .cw.is-dial .cw-launch .cw-shut { display: block; }
+
+/* panel */
+.cw-panel { position: absolute; right: 0; bottom: calc(100% + 14px); display: flex; flex-direction: column; width: min(380px, calc(100vw - 32px)); height: min(580px, calc(100vh - 120px)); overflow: hidden; border-radius: 22px; background: #fff; box-shadow: 0 24px 60px -20px rgba(0,0,0,.35), 0 0 0 1px rgba(0,0,0,.06); animation: cw-in .25s cubic-bezier(.2,.7,.2,1); transform-origin: bottom right; }
+@keyframes cw-in { from { opacity: 0; transform: translateY(10px) scale(.97); } }
+.cw-head { display: flex; align-items: center; gap: 12px; padding: 16px 16px 14px; }
+.cw-back { display: none; width: 32px; height: 32px; place-items: center; border-radius: 50%; }
+.cw:not([data-view="home"]) .cw-back { display: grid; }
+.cw-v3 .cw-back, .cw-v4 .cw-back { display: none !important; }
+.cw-avatar { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 50%; background: #0d0f0e; }
+.cw-avatar img { width: 22px; height: auto; }
+.cw-who { display: grid; gap: 2px; min-width: 0; margin-right: auto; }
+.cw-who strong { font-size: 16px; font-weight: 600; }
+.cw-who span { display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: #5c5c5c; }
+.cw-dot { width: 7px; height: 7px; border-radius: 50%; background: #0bad77; box-shadow: 0 0 0 3px rgba(11,173,119,.18); }
+.cw-x { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; transition: background-color .2s; }
+.cw-x:hover { background: #f3f3f3; }
+.cw-body { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.cw-view { flex: 1; min-height: 0; overflow-y: auto; padding: 4px 16px 16px; }
+.cw-hello { margin: 4px 0 14px; font-size: 15px; line-height: 1.5; }
+.cw-label { margin: 16px 0 8px; font: 11.5px var(--mono, ui-monospace, monospace); letter-spacing: .06em; text-transform: uppercase; color: #8a8a8a; }
+.cw-actions { display: grid; gap: 8px; }
+.cw-act { display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px 14px; border-radius: 14px; background: #f3f3f3; text-align: left; transition: background-color .2s, color .2s; }
+.cw-act:hover { background: #e9f6f0; }
+.cw-act span { display: grid; gap: 1px; }
+.cw-act strong { font-size: 14.5px; font-weight: 500; }
+.cw-act em { font-style: normal; font-size: 12.5px; color: #5c5c5c; }
+.cw-act-wa { background: #0bad77; color: #fff; }
+.cw-act-wa em { color: rgba(255,255,255,.85); }
+.cw-act-wa:hover { background: #08936a; }
+.cw-faq { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; padding: 12px 0; border-bottom: 1px solid #ececec; font-size: 14.5px; text-align: left; }
+.cw-faq:hover { color: #08936a; }
+.cw-go { width: 16px; height: 16px; color: #8a8a8a; }
+.cw-svcs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.cw-svc { display: grid; gap: 10px; padding: 14px; border-radius: 14px; background: #f3f3f3; font-size: 14px; font-weight: 500; line-height: 1.25; transition: background-color .2s; }
+.cw-svc .cw-i { color: #08936a; }
+.cw-svc:hover { background: #e9f6f0; }
+
+/* chat */
+.cw-chat { display: flex; flex-direction: column; padding: 0; }
+.cw-log { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; padding: 6px 16px 12px; }
+.cw-msg { max-width: 86%; padding: 10px 13px; border-radius: 16px; font-size: 14.5px; line-height: 1.45; }
+.cw-msg.is-bot { align-self: flex-start; background: #f3f3f3; border-bottom-left-radius: 6px; }
+.cw-msg.is-me { align-self: flex-end; background: #0a0a0a; color: #fff; border-bottom-right-radius: 6px; }
+.cw-msg-wa { display: flex; align-items: center; gap: 8px; margin-top: 10px; padding: 8px 12px; border-radius: 999px; background: #0bad77; color: #fff !important; font-size: 13.5px; font-weight: 500; width: max-content; }
+.cw-msg-wa .cw-i { width: 16px; height: 16px; }
+.cw-msg.is-typing { display: flex; gap: 4px; padding: 14px; }
+.cw-msg.is-typing i { width: 6px; height: 6px; border-radius: 50%; background: #8a8a8a; animation: cw-dot 1s infinite; }
+.cw-msg.is-typing i:nth-child(2) { animation-delay: .15s; }
+.cw-msg.is-typing i:nth-child(3) { animation-delay: .3s; }
+@keyframes cw-dot { 50% { opacity: .3; transform: translateY(-2px); } }
+.cw-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.cw-chips button { padding: 8px 12px; border: 1px solid #d9d9d9; border-radius: 999px; font-size: 13.5px; transition: border-color .2s, color .2s; }
+.cw-chips button:hover { border-color: #0bad77; color: #08936a; }
+.cw-form { display: flex; gap: 8px; padding: 10px 12px 12px; border-top: 1px solid #ececec; }
+.cw-form input { flex: 1; min-width: 0; height: 44px; padding: 0 14px; border: 1px solid #d9d9d9; border-radius: 999px; font: inherit; font-size: 15px; outline: none; background: #fff; color: inherit; }
+.cw-form input:focus { border-color: #0bad77; }
+.cw-form button { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: #0a0a0a; color: #fff; }
+
+/* footer: WhatsApp always one tap away */
+.cw-foot { display: flex; gap: 8px; padding: 12px 16px 16px; border-top: 1px solid #ececec; }
+.cw[data-view="chat"] .cw-foot { padding-top: 0; border-top: 0; }
+.cw-wa { flex: 1; display: flex; align-items: center; justify-content: center; gap: 10px; height: 46px; border-radius: 999px; background: #0bad77; color: #fff !important; font-size: 15px; font-weight: 500; transition: background-color .2s; }
+.cw-wa:hover { background: #08936a; }
+.cw-call { display: grid; place-items: center; flex: none; width: 46px; height: 46px; border: 1px solid #d9d9d9; border-radius: 50%; transition: border-color .2s, color .2s; }
+.cw-call:hover { border-color: #0bad77; color: #08936a; }
+
+/* ---------- 1. Classic: green bubble, WhatsApp mini-bubble above, a teaser line ---------- */
+.cw-v1 .cw-launch { width: 60px; height: 60px; border-radius: 50%; background: #0bad77; color: #fff; box-shadow: 0 12px 28px -10px rgba(11,173,119,.7); }
+.cw-v1 .cw-launch .cw-i { width: 26px; height: 26px; }
+.cw-v1 .cw-mini-wa { position: absolute; right: 8px; bottom: 72px; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: #fff; color: #0bad77; box-shadow: 0 8px 20px -8px rgba(0,0,0,.35), 0 0 0 1px rgba(0,0,0,.06); transition: transform .2s; }
+.cw-v1 .cw-mini-wa:hover { transform: scale(1.06); }
+.cw-v1.is-open .cw-mini-wa, .cw-v1.is-open .cw-teaser { display: none; }
+.cw-v1 .cw-teaser { position: absolute; right: 72px; bottom: 10px; margin: 0; padding: 10px 14px; width: max-content; border-radius: 14px 14px 4px 14px; background: #fff; font-size: 14px; box-shadow: 0 8px 24px -10px rgba(0,0,0,.3), 0 0 0 1px rgba(0,0,0,.06); }
+.cw-v1 .cw-panel { bottom: 76px; }
+
+/* ---------- 2. Pill and tiles: a labelled pill; the home screen is four tiles ---------- */
+.cw-v2 .cw-launch { height: 56px; padding: 0 20px 0 8px; border-radius: 999px; background: #0a0a0a; color: #fff; box-shadow: 0 14px 30px -12px rgba(0,0,0,.55); }
+.cw-v2 .cw-launch .cw-avatar { width: 40px; height: 40px; background: #0bad77; }
+.cw-v2 .cw-launch .cw-avatar img { filter: brightness(0) invert(1); }
+.cw-v2 .cw-pill { display: grid; text-align: left; line-height: 1.2; }
+.cw-v2 .cw-pill strong { font-size: 15px; font-weight: 500; }
+.cw-v2 .cw-pill em { font-style: normal; font-size: 12.5px; color: rgba(255,255,255,.6); }
+.cw-v2.is-open .cw-pill { display: none; }
+.cw-v2.is-open .cw-launch { padding: 0 8px; }
+.cw-v2 .cw-panel { bottom: 70px; }
+.cw-v2 .cw-actions { grid-template-columns: 1fr 1fr; }
+.cw-v2 .cw-act { flex-direction: column; align-items: flex-start; gap: 18px; min-height: 112px; padding: 14px; }
+.cw-v2 .cw-act .cw-i { width: 24px; height: 24px; }
+.cw-v2 .cw-head { background: #0a0a0a; color: #fff; padding-bottom: 16px; }
+.cw-v2 .cw-who span { color: rgba(255,255,255,.65); }
+.cw-v2 .cw-x:hover { background: rgba(255,255,255,.12); }
+.cw-v2 .cw-avatar { background: #0bad77; }
+.cw-v2 .cw-avatar img { filter: brightness(0) invert(1); }
+.cw-v2 .cw-view { padding-top: 14px; }
+
+/* ---------- 3. Tabs: opens into the chat, with tabs for Chat, FAQs and Services (light; dark below) ---------- */
+.cw-v3 .cw-launch { height: 56px; padding: 0 22px 0 18px; border-radius: 999px; background: #0bad77; color: #fff; font-size: 15px; font-weight: 500; box-shadow: 0 14px 30px -12px rgba(11,173,119,.7); }
+.cw-v3.is-open .cw-launch span { display: none; }
+.cw-v3.is-open .cw-launch { width: 56px; padding: 0; background: #0a0a0a; }
+.cw-v3 .cw-panel { bottom: 70px; height: min(620px, calc(100vh - 120px)); }
+.cw-v3 .cw-tabs { display: flex; gap: 4px; margin: 0 16px 8px; padding: 4px; border-radius: 999px; background: #f3f3f3; }
+.cw-v3 .cw-tabs button { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; height: 36px; border-radius: 999px; font-size: 13.5px; color: #5c5c5c; transition: color .2s; }
+.cw-v3 .cw-tabs button:hover { color: #0a0a0a; }
+.cw-v3 .cw-tabs .cw-i { width: 16px; height: 16px; }
+.cw-v3 .cw-tabs [aria-current="true"] { background: #fff; color: #0a0a0a; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+.cw-v3 .cw-msg.is-me { background: #0bad77; }
+.cw-v3 .cw-form button { background: #0bad77; }
+
+/* 3, dark: the loader's colours, used by the dark theme (html[data-theme="dark"]) */
+[data-theme="dark"] .cw-v3.is-open .cw-launch { background: #0d0f0e; }
+[data-theme="dark"] .cw-v3 .cw-panel { background: #0d0f0e; color: #fff; box-shadow: 0 30px 70px -20px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.06); }
+[data-theme="dark"] .cw-v3 .cw-avatar { background: rgba(255,255,255,.08); }
+[data-theme="dark"] .cw-v3 .cw-who span { color: rgba(255,255,255,.55); }
+[data-theme="dark"] .cw-v3 .cw-x:hover { background: rgba(255,255,255,.1); }
+[data-theme="dark"] .cw-v3 .cw-tabs { background: rgba(255,255,255,.07); }
+[data-theme="dark"] .cw-v3 .cw-tabs button { color: rgba(255,255,255,.7); }
+[data-theme="dark"] .cw-v3 .cw-tabs button:hover { color: #fff; }
+[data-theme="dark"] .cw-v3 .cw-tabs [aria-current="true"] { background: #fff; color: #0a0a0a; }
+[data-theme="dark"] .cw-v3 .cw-msg.is-bot, [data-theme="dark"] .cw-v3 .cw-svc { background: rgba(255,255,255,.07); }
+[data-theme="dark"] .cw-v3 .cw-svc .cw-i { color: #0bad77; }
+[data-theme="dark"] .cw-v3 .cw-svc:hover { background: rgba(255,255,255,.12); }
+[data-theme="dark"] .cw-v3 .cw-faq { border-color: rgba(255,255,255,.1); }
+[data-theme="dark"] .cw-v3 .cw-faq:hover { color: #0bad77; }
+[data-theme="dark"] .cw-v3 .cw-chips button { border-color: rgba(255,255,255,.2); }
+[data-theme="dark"] .cw-v3 .cw-form, [data-theme="dark"] .cw-v3 .cw-foot { border-color: rgba(255,255,255,.1); }
+[data-theme="dark"] .cw-v3 .cw-form input { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.14); }
+[data-theme="dark"] .cw-v3 .cw-call { border-color: rgba(255,255,255,.2); }
+[data-theme="dark"] .cw-v3 .cw-label { color: rgba(255,255,255,.45); }
+
+/* ---------- 4. Speed dial: the button fans out four labelled choices; each opens straight to it ---------- */
+.cw-v4 .cw-launch { width: 60px; height: 60px; border-radius: 50%; background: #0a0a0a; color: #fff; box-shadow: 0 14px 30px -12px rgba(0,0,0,.55); }
+.cw-v4 .cw-launch .cw-i { width: 26px; height: 26px; transition: transform .25s; }
+.cw-v4.is-dial .cw-launch, .cw-v4.is-open .cw-launch { background: #0bad77; }
+.cw-v4 .cw-dial { position: absolute; right: 6px; bottom: 74px; display: grid; justify-items: end; gap: 10px; }
+.cw-v4 .cw-dial-item { display: flex; align-items: center; gap: 10px; animation: cw-rise .25s cubic-bezier(.2,.7,.2,1) both; }
+.cw-v4 .cw-dial-item:nth-child(2) { animation-delay: .04s; }
+.cw-v4 .cw-dial-item:nth-child(3) { animation-delay: .08s; }
+.cw-v4 .cw-dial-item:nth-child(4) { animation-delay: .12s; }
+@keyframes cw-rise { from { opacity: 0; transform: translateY(10px); } }
+.cw-v4 .cw-dial-item span { padding: 8px 12px; border-radius: 10px; background: #fff; font-size: 14px; font-weight: 500; white-space: nowrap; box-shadow: 0 8px 20px -10px rgba(0,0,0,.35), 0 0 0 1px rgba(0,0,0,.06); }
+.cw-v4 .cw-dial-item .cw-i { box-sizing: content-box; width: 22px; height: 22px; padding: 12px; border-radius: 50%; background: #fff; color: #0a0a0a; box-shadow: 0 8px 20px -10px rgba(0,0,0,.35), 0 0 0 1px rgba(0,0,0,.06); transition: background-color .2s, color .2s; }
+.cw-v4 .cw-dial-item:hover .cw-i { background: #0a0a0a; color: #fff; }
+.cw-v4 .cw-dial-wa .cw-i { background: #0bad77; color: #fff; }
+.cw-v4 .cw-dial-wa:hover .cw-i { background: #08936a; }
+.cw-v4 .cw-panel { bottom: 76px; height: min(540px, calc(100vh - 120px)); }
+
+@media (max-width: 480px) {
+  .cw { right: 14px; bottom: 14px; }
+  .cw-v1 .cw-teaser { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .cw *, .cw *::before { animation: none !important; transition: none !important; } }
+
+/* On the site: below the header and its full-screen phone menu (z-index 50) until opened;
+   on phones it sits above the service pages' bottom action bar */
+.cw.is-open { z-index: 65; }
+@media (max-width: 960px) { body:has(.mobile-bar) > .cw { bottom: calc(84px + env(safe-area-inset-bottom)); } }
+@media (max-width: 960px) { body:has(.mobile-bar) > .cw .cw-panel { height: min(620px, calc(100vh - 190px)); } }

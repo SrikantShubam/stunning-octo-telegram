@@ -1,0 +1,853 @@
+{
+  "slug": "tcs-return-filing",
+  "service": "TCS return filing",
+  "category": {
+    "name": "Taxation",
+    "href": "../index.html#division-taxation",
+    "url": "https://mmdai.in/taxation/"
+  },
+  "seo": {
+    "title": "TCS Return Filing: Form 27EQ and 143 | Ranchi | MMDAI",
+    "description": "File TCS returns online for collectors anywhere in India. Form 27EQ is now Form 143. Due dates, late fees and certificates, from MMDAI's Ranchi office.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Start TCS filing",
+  "team": "our tax team",
+  "price": {
+    "fee": "₹1,499",
+    "suffix": "+ GST per quarter",
+    "summary": "Per Form 143 · Govt fee nil if filed on time · Filed in 2–3 working days"
+  },
+  "hero": {
+    "title": "TCS return filing",
+    "title_muted": "in Ranchi, every quarter.",
+    "promise": "If you collect tax at source on sales, we match your challans, prepare the quarterly return and file it before the due date. We issue the TCS certificates to your buyers through TRACES.",
+    "facts": [
+      [
+        "Our fee",
+        "₹1,499 <small>+ GST per quarter, per return</small>"
+      ],
+      [
+        "Government fee",
+        "Nil, if filed on time"
+      ],
+      [
+        "Time to file",
+        "2–3 working days after we get your data"
+      ],
+      [
+        "You will need",
+        "TAN, challans, sale invoices with buyer PAN, collection details"
+      ]
+    ],
+    "urgency": "TCS collected in December must be deposited by <strong>7 January 2027</strong>. The October–December return is due by <strong>31 January 2027</strong>. Filing late costs ₹200 a day."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "TCS returns filed"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[CA name]",
+        "checks every return, ICAI no. [000000]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Do you need to file a TCS return?",
+    "intro": "Three quick questions. See what the law says for your business.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "sell",
+        "legend": "1. What do you sell or collect for?",
+        "options": [
+          [
+            "goods",
+            "Goods the law lists, such as scrap, minerals like coal, timber, forest produce, liquor or tendu leaves"
+          ],
+          [
+            "other",
+            "Costly vehicles or luxury goods, parking, toll or mining rights"
+          ],
+          [
+            "remit",
+            "Overseas remittances or tour packages, as a bank or tour operator"
+          ],
+          [
+            "none",
+            "None of these"
+          ]
+        ]
+      },
+      {
+        "name": "buyer",
+        "legend": "2. Who is the buyer?",
+        "options": [
+          [
+            "trade",
+            "A business or trader who buys for trade"
+          ],
+          [
+            "person",
+            "A person who buys for own use"
+          ],
+          [
+            "mixed",
+            "Both"
+          ]
+        ]
+      },
+      {
+        "name": "tan",
+        "legend": "3. Do you have a TAN?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "No"
+          ],
+          [
+            "unsure",
+            "Not sure"
+          ]
+        ],
+        "summary_prefix": "TAN"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "sell": [
+            "none"
+          ]
+        },
+        "result": "no",
+        "verdict": "No TCS to collect for now.",
+        "text": "TCS applies only to the sales and receipts the law lists. Ask us if you start selling any of these."
+      },
+      {
+        "when": {
+          "tan": [
+            "no"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Get a TAN first, then collect and file.",
+        "text": "A collector must have a TAN. A TCS return cannot be filed without one. We apply for it, and we check any TCS you already collected."
+      },
+      {
+        "when": {
+          "tan": [
+            "unsure"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Probably, so check the TAN and the totals.",
+        "text": "Share a recent invoice and your PAN. We find out whether you have a TAN and which sales need TCS."
+      },
+      {
+        "when": {
+          "sell": [
+            "goods"
+          ],
+          "buyer": [
+            "trade"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Check the exceptions.",
+        "text": "Some sales to traders and manufacturers for their own use do not attract TCS if the buyer gives a declaration. We check the declaration and the rate for each item."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "Yes, you likely collect TCS and file returns.",
+        "text": "You must deposit the TCS by the 7th of the next month and file a quarterly return in Form 143, then issue the TCS certificate to each buyer."
+      }
+    ],
+    "yes_button": "Start TCS filing",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies to you.",
+    "note": "General guidance based on the Income-tax Act, 2025, not tax advice. Rates differ by item. We confirm them free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Filing a quarterly TCS return in Form 143, step by step",
+    "hook": "Full walkthrough",
+    "length": "11:30",
+    "image": "intro-image.webp",
+    "heading": "Watch a whole TCS return,",
+    "heading_muted": "from challan to certificate.",
+    "kicker": "MMDAI tax team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "Before you start: TAN, challans and buyer PANs"
+      ],
+      [
+        "1:30",
+        "Paying TCS and reading the challan"
+      ],
+      [
+        "3:30",
+        "Preparing Form 143 in the utility"
+      ],
+      [
+        "6:20",
+        "Validating the file and fixing errors"
+      ],
+      [
+        "8:10",
+        "Uploading on the e-filing portal"
+      ],
+      [
+        "9:50",
+        "Downloading TCS certificates on TRACES"
+      ]
+    ],
+    "ladder_text": "Every step of a quarterly TCS return, from challan to certificate."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents for each return",
+    "group_label": "Return type",
+    "groups": [
+      {
+        "key": "first",
+        "label": "First return",
+        "items": [
+          "TAN allotment letter, or PAN and details to apply for TAN",
+          "PAN of the business and details of the person responsible",
+          "Login for the income-tax e-filing portal, or we help you register",
+          "Digital signature, or Aadhaar-linked mobile for e-verification",
+          "Challans for TCS paid so far",
+          "List of sales on which TCS was due"
+        ]
+      },
+      {
+        "key": "quarter",
+        "label": "Each quarter (Form 143)",
+        "items": [
+          "Sales register or invoices: buyer name, PAN, date, amount and item",
+          "TCS collected on each invoice",
+          "Challans for TCS paid each month",
+          "Buyer declarations for no or lower collection, if any",
+          "Credit notes or returns that change the sale"
+        ]
+      },
+      {
+        "key": "certs",
+        "label": "Certificates",
+        "items": [
+          "Form 143 acknowledgement (token number)",
+          "Buyer PAN and address",
+          "TAN and TRACES login",
+          "Challan details linked to the return"
+        ]
+      },
+      {
+        "key": "correction",
+        "label": "Correction or notice",
+        "items": [
+          "The notice, justification report or default summary",
+          "Original return acknowledgement",
+          "Correct PAN, challan or amount details",
+          "Challans for any extra tax, interest or fee paid"
+        ]
+      }
+    ],
+    "foot": "An Excel sheet or photos on WhatsApp are enough. Nothing to courier."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Free call",
+        "We confirm what you must collect, the rate and any past gaps."
+      ],
+      [
+        "Share the quarter's data",
+        "Send the sales register and challans on WhatsApp or email."
+      ],
+      [
+        "We prepare and check",
+        "We match every challan, check every buyer PAN and validate the return file."
+      ],
+      [
+        "You approve, we file",
+        "You check the summary. We upload the return and send you the receipt."
+      ],
+      [
+        "Certificates issued",
+        "Once TRACES processes the return, we download the TCS certificates for your buyers."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We handle it from challan to certificate.",
+    "heading_muted": "You send the data once a quarter.",
+    "rows": [
+      [
+        "Collection check",
+        "We confirm which sales need TCS, at what rate, and whether a buyer's declaration applies."
+      ],
+      [
+        "Monthly reminders",
+        "We remind you before the 7th of each month and work out the TCS to deposit, so challans are right first time."
+      ],
+      [
+        "Quarterly return",
+        "We prepare Form 143, validate it and file it on the e-filing portal before the due date."
+      ],
+      [
+        "Defaults and certificates",
+        "We check the processing result on TRACES, fix PAN or challan mismatches, and issue the TCS certificate to each buyer."
+      ]
+    ],
+    "not_included": [
+      "The TCS itself, and any interest or late fee due to the department",
+      "Correcting returns for past years we did not file (quoted separately)",
+      "Replies to scrutiny or penalty proceedings (separate service)",
+      "Invoicing and bookkeeping"
+    ],
+    "figures": [
+      [
+        "7th",
+        "of the next month, the usual date to deposit TCS"
+      ],
+      [
+        "4",
+        "returns a year"
+      ],
+      [
+        "₹200",
+        "late fee for each day a return is late"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "The government fee is nil if you file on time.",
+    "items": [
+      {
+        "name": "One quarter",
+        "price": "₹1,499",
+        "suffix": "+ GST",
+        "items": [
+          "One return (Form 143)",
+          "Up to 25 buyers ([₹000 for each extra buyer])",
+          "Certificates issued through TRACES",
+          "Challan check before filing"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Full year",
+        "price": "₹4,999",
+        "suffix": "+ GST a year",
+        "items": [
+          "Four quarterly returns",
+          "Reminder and TCS calculation every month",
+          "Defaults on TRACES fixed",
+          "Certificates for every quarter"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Full year with TDS",
+        "price": "₹8,999",
+        "suffix": "+ GST a year",
+        "items": [
+          "Everything in the full-year plan",
+          "Quarterly TDS return as well",
+          "Both tax accounts watched on TRACES",
+          "Year-end review call"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "tcs-60",
+      "title": "TCS in 60 seconds",
+      "hook": "What TCS is and who collects it",
+      "length": "0:58",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "27eq",
+      "title": "27EQ is now Form 143",
+      "hook": "The new TCS form from April 2026",
+      "length": "0:50",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "due-dates",
+      "title": "The TCS calendar",
+      "hook": "Deposit by the 7th, file by the 31st",
+      "length": "0:45",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "need-tan",
+      "title": "Do you need a TAN?",
+      "hook": "Collectors cannot file without one",
+      "length": "0:42",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "late-fee",
+      "title": "What a late TCS return costs",
+      "hook": "Fee, interest and penalty, added up",
+      "length": "1:02",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "certificates",
+      "title": "The TCS certificate",
+      "hook": "Now Form 133, issued through TRACES",
+      "length": "0:55",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "TCS under the Income-tax Act, 2025: what changed from April 2026",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "TCS on scrap, coal and other minerals: who collects",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "TCS on sale of motor vehicles and luxury goods",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "TCS or TDS: which one applies to your sale?",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Reading a TRACES justification report for TCS",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to issue TCS certificates from TRACES",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on collecting, depositing and filing TCS, and the complete guide.",
+  "guide": {
+    "title": "Everything about TCS returns",
+    "intro": "What TCS is, who collects it, Form 143, due dates, certificates, corrections and late fees. Tap a question to open it.",
+    "reviewed": "Reviewed by [Tax lead name, qualification] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. Form 143",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "who",
+        "label": "Who collects, on what"
+      },
+      {
+        "key": "returns",
+        "label": "Returns and due dates"
+      },
+      {
+        "key": "certificates",
+        "label": "Certificates and corrections"
+      },
+      {
+        "key": "defaults",
+        "label": "Late fees and defaults"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-tcs",
+        "label": "What is TCS?",
+        "question": "What is TCS?",
+        "topic": "basics",
+        "body": "<p>TCS, tax collected at source, is income tax a seller collects from the buyer at the time of sale, on certain goods and services. The seller adds it to the bill, deposits it with the government and files a return.</p><p>The buyer does not lose that money. The TCS shows against the buyer's PAN and counts as tax already paid when they file their return.</p><p>TDS works the other way: the person paying deducts tax from the payment. A sale can fall under one or the other depending on the item.</p>",
+        "watch": "tcs-60"
+      },
+      {
+        "id": "new-act",
+        "label": "What changed in April 2026",
+        "question": "What changed for TCS under the Income-tax Act, 2025?",
+        "topic": "basics",
+        "body": "<p>The Income-tax Act, 2025 and the Income-tax Rules, 2026 replaced the 1961 Act and the 1962 Rules from 1 April 2026. Collecting, depositing and filing work the same way. The form and section numbers are new.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">What</th><th scope=\"col\">Up to 31 March 2026</th><th scope=\"col\">From 1 April 2026</th></tr></thead><tbody><tr><td>TCS return</td><td>Form 27EQ</td><td>Form 143</td></tr><tr><td>TCS certificate</td><td>Form 27D</td><td>Form 133</td></tr><tr><td>TDS return, other payments</td><td>Form 26Q</td><td>Form 140</td></tr><tr><td>TDS return, salary</td><td>Form 24Q</td><td>Form 138</td></tr></tbody></table></div><p class=\"key-fact\"><strong>Key fact:</strong> the date of collection decides which law applies. TCS collected up to 31 March 2026, including the January–March 2026 return and its corrections, stays on the old forms.</p>",
+        "watch": "27eq"
+      },
+      {
+        "id": "tax-year",
+        "label": "Tax year, not FY and AY",
+        "question": "What is a tax year?",
+        "topic": "basics",
+        "body": "<p>The new Act uses a single tax year, running from 1 April to 31 March. April 2026 to March 2027 is tax year 2026-27. Challans, returns and certificates for TCS collected from April 2026 use this label.</p>",
+        "watch": null
+      },
+      {
+        "id": "tan",
+        "label": "TAN",
+        "question": "What is a TAN and who needs one?",
+        "topic": "basics",
+        "body": "<p>A TAN, Tax Deduction and Collection Account Number, is a 10-character number for anyone who deducts or collects tax. It must be quoted on every challan, return and certificate. A PAN cannot be used in its place.</p><p>You apply online through Protean or a TIN facilitation centre. From April 2026 the form is Form 135. There is a small processing charge.</p>",
+        "watch": "need-tan"
+      },
+      {
+        "id": "who-collects",
+        "label": "Who must collect",
+        "question": "Who must collect TCS?",
+        "topic": "who",
+        "body": "<p>A seller who sells the goods or services the law lists must collect TCS. These are some common ones:</p><ul class=\"g-list\"><li>Scrap, and minerals such as coal, lignite and iron ore</li><li>Timber, and other forest produce</li><li>Tendu leaves</li><li>Liquor for human consumption</li><li>Motor vehicles and luxury goods above a set value</li><li>Parking lots, toll plazas and mining or quarrying rights</li><li>Overseas remittances and overseas tour packages, collected by banks and tour operators</li></ul><p>The rate and limit differ for each item, and some change from year to year. We check them for your sales.</p><p class=\"inline-cta\">Not sure your sale is covered? <a href=\"#enquire\">Send us an invoice</a></p>",
+        "watch": null
+      },
+      {
+        "id": "exceptions",
+        "label": "Buyer declarations",
+        "question": "When is TCS not collected?",
+        "topic": "who",
+        "body": "<p>For some goods, TCS is not collected when the buyer gives a declaration that the goods are for their own manufacturing or processing, or for another use the law allows. Some buyers, such as the government, are also outside TCS for certain items.</p><p>Keep each declaration on file. If the declaration is missing, the department can ask you for the TCS you did not collect.</p>",
+        "watch": null
+      },
+      {
+        "id": "tcs-vs-tds",
+        "label": "TCS or TDS",
+        "question": "Is it TCS or TDS on my transaction?",
+        "topic": "who",
+        "body": "<p>The two are different. TDS is deducted by the buyer who makes a payment, such as for rent or a contract. TCS is collected by the seller on sale of certain goods. For the same sale, the law decides which side carries the duty, and one tax should not be taken twice.</p><p>We check which one applies for your item and your buyers.</p>",
+        "watch": null
+      },
+      {
+        "id": "no-pan",
+        "label": "Buyer without PAN",
+        "question": "What if the buyer has no PAN?",
+        "topic": "who",
+        "body": "<p>If the buyer does not give a PAN, TCS is generally collected at a higher rate. Always take the buyer's PAN on every invoice. A wrong PAN also leads to a mismatch on TRACES, and the buyer cannot claim the credit.</p>",
+        "watch": null
+      },
+      {
+        "id": "deposit",
+        "label": "Deposit dates",
+        "question": "When must TCS be deposited?",
+        "topic": "returns",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">TCS collected in</th><th scope=\"col\">Deposit by</th></tr></thead><tbody><tr><td>April to February</td><td>7th of the next month</td></tr><tr><td>March</td><td>30 April</td></tr></tbody></table></div><p>Deposit online through e-Pay Tax on the e-filing portal or through your bank. Pick the right payment code for the item. The challan details must match the return exactly.</p>",
+        "watch": "due-dates"
+      },
+      {
+        "id": "forms",
+        "label": "Form 143",
+        "question": "Which form do I file for TCS?",
+        "topic": "returns",
+        "body": "<p>Form 143 is the quarterly TCS statement. It replaced Form 27EQ for TCS collected from April 2026. It lists each sale on which TCS was collected, with buyer PAN, amount, TCS and the challan it was paid with.</p><p>You prepare it in the free utility from Protean, check it with the validation tool, and upload it on the e-filing portal with a digital signature or e-verification.</p>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "due-dates",
+        "label": "Return due dates",
+        "question": "What are the due dates for TCS returns?",
+        "topic": "returns",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Quarter</th><th scope=\"col\">Return due</th><th scope=\"col\">Certificate due</th></tr></thead><tbody><tr><td>April–June</td><td>31 July</td><td>15 days after the return due date</td></tr><tr><td>July–September</td><td>31 October</td><td>15 days after the return due date</td></tr><tr><td>October–December</td><td>31 January</td><td>15 days after the return due date</td></tr><tr><td>January–March</td><td>31 May</td><td>15 days after the return due date</td></tr></tbody></table></div><p>Under the 1961 Act the TCS return was due on the 15th of the month after the quarter. The new rules moved it to the 31st. The department sometimes extends a date, and we track notifications.</p>",
+        "watch": "due-dates"
+      },
+      {
+        "id": "nil-quarter",
+        "label": "Quarters with no TCS",
+        "question": "Do I file a return in a quarter with no TCS?",
+        "topic": "returns",
+        "body": "<p>A return is needed for each quarter in which you collected tax. If you collected nothing, there is no return to file. Keep a note of why, in case the department asks.</p>",
+        "watch": null
+      },
+      {
+        "id": "certificates",
+        "label": "TCS certificate",
+        "question": "What is the TCS certificate?",
+        "topic": "certificates",
+        "body": "<p>The certificate is proof to your buyer that you collected TCS and deposited it. It was Form 27D under the 1961 Act. From April 2026 it is Form 133.</p><p>You issue it from TRACES after the return is processed, within 15 days of the due date of the return. A certificate made any other way is not valid. Buyers use it to claim credit for the tax.</p>",
+        "watch": "certificates"
+      },
+      {
+        "id": "corrections",
+        "label": "Correcting a return",
+        "question": "How do you correct a TCS return?",
+        "topic": "certificates",
+        "body": "<p>A wrong PAN, a challan tagged to the wrong quarter or a missed buyer is fixed by a correction statement for the original return.</p><ol class=\"g-steps\"><li>Download the consolidated file from TRACES.</li><li>Make the changes in the utility and validate.</li><li>Upload the correction and download the processed result.</li></ol><p>Corrections for periods up to March 2026 use the old Form 27EQ utility. We also handle this under our TDS and TCS corrections service.</p>",
+        "watch": null
+      },
+      {
+        "id": "traces",
+        "label": "Defaults on TRACES",
+        "question": "What are defaults on TRACES for TCS?",
+        "topic": "defaults",
+        "body": "<p>After processing, TRACES lists defaults and may send a notice. The usual ones are short collection, short payment, interest on late collection or deposit, and late filing fee. The justification report shows each default line by line.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Default</th><th scope=\"col\">Usual cause</th><th scope=\"col\">How it is cleared</th></tr></thead><tbody><tr><td>Short payment</td><td>Challan missing, too small or wrongly tagged</td><td>Link the right challan or pay the gap, then correct</td></tr><tr><td>Short collection</td><td>Wrong rate or invalid PAN</td><td>Fix the PAN or rate, or pay the difference</td></tr><tr><td>Late fee</td><td>Return filed after the due date</td><td>Pay the fee and add the challan in a correction</td></tr></tbody></table></div>",
+        "watch": null
+      },
+      {
+        "id": "late-fee",
+        "label": "Late fee",
+        "question": "What is the late fee for a TCS return?",
+        "topic": "defaults",
+        "body": "<p>A return filed after the due date attracts a fee of <strong>₹200 for every day</strong> of delay, until it is filed. The total cannot be more than the TCS in that return. Under the 2025 Act this is section 427, and before it was section 234E.</p><p>Pay the fee before or with the return. If you do not, TRACES raises a demand for it.</p>",
+        "watch": "late-fee"
+      },
+      {
+        "id": "interest",
+        "label": "Interest",
+        "question": "What interest applies to late TCS?",
+        "topic": "defaults",
+        "body": "<p>Interest is charged for each month or part of a month. It runs at 1% for TCS not collected when due, from the date it should have been collected. It runs at 1.5% for TCS collected but deposited late, from the date of collection. Part of a month counts as a full month.</p>",
+        "watch": null
+      },
+      {
+        "id": "penalty",
+        "label": "Penalties",
+        "question": "What penalties apply to TCS defaults?",
+        "topic": "defaults",
+        "body": "<ul class=\"g-list\"><li>A penalty for late filing or wrong details in the return, on top of the late fee. It is not levied if you pay the tax, fee and interest and file within one month of the due date.</li><li>A penalty up to the amount of tax, if the TCS is not collected or not deposited.</li><li>A penalty for not having a TAN or not quoting it.</li></ul><p>Holding collected tax for long can lead to prosecution. Most small collectors face only fees and interest, and these are avoidable.</p>",
+        "watch": "late-fee"
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for TCS returns?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>Monthly reminders.</strong> We work out the TCS before the 7th.</li><li><strong>PANs and challans matched first.</strong> This is the main cause of default notices.</li><li><strong>Certificates issued.</strong> Your buyers get their TCS certificate from TRACES.</li><li><strong>One person to call.</strong> Our office is on Argora-Kathal More Road, Ranchi, and we file for clients across India.</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Quarter-end checklist",
+        "question": "Checklist before each quarterly return",
+        "topic": "returns",
+        "body": "<ul class=\"g-list\"><li>TAN and e-filing login working</li><li>All challans for the quarter, with the right payment code</li><li>Sales list with each buyer's PAN checked</li><li>Buyer declarations on file</li><li>Credit notes and returns listed</li><li>Interest or late fee already paid</li><li>Digital signature or e-verification ready</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Who has to file a TCS return?",
+      "Anyone who collected TCS on sales the law lists, such as scrap, minerals, timber or liquor. You need a TAN and must file every quarter in which you collected tax."
+    ],
+    [
+      "Is Form 27EQ still used?",
+      "Only for TCS collected up to March 2026, including corrections. From April 2026 the quarterly TCS return is Form 143."
+    ],
+    [
+      "What are the TCS return due dates?",
+      "31 July, 31 October, 31 January and 31 May, for the four quarters ending June, September, December and March."
+    ],
+    [
+      "Is there a government fee to file a TCS return?",
+      "No. A late fee of ₹200 a day applies only if you file after the due date."
+    ],
+    [
+      "What is Form 27D now?",
+      "From April 2026 the TCS certificate is Form 133. For earlier periods it stays Form 27D."
+    ],
+    [
+      "Do I need a TAN to collect TCS?",
+      "Yes. You cannot file a quarterly TCS return without a TAN."
+    ],
+    [
+      "I collected TCS but did not file. What now?",
+      "Pay the late fee and any interest, then file. We work out the exact amounts from your challans."
+    ],
+    [
+      "My buyer says the TCS is not showing. Why?",
+      "Usually the return was not filed, the PAN was wrong or the challan was not linked. A correction fixes it."
+    ],
+    [
+      "Can MMDAI file TCS returns from outside Ranchi?",
+      "Yes. We work online for clients across India. You share data on WhatsApp or email."
+    ],
+    [
+      "Do I file a return in a quarter with no TCS?",
+      "No return is due for that quarter. Keep a note of why nothing was collected."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "TDS return filing",
+      "text": "Quarterly returns, filed on time",
+      "href": "tds-return-filing.html"
+    },
+    {
+      "title": "TDS and TCS corrections",
+      "text": "Fix PAN, challan and TRACES defaults",
+      "href": "tds-tcs-corrections.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Monthly and quarterly returns, filed on time",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for TDS, GST and ITR",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "Income tax notices",
+      "text": "Notice read, answered and filed",
+      "href": "income-tax-notices.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "TCS rate chart for tax year 2026-27",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Old and new TCS form numbers",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "How to apply for a TAN",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "How to issue TCS certificates from TRACES",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Replying to a TCS default notice",
+      "meta": "6 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "TCS return filing in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "TCS return filing in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "TCS return filing in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "TCS consultant in Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "Form 27EQ due date",
+      "href": "#"
+    },
+    {
+      "title": "Form 143 TCS return",
+      "href": "#"
+    },
+    {
+      "title": "TCS on scrap sale",
+      "href": "#"
+    },
+    {
+      "title": "TCS on coal sale",
+      "href": "#"
+    },
+    {
+      "title": "Form 27D certificate",
+      "href": "#"
+    },
+    {
+      "title": "Late fee for TCS return",
+      "href": "#"
+    },
+    {
+      "title": "TCS correction on TRACES",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Get your TCS returns filed on time.",
+    "text": "Tell us a little about your business. Our Ranchi tax team calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your TCS filing",
+    "sub": "Your name and number. Our Ranchi tax team calls you within one working day.",
+    "business_types": [
+      [
+        "proprietor",
+        "Proprietor"
+      ],
+      [
+        "partnership",
+        "Partnership"
+      ],
+      [
+        "llp",
+        "LLP"
+      ],
+      [
+        "company",
+        "Company"
+      ],
+      [
+        "other",
+        "Trust or other"
+      ]
+    ],
+    "service_options": [
+      "Quarterly TCS returns",
+      "TCS correction or notice",
+      "TAN application",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Defaults on TRACES included",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your sales data, and when it is deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about TCS",
+    "sub": "Answers about TCS returns. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      4
+    ]
+  }
+}

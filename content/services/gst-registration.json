@@ -35,7 +35,7 @@
       ],
       [
         "Time to GSTIN",
-        "3–7 working days if no queries <em class=\"m-sample\">Sample</em>"
+        "3–7 working days if no queries"
       ],
       [
         "You will need",
@@ -522,7 +522,7 @@
         "label": "What is a GSTIN?",
         "question": "What is a GSTIN?",
         "topic": "basics",
-        "body": "\n<p>A GSTIN (GST Identification Number) is the 15-character number given to every registered business. It goes on every invoice, e-way bill and return you file. Each part of it means something. Here is MMDAI's own GSTIN as an example: [MMDAI GSTIN]. Its parts:</p>\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Characters</th><th scope=\"col\">Example</th><th scope=\"col\">What it means</th></tr></thead><tbody><tr><td>1–2</td><td>20</td><td>State code (20 is Jharkhand)</td></tr><tr><td>3–12</td><td>[PAN of the business]</td><td>PAN of the business</td></tr><tr><td>13</td><td>1</td><td>Number of registrations under this PAN in the state</td></tr><tr><td>14</td><td>Z</td><td>Fixed letter, Z by default</td></tr><tr><td>15</td><td>[check character]</td><td>Check character to catch typing errors</td></tr></tbody></table></div><p>Because the PAN is built into it, the name on your GST application must exactly match the name on your PAN.</p>",
+        "body": "\n<p>A GSTIN (GST Identification Number) is the 15-character number given to every registered business. It goes on every invoice, e-way bill and return you file. Each part of it means something. Here is MMDAI's own GSTIN as an example: 20AASCM5515H1ZI. Its parts:</p>\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Characters</th><th scope=\"col\">Example</th><th scope=\"col\">What it means</th></tr></thead><tbody><tr><td>1–2</td><td>20</td><td>State code (20 is Jharkhand)</td></tr><tr><td>3–12</td><td>AASCM5515H</td><td>PAN of the business</td></tr><tr><td>13</td><td>1</td><td>Number of registrations under this PAN in the state</td></tr><tr><td>14</td><td>Z</td><td>Fixed letter, Z by default</td></tr><tr><td>15</td><td>I</td><td>Check character to catch typing errors</td></tr></tbody></table></div><p>Because the PAN is built into it, the name on your GST application must exactly match the name on your PAN.</p>",
         "watch": "gstin"
       },
       {

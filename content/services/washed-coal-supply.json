@@ -1,0 +1,794 @@
+{
+  "service": "Washed coal supply",
+  "seo": {
+    "title": "Washed Coal Supply in Jharkhand, India | MMDAI",
+    "description": "Washed coal with lower ash, quoted per tonne with test reports. Who uses it and what it costs per unit of heat. India-wide supply, coal desk in Ranchi.",
+    "noindex": true
+  },
+  "cta": "Request a quote",
+  "hero": {
+    "title": "Washed coal supply",
+    "title_muted": "lower ash, quoted per tonne with a test report.",
+    "promise": "Looking for washed coal? Washing removes stone and shale, so the ash in the coal drops. Tell us your plant, the ash limit and the size you need. We check what we can source, quote a per-tonne price, and the order names the test that decides the quality. Availability: [confirm washed coal availability].",
+    "facts": [
+      [
+        "Our price",
+        "On quote <small>per tonne</small>"
+      ],
+      [
+        "Minimum order",
+        "[Minimum order]"
+      ],
+      [
+        "Time to quote",
+        "1 working day"
+      ],
+      [
+        "You will need",
+        "GSTIN, PAN, plant address, coal specification"
+      ]
+    ],
+    "urgency": "GST on coal is <strong>18%</strong> with no compensation cess. TCS is <strong>2%</strong> unless you give an end-use declaration. Every quote shows both separately."
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Is washed coal right for you?",
+    "intro": "Three quick questions. See whether washed coal is worth asking about for your plant.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "ash",
+        "legend": "1. Does high ash cause you trouble?",
+        "options": [
+          [
+            "yes",
+            "Yes: slag, waste or low output"
+          ],
+          [
+            "no",
+            "Not really"
+          ],
+          [
+            "unsure",
+            "Not sure"
+          ]
+        ],
+        "summary_prefix": "ash"
+      },
+      {
+        "name": "use",
+        "legend": "2. What is the coal used for?",
+        "options": [
+          [
+            "process",
+            "A kiln or furnace that needs low ash"
+          ],
+          [
+            "boiler",
+            "A boiler or heat use"
+          ],
+          [
+            "other",
+            "Something else"
+          ]
+        ],
+        "summary_prefix": "use"
+      },
+      {
+        "name": "cost",
+        "legend": "3. How do you compare prices?",
+        "options": [
+          [
+            "tonne",
+            "Per tonne only"
+          ],
+          [
+            "heat",
+            "Per unit of heat, with ash counted"
+          ]
+        ],
+        "summary_prefix": "compare"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "ash": [
+            "yes"
+          ],
+          "use": [
+            "process"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Washed coal is worth a quote.",
+        "text": "Process plants that need low ash often get more useful heat or carbon per rupee from washed coal. Send your ash limit and size, and we check availability. [Confirm washed coal availability]"
+      },
+      {
+        "when": {
+          "ash": [
+            "yes"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Ask for a quote and compare per unit of heat.",
+        "text": "Washed coal costs more per tonne. Compare it with your current coal per unit of heat, and count the cost of ash handling and waste."
+      },
+      {
+        "when": {
+          "cost": [
+            "tonne"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Compare on heat, not only per tonne.",
+        "text": "Washed coal usually costs more per tonne. Ask for the test report and compare cost per 1,000 kcal before you decide."
+      },
+      {
+        "when": {},
+        "result": "maybe",
+        "verdict": "Send a lab report of your current coal.",
+        "text": "We compare its ash and GCV with washed options. If the gain is small, we tell you."
+      }
+    ],
+    "yes_button": "Request a quote",
+    "other_button": "Talk to the coal desk",
+    "wait": "Answer all three to see whether washed coal fits.",
+    "note": "General guidance, not a commitment to supply. Prices, grades and availability are confirmed on the quote."
+  },
+  "video": {
+    "key": "washed-explained",
+    "title": "What washed coal is, and when it pays off",
+    "hook": "Full explainer",
+    "length": "10:20",
+    "image": "divisions/coal-trading.webp",
+    "heading": "Watch how washing changes the coal,",
+    "heading_muted": "and the cost per unit of heat.",
+    "cta_lead": "Ready to ask for a price?",
+    "chapters": [
+      [
+        "0:00",
+        "What coal washing does"
+      ],
+      [
+        "1:30",
+        "Ash before and after washing"
+      ],
+      [
+        "3:30",
+        "Who buys washed coal"
+      ],
+      [
+        "5:30",
+        "Cost per unit of heat"
+      ],
+      [
+        "7:15",
+        "Test reports and sampling"
+      ],
+      [
+        "9:00",
+        "Invoice, GST and payment"
+      ]
+    ],
+    "ladder_text": "From the washery to your plant: what washed coal is and how it is checked.",
+    "kicker": "MMDAI coal trading desk · Explainer"
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "What a washed coal buyer provides",
+    "group_label": "Buyer type",
+    "groups": [
+      {
+        "key": "sponge-steel",
+        "label": "Sponge iron or steel",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly coal consumption in tonnes",
+          "Required ash, GCV, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "Kiln or furnace type and the ash limit it needs",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      },
+      {
+        "key": "cement",
+        "label": "Cement",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly coal consumption in tonnes",
+          "Required ash, GCV, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "Kiln or captive power use, and the ash limit",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      },
+      {
+        "key": "power",
+        "label": "Power or captive plant",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly coal consumption in tonnes",
+          "Required ash, GCV, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "Boiler type and design coal (GCV, ash)",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      },
+      {
+        "key": "other",
+        "label": "Other manufacturer",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly coal consumption in tonnes",
+          "Required ash, GCV, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "What the coal fuels, and the ash you can accept",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      }
+    ],
+    "foot": "A lab report of the coal you use today is the best specification. Photos or scans on WhatsApp are enough."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps from enquiry to delivery.",
+    "items": [
+      [
+        "Share your need",
+        "Send your ash limit or lab report, size, quantity and delivery place."
+      ],
+      [
+        "We check and quote",
+        "We check [washed coal availability]. You get a per-tonne price with taxes, delivery terms and how long it holds."
+      ],
+      [
+        "Agree the specification",
+        "Limits for ash, GCV, moisture and size are written into the order, with how the coal will be tested."
+      ],
+      [
+        "We arrange and dispatch",
+        "Coal is lined up, checked, loaded and moved with an e-way bill and weighbridge slips."
+      ],
+      [
+        "Delivery and billing",
+        "You receive the coal, check it against the specification, and pay as agreed."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "One desk for the coal, the checks and the truck.",
+    "heading_muted": "You deal with one person.",
+    "rows": [
+      [
+        "Specification help",
+        "We turn what your plant needs into an ash, GCV, moisture and size specification a supplier can meet, and tell you if washed coal is worth the extra cost."
+      ],
+      [
+        "Sourcing from [Sourcing regions]",
+        "We arrange washed coal of the agreed specification from suppliers we have checked [Supplier checking process]. Each lot comes with [Origin documents per lot: for example the washery or siding challan and delivery order]."
+      ],
+      [
+        "Quality checks",
+        "Sampling and testing are agreed up front, so that a disagreement is settled by a test and not by argument."
+      ],
+      [
+        "Dispatch and paperwork",
+        "Loading, e-way bills, weighbridge slips and tax invoices are handled by the desk."
+      ]
+    ],
+    "not_included": [
+      "Washing your own coal at a washery",
+      "Unloading, stacking and yard handling at your plant",
+      "Plant licences and pollution board consents"
+    ],
+    "figures": [
+      [
+        "18%",
+        "GST on coal since 22 September 2025"
+      ],
+      [
+        "2%",
+        "TCS on coal under the Income-tax Act, 2025, unless end use is declared"
+      ],
+      [
+        "₹0",
+        "compensation cess now, after it was removed"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a supply mode.",
+    "heading_muted": "Every price is quoted per tonne.",
+    "items": [
+      {
+        "name": "Spot order",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "One-time order",
+          "Price valid for a stated period",
+          "Specification agreed on the quote"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Monthly contract",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "Fixed monthly quantity",
+          "Price reviewed each month",
+          "Quality checks on every lot"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Long-term contract",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "6–12 months or more",
+          "Price formula agreed up front",
+          "Rail planning for rake-sized loads"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "washed-60",
+      "title": "Washed coal in 60 seconds",
+      "hook": "What washing removes",
+      "length": "0:58",
+      "image": "divisions/coal-trading.webp"
+    },
+    {
+      "key": "ash",
+      "title": "Ash in coal, in plain words",
+      "hook": "Why it costs you",
+      "length": "0:50",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "heat",
+      "title": "Price per unit of heat",
+      "hook": "Washed versus unwashed",
+      "length": "0:55",
+      "image": "divisions/coal-trading.webp"
+    },
+    {
+      "key": "report",
+      "title": "Reading a washed coal report",
+      "hook": "Ash, GCV and moisture",
+      "length": "0:45",
+      "image": "hero-image.webp"
+    },
+    {
+      "key": "tax",
+      "title": "Coal tax in 2026",
+      "hook": "18% GST, 2% TCS",
+      "length": "0:40",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "moisture",
+      "title": "Why wet coal costs you",
+      "hook": "Washing adds moisture",
+      "length": "1:00",
+      "image": "divisions/taxation.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Washed, sized or ROM: the cost per unit of heat",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "How coal washing works, in plain words",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Which industries use washed coal and why",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Reading ash and GCV on a test report",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "What changed in coal GST in September 2025",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "E-way bill for coal: a short guide",
+      "read_time": "4 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on washing, ash, cost per unit of heat and tax, and the complete guide.",
+  "guide": {
+    "title": "Everything about washed coal",
+    "intro": "What washing does, how it affects ash, who buys washed coal, and what it costs. Tap a question to open it.",
+    "search_placeholder": "Search the guide, e.g. ash",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Washing basics"
+      },
+      {
+        "key": "spec",
+        "label": "Ash and quality"
+      },
+      {
+        "key": "buy",
+        "label": "Who uses it"
+      },
+      {
+        "key": "tax",
+        "label": "Tax and price"
+      },
+      {
+        "key": "order",
+        "label": "Ordering from us"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-washed-coal",
+        "label": "What is washed coal?",
+        "question": "What is washed coal?",
+        "topic": "basics",
+        "body": "<p>Washed coal is coal that has been cleaned at a washery to remove stone, shale and other non-coal rock. Raw coal as mined (run-of-mine, or ROM) carries a good deal of this rock. It does not burn and shows up as ash.</p><p>After washing, the coal has less ash and so more useful heat or carbon per tonne. The rock removed is rejected as waste.</p>",
+        "watch": "washed-explained"
+      },
+      {
+        "id": "how-washing-works",
+        "label": "How washing works",
+        "question": "What does coal washing do?",
+        "topic": "basics",
+        "body": "<p>Washing separates coal from rock by density. Coal is lighter than the rock mixed with it, so the two can be sorted in water or in a heavy liquid. Common methods are jigs and heavy-media separation. The result is cleaner coal and a reject.</p><p>Washing adds some surface moisture, and some coal is lost in the reject. The washery reports this as yield. [Washery process and yield: confirm per source]</p>",
+        "watch": "washed-60"
+      },
+      {
+        "id": "ash-reduction",
+        "label": "Ash reduction",
+        "question": "How much does washing reduce ash?",
+        "topic": "spec",
+        "body": "<p>It depends on the raw coal and the washery. Some coals lose a few points of ash, and others lose much more. We do not quote a general figure. A test report on the actual lot is the only number that counts.</p><p>Ask for ash on the basis you use (as received, air-dried or dry), and write the limit in your order. [Ash range of washed coal MMDAI can source: confirm per source]</p>",
+        "watch": "ash"
+      },
+      {
+        "id": "heat-cost",
+        "label": "Cost per unit of heat",
+        "question": "Is washed coal worth the extra cost?",
+        "topic": "spec",
+        "body": "<p>Washed coal costs more per tonne. It can cost less per unit of heat, because each tonne carries more heat and less rock. It can also cut costs further along: less ash to handle, haul and dump, and less wear on the kiln or boiler.</p><p>To compare, divide the price per tonne by the GCV in thousands of kcal/kg, and add the cost of ash disposal. [Worked example with current prices]</p>",
+        "watch": "heat"
+      },
+      {
+        "id": "moisture-washed",
+        "label": "Moisture in washed coal",
+        "question": "Does washed coal carry more moisture?",
+        "topic": "spec",
+        "body": "<p>It can. Washing uses water, and fine washed coal holds it. Ask for a total moisture limit on the order, and settle weight on the weighbridge at loading or at your gate. Wet coal also loses heat to evaporation when it burns.</p>",
+        "watch": "moisture"
+      },
+      {
+        "id": "who-uses-washed",
+        "label": "Who uses washed coal",
+        "question": "Which industries use washed coal?",
+        "topic": "buy",
+        "body": "<p>Industries that care about ash use washed coal most. These include sponge iron and steel plants, cement kilns, power plants and some boiler users. Washing is also widely used for coking coal that feeds blast furnaces. Whether it pays off for you depends on your coal's ash and how sensitive your plant is to it.</p><p>Brick kilns and small boilers often burn unwashed coal because the extra cost is hard to recover. We tell you if washed coal does not make sense for you.</p>",
+        "watch": null
+      },
+      {
+        "id": "rom-washed",
+        "label": "ROM, washed and sized coal",
+        "question": "ROM, washed or sized coal: what is the difference?",
+        "topic": "buy",
+        "body": "<p>ROM coal is unwashed. Washed coal has stone and shale removed. Sized coal is screened to a size range, and can be washed or unwashed. Ask for the test report, not only the word 'washed'. More on our <a href=\"coal-sourcing-and-quality-testing.html\">coal sourcing and testing page</a>.</p>",
+        "watch": null
+      },
+      {
+        "id": "availability",
+        "label": "Availability",
+        "question": "Can you supply washed coal?",
+        "topic": "buy",
+        "body": "<p>[Confirm washed coal availability: sources, grades, size ranges and monthly quantities MMDAI can supply]. We tell you on the quote what we can supply and from where, and what we cannot. We do not own washeries, mines or trucks. We source from [named suppliers].</p>",
+        "watch": null
+      },
+      {
+        "id": "how-sold",
+        "label": "How coal is sold in India",
+        "question": "How is coal sold in India?",
+        "topic": "buy",
+        "body": "<p>Coal in India is sold through fuel supply agreements and linkages, CIL and SCCL e-auctions, linkage auctions for non-regulated sectors, private and captive mines, and imports. The CoalSETU window, approved by the Cabinet on 12 December 2025, opens linkage auctions to any domestic buyer for own use, washing or export. Traders are excluded and resale is not allowed. Rules change often, so check current Ministry of Coal and CIL notices.</p><p>A plant with no linkage usually buys through e-auctions or from a supplier. We source from [Sourcing regions] and name the supplier for your lot. We do not own mines, depots or trucks.</p>",
+        "watch": null
+      },
+      {
+        "id": "gst-coal",
+        "label": "GST on coal",
+        "question": "What is the GST rate on washed coal in 2026?",
+        "topic": "tax",
+        "body": "<p>Coal (HSN 2701) was taxed at 5% GST plus a compensation cess of ₹400 a tonne. GST on coal became <strong>18%</strong> with no cess from <strong>22 September 2025</strong>. [Confirm the HSN and rate for washed coal with your tax adviser]</p><p class=\"key-fact\"><strong>Key fact:</strong> any old quote or contract that mentions the ₹400 cess is out of date. A registered buyer can claim the GST as input tax credit if the coal is used for taxable business.</p>",
+        "watch": "tax"
+      },
+      {
+        "id": "tcs-coal",
+        "label": "TCS on coal",
+        "question": "Is tax collected at source on coal sales?",
+        "topic": "tax",
+        "body": "<p>Section 394 of the Income-tax Act, 2025 requires the seller to collect tax at source (TCS) on the sale of coal, lignite and iron ore: <strong>2%</strong> from 1 April 2026 (earlier 1%). It is shown on the invoice, and the buyer can claim it as a credit against income tax.</p><p>No TCS is collected when a buyer who uses the coal for manufacturing, processing or generating power, and not for trading, gives the prescribed end-use declaration. [Declaration form and conditions: confirm against the current Income-tax Rules]</p>",
+        "watch": null
+      },
+      {
+        "id": "price-factors",
+        "label": "What sets the price",
+        "question": "What decides the price of washed coal?",
+        "topic": "tax",
+        "body": "<ul class=\"g-list\"><li><strong>Ash and GCV:</strong> lower ash and more heat cost more per tonne</li><li><strong>Yield loss:</strong> the coal lost in washing is built into the price</li><li><strong>Size:</strong> sized coal costs more than unsized</li><li><strong>Transport:</strong> distance, mode, and whether the price is at the washery or delivered</li><li><strong>Taxes:</strong> 18% GST, plus TCS where applicable</li></ul><p>Compare quotes per unit of heat (₹ per 1,000 kcal), and check whether freight and tax are included.</p>",
+        "watch": null
+      },
+      {
+        "id": "buyer-docs",
+        "label": "What a buyer provides",
+        "question": "What do I need to provide to buy washed coal?",
+        "topic": "order",
+        "body": "<ul class=\"g-list\"><li>GSTIN and PAN of the buying entity</li><li>Plant address and nearest railway station</li><li>Monthly consumption and delivery mode</li><li>Ash, GCV, moisture and size limits, or a lab report of your current coal</li><li>Declaration of end use for TCS, where applicable</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "quality-checks",
+        "label": "Quality and disputes",
+        "question": "What if the coal does not match the specification?",
+        "topic": "order",
+        "body": "<p>Agree the test before the order. Usual practice is a sample drawn at loading or unloading, divided in three: one for each party and one sealed for an independent lab. The lab's report decides.</p><p>If the report shows the coal outside the limits, the order states the remedy: a price discount, rejection or replacement. Weighbridge slips from both ends settle weight disputes.</p><p class=\"inline-cta\">Want this written into your order? <a href=\"#enquire\">Request a quote</a>, it is free.</p><p>Remedy terms for the order: [Claim window: claims within __ days of delivery]. [Lab appointment policy]. [Who pays the lab]. [Weight paid for: loading or gate weighbridge].</p>",
+        "watch": null
+      }
+    ],
+    "reviewed": "Reviewed by [Coal trading lead name, role] · Updated 13 Dec 2026"
+  },
+  "faqs": [
+    [
+      "What is washed coal?",
+      "Coal cleaned at a washery to remove stone and shale, so it has less ash. The rock removed is rejected as waste."
+    ],
+    [
+      "Do you supply washed coal?",
+      "[Confirm washed coal availability]. Send your ash limit, size and quantity, and we say what we can supply on the quote."
+    ],
+    [
+      "How much ash does washed coal have?",
+      "It depends on the source and the lot. Only a test report on the actual lot gives the number. [Ash range for washed coal MMDAI can source]"
+    ],
+    [
+      "Is washed coal worth the extra cost?",
+      "It can be, when ash causes you trouble. Compare cost per unit of heat, and count the cost of ash handling. We tell you if the gain is small."
+    ],
+    [
+      "Do you own washeries, mines or trucks?",
+      "We do not own washeries, mines, depots, wagons or trucks. We source from [named suppliers] and coordinate transporters."
+    ],
+    [
+      "What is the minimum order?",
+      "[Minimum order]. For a single truck lot the minimum is [Minimum truck lot]."
+    ],
+    [
+      "How fast do I get a quote?",
+      "Usually within 1 working day [Sample] if you send your ash limit, size, quantity and delivery place."
+    ],
+    [
+      "Is the price per tonne inclusive of GST?",
+      "The quote shows the price, 18% GST, freight and any TCS separately."
+    ],
+    [
+      "Who uses washed coal?",
+      "Mostly plants that care about ash: sponge iron, steel, cement and power. Brick kilns and small boilers often burn unwashed coal."
+    ],
+    [
+      "How is the quality checked?",
+      "By sampling and testing as agreed in the order, including an independent lab where you ask for it."
+    ],
+    [
+      "Do you supply outside Jharkhand?",
+      "[Supply outside Jharkhand: states and modes covered]. Sales to another state carry IGST, and the movement needs an interstate e-way bill."
+    ]
+  ],
+  "enquire": {
+    "title": "Request a washed coal quote.",
+    "text": "Tell us your ash limit, size and quantity. Our coal trading desk calls you back within one working day."
+  },
+  "form": {
+    "title": "Request a washed coal quote",
+    "sub": "Your name and number. Our coal trading desk calls you within one working day.",
+    "business_types": [
+      [
+        "sponge-steel",
+        "Sponge iron or steel"
+      ],
+      [
+        "cement",
+        "Cement"
+      ],
+      [
+        "power",
+        "Power or captive plant"
+      ],
+      [
+        "other",
+        "Other manufacturer"
+      ],
+      [
+        "not-sure",
+        "Not sure"
+      ]
+    ],
+    "service_options": [
+      "Spot order",
+      "Monthly contract",
+      "Long-term contract",
+      "Not sure yet"
+    ],
+    "promises": [
+      "No obligation to buy",
+      "Quote shows price, taxes and delivery terms",
+      "Specification agreed in writing"
+    ],
+    "privacy": "[Your document policy: who sees your GSTIN, PAN and plant details, and when they are deleted]",
+    "privacy_sample": true,
+    "submit": "Send, and get my quote"
+  },
+  "chat": {
+    "button": "Ask about washed coal",
+    "sub": "Answers about washed coal supply. A person takes over when needed.",
+    "faq_questions": [
+      1,
+      3,
+      5,
+      7
+    ]
+  },
+  "slug": "washed-coal-supply",
+  "category": {
+    "name": "Coal Trading",
+    "href": "../index.html#division-coal",
+    "url": "https://mmdai.in/coal-trading/"
+  },
+  "sample_note": "",
+  "team": "our coal trading desk",
+  "price": {
+    "fee": "On quote",
+    "suffix": "",
+    "summary": "Priced per tonne · Quote in 1 working day [Sample]"
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "Coal supply orders arranged"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Coal trading lead name]",
+        "reviews every quote, [role and qualification]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "related_services": [
+    {
+      "title": "Industrial coal supply",
+      "text": "Spot and contract supply per tonne",
+      "href": "industrial-coal-supply.html"
+    },
+    {
+      "title": "Thermal coal supply",
+      "text": "Non-coking coal for kilns, boilers and power",
+      "href": "thermal-coal-supply.html"
+    },
+    {
+      "title": "Bulk coal supply",
+      "text": "Volume supply for continuous operations",
+      "href": "bulk-coal-supply.html"
+    },
+    {
+      "title": "Coal sourcing by grade and specification",
+      "text": "Sourcing tuned to your GCV, ash and moisture limits",
+      "href": "coal-sourcing-and-quality-testing.html"
+    },
+    {
+      "title": "Coal logistics coordination",
+      "text": "Movement, tracking and documentation",
+      "href": "coal-logistics-and-dispatch.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Claim input tax credit on coal purchases",
+      "href": "gst-return-filing.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Coal grades and GCV bands explained",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Proximate analysis: ash, moisture, volatile matter",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "GST and TCS on coal in 2026",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "How to check a coal consignment on delivery",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Washed coal: when it pays off",
+      "meta": "6 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Washed coal supplier",
+      "href": "#"
+    },
+    {
+      "title": "Washed coal price per tonne",
+      "href": "#"
+    },
+    {
+      "title": "Washed coal in Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "Low ash coal supplier",
+      "href": "#"
+    },
+    {
+      "title": "Washed coal for sponge iron",
+      "href": "#"
+    },
+    {
+      "title": "Washed coal for cement",
+      "href": "#"
+    },
+    {
+      "title": "Coal supplier in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Coal GST rate",
+      "href": "#"
+    },
+    {
+      "title": "Washed coal vs raw coal",
+      "href": "#"
+    },
+    {
+      "title": "Coal trading company in Jharkhand",
+      "href": "#"
+    }
+  ]
+}

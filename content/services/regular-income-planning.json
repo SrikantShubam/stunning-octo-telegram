@@ -1,0 +1,773 @@
+{
+  "slug": "regular-income-planning",
+  "service": "Regular income planning",
+  "category": {
+    "name": "Financial Services",
+    "href": "../index.html#division-financial",
+    "url": "https://mmdai.in/financial-services/"
+  },
+  "seo": {
+    "title": "Regular Income Planning in Ranchi | MMDAI",
+    "description": "Compare SWP, deposits, SCSS, POMIS and annuities in plain English. No recommendations. Our Ranchi team helps with set-up for clients across India.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Book a call",
+  "team": "our financial services team",
+  "price": {
+    "fee": "No separate fee",
+    "suffix": "",
+    "summary": "Our commission is built into regular-plan costs, which you pay. Shown in writing."
+  },
+  "hero": {
+    "title": "Regular income planning",
+    "title_muted": "in Ranchi, options explained.",
+    "promise": "We explain the main ways to get regular money from your savings: SWP, bank deposits, SCSS, POMIS and annuities. We compare them neutrally and help with set-up. You choose. We do not recommend a product.",
+    "facts": [
+      [
+        "Our fee",
+        "No separate fee <small>commission shown in writing</small>"
+      ],
+      [
+        "Call time",
+        "[__] minutes"
+      ],
+      [
+        "Who it is for",
+        "Retirees and anyone planning monthly income"
+      ],
+      [
+        "You will need",
+        "PAN, Aadhaar, bank proof, details of your savings"
+      ]
+    ],
+    "urgency": "Each option has its own risk, tax and flexibility. None of these is a promise of income. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "SIPs set up"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Lead name]",
+        "reviews every client file, [qualification], [AMFI ARN-000000]"
+      ]
+    ],
+    "note": "Replace with your real figures and registrations.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Which questions matter for your regular income?",
+    "intro": "Three quick questions about your needs. This tells you which points to look at on a call. It is not advice on what to buy.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "need",
+        "legend": "1. How certain must the monthly amount be?",
+        "options": [
+          [
+            "fixed",
+            "It must be fixed, as it pays core expenses"
+          ],
+          [
+            "flex",
+            "It can vary a little"
+          ]
+        ],
+        "summary_prefix": "certainty needed"
+      },
+      {
+        "name": "access",
+        "legend": "2. Might you need the full amount back at short notice?",
+        "options": [
+          [
+            "yes",
+            "Yes, possibly"
+          ],
+          [
+            "no",
+            "No"
+          ]
+        ],
+        "summary_prefix": "need access to full amount"
+      },
+      {
+        "name": "age",
+        "legend": "3. Are you 60 or older?",
+        "options": [
+          [
+            "senior",
+            "Yes"
+          ],
+          [
+            "below",
+            "No"
+          ]
+        ],
+        "summary_prefix": "age"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "need": [
+            "fixed"
+          ],
+          "access": [
+            "yes"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Certainty and access pull in different directions.",
+        "text": "Options with a fixed payment often have a lock-in or a penalty for early exit. Options with easy access may pay a varying amount. On a call we set out the trade-offs for each, without recommending one."
+      },
+      {
+        "when": {
+          "age": [
+            "senior"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Some options are open only to seniors.",
+        "text": "Some government schemes, such as the Senior Citizens' Savings Scheme, are open only to people aged 60 or older, with some exceptions. We explain who qualifies and the current limits."
+      },
+      {
+        "when": {
+          "need": [
+            "flex"
+          ]
+        },
+        "result": "yes",
+        "verdict": "A varying amount gives more choice.",
+        "text": "With some flexibility, a plan such as an SWP can be one of the options to look at, along with deposits. We explain how each is taxed and what the risks are."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "Nothing here needs sorting first.",
+        "text": "On the call we set out the options side by side, check your KYC, and help with the paperwork for the one you choose. Nothing is filed until you approve it."
+      }
+    ],
+    "yes_button": "Book a call",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see where you stand.",
+    "note": "General information, not investment advice. We do not recommend schemes. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+  },
+  "video": {
+    "key": "income-options",
+    "title": "Regular income options, side by side",
+    "hook": "Full walkthrough",
+    "length": "9:00",
+    "image": "divisions/financial-services.webp",
+    "heading": "Watch the options compared,",
+    "heading_muted": "in plain words.",
+    "kicker": "MMDAI financial services team · Tutorial",
+    "cta_lead": "Want us to go through the options with you?",
+    "chapters": [
+      [
+        "0:00",
+        "What regular income planning is"
+      ],
+      [
+        "1:30",
+        "SWP in short"
+      ],
+      [
+        "3:00",
+        "Bank deposits and tax"
+      ],
+      [
+        "4:30",
+        "SCSS and POMIS"
+      ],
+      [
+        "6:10",
+        "Annuities in short"
+      ],
+      [
+        "7:50",
+        "Questions to ask before you choose"
+      ]
+    ],
+    "ladder_text": "From your need to your own shortlist."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents by investor type",
+    "group_label": "Investor type",
+    "groups": [
+      {
+        "key": "resident",
+        "label": "Resident individual",
+        "items": [
+          "PAN card",
+          "Aadhaar, with the linked mobile number",
+          "Bank account details and a cancelled cheque",
+          "Passport-size photograph",
+          "Nominee details"
+        ]
+      },
+      {
+        "key": "senior",
+        "label": "Senior citizen (60 or older)",
+        "items": [
+          "PAN card and Aadhaar",
+          "Proof of age",
+          "Bank or post office account details",
+          "Retirement benefit proof, if applying under the early-retirement rules",
+          "Nominee details"
+        ]
+      },
+      {
+        "key": "nri",
+        "label": "NRI",
+        "items": [
+          "PAN card and passport",
+          "Overseas and Indian address proofs",
+          "NRE or NRO account proof",
+          "FATCA and tax-residency declaration",
+          "Nominee details"
+        ]
+      },
+      {
+        "key": "huf",
+        "label": "HUF",
+        "items": [
+          "PAN of the HUF",
+          "Karta's KYC",
+          "Bank proof in the HUF's name"
+        ]
+      }
+    ],
+    "foot": "Which products are open to which investor type differs. We confirm this on the call. Scans or photos are enough to begin."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You choose each one.",
+    "items": [
+      [
+        "Free call",
+        "We understand how much you need, how often and how certain it must be."
+      ],
+      [
+        "Savings check",
+        "We list what you hold and where, and what you might use."
+      ],
+      [
+        "Options compared",
+        "We set out the options side by side: risk, tax, access and paperwork."
+      ],
+      [
+        "Your choice",
+        "You choose. We help with the forms and any KYC for the option you pick."
+      ],
+      [
+        "Set-up and follow-up",
+        "We help with set-up and later changes. Statements come from the provider."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "Options explained, paperwork handled.",
+    "heading_muted": "The choice stays with you.",
+    "rows": [
+      [
+        "Side-by-side comparison",
+        "SWP, deposits, SCSS, POMIS and annuities: risk, tax, access and lock-in."
+      ],
+      [
+        "Set-up help",
+        "Forms, KYC and nominee for the option you choose, where we are authorised to help."
+      ],
+      [
+        "Plain-English tax notes",
+        "How interest and withdrawals are taxed, in general terms. Confirm with your chartered accountant."
+      ],
+      [
+        "Follow-up",
+        "Help with statements, changes and renewals."
+      ]
+    ],
+    "not_included": [
+      "Recommending a product or a mix of products",
+      "Fee-based investment advice (needs a SEBI Registered Investment Adviser)",
+      "Tax filing (see our income tax return filing service)",
+      "Selling an annuity or insurance policy"
+    ],
+    "figures": [
+      [
+        "₹0",
+        "separate fee to you; where a commission applies, it is shown in writing"
+      ],
+      [
+        "₹30 lakh",
+        "current deposit limit per person in the Senior Citizens' Savings Scheme; check the latest rule"
+      ],
+      [
+        "₹9 lakh / ₹15 lakh",
+        "current single / joint limits in the Post Office Monthly Income Scheme; check the latest rule"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick how to start.",
+    "heading_muted": "No separate fee. Where a commission applies, it is shown in writing.",
+    "items": [
+      {
+        "name": "Options call",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Side-by-side explanation",
+          "Questions to ask",
+          "No product pushed"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Options and set-up",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Everything in the options call",
+          "KYC and forms for the option you choose",
+          "Commission, if any, shown in writing"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Review of existing income set-up",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Check of dates and amounts",
+          "Renewals and changes",
+          "Explanation of tax effects"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "income-60",
+      "title": "Regular income in 60 seconds",
+      "hook": "The main options",
+      "length": "0:58",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "income-swp",
+      "title": "SWP for regular income",
+      "hook": "What to know first",
+      "length": "0:55",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "income-scss",
+      "title": "SCSS in plain words",
+      "hook": "Who can invest",
+      "length": "0:50",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "income-pomis",
+      "title": "POMIS in plain words",
+      "hook": "Monthly payments, a limit",
+      "length": "0:50",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "income-annuity",
+      "title": "Annuity in plain words",
+      "hook": "What you give up and get",
+      "length": "1:00",
+      "image": "intro-image.webp"
+    },
+    {
+      "key": "income-tax",
+      "title": "Tax on regular income",
+      "hook": "Interest and withdrawals",
+      "length": "0:55",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Regular income options compared, side by side",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "SCSS: who can invest and the limit",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "POMIS: how the monthly payment works",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Annuities: what to ask before you buy",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "How interest on deposits is taxed, and TDS",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Inflation and fixed income: why it matters",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on SCSS, POMIS, annuities, deposit tax and inflation, and the complete guide.",
+  "guide": {
+    "title": "Everything about regular income planning",
+    "intro": "The main ways to get regular money from savings, compared neutrally. We do not recommend any of them. Tap a question to open it. Mutual fund investments are subject to market risks, read all scheme related documents carefully.",
+    "reviewed": "Reviewed by [Lead name, qualification, registration] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. SCSS",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "options",
+        "label": "The options"
+      },
+      {
+        "key": "tax",
+        "label": "Tax and cost"
+      },
+      {
+        "key": "start",
+        "label": "Getting started"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is",
+        "label": "What is it?",
+        "question": "What is regular income planning?",
+        "topic": "basics",
+        "body": "<p>Regular income planning means arranging your savings so that money reaches you at set intervals, usually every month or quarter. People look at it most often around retirement, but anyone may need it.</p><p>There is no single right answer. Each option trades certainty, access, tax and growth against each other. We explain the trade-offs. We do not recommend a product.</p>",
+        "watch": "income-60"
+      },
+      {
+        "id": "questions",
+        "label": "Questions first",
+        "question": "What should I ask myself first?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li>How much do I need each month, and for how many years?</li><li>How certain must the amount be?</li><li>Will I need the full amount back at short notice?</li><li>How will prices rise over the years? A fixed amount buys less over time.</li><li>How is each option taxed for me?</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "swp",
+        "label": "SWP",
+        "question": "How does an SWP work for regular income?",
+        "topic": "options",
+        "body": "<p>A systematic withdrawal plan pays you a fixed amount from units you hold in a mutual fund scheme. The payments are not guaranteed, and the balance can fall if withdrawals are larger than gains. Only the gain in the units sold is taxed.</p><p>See our <a href=\"swp-investment-support.html\">SWP investment support</a> page. Mutual fund investments are subject to market risks, read all scheme related documents carefully.</p>",
+        "watch": "income-swp"
+      },
+      {
+        "id": "deposits",
+        "label": "Bank deposits",
+        "question": "How do bank and company deposits give regular income?",
+        "topic": "options",
+        "body": "<p>A fixed deposit can pay interest monthly, quarterly or at maturity. The rate is fixed when you book it. Bank deposits are covered by deposit insurance up to the limit set by law, per depositor per bank. Company deposits carry the issuer's credit risk and are not covered the same way.</p><p>Interest is taxable at your slab rate, and the bank may deduct tax at source above a threshold.</p>",
+        "watch": null
+      },
+      {
+        "id": "scss",
+        "label": "SCSS",
+        "question": "What is the Senior Citizens' Savings Scheme (SCSS)?",
+        "topic": "options",
+        "body": "<p>SCSS is a government-backed scheme, offered through post offices and some banks, for people aged 60 or older, with limited exceptions for early retirees. It pays interest every quarter for five years, with an extension option. The deposit limit per person is currently ₹30 lakh. The government sets the interest rate every quarter, and the rate at the time you open the account applies.</p><p>Interest is taxable. Early closure has a penalty. Check the latest rules before you apply.</p>",
+        "watch": "income-scss"
+      },
+      {
+        "id": "pomis",
+        "label": "POMIS",
+        "question": "What is the Post Office Monthly Income Scheme (POMIS)?",
+        "topic": "options",
+        "body": "<p>POMIS is a post office scheme that pays interest every month for five years. There is no age limit. The limit is currently ₹9 lakh for a single account and ₹15 lakh for a joint account. The government sets the interest rate every quarter, and the rate at the time you open the account applies.</p><p>Interest is taxable. Early closure has a penalty. Check the latest rules before you apply.</p>",
+        "watch": "income-pomis"
+      },
+      {
+        "id": "annuity",
+        "label": "Annuities",
+        "question": "What is an annuity?",
+        "topic": "options",
+        "body": "<p>An annuity is a contract with an insurer. You pay an amount, and the insurer pays you at set intervals, for life or for a fixed period, under the terms you choose. Once bought, most annuities cannot be reversed, and the payment is usually fixed in rupees.</p><p>Annuities are sold by insurers and their licensed agents. MMDAI does not sell them. We can explain how they compare. Ask the insurer for the policy terms in writing.</p>",
+        "watch": "income-annuity"
+      },
+      {
+        "id": "compare",
+        "label": "Side by side",
+        "question": "How do the options compare?",
+        "topic": "options",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Payment</th><th scope=\"col\">Access</th><th scope=\"col\">Main risk</th></tr></thead><tbody><tr><td>SWP</td><td>Amount you choose; not guaranteed</td><td>High, subject to exit load and tax</td><td>Market risk; balance can fall</td></tr><tr><td>Bank deposit</td><td>Fixed at booking</td><td>Early exit penalty</td><td>Inflation; reinvestment at lower rates</td></tr><tr><td>SCSS</td><td>Quarterly, rate set at opening</td><td>Penalty on early closure</td><td>Limit, age rule, inflation</td></tr><tr><td>POMIS</td><td>Monthly, rate set at opening</td><td>Penalty on early closure</td><td>Limit, inflation</td></tr><tr><td>Annuity</td><td>Fixed or rising, per contract</td><td>Usually none after purchase</td><td>Inflation; locked-in money</td></tr></tbody></table></div><p>This is a general comparison, not a recommendation. Terms vary by provider.</p>",
+        "watch": "income-60"
+      },
+      {
+        "id": "tax",
+        "label": "Tax",
+        "question": "How is regular income taxed?",
+        "topic": "tax",
+        "body": "<p>Interest from deposits, SCSS and POMIS is taxed at your slab rate, and banks may deduct tax at source above a threshold. Mutual fund withdrawals are taxed only on the gain in the units sold. An annuity payment is taxed as income, at your slab rate.</p><p>The Income-tax Act, 2025 applies from 1 April 2026 and the broad treatment above continues. Limits and thresholds change, so confirm with your chartered accountant. See our <a href=\"income-tax-return-filing.html\">income tax return filing</a> page.</p>",
+        "watch": "income-tax"
+      },
+      {
+        "id": "inflation",
+        "label": "Inflation",
+        "question": "Why does inflation matter for regular income?",
+        "topic": "basics",
+        "body": "<p>A fixed amount buys less every year as prices rise. A plan that pays the same rupees for twenty years may not cover your costs in the last years. Some options can grow, and they carry market risk. Others are fixed and carry inflation risk.</p><p>We help you see this in numbers on a call.</p>",
+        "watch": null
+      },
+      {
+        "id": "costs",
+        "label": "Costs",
+        "question": "What does MMDAI charge?",
+        "topic": "tax",
+        "body": "<ul class=\"g-list\"><li><strong>Our fee:</strong> no separate fee. For mutual funds, we earn a commission from the fund house on regular plans, built into the plan's expense ratio, which you bear. We show the amount in writing.</li><li><strong>Post office and bank schemes:</strong> we help with the forms. [Confirm whether any commission applies.]</li><li><strong>Annuities:</strong> we do not sell them.</li></ul><p>Fee-based advice needs a SEBI Registered Investment Adviser and is not part of this service.</p>",
+        "watch": null
+      },
+      {
+        "id": "start",
+        "label": "How to start",
+        "question": "How do I start through MMDAI?",
+        "topic": "start",
+        "body": "<ol class=\"g-steps\"><li>Book a free call. We understand your need.</li><li>We list your savings and the access you need.</li><li>We compare the options side by side. You choose.</li><li>We help with the KYC and forms for your choice.</li><li>We follow up on statements, changes and renewals.</li></ol><p>Nothing is submitted until you approve it.</p>",
+        "watch": null
+      },
+      {
+        "id": "risk",
+        "label": "Risks",
+        "question": "What are the risks to keep in mind?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li>Market risk in mutual funds. Mutual fund investments are subject to market risks, read all scheme related documents carefully.</li><li>Inflation risk in fixed payments.</li><li>Credit risk in company deposits.</li><li>Lock-in and penalties for early exit.</li><li>Changes in government rates and rules.</li></ul><p>Past performance does not indicate future results.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for regular income planning?",
+        "topic": "tax",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> Our office is on Argora-Kathal More Road.</li><li><strong>We explain. You choose.</strong> We do not name a product to buy or promise a result.</li><li><strong>Set-up handled.</strong> KYC, forms and nominee.</li></ul><p>Registrations: [AMFI ARN-000000], [NISM Series V-A certificate no.]. We offer only the fund houses we are empanelled with, not every fund house or scheme in the market.</p><p>MMDAI is not a SEBI Registered Investment Adviser. For advice on your own plan, consult one.</p><p>We will never ask you to move provident or pension money.</p><p>If you have a complaint, write to us first. You can also file it on SEBI's SCORES portal (scores.sebi.gov.in).</p>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "How can I get regular income from my savings?",
+      "The main options are an SWP from mutual funds, bank deposits, SCSS, POMIS and annuities. Each has its own risk, tax and access. We explain them side by side and you choose."
+    ],
+    [
+      "Which is the best option for regular income?",
+      "There is no single answer. It depends on your need, time frame, tax and comfort with risk. We do not recommend a product. For advice, consult a SEBI Registered Investment Adviser."
+    ],
+    [
+      "Is the SWP amount guaranteed?",
+      "No. It comes from selling units. If withdrawals are larger than gains, the balance falls. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+    ],
+    [
+      "Who can invest in SCSS?",
+      "People aged 60 or older, with limited exceptions for some early retirees. The deposit limit is currently ₹30 lakh per person. Check the latest rule before applying."
+    ],
+    [
+      "Is there an age limit for POMIS?",
+      "No. The limit is currently ₹9 lakh for a single account and ₹15 lakh for a joint account. Check the latest rule before applying."
+    ],
+    [
+      "Is the interest on deposits taxable?",
+      "Yes, at your slab rate. The bank may deduct tax at source above a threshold."
+    ],
+    [
+      "Do you sell annuities?",
+      "No. Annuities are sold by insurers and their licensed agents. We can explain how they compare."
+    ],
+    [
+      "Do I pay you anything?",
+      "No separate fee. Where a commission applies, such as on mutual fund regular plans, it is built into the plan's costs and shown in writing."
+    ],
+    [
+      "Can I use more than one option together?",
+      "Yes. Many people combine options. We explain the effects of each so you can choose."
+    ],
+    [
+      "What if I have a complaint?",
+      "If you have a complaint, write to us first. You can also file it on SEBI's SCORES portal (scores.sebi.gov.in). MMDAI is not a SEBI Registered Investment Adviser. For advice on your own plan, consult one."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "SWP investment support",
+      "text": "Regular withdrawals from your units",
+      "href": "swp-investment-support.html"
+    },
+    {
+      "title": "Retirement planning",
+      "text": "Understand EPF, PPF, NPS and mutual funds",
+      "href": "retirement-planning.html"
+    },
+    {
+      "title": "STP investment support",
+      "text": "Move money between schemes in stages",
+      "href": "stp-investment-support.html"
+    },
+    {
+      "title": "Mutual fund investment",
+      "text": "KYC, folio and nominee, explained",
+      "href": "mutual-fund-investment.html"
+    },
+    {
+      "title": "Insurance claims and renewal support",
+      "text": "Paperwork and follow-up for your policies",
+      "href": "insurance-claims-and-renewal-support.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Regular income options compared",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "SCSS and POMIS limits",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "How an SWP is taxed",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Annuities: questions to ask",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Interest and TDS on deposits",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Regular income planning in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Monthly income plan for retirees",
+      "href": "#"
+    },
+    {
+      "title": "SCSS vs POMIS",
+      "href": "#"
+    },
+    {
+      "title": "SWP vs fixed deposit",
+      "href": "#"
+    },
+    {
+      "title": "Regular income after retirement",
+      "href": "#"
+    },
+    {
+      "title": "SCSS limit",
+      "href": "#"
+    },
+    {
+      "title": "POMIS limit",
+      "href": "#"
+    },
+    {
+      "title": "Annuity vs SWP",
+      "href": "#"
+    },
+    {
+      "title": "Monthly income from mutual fund",
+      "href": "#"
+    },
+    {
+      "title": "Senior citizen savings scheme in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Regular income in Jamshedpur",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start with a free call.",
+    "text": "Tell us a little about yourself. Our Ranchi financial services team calls you back within one working day. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+  },
+  "form": {
+    "title": "Book a regular income call",
+    "sub": "Your name and number. Our Ranchi financial services team calls you within one working day.",
+    "business_types": [
+      [
+        "resident",
+        "Resident individual"
+      ],
+      [
+        "senior",
+        "Senior citizen (60 or older)"
+      ],
+      [
+        "nri",
+        "NRI"
+      ],
+      [
+        "huf",
+        "HUF"
+      ],
+      [
+        "not-sure",
+        "Not sure yet"
+      ]
+    ],
+    "service_options": [
+      "Options call",
+      "Options and set-up",
+      "Review of existing income set-up",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Commission disclosed in writing",
+      "No product is pushed"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about regular income",
+    "sub": "Answers about regular income options. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

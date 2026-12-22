@@ -1,0 +1,755 @@
+{
+  "slug": "audit-preparation",
+  "service": "Audit preparation support",
+  "category": {
+    "name": "Business Consulting",
+    "href": "../index.html#division-consulting",
+    "url": "https://mmdai.in/business-consulting/"
+  },
+  "seo": {
+    "title": "Audit Preparation Support in Ranchi, India | MMDAI",
+    "description": "Books, schedules and reconciliations ready for a statutory or tax audit, for businesses across India. MMDAI prepares, the auditor audits. Ranchi office.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Start my audit prep",
+  "team": "our accounts and audit support team",
+  "price": {
+    "fee": "From ₹7,999",
+    "suffix": "per audit + GST",
+    "summary": "Plans by turnover · Auditor's fee extra"
+  },
+  "hero": {
+    "title": "Audit preparation support",
+    "title_muted": "in Ranchi, ready before the auditor arrives.",
+    "promise": "We get your books, schedules and reconciliations ready for a statutory or tax audit, and answer the auditor's queries. The auditor audits. We prepare.",
+    "facts": [
+      [
+        "Our fee",
+        "From ₹7,999 <small>per audit + GST</small>"
+      ],
+      [
+        "Auditor's fee",
+        "Separate, paid to the auditor"
+      ],
+      [
+        "Time to prepare",
+        "[__ weeks] from your records"
+      ],
+      [
+        "You will need",
+        "Bank statements, books and previous accounts"
+      ]
+    ],
+    "urgency": "For a March year end, the usual date for a tax audit report is 30 September, and for a company's AGM it is also 30 September. Starting preparation in April to June leaves room for the audit. Starting late means rushed books and late fees."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "Filings completed"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Team lead name]",
+        "checks every file, [qualification and membership no.]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Which audit prep plan fits you?",
+    "intro": "Three quick questions. See what kind of audit you are likely to face and which plan fits.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "entity",
+        "legend": "1. What is the business?",
+        "options": [
+          [
+            "company",
+            "Private company or other company"
+          ],
+          [
+            "llp",
+            "LLP"
+          ],
+          [
+            "firm",
+            "Proprietor, partnership or professional"
+          ]
+        ]
+      },
+      {
+        "name": "turnover",
+        "legend": "2. Turnover in the last financial year",
+        "options": [
+          [
+            "u1",
+            "Under ₹1 crore"
+          ],
+          [
+            "1-5",
+            "₹1 to 5 crore"
+          ],
+          [
+            "o5",
+            "Over ₹5 crore"
+          ]
+        ],
+        "summary_prefix": "turnover"
+      },
+      {
+        "name": "books",
+        "legend": "3. How up to date are your books?",
+        "options": [
+          [
+            "yes",
+            "Up to date, with reconciliations"
+          ],
+          [
+            "no",
+            "Behind, or I am not sure"
+          ]
+        ],
+        "summary_prefix": "books"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "books": [
+            "no"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Start with a books clean-up.",
+        "text": "Audit preparation needs the books up to date. We bring them current from your bank statements first, then reconcile and prepare the schedules. We quote both together."
+      },
+      {
+        "when": {
+          "turnover": [
+            "u1"
+          ]
+        },
+        "result": "yes",
+        "verdict": "The Small business plan fits.",
+        "text": "At this size, a company or an LLP above the limits needs a statutory audit. A proprietor or firm may need a tax audit only in some cases, such as presumptive income claims. We check which audit applies."
+      },
+      {
+        "when": {
+          "turnover": [
+            "1-5"
+          ]
+        },
+        "result": "yes",
+        "verdict": "The Growing business plan fits.",
+        "text": "At ₹1 to 5 crore of turnover, a tax audit usually applies, and a statutory audit applies to companies. The plan includes schedules for tax, reconciliations and audit coordination."
+      },
+      {
+        "when": {},
+        "result": "maybe",
+        "verdict": "We quote this one separately.",
+        "text": "Above ₹5 crore of turnover, the work depends on your books, branches and audit scope. Tell us the details and we send a fixed quote."
+      }
+    ],
+    "yes_button": "Start with this plan",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what fits.",
+    "note": "General guidance, not audit or legal advice. The audit is done by an independent auditor. We confirm what applies free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Getting ready for an audit, step by step",
+    "hook": "Full walkthrough",
+    "length": "13:10",
+    "image": "intro-image.webp",
+    "heading": "Watch the whole process,",
+    "heading_muted": "from trial balance to signed report.",
+    "kicker": "MMDAI accounts team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "Statutory audit and tax audit at a glance"
+      ],
+      [
+        "1:50",
+        "Closing the books"
+      ],
+      [
+        "4:20",
+        "Bank and party reconciliations"
+      ],
+      [
+        "7:00",
+        "Fixed assets and loans"
+      ],
+      [
+        "9:30",
+        "Tax schedules: GST and TDS matching"
+      ],
+      [
+        "11:40",
+        "Answering the auditor's queries"
+      ]
+    ],
+    "ladder_text": "Everything to prepare before a statutory or tax audit."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "What we need from you",
+    "group_label": "Your business",
+    "groups": [
+      {
+        "key": "every",
+        "label": "Every audit",
+        "items": [
+          "PAN, and the registration papers of the business",
+          "Previous year's audited accounts and tax return",
+          "Bank statements for the whole financial year",
+          "Details of loans, deposits and related-party dealings"
+        ]
+      },
+      {
+        "key": "books",
+        "label": "Books and records",
+        "items": [
+          "Access to your accounting software, or the ledgers",
+          "Sales and purchase invoices, or the GST returns",
+          "Expense vouchers and cash book",
+          "Stock list at the year end, if you hold stock"
+        ]
+      },
+      {
+        "key": "tax",
+        "label": "Tax records",
+        "items": [
+          "GST returns and the 2B reconciliation",
+          "TDS returns and challans",
+          "Previous tax audit report, if any",
+          "Details of payments above the cash limits"
+        ]
+      },
+      {
+        "key": "fixed",
+        "label": "Assets and loans",
+        "items": [
+          "Fixed asset list with purchase dates",
+          "Bank loan sanction letters and repayment schedules",
+          "Interest certificates",
+          "Insurance details of the main assets"
+        ]
+      }
+    ],
+    "foot": "Photos or scans on WhatsApp are enough. We tell you which items apply to you after the first call."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Free review call",
+        "We find out which audit applies, the dates and the state of your books."
+      ],
+      [
+        "Share records",
+        "Send your bank statements, books and previous accounts on WhatsApp or email."
+      ],
+      [
+        "We prepare",
+        "We reconcile, build the schedules and draft the financial statements."
+      ],
+      [
+        "You meet the auditor",
+        "The auditor reviews the work. We answer the queries and you approve the final accounts."
+      ],
+      [
+        "Hand-over",
+        "You get the final accounts and schedules, and we file if you chose our filing service."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We get you ready for the auditor.",
+    "heading_muted": "The auditor does the audit.",
+    "rows": [
+      [
+        "Reconciliations",
+        "We reconcile bank accounts, parties, loans and taxes to the year end."
+      ],
+      [
+        "Schedules and notes",
+        "We prepare the fixed asset register, debtor and creditor ageing and the notes to the accounts."
+      ],
+      [
+        "Draft financial statements",
+        "We prepare the balance sheet and profit and loss account from your books."
+      ],
+      [
+        "Auditor queries",
+        "We collect papers, answer follow-up questions and track what is open."
+      ]
+    ],
+    "not_included": [
+      "The audit itself, which is done by an independent auditor",
+      "The auditor's fee, paid separately to the auditor",
+      "Signing of the audit report or tax audit report. MMDAI does not sign audits unless [CA firm details]"
+    ],
+    "figures": [
+      [
+        "30 Sep",
+        "usual last date for a tax audit report, for a March year end"
+      ],
+      [
+        "₹1 crore",
+        "business turnover above which a tax audit usually applies"
+      ],
+      [
+        "April–June",
+        "the best months to start preparing"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "Choose by your business size.",
+    "items": [
+      {
+        "name": "Small business, turnover under ₹1 crore",
+        "price": "₹7,999 per audit",
+        "items": [
+          "Bank and party reconciliations",
+          "Fixed asset register and schedules",
+          "Draft financial statements"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Growing business, ₹1–5 crore",
+        "price": "₹14,999 per audit",
+        "items": [
+          "Everything in Small business",
+          "GST and TDS matching to the books",
+          "Audit coordination and auditor queries"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Larger business, over ₹5 crore",
+        "price": "On quote",
+        "items": [
+          "Scope set after a books review",
+          "Multi-branch or multi-entity support",
+          "Weekly progress call"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "audit-prep-60",
+      "title": "Audit prep in 60 seconds",
+      "hook": "What to ready before the auditor",
+      "length": "0:57",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "tax-audit",
+      "title": "Do you need a tax audit?",
+      "hook": "The turnover limits",
+      "length": "0:50",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "recon",
+      "title": "Bank reconciliation basics",
+      "hook": "Why the audit starts here",
+      "length": "0:55",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "schedules",
+      "title": "The schedules an auditor asks for",
+      "hook": "Debtors, creditors, assets",
+      "length": "0:48",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "who-signs",
+      "title": "Who signs the audit?",
+      "hook": "Why we prepare and you appoint the auditor",
+      "length": "0:45",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "30-sep",
+      "title": "The 30 September rush",
+      "hook": "How to avoid it",
+      "length": "0:42",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "A checklist for your statutory audit",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Tax audit: who needs it and by when",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Bank reconciliation, step by step",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "What an auditor asks for, and why",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to choose an auditor",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Late audit: what it costs you",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on audit checklists and tax audit, and the complete guide.",
+  "guide": {
+    "title": "Everything about audit preparation",
+    "intro": "What an audit is, what we prepare, who signs, and the dates that matter. Tap a question to open it.",
+    "reviewed": "Reviewed by [Team lead name, qualification] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. tax audit",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "filings",
+        "label": "Preparing for the audit"
+      },
+      {
+        "key": "late",
+        "label": "Delay and after the audit"
+      },
+      {
+        "key": "cost",
+        "label": "Cost and plans"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is",
+        "label": "What is audit preparation?",
+        "question": "What does audit preparation support mean?",
+        "topic": "basics",
+        "body": "<p>Audit preparation is the work done <strong>before</strong> the auditor starts: getting the books, schedules and reconciliations in order so the audit goes quickly and with fewer questions. We prepare. The auditor audits.</p><p>It is useful for a statutory audit under the Companies Act or the LLP Act, and for a tax audit under the Income Tax Act.</p>",
+        "watch": "audit-prep-60"
+      },
+      {
+        "id": "role",
+        "label": "Who does what",
+        "question": "What do you do, and what does the auditor do?",
+        "topic": "basics",
+        "body": "<p>We prepare the books and the schedules and answer the auditor's queries. The auditor is independent and forms their own opinion. <strong>MMDAI does not sign audit reports or tax audit reports</strong>, unless [CA firm details].</p><p>This keeps the audit independent. You can use your own auditor, or we can introduce one, and their fee is separate from ours.</p>",
+        "watch": null
+      },
+      {
+        "id": "types",
+        "label": "Types of audit",
+        "question": "What is the difference between a statutory audit and a tax audit?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>Statutory audit:</strong> required every year for companies, and for LLPs above the turnover or contribution limits. It checks that the financial statements give a true and fair view.</li><li><strong>Tax audit:</strong> required under the Income Tax Act where turnover or receipts cross set limits, or where the business claims certain presumptive income below the limits. It checks the books and tax-related details.</li><li><strong>Other audits:</strong> GST audit, stock audit for a bank loan, or internal audit, each with its own purpose.</li></ul><p>One set of well-kept books serves all of them.</p>",
+        "watch": null
+      },
+      {
+        "id": "tax-audit",
+        "label": "Tax audit",
+        "question": "When is a tax audit needed?",
+        "topic": "filings",
+        "body": "<p>A business needs a tax audit if its turnover is above ₹1 crore, or ₹10 crore where cash receipts and payments are each within 5% of the total. A professional needs one above ₹50 lakh of receipts. A business that declares less than the presumptive profit rate, and has income above the basic exemption limit, may also need one. Please confirm the limits for your year with us, as the Budget can change them.</p><p>For a March year end, the audit report is usually due by <strong>30 September</strong>, and the income tax return by 31 October. From tax year 2026-27, the Income-tax Act, 2025 applies, and we use the section and form that applies to your year.</p>",
+        "watch": "tax-audit"
+      },
+      {
+        "id": "calendar",
+        "label": "Audit calendar",
+        "question": "What are the usual dates around an audit?",
+        "topic": "filings",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Item</th><th scope=\"col\">Usual date, March year end</th></tr></thead><tbody><tr><td>Books closed and prepared</td><td>April to June</td></tr><tr><td>Statutory audit</td><td>June to August</td></tr><tr><td>AGM for a company</td><td>By 30 September</td></tr><tr><td>Tax audit report</td><td>By 30 September</td></tr><tr><td>Income tax return with audit</td><td>By 31 October</td></tr><tr><td>LLP Form 8</td><td>By 30 October</td></tr></tbody></table></div><p>Dates can change. We check each notice and tell you.</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Preparation checklist",
+        "question": "What do we prepare before the audit starts?",
+        "topic": "filings",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Item</th><th scope=\"col\">What we prepare</th><th scope=\"col\">Who uses it</th></tr></thead><tbody><tr><td>Trial balance and ledgers</td><td>Cleaned and agreed with the bank and party records</td><td>Auditor</td></tr><tr><td>Bank reconciliations</td><td>Every account, month by month, to the year end</td><td>Auditor</td></tr><tr><td>Debtors and creditors lists</td><td>Party-wise balances with ageing, ready for confirmations</td><td>Auditor</td></tr><tr><td>Fixed asset register</td><td>Additions, sales and depreciation</td><td>Auditor, tax return</td></tr><tr><td>Loans and deposits</td><td>Lender-wise statements and interest</td><td>Auditor</td></tr><tr><td>Tax schedules</td><td>GST, TDS and income tax reconciliations</td><td>Tax auditor</td></tr><tr><td>Draft financial statements</td><td>Balance sheet, profit and loss and notes</td><td>Auditor, ROC</td></tr></tbody></table></div><p>You get a checklist on the first call, so you know what is open and what is done.</p>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "auditor-asks",
+        "label": "Auditor's questions",
+        "question": "What does an auditor usually ask for?",
+        "topic": "filings",
+        "body": "<p>Auditors ask for proof behind the numbers: bank statements, invoices, loan letters, stock records, balance confirmations from parties and details of payments to related parties. They also test whether tax was deducted and deposited, and whether GST matches the books.</p><p>Most delay in an audit comes from missing papers, not from the audit itself. We collect these early and answer the follow-up queries.</p>",
+        "watch": null
+      },
+      {
+        "id": "books",
+        "label": "Clean books first",
+        "question": "Can you prepare for audit if the books are behind?",
+        "topic": "filings",
+        "body": "<p>Yes, but it takes longer. We first bring the books up to date, using the bank statements, then reconcile them. If the books are already with us, see our <a href=\"bookkeeping-and-accounting.html\">bookkeeping and accounting</a> page. If you file GST and TDS, we also match those returns to the accounts.</p>",
+        "watch": null
+      },
+      {
+        "id": "late",
+        "label": "Cost of delay",
+        "question": "What happens if the audit is delayed?",
+        "topic": "late",
+        "body": "<p>A tax audit report filed late can attract a penalty under the Income Tax Act, and a late return costs interest and a late fee. A company that cannot finish its audit cannot hold its AGM or file its financial statements on time, so ROC late fees add up. An auditor who has not signed also blocks the bank, for a loan or renewal.</p><p>See our pages on <a href=\"annual-company-compliance.html\">annual company compliance</a> and <a href=\"llp-annual-filing.html\">LLP annual filing</a> for the dates and late fees.</p>",
+        "watch": null
+      },
+      {
+        "id": "after",
+        "label": "After the audit",
+        "question": "What happens once the auditor signs?",
+        "topic": "late",
+        "body": "<p>The signed report goes into the tax return and, for a company or an LLP, into the ROC filing. The directors or partners sign the financial statements. If you use our filing service, we prepare and file the forms. If not, we hand over the final books and the schedules.</p>",
+        "watch": null
+      },
+      {
+        "id": "cost",
+        "label": "Cost",
+        "question": "How much does audit preparation cost?",
+        "topic": "cost",
+        "body": "<p>MMDAI's fee starts at ₹7,999 plus GST for a small business with up to [__] months of books to prepare. The plans are shown above. The auditor's fee is separate, and so are any late fees and government fees.</p><p>We quote a fixed fee after seeing a sample of your books, and tell you before we start.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for audit preparation?",
+        "topic": "cost",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> You can call or WhatsApp the person handling your file.</li><li><strong>The audit stays independent.</strong> We prepare, the auditor audits.</li><li><strong>One firm for the full picture.</strong> Books, GST, TDS, income tax and ROC are handled by the same team.</li><li><strong>A checklist you can see.</strong> You know what is done and what is open each week.</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "What is audit preparation?",
+      "Getting your books, schedules and reconciliations ready before the auditor starts, so the audit is quicker."
+    ],
+    [
+      "Does MMDAI do the audit?",
+      "No. We prepare and the auditor audits. MMDAI does not sign audits unless [CA firm details]."
+    ],
+    [
+      "Can you recommend an auditor?",
+      "Yes, we can introduce an independent auditor. Their fee is separate and you decide."
+    ],
+    [
+      "When is a tax audit needed?",
+      "Usually above ₹1 crore of business turnover or ₹50 lakh of professional receipts, with some exceptions. We check your case."
+    ],
+    [
+      "What is the date for the tax audit report?",
+      "Usually 30 September, for a March year end."
+    ],
+    [
+      "Does a company need an audit every year?",
+      "Yes. Every company must have its accounts audited each year, however small."
+    ],
+    [
+      "How long does preparation take?",
+      "[__ weeks], depending on how current your books are."
+    ],
+    [
+      "What if my books are behind?",
+      "We bring them up to date from bank statements first, and quote that with the preparation."
+    ],
+    [
+      "Do you also file the returns?",
+      "Yes, if you choose our filing service. See our company and LLP filing pages."
+    ],
+    [
+      "What does the auditor charge?",
+      "The auditor sets their own fee. It is not part of ours."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for audit",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "Annual compliance for companies",
+      "text": "ROC filings after the audit",
+      "href": "annual-company-compliance.html"
+    },
+    {
+      "title": "LLP annual filing",
+      "text": "Form 8, Form 11 and ITR-5",
+      "href": "llp-annual-filing.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "Returns that use the audit report",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Monthly and quarterly returns, filed on time",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "TDS return filing",
+      "text": "Quarterly TDS returns and corrections",
+      "href": "tds-return-filing.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Audit checklist 2026–27",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Tax audit limits explained",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Bank reconciliation guide",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Fixed asset register for audit",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Statutory audit vs tax audit",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Audit preparation in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Audit support in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Tax audit help in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Audit support in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "Tax audit due date",
+      "href": "#"
+    },
+    {
+      "title": "Tax audit limit",
+      "href": "#"
+    },
+    {
+      "title": "Statutory audit checklist",
+      "href": "#"
+    },
+    {
+      "title": "Books ready for audit",
+      "href": "#"
+    },
+    {
+      "title": "Audit preparation for small business",
+      "href": "#"
+    },
+    {
+      "title": "Audit coordination in Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "Bank reconciliation for audit",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start your audit preparation today.",
+    "text": "Tell us a little about your business. Our Ranchi accounts team calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your audit preparation",
+    "sub": "Your name and number. Our Ranchi accounts team calls you within one working day.",
+    "business_types": [
+      [
+        "small",
+        "Business with turnover under ₹1 crore"
+      ],
+      [
+        "growing",
+        "Business with turnover of ₹1–5 crore"
+      ],
+      [
+        "llp",
+        "LLP"
+      ],
+      [
+        "company",
+        "Company"
+      ],
+      [
+        "behind",
+        "Books are behind"
+      ]
+    ],
+    "service_options": [
+      "Audit preparation",
+      "Books clean-up before audit",
+      "Tax audit support",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing signed without your approval",
+      "Auditor's fee kept separate",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about audit prep",
+    "sub": "Answers about audit preparation. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      3,
+      4
+    ]
+  }
+}

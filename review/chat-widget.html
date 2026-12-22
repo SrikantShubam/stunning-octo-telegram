@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chat button designs | MMDAI review</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../css/styles.css?v=23">
+  <link rel="stylesheet" href="../css/chat-widget.css?v=2">
+  <style>
+    body { background: #f3f3f3; }
+    .rv { max-width: 1280px; margin: 0 auto; padding: 40px 24px 80px; }
+    .rv h1 { margin: 0 0 8px; font-size: 34px; font-weight: 500; letter-spacing: -.02em; }
+    .rv > p { margin: 0 0 36px; max-width: 760px; color: #5c5c5c; line-height: 1.55; }
+    .rv-row { display: grid; grid-template-columns: 260px 340px 440px; gap: 24px; align-items: start; margin-bottom: 56px; }
+    .rv-row h2 { margin: 0 0 8px; font-size: 24px; font-weight: 500; letter-spacing: -.01em; }
+    .rv-row p { margin: 0; color: #5c5c5c; font-size: 15px; line-height: 1.55; }
+    .rv-row figure { margin: 0; }
+    .rv-row figcaption { margin-top: 8px; font-size: 13px; color: #8a8a8a; }
+    .cw-stage { position: relative; height: 740px; overflow: hidden; border-radius: 22px; border: 1px solid #d9d9d9; background: #fff; }
+    .cw-stage::before { content: ""; position: absolute; inset: 0; background:
+      linear-gradient(#0d0f0e, #0d0f0e) 24px 28px / 46% 14px no-repeat,
+      linear-gradient(#e6e6e6, #e6e6e6) 24px 62px / 70% 10px no-repeat,
+      linear-gradient(#e6e6e6, #e6e6e6) 24px 82px / 60% 10px no-repeat,
+      linear-gradient(#eef6f2, #eef6f2) 24px 120px / calc(100% - 48px) 170px no-repeat,
+      linear-gradient(#e6e6e6, #e6e6e6) 24px 320px / 64% 10px no-repeat,
+      linear-gradient(#e6e6e6, #e6e6e6) 24px 340px / 52% 10px no-repeat; }
+    .rv-wide { grid-template-columns: 260px 440px 440px; }
+    .rv-wide [data-theme="dark"] .cw-stage { background: #1a1d1b; border-color: #1a1d1b; }
+    .rv-wide [data-theme="dark"] .cw-stage::before { opacity: .12; }
+    @media (max-width: 1100px) { .rv-row { grid-template-columns: 1fr; } .rv-row figure { max-width: 440px; } }
+  </style>
+</head>
+<body>
+  <main class="rv">
+    <h1>Chat button: four designs</h1>
+    <p>All four sit in the bottom-right corner, keep WhatsApp one tap away, and offer common questions and the six divisions. They work: open them, tap a question, or type one. Typed questions get the closest answer for now, with a hand-off to WhatsApp; the AI agent takes over that part later.</p>
+
+    <section class="rv-row">
+      <div><h2>1. Classic bubble</h2><p>A green chat bubble with a small WhatsApp bubble above it and a short teaser line. Opens to four actions and popular questions.</p></div>
+      <figure><div class="cw-stage" data-cw="1"></div><figcaption>Closed</figcaption></figure>
+      <figure><div class="cw-stage" data-cw="1" data-open></div><figcaption>Open</figcaption></figure>
+    </section>
+
+    <section class="rv-row">
+      <div><h2>2. Pill and tiles</h2><p>A dark pill that says "Need help? Ask MMDAI". Opens to four big tiles, with WhatsApp as the green one.</p></div>
+      <figure><div class="cw-stage" data-cw="2"></div><figcaption>Closed</figcaption></figure>
+      <figure><div class="cw-stage" data-cw="2" data-open></div><figcaption>Open</figcaption></figure>
+    </section>
+
+    <section class="rv-row">
+      <div><h2>3. Tabs (light)</h2><p>Opens straight into the chat, with tabs for common questions and services. This light version is for the site as it is now. Shown here after a question.</p></div>
+      <figure><div class="cw-stage" data-cw="3"></div><figcaption>Closed</figcaption></figure>
+      <figure><div class="cw-stage" data-cw="3" data-ask="How do I open a demat account?"></div><figcaption>Open, after a question</figcaption></figure>
+    </section>
+
+    <section class="rv-row rv-wide">
+      <div><h2>3. Tabs (dark)</h2><p>The same widget in the loader's dark colours, kept for the dark theme. It switches on when the page has data-theme="dark".</p></div>
+      <figure data-theme="dark"><div class="cw-stage" data-cw="3" data-open="services"></div><figcaption>Open on the Services tab</figcaption></figure>
+      <figure data-theme="dark"><div class="cw-stage" data-cw="3" data-ask="How do I open a demat account?"></div><figcaption>Open, after a question</figcaption></figure>
+    </section>
+
+    <section class="rv-row">
+      <div><h2>4. Speed dial</h2><p>One button that fans out four labelled choices: WhatsApp, questions, services, or ask. Each goes straight to what was picked, with no home screen.</p></div>
+      <figure><div class="cw-stage" data-cw="4" data-dial></div><figcaption>Tapped: the choices</figcaption></figure>
+      <figure><div class="cw-stage" data-cw="4" data-open="faqs"></div><figcaption>After choosing "Common questions"</figcaption></figure>
+    </section>
+  </main>
+  <script src="../js/chat-widget.js?v=1"></script>
+  <script>
+    document.querySelectorAll("[data-cw]").forEach(function (s) {
+      MMDAIChat.mount(s, {
+        variant: +s.getAttribute("data-cw"), root: "../",
+        open: s.hasAttribute("data-open"), view: s.getAttribute("data-open") || undefined,
+        dial: s.hasAttribute("data-dial"), ask: s.getAttribute("data-ask") || undefined
+      });
+    });
+  </script>
+</body>
+</html>

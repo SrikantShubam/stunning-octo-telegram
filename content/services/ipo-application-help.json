@@ -1,0 +1,778 @@
+{
+  "slug": "ipo-application-help",
+  "service": "IPO application help",
+  "category": {
+    "name": "Broking",
+    "href": "../index.html#division-broking",
+    "url": "https://mmdai.in/broking/"
+  },
+  "seo": {
+    "title": "IPO Application Help, UPI and ASBA, India | MMDAI",
+    "description": "Apply for an IPO through UPI or ASBA with your Bajaj Broking account. MMDAI, its authorised person, helps with the steps from Ranchi, across India.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Get IPO help",
+  "team": "our broking desk",
+  "price": {
+    "fee": "₹0",
+    "suffix": "from MMDAI",
+    "summary": "Charges by Bajaj Broking: [As per Bajaj Broking's tariff]"
+  },
+  "hero": {
+    "title": "IPO application help",
+    "title_muted": "for UPI and ASBA bids.",
+    "promise": "We explain how to bid, set up your UPI mandate and check allotment. You apply through your Bajaj Broking account. We do not recommend any issue.",
+    "facts": [
+      [
+        "Our fee",
+        "₹0 <small>from MMDAI</small>"
+      ],
+      [
+        "Broker charges",
+        "[As per Bajaj Broking's tariff]"
+      ],
+      [
+        "Time to finish",
+        "Same day to set up"
+      ],
+      [
+        "You will need",
+        "Demat account, UPI ID or ASBA bank account, PAN"
+      ]
+    ],
+    "urgency": "A UPI mandate must be approved in your UPI app before the issue closes. A late approval means the bid does not count."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "accounts and applications we have helped with"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Name]",
+        "reviews every file, [qualification and registration no.]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Can you apply for an IPO?",
+    "intro": "Three quick questions. See the route and papers that apply.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "account",
+        "legend": "1. Do you have a demat account?",
+        "options": [
+          [
+            "bajaj",
+            "Yes, with Bajaj Broking"
+          ],
+          [
+            "other",
+            "Yes, with another broker"
+          ],
+          [
+            "no",
+            "No"
+          ]
+        ],
+        "summary_prefix": "demat"
+      },
+      {
+        "name": "pay",
+        "legend": "2. How will you pay?",
+        "options": [
+          [
+            "upi",
+            "UPI app"
+          ],
+          [
+            "asba",
+            "Net banking ASBA"
+          ],
+          [
+            "unsure",
+            "Not sure"
+          ]
+        ]
+      },
+      {
+        "name": "size",
+        "legend": "3. How much do you plan to bid?",
+        "options": [
+          [
+            "retail",
+            "Up to ₹2 lakh"
+          ],
+          [
+            "more",
+            "More than ₹2 lakh"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "account": [
+            "other"
+          ]
+        },
+        "result": "no",
+        "verdict": "Apply through your own broker.",
+        "text": "MMDAI is an Authorised Person of Bajaj Broking only, so we cannot help you bid through an account held elsewhere. We can explain how UPI and ASBA work."
+      },
+      {
+        "when": {
+          "account": [
+            "no"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Open a demat account first.",
+        "text": "You need a demat account to receive allotted shares. We help you open one with Bajaj Broking, then set up your bid."
+      },
+      {
+        "when": {
+          "size": [
+            "more"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Different category above ₹2 lakh.",
+        "text": "A bid above ₹2 lakh is not in the retail category. It follows other rules, such as no cut-off price option. Tell us the amount and we explain."
+      },
+      {
+        "when": {
+          "pay": [
+            "unsure"
+          ]
+        },
+        "result": "yes",
+        "verdict": "UPI is the usual route.",
+        "text": "We explain UPI and ASBA, and the UPI mandate you approve in your app. You choose the one that suits you."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "You can bid for this issue.",
+        "text": "We walk you through the bid form, the price band and the mandate. You decide whether to bid."
+      }
+    ],
+    "yes_button": "Get IPO help",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies to you.",
+    "note": "General guidance. Each issue has its own rules, set in its offer document. Investments in securities market are subject to market risks, read all the related documents carefully before investing."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Applying for an IPO with UPI, step by step",
+    "hook": "Full walkthrough",
+    "length": "8:30",
+    "image": "divisions/broking.webp",
+    "heading": "Watch how an IPO bid is placed,",
+    "heading_muted": "from the mandate to the allotment check.",
+    "kicker": "MMDAI broking desk · Tutorial",
+    "cta_lead": "Rather have us walk you through it?",
+    "chapters": [
+      [
+        "0:00",
+        "Reading the price band and lot size"
+      ],
+      [
+        "1:30",
+        "Placing the bid"
+      ],
+      [
+        "3:00",
+        "Approving the UPI mandate"
+      ],
+      [
+        "4:40",
+        "What ASBA means"
+      ],
+      [
+        "6:00",
+        "Checking allotment"
+      ],
+      [
+        "7:20",
+        "Refunds and listing day"
+      ]
+    ],
+    "ladder_text": "Every step of applying for a public issue through UPI or ASBA."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "What to have ready",
+    "group_label": "Applicant",
+    "groups": [
+      {
+        "key": "upi",
+        "label": "Paying by UPI",
+        "items": [
+          "Demat account, with the DP ID and client ID",
+          "PAN, linked to the demat account",
+          "UPI ID of a bank account in your name",
+          "A UPI app that supports IPO mandates",
+          "Money in that account for the full bid"
+        ]
+      },
+      {
+        "key": "asba",
+        "label": "Paying by ASBA",
+        "items": [
+          "Demat account details",
+          "PAN",
+          "Net banking login of a bank account in your name",
+          "Balance in that account",
+          "Bank account linked to your demat account"
+        ]
+      },
+      {
+        "key": "joint",
+        "label": "Joint demat account",
+        "items": [
+          "First holder's PAN, which must match the demat account",
+          "UPI ID or bank account of the first holder",
+          "DP ID and client ID",
+          "Name order as in the demat account",
+          "Money in the first holder's account"
+        ]
+      },
+      {
+        "key": "new",
+        "label": "No demat account yet",
+        "items": [
+          "PAN and Aadhaar",
+          "Bank proof",
+          "Photo and signature",
+          "Mobile and email for OTPs",
+          "Nominee details or an opt-out declaration"
+        ]
+      },
+      {
+        "key": "minor",
+        "label": "Bid for a minor",
+        "items": [
+          "Minor's demat account, with the guardian's name",
+          "Guardian's PAN and KYC",
+          "Minor's PAN and proof of age",
+          "UPI ID or bank account of the guardian",
+          "Guardian's signature, where asked"
+        ]
+      }
+    ],
+    "foot": "Never share your UPI PIN or OTP with anyone, including MMDAI. You approve the mandate yourself in your app."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do three of them.",
+    "items": [
+      [
+        "Free call",
+        "We ask what you want to apply for and how you plan to pay."
+      ],
+      [
+        "Account checked",
+        "We check that your demat account, PAN and UPI ID are ready and match."
+      ],
+      [
+        "You place the bid",
+        "You enter the lots, the price and your UPI ID in your Bajaj Broking app. The decision is yours."
+      ],
+      [
+        "You approve the mandate",
+        "You approve the UPI request in your app before the issue closes. We never ask for your PIN."
+      ],
+      [
+        "Allotment check",
+        "We show you where to check allotment. Unused money is unblocked."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We explain it and help you through it.",
+    "heading_muted": "You decide, and Bajaj Broking processes the bid.",
+    "rows": [
+      [
+        "Steps explained",
+        "We explain the price band, lots, cut-off price and the retail limit."
+      ],
+      [
+        "Mandate help",
+        "We help you set up your UPI ID and approve the mandate in time."
+      ],
+      [
+        "Allotment check",
+        "We show you how to check allotment with the registrar and the exchanges."
+      ],
+      [
+        "After the result",
+        "We explain refunds, unblocking and what happens on listing day."
+      ]
+    ],
+    "not_included": [
+      "Recommending any issue or telling you whether to bid: we do not give it",
+      "Allotment: the issuer and registrar decide, often by lottery",
+      "Accepting money in MMDAI's name: all money stays in your bank account",
+      "Guaranteeing allotment or listing gains: not possible"
+    ],
+    "figures": [
+      [
+        "₹2 lakh",
+        "current upper limit of a retail bid"
+      ],
+      [
+        "T+3",
+        "days from issue close to listing"
+      ],
+      [
+        "₹0",
+        "charged by MMDAI for this help"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "What our help costs.",
+    "heading_muted": "Nothing. Broker charges are Bajaj Broking's.",
+    "items": [
+      {
+        "name": "What we do for you",
+        "price": "₹0",
+        "suffix": "from MMDAI",
+        "items": [
+          "Bid steps, price band and lots explained",
+          "UPI ID and mandate set up with you",
+          "Allotment check shown",
+          "Refund and listing steps explained"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "what-ipo",
+      "title": "What is an IPO?",
+      "hook": "Shares offered to the public",
+      "length": "0:55",
+      "image": "divisions/broking.webp"
+    },
+    {
+      "key": "upi",
+      "title": "UPI mandate in 60 seconds",
+      "hook": "Approve it in time",
+      "length": "1:00",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "lots",
+      "title": "Lots and price band",
+      "hook": "How the amount is worked out",
+      "length": "0:50",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "allot",
+      "title": "Checking allotment",
+      "hook": "Registrar and exchange sites",
+      "length": "0:45",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "asba",
+      "title": "What is ASBA?",
+      "hook": "Money blocked, not sent",
+      "length": "0:58",
+      "image": "intro-image.webp"
+    },
+    {
+      "key": "refund",
+      "title": "Refund and listing",
+      "hook": "What T+3 means",
+      "length": "0:52",
+      "image": "hero-image.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "How to apply for an IPO with UPI",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "ASBA explained: money blocked, not debited",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "How IPO allotment works",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Retail, HNI and QIB categories",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Why your IPO bid can fail",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Reading an IPO offer document",
+      "read_time": "8 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on IPO applications and the complete guide.",
+  "guide": {
+    "title": "Everything about applying for an IPO",
+    "intro": "How to bid with UPI or ASBA, retail limits, allotment checks and what happens until listing. Tap a question to open it.",
+    "reviewed": "Reviewed by [Compliance officer name, qualification] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. allotment",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "apply",
+        "label": "Applying"
+      },
+      {
+        "key": "after",
+        "label": "Allotment and listing"
+      },
+      {
+        "key": "issues",
+        "label": "Problems"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is",
+        "label": "What an IPO is",
+        "question": "What is an IPO application?",
+        "topic": "basics",
+        "body": "<p>An initial public offer (IPO) is when a company offers its shares to the public for the first time. You apply through a demat account and pay by blocking money in your bank account. If you are allotted shares, they are credited to your demat account. If not, the blocked money is released.</p><p>MMDAI helps you understand and complete the process. We do not recommend any IPO.</p>",
+        "watch": "what-ipo"
+      },
+      {
+        "id": "who-opens",
+        "label": "Who does what",
+        "question": "Who places the bid, MMDAI or Bajaj Broking?",
+        "topic": "basics",
+        "body": "<p>You place the bid through your Bajaj Broking account. Bajaj Broking sends it to the exchange. MMDAI explains the steps and helps with the mandate. We never take your money or place a bid for you without your approval.</p><p><strong>Check us.</strong> Bajaj Broking Ltd, SEBI Reg. [INZ000000000], DP ID [IN-DP-000-0000], [CDSL/NSDL]. MMDAI is an Authorised Person of Bajaj Broking, NSE registration AP3054006333, which you can look up on the exchange website.</p><p>MMDAI is paid by Bajaj Broking for introducing and servicing clients. You pay MMDAI nothing.</p>",
+        "watch": null
+      },
+      {
+        "id": "asba",
+        "label": "ASBA",
+        "question": "What is ASBA?",
+        "topic": "basics",
+        "body": "<p>ASBA stands for Application Supported by Blocked Amount. The money for your bid stays in your own bank account. The bank blocks it, but does not send it. If you get shares, the bank debits only that amount. The rest is released.</p>",
+        "watch": "asba"
+      },
+      {
+        "id": "upi",
+        "label": "UPI mandate",
+        "question": "How does UPI work for an IPO?",
+        "topic": "apply",
+        "body": "<ol class=\"g-steps\"><li>Place the bid in your broker's app with your UPI ID.</li><li>You get a mandate request in your UPI app.</li><li>Approve it with your UPI PIN before the issue closes. The amount is blocked, not debited.</li><li>After allotment, the exact amount for your shares is debited. The rest is unblocked.</li></ol><p>If you do not approve the mandate, the bid is not valid.</p>",
+        "watch": "upi"
+      },
+      {
+        "id": "limit",
+        "label": "Retail limit",
+        "question": "What is the retail limit?",
+        "topic": "apply",
+        "body": "<p>A bid counts in the retail category when the application value is up to ₹2 lakh. This limit has stood since 2010, and SEBI has been reviewing it. Check the offer document of the issue you are looking at. A larger bid falls in another category.</p><p>You bid in lots, within the price band. Many investors bid at the cut-off price, so that the bid fits whatever price the issue fixes.</p>",
+        "watch": null
+      },
+      {
+        "id": "lots",
+        "label": "Lots and price",
+        "question": "How do I work out the amount?",
+        "topic": "apply",
+        "body": "<p>Each issue has a lot size, a minimum number of shares, and a price band. The amount is lot size x number of lots x price. A bid at the cut-off price blocks the amount at the upper end of the band.</p><p>We show you a worked example for the issue you pick.</p>",
+        "watch": null
+      },
+      {
+        "id": "one",
+        "label": "One application",
+        "question": "Can I apply more than once?",
+        "topic": "apply",
+        "body": "<p>One application per PAN is allowed in a category. Several applications on the same PAN may be rejected. Family members can apply with their own PAN and demat account. Never apply with another person's UPI ID or bank account.</p>",
+        "watch": null
+      },
+      {
+        "id": "allotment",
+        "label": "Allotment",
+        "question": "How do I check allotment?",
+        "topic": "after",
+        "body": "<ol class=\"g-steps\"><li>Open the registrar's IPO allotment page. The registrar is named in the offer document.</li><li>Or open the BSE or NSE allotment status page for the issue.</li><li>Enter your application number, PAN or DP ID and client ID.</li><li>Check your demat statement after the credit.</li></ol><p>In oversubscribed issues, allotment is often by lottery. A bid does not guarantee shares.</p>",
+        "watch": "allot"
+      },
+      {
+        "id": "timeline",
+        "label": "Timeline",
+        "question": "How long until listing?",
+        "topic": "after",
+        "body": "<p>Shares are listed on the third working day after the issue closes, called T+3. Allotment is finalised and unused money released before that. The dates for each issue are in its offer document. We explain them.</p>",
+        "watch": "refund"
+      },
+      {
+        "id": "refund",
+        "label": "Refunds",
+        "question": "When is my money unblocked?",
+        "topic": "after",
+        "body": "<p>If you are not allotted shares, the blocked amount is released. It is not debited. If you are allotted fewer shares than you bid for, the rest is released. Unblocking usually happens before listing day. If it does not, tell your bank and Bajaj Broking, and we help you follow up.</p>",
+        "watch": null
+      },
+      {
+        "id": "fail",
+        "label": "Failed bids",
+        "question": "Why can an IPO bid be rejected?",
+        "topic": "issues",
+        "body": "<ul class=\"g-list\"><li><strong>Mandate not approved</strong> before the issue closed</li><li><strong>PAN mismatch</strong> with the demat account</li><li><strong>Suspended or invalid UPI ID</strong></li><li><strong>Not enough balance</strong> for the blocked amount</li><li><strong>Duplicate applications</strong> on the same PAN</li></ul><p>Check each before you bid.</p>",
+        "watch": null
+      },
+      {
+        "id": "sme",
+        "label": "SME issues",
+        "question": "Are SME IPOs different?",
+        "topic": "issues",
+        "body": "<p>SME issues are listed on separate platforms and have larger minimum bids. Rules for them have been under review, so read the offer document carefully. We explain how the application works. We do not say whether any issue is suitable.</p>",
+        "watch": null
+      },
+      {
+        "id": "advice",
+        "label": "Advice",
+        "question": "Do you tell me which IPO to apply for?",
+        "topic": "issues",
+        "body": "<p>No. We do not give tips, ratings or recommendations. Read the offer document, the risk factors and the price band, and decide for yourself. Investments in securities market are subject to market risks, read all the related documents carefully before investing.</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Final checklist",
+        "question": "Final checklist before you bid",
+        "topic": "apply",
+        "body": "<ul class=\"g-list\"><li>Demat account active, with DP ID and client ID</li><li>PAN matches the demat account</li><li>UPI ID is yours, and the UPI app is updated</li><li>Enough balance for the full bid</li><li>Bid placed, and mandate approved, before the issue closes</li><li>Date noted for the allotment check</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Does MMDAI apply for the IPO for me?",
+      "No. You place the bid through your Bajaj Broking account. MMDAI is an authorised person of Bajaj Broking (NSE registration AP3054006333) and explains the steps and helps with the mandate."
+    ],
+    [
+      "What is the retail limit in an IPO?",
+      "A retail bid is currently up to ₹2 lakh. SEBI has been reviewing the limit, so check the offer document."
+    ],
+    [
+      "What is a UPI mandate?",
+      "A request in your UPI app that blocks the bid amount. You must approve it before the issue closes."
+    ],
+    [
+      "What is ASBA?",
+      "The money stays in your bank account and is only blocked. It is debited only if you get shares."
+    ],
+    [
+      "How do I check IPO allotment?",
+      "On the registrar's allotment page or the BSE or NSE status page, using your application number, PAN or DP ID."
+    ],
+    [
+      "When will the shares be listed?",
+      "On the third working day after the issue closes, called T+3."
+    ],
+    [
+      "Is allotment guaranteed?",
+      "No. If an issue is oversubscribed, allotment is often by lottery."
+    ],
+    [
+      "Is there a fee for MMDAI's help?",
+      "MMDAI charges nothing. Bajaj Broking's own fees are [As per Bajaj Broking's tariff]."
+    ],
+    [
+      "Can I use someone else's UPI ID or bank account?",
+      "No. The account must be in the name of the applicant. A joint demat account uses the first holder's."
+    ],
+    [
+      "Which IPO should I apply for?",
+      "We cannot say. We do not recommend any issue. Investments in securities market are subject to market risks, read all the related documents carefully before investing."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Demat account opening",
+      "text": "Open the account that holds your shares",
+      "href": "demat-account-opening.html"
+    },
+    {
+      "title": "Trading account opening",
+      "text": "The account you use to place orders",
+      "href": "trading-account-opening.html"
+    },
+    {
+      "title": "Account KYC and support",
+      "text": "KYC updates, bank changes, transfers and closure",
+      "href": "account-kyc-support.html"
+    },
+    {
+      "title": "Nominee update",
+      "text": "Add or change a nominee on your account",
+      "href": "nominee-update.html"
+    },
+    {
+      "title": "Mutual fund investment",
+      "text": "Direct and regular plans, explained and set up",
+      "href": "mutual-fund-investment.html"
+    },
+    {
+      "title": "Futures and options activation",
+      "text": "Add the derivatives segment to your account",
+      "href": "futures-and-options-activation.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "How to apply for an IPO with UPI",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "ASBA and UPI: what is the difference?",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "IPO allotment: how it works",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Why an IPO bid is rejected",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Reading an offer document",
+      "meta": "8 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "IPO application help in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Apply IPO in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "IPO UPI mandate",
+      "href": "#"
+    },
+    {
+      "title": "IPO help in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "IPO help in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "IPO allotment status",
+      "href": "#"
+    },
+    {
+      "title": "IPO ASBA form",
+      "href": "#"
+    },
+    {
+      "title": "IPO retail limit",
+      "href": "#"
+    },
+    {
+      "title": "IPO listing date",
+      "href": "#"
+    },
+    {
+      "title": "IPO application rejected",
+      "href": "#"
+    },
+    {
+      "title": "How to apply for IPO online",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Get help with your IPO bid.",
+    "text": "Tell us what you want to know. Our Ranchi broking desk calls you back within one working day."
+  },
+  "form": {
+    "title": "Get IPO application help",
+    "sub": "Your name and number. Our Ranchi broking desk calls you within one working day.",
+    "business_label": "What do you need?",
+    "business_types": [
+      [
+        "first",
+        "First IPO bid"
+      ],
+      [
+        "upi",
+        "UPI mandate"
+      ],
+      [
+        "allot",
+        "Allotment check"
+      ],
+      [
+        "failed",
+        "A bid failed"
+      ],
+      [
+        "unsure",
+        "Not sure"
+      ]
+    ],
+    "service_options": [
+      "IPO application help",
+      "Demat account and IPO help",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "No bid placed without you",
+      "No fee taken by MMDAI",
+      "Charges shown by Bajaj Broking up front"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about IPO applications",
+    "sub": "Answers about applying for IPOs. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

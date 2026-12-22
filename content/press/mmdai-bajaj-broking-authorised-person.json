@@ -1,0 +1,19 @@
+{
+  "_note": "One company news item. image is optional: leave src empty for a text-only page.",
+  "slug": "mmdai-bajaj-broking-authorised-person",
+  "title": "MMDAI becomes an authorised person of Bajaj Broking",
+  "date": "[date]",
+  "place": "Ranchi",
+  "summary": "Clients can now open demat and trading accounts with Bajaj Broking through MMDAI, with help from our team in Ranchi at every step.",
+  "image": {
+    "src": "divisions/broking.webp",
+    "alt": "An investor checking a trading account",
+    "caption": ""
+  },
+  "html": "<p><strong>Ranchi, [date].</strong> MMD Anaalytics India Private Limited (MMDAI) is now an authorised person of Bajaj Broking, registered with NSE as AP3054006333.</p>\n<p>Individuals and businesses can open demat and trading accounts with Bajaj Broking through MMDAI. Our team helps with the application, KYC documents and account set-up, and stays the first point of contact for questions afterwards.</p>\n<h2>What this means for clients</h2>\n<ul>\n<li>Accounts are opened and held with Bajaj Broking, which executes trades and holds client money and securities.</li>\n<li>MMDAI helps with paperwork, KYC updates, nominee changes and everyday account questions.</li>\n<li>Clients who already use MMDAI for tax, company or investment work can now handle broking through the same team.</li>\n</ul>\n<p>Investments in the securities market are subject to market risks. Read all related documents carefully before investing. See our <a href=\"../legal/risk-disclosure.html\">Risk Disclosure</a>.</p>",
+  "cta": {
+    "label": "Open a demat account",
+    "text": "Open your account with help from our team.",
+    "href": "../services/demat-account-opening.html"
+  }
+}

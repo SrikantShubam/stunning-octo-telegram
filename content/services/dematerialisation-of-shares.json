@@ -34,7 +34,7 @@
       ],
       [
         "Time to finish",
-        "2–5 weeks, often less. Inherited shares take longer <em class=\"m-sample\">Sample</em>"
+        "2–5 weeks, often less. Inherited shares take longer"
       ],
       [
         "You will need",
@@ -136,7 +136,7 @@
         },
         "result": "maybe",
         "verdict": "Transmission comes first.",
-        "text": "The registrar must first record you as the holder. It then issues a Letter of Confirmation, valid 120 days, and the shares are credited to your demat account. Allow extra weeks. We list the papers for your case."
+        "text": "The registrar must first record you as the holder. Once it accepts the claim, the shares are credited directly to your demat account, with no Letter of Confirmation. Allow extra weeks. We list the papers for your case."
       },
       {
         "when": {
@@ -146,7 +146,7 @@
         },
         "result": "maybe",
         "verdict": "Get a duplicate first.",
-        "text": "A lost certificate needs a duplicate through the registrar, with an FIR, indemnity and affidavit. Then it is converted within 120 days."
+        "text": "A lost certificate needs a duplicate through the registrar, with an FIR, indemnity and affidavit. Once it is approved, the shares are credited directly to your demat account."
       },
       {
         "when": {
@@ -364,8 +364,8 @@
         "for the company to confirm a request"
       ],
       [
-        "120 days",
-        "validity of a Letter of Confirmation"
+        "2 April 2026",
+        "date from which claims are credited directly, with no Letter of Confirmation"
       ]
     ]
   },
@@ -501,7 +501,7 @@
         "label": "Why convert?",
         "question": "Why should I convert my physical shares?",
         "topic": "basics",
-        "body": "<ul class=\"g-list\"><li><strong>Sales need it.</strong> Since 1 April 2019, transfers of listed shares are allowed only in demat form. You cannot sell paper certificates on the exchange</li><li><strong>Safety.</strong> Certificates can be lost, damaged, forged or stolen</li><li><strong>Servicing.</strong> Since January 2022, registrars issue duplicates, splits, renewals and transmission only in demat form, through a Letter of Confirmation that you must convert within 120 days</li><li><strong>Ease.</strong> Bonus shares, splits and dividends credit directly</li></ul><p>See also <a href=\"demat-account-opening.html\">Demat account opening</a> if you do not have an account.</p>",
+        "body": "<ul class=\"g-list\"><li><strong>Sales need it.</strong> Since 1 April 2019, transfers of listed shares are allowed only in demat form. You cannot sell paper certificates on the exchange</li><li><strong>Safety.</strong> Certificates can be lost, damaged, forged or stolen</li><li><strong>Servicing.</strong> Since January 2022, registrars issue duplicates, splits, renewals and transmission only in demat form, and from 2 April 2026 the shares are credited directly to your demat account, with no Letter of Confirmation</li><li><strong>Ease.</strong> Bonus shares, splits and dividends credit directly</li></ul><p>See also <a href=\"demat-account-opening.html\">Demat account opening</a> if you do not have an account.</p>",
         "watch": "why-demat"
       },
       {
@@ -549,7 +549,7 @@
         "label": "Lost certificates",
         "question": "What if I have lost a certificate?",
         "topic": "issues",
-        "body": "<p>A lost certificate cannot be dematerialised. First you must apply to the company's registrar for a duplicate. You file a police report or FIR, an indemnity bond and an affidavit, and often a newspaper notice. The registrar issues a Letter of Confirmation, not a paper certificate.</p><p>You then give that letter to the DP to be converted. SEBI sets the validity of the letter at 120 days, so do not delay. This takes longer than a normal conversion.</p>",
+        "body": "<p>A lost certificate cannot be dematerialised. First you must apply to the company's registrar for a duplicate. You file a police report or FIR, an indemnity bond and an affidavit, and often a newspaper notice. The registrar does not issue a paper certificate. Since 2 April 2026 it credits the shares directly to your demat account, so no Letter of Confirmation is involved.</p><p>You need a demat account for the credit, and the name and holder order must match. This takes longer than a normal conversion.</p>",
         "watch": "lost"
       },
       {
@@ -557,7 +557,7 @@
         "label": "Inherited shares",
         "question": "My parent has died and we hold their paper certificates. What do we do?",
         "topic": "issues",
-        "body": "<p>The certificates cannot be converted directly. The claim goes to the company's registrar (RTA) first. The route for a family is:</p><ol class=\"g-steps\"><li>The claimant, a nominee, joint holder or legal heir, opens a demat account in their own name.</li><li>The claim is sent to the registrar with the death certificate, the nomination, will or other succession papers, the claimant's KYC, the original certificates and an indemnity or affidavit if asked.</li><li>The registrar checks the claim and issues a Letter of Confirmation, valid for 120 days.</li><li>The shares are credited to the claimant's demat account against that letter. Check your demat statement.</li></ol><p>This takes longer than a normal conversion, often several weeks, and the papers depend on whether there is a nominee, a will or neither, and on the value. The registrar decides what it accepts. We list the papers, check them and follow up. For a Bajaj Broking account, see <a href=\"account-kyc-support.html\">KYC and support</a>.</p>",
+        "body": "<p>The certificates cannot be converted directly. The claim goes to the company's registrar (RTA) first. The route for a family is:</p><ol class=\"g-steps\"><li>The claimant, a nominee, joint holder or legal heir, opens a demat account in their own name.</li><li>The claim is sent to the registrar with the death certificate, the nomination, will or other succession papers, the claimant's KYC, the original certificates and an indemnity or affidavit if asked.</li><li>The registrar checks the claim. SEBI's 2026 framework gives it 21 calendar days once all papers are in. Probate is no longer mandatory.</li><li>The shares are credited directly to the claimant's demat account, with no Letter of Confirmation. Check your demat statement.</li></ol><p>This takes longer than a normal conversion, often several weeks, and the papers depend on whether there is a nominee, a will or neither, and on the value. The registrar decides what it accepts. We list the papers, check them and follow up. For a Bajaj Broking account, see <a href=\"account-kyc-support.html\">KYC and support</a>.</p>",
         "watch": "inherited"
       },
       {
@@ -629,7 +629,7 @@
     ],
     [
       "I lost my certificate. What now?",
-      "Apply for a duplicate through the registrar, with an FIR, indemnity and affidavit. You then convert the Letter of Confirmation within 120 days."
+      "Apply for a duplicate through the registrar, with an FIR, indemnity and affidavit. Once it is approved, the shares are credited directly to your demat account."
     ],
     [
       "Do I need a demat account first?",

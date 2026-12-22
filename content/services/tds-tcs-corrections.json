@@ -1,0 +1,855 @@
+{
+  "slug": "tds-tcs-corrections",
+  "service": "TDS and TCS corrections",
+  "category": {
+    "name": "Taxation",
+    "href": "../index.html#division-taxation",
+    "url": "https://mmdai.in/taxation/"
+  },
+  "seo": {
+    "title": "TDS Correction Statement and TRACES Default Fix | MMDAI",
+    "description": "Fix TDS and TCS errors: PAN, challan mismatch, TRACES defaults, late fee and interest. Online across India, from MMDAI's Ranchi office. Free first check.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Start my correction",
+  "team": "our tax team",
+  "price": {
+    "fee": "₹1,499",
+    "suffix": "+ GST per correction statement",
+    "summary": "Per return corrected · Defaults checked first · Large backlogs quoted after we see the notices"
+  },
+  "hero": {
+    "title": "TDS and TCS corrections",
+    "title_muted": "in Ranchi, for all India.",
+    "promise": "Wrong PAN, challan not linked, a default notice on TRACES, or a vendor whose TDS is not showing. We read the justification report, file the correction statement and clear the default.",
+    "facts": [
+      [
+        "Our fee",
+        "₹1,499 <small>+ GST per correction statement</small>"
+      ],
+      [
+        "Free first check",
+        "We read your notice or report on a call"
+      ],
+      [
+        "Time to file",
+        "2–3 working days after we get your data"
+      ],
+      [
+        "You will need",
+        "TAN, TRACES login, the notice or report, the return acknowledgement"
+      ]
+    ],
+    "urgency": "A default left open can grow with interest every month, and it can block your payee's TDS credit. <strong>Send us the notice or the TRACES report today</strong> and we tell you what it will take to clear."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "Corrections and defaults cleared"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[CA name]",
+        "checks every correction, ICAI no. [000000]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Which correction do you need?",
+    "intro": "Three quick questions. See what usually fixes the problem.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "problem",
+        "legend": "1. What went wrong?",
+        "options": [
+          [
+            "pan",
+            "A wrong or missing PAN, or the payee says TDS or TCS is not showing"
+          ],
+          [
+            "challan",
+            "A challan is not linked, short, or tagged to the wrong quarter"
+          ],
+          [
+            "default",
+            "A default or demand notice on TRACES"
+          ],
+          [
+            "late",
+            "The return was filed late, and there is a fee or interest"
+          ],
+          [
+            "other",
+            "Something else"
+          ]
+        ]
+      },
+      {
+        "name": "who",
+        "legend": "2. Who filed the original return?",
+        "options": [
+          [
+            "us",
+            "MMDAI"
+          ],
+          [
+            "other",
+            "Someone else"
+          ],
+          [
+            "self",
+            "I did"
+          ]
+        ]
+      },
+      {
+        "name": "access",
+        "legend": "3. Can you log in to TRACES?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "No"
+          ],
+          [
+            "unsure",
+            "Not sure"
+          ]
+        ],
+        "summary_prefix": "TRACES login"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "access": [
+            "no"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "We help you register first.",
+        "text": "A TRACES login with your TAN is needed to see the default and download the file. We guide you through registering, then continue."
+      },
+      {
+        "when": {
+          "problem": [
+            "default"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Read the justification report first.",
+        "text": "The report shows each default line by line. We work out the cause, then either file a correction, link a challan, or pay the gap."
+      },
+      {
+        "when": {
+          "problem": [
+            "pan"
+          ]
+        },
+        "result": "yes",
+        "verdict": "A correction statement fixes it.",
+        "text": "We fix the PAN in a correction, or online on TRACES where that is allowed. The TDS or TCS then shows in the payee's tax statement."
+      },
+      {
+        "when": {
+          "problem": [
+            "challan"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Link or re-tag the challan.",
+        "text": "A correction links the right challan to the right entries. If the challan was short, we work out the difference and the interest."
+      },
+      {
+        "when": {
+          "problem": [
+            "late"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Pay the fee, then correct.",
+        "text": "The late fee and interest are due. We calculate them, show you the amount, and add the challans in a correction."
+      },
+      {
+        "when": {},
+        "result": "maybe",
+        "verdict": "Send us the details for a free check.",
+        "text": "Share the notice, the return acknowledgement and a short note. We tell you what needs fixing."
+      }
+    ],
+    "yes_button": "Start my correction",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what usually fixes it.",
+    "note": "General guidance based on the Income-tax Act, 2025 and the older Act for earlier periods, not tax advice. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Correcting a TDS or TCS return on TRACES, step by step",
+    "hook": "Full walkthrough",
+    "length": "13:10",
+    "image": "intro-image.webp",
+    "heading": "Watch a correction,",
+    "heading_muted": "from default to cleared.",
+    "kicker": "MMDAI tax team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "Logging in to TRACES and finding the default"
+      ],
+      [
+        "2:10",
+        "Reading the justification report"
+      ],
+      [
+        "4:30",
+        "Downloading the consolidated file"
+      ],
+      [
+        "6:40",
+        "Making the changes in the utility"
+      ],
+      [
+        "9:20",
+        "Validating and uploading the correction"
+      ],
+      [
+        "11:30",
+        "Checking the processed result"
+      ]
+    ],
+    "ladder_text": "Every step of a TDS or TCS correction, from default to cleared."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents for a correction",
+    "group_label": "Problem",
+    "groups": [
+      {
+        "key": "all",
+        "label": "For every correction",
+        "items": [
+          "TAN and TRACES login, or we help you register",
+          "Original return acknowledgement (token number)",
+          "Form type and quarter to be corrected",
+          "Login for the income-tax e-filing portal",
+          "Digital signature or Aadhaar-linked mobile for e-verification"
+        ]
+      },
+      {
+        "key": "pan",
+        "label": "PAN errors",
+        "items": [
+          "List of payees or buyers with the wrong PAN",
+          "Correct PAN, with a copy of the PAN card",
+          "Invoices or payment records for those entries",
+          "Any message from the payee about missing TDS or TCS"
+        ]
+      },
+      {
+        "key": "challan",
+        "label": "Challan mismatch",
+        "items": [
+          "Challan copies, with the CIN details",
+          "Bank statement showing the payment",
+          "List of entries each challan was meant to cover",
+          "Details of any short amount to be paid"
+        ]
+      },
+      {
+        "key": "default",
+        "label": "Default, fee or interest",
+        "items": [
+          "Default notice or demand",
+          "Justification report from TRACES",
+          "Return filing date and due date",
+          "Challans for fee, interest or extra tax paid"
+        ]
+      }
+    ],
+    "foot": "An Excel sheet or photos on WhatsApp are enough. Nothing to courier."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Free check",
+        "Send the notice or report. We tell you the cause and what will clear it."
+      ],
+      [
+        "Share the papers",
+        "Send the PANs, challans and acknowledgement, on WhatsApp or email."
+      ],
+      [
+        "We prepare the correction",
+        "We download the file from TRACES, fix the entries and validate it."
+      ],
+      [
+        "You approve, we file",
+        "You check the summary. We upload the correction and send the receipt."
+      ],
+      [
+        "We check the result",
+        "Once TRACES processes it, we confirm the default is cleared and the TDS shows for the payee."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We find the cause and clear the default.",
+    "heading_muted": "You send the papers once.",
+    "rows": [
+      [
+        "Default check",
+        "We read the justification report and find which entries and challans caused each default."
+      ],
+      [
+        "Correction statement",
+        "We prepare the statement, fix PANs and challans, and file it on the e-filing portal."
+      ],
+      [
+        "Fee and interest",
+        "We work out the late fee and interest, show you the amount and add the challans."
+      ],
+      [
+        "Result check",
+        "We confirm TRACES processes the correction, and that your payees' credit shows."
+      ]
+    ],
+    "not_included": [
+      "The tax, interest or late fee itself, paid to the department",
+      "Returns for years we did not file, beyond the correction (quoted separately)",
+      "Replies to scrutiny or penalty proceedings (separate service)",
+      "Fresh TDS or TCS returns for missed quarters (see our TDS and TCS filing services)"
+    ],
+    "figures": [
+      [
+        "₹200",
+        "late fee for each day a return is late"
+      ],
+      [
+        "1.5%",
+        "monthly interest on TDS deducted but paid late"
+      ],
+      [
+        "1%",
+        "monthly interest on TDS not deducted when due"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "Fees are shown before we start.",
+    "items": [
+      {
+        "name": "One correction",
+        "price": "₹1,499",
+        "suffix": "+ GST",
+        "items": [
+          "One correction statement",
+          "Up to 25 entries ([₹000 for each extra entry])",
+          "Default checked on TRACES after",
+          "Late fee and interest worked out"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Year clean-up",
+        "price": "₹4,999",
+        "suffix": "+ GST per year, one form",
+        "items": [
+          "Every quarter of one tax year reviewed",
+          "Corrections filed for each quarter",
+          "Defaults cleared where possible",
+          "Summary report for you"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Backlog of old returns",
+        "price": "On quote",
+        "suffix": "after we see the notices",
+        "items": [
+          "Several years and forms",
+          "Fixed fee shown before we start",
+          "Payees' TDS and TCS credit checked",
+          "Progress updates by WhatsApp"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "correct-60",
+      "title": "TDS correction in 60 seconds",
+      "hook": "When and how to file one",
+      "length": "0:58",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "pan-error",
+      "title": "Wrong PAN in a TDS return",
+      "hook": "Why your vendor's TDS is missing",
+      "length": "0:50",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "challan",
+      "title": "Challan mismatch",
+      "hook": "Link it to the right quarter",
+      "length": "0:45",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "justification",
+      "title": "The justification report",
+      "hook": "Read the defaults line by line",
+      "length": "0:55",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "late-fee",
+      "title": "Late fee and interest",
+      "hook": "What a late return costs",
+      "length": "1:02",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "clear-default",
+      "title": "Clearing a default",
+      "hook": "From notice to cleared",
+      "length": "0:52",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "TDS and TCS corrections under the Income-tax Act, 2025",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to read a TRACES justification report",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Wrong PAN in a TDS return: how to fix it",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Challan mismatch: causes and fixes",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Late fee and interest on TDS, worked out with examples",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Why your vendor's TDS is not showing",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on fixing TDS and TCS errors and defaults, and the complete guide.",
+  "guide": {
+    "title": "Everything about TDS and TCS corrections",
+    "intro": "Why returns need correcting, the kinds of correction, TRACES defaults, late fee and interest. Tap a question to open it.",
+    "reviewed": "Reviewed by [Tax lead name, qualification] · Updated 13 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. justification report",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "errors",
+        "label": "Common errors"
+      },
+      {
+        "key": "process",
+        "label": "How to correct"
+      },
+      {
+        "key": "traces",
+        "label": "TRACES defaults"
+      },
+      {
+        "key": "fees",
+        "label": "Late fee and interest"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "why-correct",
+        "label": "Why correct?",
+        "question": "Why do TDS and TCS returns need corrections?",
+        "topic": "basics",
+        "body": "<p>A TDS or TCS return carries many details: PANs, amounts, challans. A small error, such as one wrong digit in a PAN, can leave the payee's tax credit missing and the deductor with a default notice.</p><p>A correction statement fixes the original return. It does not replace it, and it can be filed more than once.</p><p class=\"inline-cta\">Have a default or a missing credit? <a href=\"#enquire\">Send us the details</a></p>",
+        "watch": "correct-60"
+      },
+      {
+        "id": "new-act",
+        "label": "What changed in April 2026",
+        "question": "How do corrections work under the Income-tax Act, 2025?",
+        "topic": "basics",
+        "body": "<p>For periods up to March 2026, corrections are made on the old forms: 24Q, 26Q, 27Q and 27EQ. For periods from April 2026, the returns are Form 138, 140, 144 and 143, and corrections follow the new forms.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Return</th><th scope=\"col\">Up to 31 March 2026</th><th scope=\"col\">From 1 April 2026</th></tr></thead><tbody><tr><td>Salary</td><td>Form 24Q</td><td>Form 138</td></tr><tr><td>Other payments, residents</td><td>Form 26Q</td><td>Form 140</td></tr><tr><td>Non-residents</td><td>Form 27Q</td><td>Form 144</td></tr><tr><td>TCS</td><td>Form 27EQ</td><td>Form 143</td></tr></tbody></table></div><p>The 2025 Act also renumbers sections. For example, the late filing fee is in section 427 and interest in section 398.</p>",
+        "watch": null
+      },
+      {
+        "id": "limit",
+        "label": "How far back",
+        "question": "How far back can I correct a return?",
+        "topic": "basics",
+        "body": "<p>The law limits how far back a correction can go. Under the 1961 Act, from April 2025, no correction is allowed more than six years after the end of the year in which the original return was due.</p><p>We check this limit for your return before we start. If the period is open, we proceed.</p>",
+        "watch": null
+      },
+      {
+        "id": "pan",
+        "label": "PAN errors",
+        "question": "What happens if the PAN in my return is wrong?",
+        "topic": "errors",
+        "body": "<p>If a payee's PAN is wrong or missing, TRACES cannot credit the tax to that payee. The payee sees no TDS in their tax statement. TRACES may also flag short deduction, since a higher rate applies when PAN is invalid.</p><ul class=\"g-list\"><li>We find the wrong PANs in the justification report.</li><li>We correct them in a correction statement, or online on TRACES where the change is allowed.</li><li>The credit then shows in the payee's tax statement after processing.</li></ul>",
+        "watch": "pan-error"
+      },
+      {
+        "id": "challan",
+        "label": "Challan mismatch",
+        "question": "What is a challan mismatch?",
+        "topic": "errors",
+        "body": "<p>A challan mismatch means the return and the challan do not agree. This is the main cause of short payment defaults.</p><ul class=\"g-list\"><li>The challan was paid in the wrong quarter or tax year, or under the wrong section or code.</li><li>The CIN details in the return are typed wrong.</li><li>One challan was used for more entries than its amount.</li><li>The challan was paid but not linked to any entry.</li></ul><p>A correction links or re-tags the challan. If the challan was really short, you pay the gap with interest.</p>",
+        "watch": "challan"
+      },
+      {
+        "id": "missed-payee",
+        "label": "Missed payee",
+        "question": "What if I missed a payee in the return?",
+        "topic": "errors",
+        "body": "<p>If you deducted or collected tax and forgot to include a payee, add the entry in a correction. If the tax was not deposited, deposit it with interest and then add it. Adding it late may also carry a late fee.</p>",
+        "watch": null
+      },
+      {
+        "id": "wrong-amount",
+        "label": "Wrong amount or section",
+        "question": "What if an amount or section code is wrong?",
+        "topic": "errors",
+        "body": "<p>Wrong amounts, dates, rates or section codes are fixed in the same way, with a correction. For payments from April 2026, the section and payment codes are new, so wrong codes are more common in the first year.</p>",
+        "watch": null
+      },
+      {
+        "id": "how",
+        "label": "How a correction is filed",
+        "question": "How do you file a correction statement?",
+        "topic": "process",
+        "body": "<ol class=\"g-steps\"><li>Log in to TRACES with your TAN.</li><li>Request the consolidated file for the return to be corrected.</li><li>Open it in the return utility, make the changes and validate.</li><li>Upload the correction on the e-filing portal with a digital signature or e-verification.</li><li>Download the result from TRACES once processed and check the default is gone.</li></ol><p>Some corrections, such as PAN fixes, can also be made online on TRACES without a new file.</p>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "online",
+        "label": "Online correction",
+        "question": "Can I correct a return online without the utility?",
+        "topic": "process",
+        "body": "<p>For some changes, TRACES lets you correct directly online. Examples are a PAN change or a challan link. Bigger changes still need a correction file.</p><p>Which route applies depends on the change and the form. We pick the route that works.</p>",
+        "watch": null
+      },
+      {
+        "id": "diy",
+        "label": "Can I do it myself?",
+        "question": "Can I file a correction myself?",
+        "topic": "process",
+        "body": "<p>Yes. The utility is free. The difficulty is knowing which entry caused the default. A wrong guess can leave the default open or create a new one, and each correction takes time to process.</p>",
+        "watch": null
+      },
+      {
+        "id": "traces",
+        "label": "What is TRACES",
+        "question": "What is TRACES?",
+        "topic": "traces",
+        "body": "<p>TRACES is the department's system for TDS and TCS. After you file a return, it matches your challans and the PANs and checks the amounts. It then shows any defaults in your login, and may send a notice with a demand.</p>",
+        "watch": null
+      },
+      {
+        "id": "defaults",
+        "label": "Kinds of default",
+        "question": "What kinds of default does TRACES show?",
+        "topic": "traces",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Default</th><th scope=\"col\">Usual cause</th><th scope=\"col\">How it is cleared</th></tr></thead><tbody><tr><td>Short payment</td><td>Challan missing, too small or wrongly tagged</td><td>Link the right challan, or pay the gap and correct</td></tr><tr><td>Short deduction or collection</td><td>Wrong rate, or invalid PAN</td><td>Fix the PAN or rate, or pay the difference</td></tr><tr><td>Interest</td><td>Deducted or deposited after the due date</td><td>Pay interest and add the challan</td></tr><tr><td>Late filing fee</td><td>Return filed after the due date</td><td>Pay the fee and add the challan</td></tr></tbody></table></div>",
+        "watch": "clear-default"
+      },
+      {
+        "id": "justification",
+        "label": "Justification report",
+        "question": "What is a justification report?",
+        "topic": "traces",
+        "body": "<p>The justification report is on TRACES under the default view. It lists each default and the reason, such as an invalid PAN or a challan that was not matched. It is the starting point for every correction.</p><p>We download it, find the cause of each line and plan the correction. Ask us for a free read.</p>",
+        "watch": "justification"
+      },
+      {
+        "id": "notice-reply",
+        "label": "Default notice",
+        "question": "What do I do on a TRACES default notice?",
+        "topic": "traces",
+        "body": "<p>A demand notice from TRACES says you owe tax, interest or fee. Do not ignore it. Check it is genuine on the portal. Then either pay the amount, or file a correction if the default is wrong, and ask for the demand to be reduced after processing.</p><p>If you disagree with the demand itself, there is a route to rectify or appeal.</p>",
+        "watch": null
+      },
+      {
+        "id": "late-fee",
+        "label": "Late fee",
+        "question": "What is the late fee for a late TDS or TCS return?",
+        "topic": "fees",
+        "body": "<p>A return filed after the due date attracts a fee of <strong>₹200 for every day</strong> of delay, up to the total TDS or TCS in the return. Under the 2025 Act this is section 427; it was section 234E before.</p><p class=\"key-fact\"><strong>Key fact:</strong> the fee is paid before the correction is filed. A correction that adds the challan then clears the default.</p>",
+        "watch": "late-fee"
+      },
+      {
+        "id": "interest",
+        "label": "Interest",
+        "question": "What interest applies to late TDS and TCS?",
+        "topic": "fees",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Situation</th><th scope=\"col\">Interest</th><th scope=\"col\">Period</th></tr></thead><tbody><tr><td>Tax not deducted or collected when due</td><td>1% a month or part of a month</td><td>From the date it should have been deducted or collected, to the date it is</td></tr><tr><td>Tax deducted or collected but deposited late</td><td>1.5% a month or part of a month</td><td>From the date of deduction or collection to the date of deposit</td></tr></tbody></table></div><p>Part of a month counts as a full month. Under the 2025 Act this is section 398; it was section 201(1A) before.</p>",
+        "watch": null
+      },
+      {
+        "id": "penalty",
+        "label": "Penalty",
+        "question": "Is there a penalty for wrong returns?",
+        "topic": "fees",
+        "body": "<p>A penalty of ₹10,000 to ₹1 lakh can apply for a return not filed on time or with wrong details, on top of the late fee. It is not levied if you pay the tax, fee and interest and file within one month of the due date. Correcting your own mistakes early reduces the risk.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for corrections?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>Cause found first.</strong> We read the justification report before we quote.</li><li><strong>Amounts shown.</strong> We tell you the fee and interest before you pay.</li><li><strong>Result checked.</strong> We confirm the default is cleared and the payee's credit shows.</li><li><strong>One person to call.</strong> Our office is on Argora-Kathal More Road, Ranchi, and we file for clients across India.</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Correction checklist",
+        "question": "Checklist before a correction",
+        "topic": "process",
+        "body": "<ul class=\"g-list\"><li>TAN and TRACES login working</li><li>Original return acknowledgement</li><li>Justification report downloaded</li><li>Correct PANs, checked against the PAN cards</li><li>Challan copies with CIN details</li><li>Fee or interest challans, if due</li><li>Digital signature or e-verification ready</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "What is a correction statement for TDS or TCS?",
+      "It is a filing that fixes a return you already filed, for example a wrong PAN, an unlinked challan or a missed entry. It can be filed more than once."
+    ],
+    [
+      "My vendor says his TDS is not showing. What do I do?",
+      "Usually the PAN is wrong, the return was not filed or the challan was not linked. Send us the details and we correct it."
+    ],
+    [
+      "How do I see the defaults on TRACES?",
+      "Log in to TRACES with your TAN and open the default summary. The justification report shows each default line by line. We can read it for you free."
+    ],
+    [
+      "Is there a late fee for correcting a return?",
+      "A correction does not carry its own fee. A late fee of ₹200 a day applies if the original return was filed late."
+    ],
+    [
+      "Can you correct a return filed by someone else?",
+      "Yes. We download the processed return from TRACES, find the defaults and file the correction. We quote a fee after seeing the notices."
+    ],
+    [
+      "How far back can I correct?",
+      "The law limits this. Under the 1961 Act, from April 2025, no correction is allowed more than six years after the end of the year the return was due. We check yours."
+    ],
+    [
+      "Is a Form 24Q or 26Q correction still possible?",
+      "Yes, for periods up to March 2026. From April 2026 the forms are 138, 140, 144 and 143."
+    ],
+    [
+      "What if I cannot log in to TRACES?",
+      "We help you register or reset the login with your TAN, and then go on."
+    ],
+    [
+      "Can you guarantee the default will be cleared?",
+      "No. We find the cause and file a correct statement. The result depends on how the department processes it and on the facts."
+    ],
+    [
+      "Do you handle corrections for clients outside Ranchi?",
+      "Yes. We work online across India from our Ranchi office."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "TDS return filing",
+      "text": "Quarterly returns, filed on time",
+      "href": "tds-return-filing.html"
+    },
+    {
+      "title": "TCS return filing",
+      "text": "Form 143, due dates and certificates",
+      "href": "tcs-return-filing.html"
+    },
+    {
+      "title": "Income tax notices",
+      "text": "Notice read, answered and filed",
+      "href": "income-tax-notices.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for TDS, GST and ITR",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Monthly and quarterly returns, filed on time",
+      "href": "gst-return-filing.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "How to read a TRACES justification report",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Old and new TDS and TCS form numbers",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "Wrong PAN in a TDS return: the fix",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "How to link a challan on TRACES",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Replying to a TRACES default notice",
+      "meta": "6 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "TDS correction statement online",
+      "href": "#"
+    },
+    {
+      "title": "TDS correction in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "TDS default clearing Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "TRACES default notice reply",
+      "href": "#"
+    },
+    {
+      "title": "Justification report TRACES",
+      "href": "#"
+    },
+    {
+      "title": "Wrong PAN in TDS return",
+      "href": "#"
+    },
+    {
+      "title": "Challan mismatch TDS",
+      "href": "#"
+    },
+    {
+      "title": "TDS short payment default",
+      "href": "#"
+    },
+    {
+      "title": "Late fee for TDS return",
+      "href": "#"
+    },
+    {
+      "title": "TCS correction statement",
+      "href": "#"
+    },
+    {
+      "title": "TDS not showing in 26AS",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Get your TDS and TCS errors fixed.",
+    "text": "Tell us a little about your default. Our Ranchi tax team calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your correction",
+    "sub": "Your name and number. Our Ranchi tax team calls you within one working day.",
+    "business_types": [
+      [
+        "proprietor",
+        "Proprietor"
+      ],
+      [
+        "partnership",
+        "Partnership"
+      ],
+      [
+        "llp",
+        "LLP"
+      ],
+      [
+        "company",
+        "Company"
+      ],
+      [
+        "other",
+        "Trust or other"
+      ]
+    ],
+    "service_options": [
+      "Wrong PAN in a return",
+      "Challan mismatch",
+      "TRACES default or demand",
+      "Late fee or interest",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Default read before we quote",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your payee and challan data, and when it is deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about corrections",
+    "sub": "Answers about TDS and TCS corrections. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      4
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phone menu variants | MMDAI review</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../css/styles.css?v=23">
+  <style>
+    body { background: #f3f3f3; }
+    .rv { max-width: 1760px; margin: 0 auto; padding: 40px 24px 80px; }
+    .rv h1 { margin: 0 0 8px; font-size: 34px; font-weight: 500; letter-spacing: -.02em; }
+    .rv > p { margin: 0 0 32px; color: #5c5c5c; }
+    .rv-grid { display: grid; grid-template-columns: repeat(4, 390px); gap: 28px; justify-content: center; }
+    .rv-item iframe { display: block; width: 390px; height: 780px; border: 1px solid #d9d9d9; border-radius: 28px; background: #fff; }
+    .rv-item h2 { margin: 14px 0 4px; font-size: 20px; font-weight: 500; }
+    .rv-item p { margin: 0; color: #5c5c5c; font-size: 15px; line-height: 1.5; }
+    @media (max-width: 1720px) { .rv-grid { grid-template-columns: repeat(2, 390px); } }
+    @media (max-width: 880px) { .rv-grid { grid-template-columns: 390px; } }
+  </style>
+</head>
+<body>
+  <main class="rv">
+    <h1>Phone menu: full screen, big type</h1>
+    <p>The light version is live on every page. The dark version is kept for the dark theme (preview any page with ?theme=dark). Tap around inside the frames: they work like the site.</p>
+    <div class="rv-grid">
+      <section class="rv-item">
+        <iframe src="../services/taxation.html?menu=open" title="Light, closed"></iframe>
+        <h2>Light: the six divisions</h2>
+        <p>Search at the top, divisions with icons, then Company, Press and Contact, and the social links. "Talk to our team" stays pinned at the bottom.</p>
+      </section>
+      <section class="rv-item">
+        <iframe src="../services/taxation.html?menu=open&amp;div=taxation" title="Light, a division open"></iframe>
+        <h2>Light: a division open</h2>
+        <p>A tap opens the division's services in place; tap it again to close.</p>
+      </section>
+      <section class="rv-item">
+        <iframe src="../services/taxation.html?menu=open&amp;theme=dark" title="Dark, closed"></iframe>
+        <h2>Dark (for the dark theme)</h2>
+        <p>The same menu in the loader's dark colours.</p>
+      </section>
+      <section class="rv-item">
+        <iframe src="../services/taxation.html?menu=open&amp;theme=dark&amp;div=taxation" title="Dark, a division open"></iframe>
+        <h2>Dark: a division open</h2>
+        <p>Services in light grey, group labels and links in green.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,779 @@
+{
+  "slug": "gst-notices",
+  "service": "GST notices and replies",
+  "category": {
+    "name": "Taxation",
+    "href": "../index.html#division-taxation",
+    "url": "https://mmdai.in/taxation/"
+  },
+  "seo": {
+    "title": "GST Notice Reply Consultant | Ranchi, India | MMDAI",
+    "description": "GST notice reply help across India: ASMT-10, DRC-01A, show cause notice and appeal drafting. Reply before the due date with MMDAI's Ranchi tax team.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Send my notice",
+  "team": "our tax team",
+  "price": {
+    "fee": "₹2,999",
+    "suffix": "+ GST per notice",
+    "summary": "SCN reply ₹7,999 · Appeal ₹9,999 · Govt fee nil"
+  },
+  "hero": {
+    "title": "GST notice reply",
+    "title_muted": "in Ranchi, drafted before your due date.",
+    "promise": "Send us your notice. We read it, explain it in plain words, prepare the reply with your records and tell you what you owe, if anything. You approve the reply before it is filed.",
+    "facts": [
+      [
+        "Our fee",
+        "₹2,999 <small>+ GST per notice</small>"
+      ],
+      [
+        "Government fee",
+        "Nil for a reply. Appeals need a pre-deposit"
+      ],
+      [
+        "Timeline",
+        "Notice read and call back within [__ working days]"
+      ],
+      [
+        "You will need",
+        "The notice, GST portal login, returns and invoices for the period"
+      ]
+    ],
+    "urgency": "Every GST notice has a reply date, usually <strong>30 days or less</strong>. Do not wait for it to pass. If the date has passed, send it to us anyway, because there may still be options."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "GST notices handled"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[CA name]",
+        "reviews every file, ICAI no. [000000]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "What should you do with your notice?",
+    "intro": "Three quick questions. See which reply applies and how soon to act.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "notice",
+        "legend": "1. Which notice did you get?",
+        "options": [
+          [
+            "asmt",
+            "ASMT-10 (scrutiny)"
+          ],
+          [
+            "drc01a",
+            "DRC-01A, 01B or 01C"
+          ],
+          [
+            "scn",
+            "DRC-01 (show cause)"
+          ],
+          [
+            "order",
+            "An order (DRC-07)"
+          ],
+          [
+            "other",
+            "Not sure"
+          ]
+        ]
+      },
+      {
+        "name": "time",
+        "legend": "2. Has the reply date passed?",
+        "options": [
+          [
+            "plenty",
+            "No, 8 days or more left"
+          ],
+          [
+            "short",
+            "No, 7 days or fewer"
+          ],
+          [
+            "passed",
+            "Yes, it has passed"
+          ]
+        ]
+      },
+      {
+        "name": "view",
+        "legend": "3. Do you agree with the amount?",
+        "options": [
+          [
+            "agree",
+            "Yes"
+          ],
+          [
+            "disagree",
+            "No"
+          ],
+          [
+            "unsure",
+            "Not sure"
+          ]
+        ],
+        "summary_prefix": "amount"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "notice": [
+            "order"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Appeal within 3 months of the order.",
+        "text": "An appeal to the Appellate Authority is filed in APL-01 within 3 months of the order being communicated, with a pre-deposit of 10% of the disputed tax. Send us the order today."
+      },
+      {
+        "when": {
+          "time": [
+            "passed"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Act now. There may still be options.",
+        "text": "You can still reply, write for more time or, if an order is passed, appeal. An order may be passed without hearing you, so do not wait."
+      },
+      {
+        "when": {
+          "notice": [
+            "asmt",
+            "drc01a",
+            "scn"
+          ],
+          "view": [
+            "agree"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Pay through DRC-03 and tell the officer.",
+        "text": "If you agree, paying the tax and interest voluntarily can reduce or remove penalty. We work out the exact amount first."
+      },
+      {
+        "when": {
+          "notice": [
+            "asmt"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Reply in ASMT-11 within 30 days.",
+        "text": "Answer each point with your records. If the officer is satisfied the matter is closed in ASMT-12."
+      },
+      {
+        "when": {
+          "notice": [
+            "drc01a"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Reply or pay before a show cause notice follows.",
+        "text": "Check the figure, then pay by DRC-03 or reply with your reason and documents by the date in the intimation."
+      },
+      {
+        "when": {
+          "notice": [
+            "scn"
+          ]
+        },
+        "result": "yes",
+        "verdict": "File a DRC-06 reply by the date on the notice.",
+        "text": "Answer each ground with documents and ask for a personal hearing. We draft the reply for you."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "Send us the notice and we will tell you what it is.",
+        "text": "Share a photo or PDF of the notice. We tell you the type, the reply date and the next step on a free call."
+      }
+    ],
+    "yes_button": "Send my notice",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies to your notice.",
+    "note": "General guidance based on the GST law, not tax advice. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Reading and replying to a GST notice",
+    "hook": "Full walkthrough",
+    "length": "13:10",
+    "image": "intro-image.webp",
+    "heading": "Watch how a notice reply is built,",
+    "heading_muted": "from the notice to the DRC-06.",
+    "kicker": "MMDAI tax team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "Finding your notice on the portal"
+      ],
+      [
+        "1:50",
+        "ASMT-10, DRC-01A and DRC-01: which is which"
+      ],
+      [
+        "4:40",
+        "Reading the grounds and amounts"
+      ],
+      [
+        "7:15",
+        "Working sheet and documents"
+      ],
+      [
+        "9:50",
+        "Uploading the reply"
+      ],
+      [
+        "11:40",
+        "Hearing and what follows"
+      ]
+    ],
+    "ladder_text": "How to read a GST notice and prepare a reply."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents for your type of notice",
+    "group_label": "Notice type",
+    "groups": [
+      {
+        "key": "scrutiny",
+        "label": "ASMT-10 or DRC-01A",
+        "items": [
+          "Copy of the notice and annexures",
+          "GSTR-1, GSTR-3B and GSTR-2B for the period",
+          "Purchase and sales registers",
+          "Invoices and payment proof for the points raised",
+          "Earlier replies or correspondence",
+          "GST portal login, or OTP access for us"
+        ]
+      },
+      {
+        "key": "scn",
+        "label": "Show cause notice",
+        "items": [
+          "Copy of the notice (DRC-01) and any earlier DRC-01A",
+          "Returns and GSTR-2B for the period named",
+          "Books of account and ledgers",
+          "Invoices, e-way bills and transport records",
+          "Bank statements showing payments",
+          "GST portal login, or OTP access for us"
+        ]
+      },
+      {
+        "key": "appeal",
+        "label": "Order and appeal",
+        "items": [
+          "Copy of the order (DRC-07 or other)",
+          "Date the order was received",
+          "The notice and the reply already filed",
+          "Hearing notes, if any",
+          "Proof of tax, interest and pre-deposit paid",
+          "GST portal login, or OTP access for us"
+        ]
+      }
+    ],
+    "foot": "Photos or PDFs on WhatsApp or email are enough. Nothing to courier."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Send the notice",
+        "Share the notice on WhatsApp or email. We note the reply date the same day."
+      ],
+      [
+        "We read and explain",
+        "We tell you what it means, what you may owe and what is needed."
+      ],
+      [
+        "We prepare the reply",
+        "We match your records, write the reply and list the supporting documents."
+      ],
+      [
+        "You review and approve",
+        "You check every figure. Nothing is filed until you approve."
+      ],
+      [
+        "Filed, with follow-up",
+        "We file the reply, track hearings and tell you the outcome."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We read, draft and file the reply.",
+    "heading_muted": "You approve it before it goes.",
+    "rows": [
+      [
+        "Notice review",
+        "We read the notice, mark the reply date and explain each point in plain words."
+      ],
+      [
+        "Reply drafting",
+        "We prepare the reply form (ASMT-11, DRC-06 or an appeal) with working sheets."
+      ],
+      [
+        "Filing and tracking",
+        "We file on the portal and track hearings and orders."
+      ],
+      [
+        "Next steps",
+        "If tax is due, we work out the amount and the cheapest legal way to pay it. If an order comes, we explain your appeal options."
+      ]
+    ],
+    "not_included": [
+      "Tax, interest and penalty payable to the government",
+      "Appeal pre-deposit",
+      "Filing missing returns (see GST return filing)",
+      "Representation outside Jharkhand or at courts (quoted separately)"
+    ],
+    "figures": [
+      [
+        "30 days",
+        "usual time to reply to ASMT-10"
+      ],
+      [
+        "3 months",
+        "to appeal against an order"
+      ],
+      [
+        "10%",
+        "pre-deposit of disputed tax for a first appeal"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "The government fee for a reply is nil.",
+    "items": [
+      {
+        "name": "Simple notice",
+        "price": "₹2,999",
+        "suffix": "+ GST per notice",
+        "items": [
+          "ASMT-10, DRC-01A, DRC-01B or DRC-01C",
+          "Reply with working sheet",
+          "Filing on the portal"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Show cause notice",
+        "price": "₹7,999",
+        "suffix": "+ GST per notice",
+        "items": [
+          "DRC-01 reply in DRC-06",
+          "Ground-by-ground answer with documents",
+          "Hearing note and follow-up",
+          "Order explained"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "First appeal",
+        "price": "₹9,999",
+        "suffix": "+ GST per appeal",
+        "items": [
+          "APL-01 drafted and filed",
+          "Grounds of appeal",
+          "Pre-deposit guidance",
+          "Hearing papers"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "notice-60",
+      "title": "What to do on getting a GST notice",
+      "hook": "First 24 hours",
+      "length": "0:58",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "scn-reply",
+      "title": "Show cause notice: what next",
+      "hook": "DRC-01 and DRC-06",
+      "length": "1:05",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "asmt-reply",
+      "title": "ASMT-10 in 60 seconds",
+      "hook": "Scrutiny explained",
+      "length": "0:55",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "drc03",
+      "title": "Paying through DRC-03",
+      "hook": "When it helps",
+      "length": "0:48",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "appeal-3m",
+      "title": "The 3-month appeal limit",
+      "hook": "When the clock starts",
+      "length": "0:45",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "avoid-notice",
+      "title": "Five habits that avoid notices",
+      "hook": "Monthly checks",
+      "length": "0:52",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "ASMT-10 reply: a step-by-step guide",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "DRC-01A: pay or reply?",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Show cause notice under section 73, 74 and 74A",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "Credit mismatch notices: causes and fixes",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "GST appeal: time limit and pre-deposit",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to find notices on the GST portal",
+      "read_time": "3 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on ASMT-10, show cause notices and appeals, and the complete guide.",
+  "guide": {
+    "title": "Everything about GST notices and replies",
+    "intro": "Which notice you have, when to reply, what a good reply contains and how an appeal works. Tap a question to open it.",
+    "reviewed": "Reviewed by [Tax lead name, qualification] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. ASMT-10",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "scrutiny",
+        "label": "ASMT-10 and DRC-01A"
+      },
+      {
+        "key": "scn",
+        "label": "Show cause notice"
+      },
+      {
+        "key": "appeal",
+        "label": "Appeals"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-notice",
+        "label": "Types of GST notice",
+        "question": "What kinds of GST notice are there?",
+        "topic": "basics",
+        "body": "<p>GST notices come in stages. Knowing which stage you are at decides what you do and by when.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Form</th><th scope=\"col\">What it is</th><th scope=\"col\">Stage</th></tr></thead><tbody><tr><td>ASMT-10</td><td>Notice of discrepancies found in your returns (scrutiny)</td><td>Early, no demand yet</td></tr><tr><td>DRC-01B / DRC-01C</td><td>System intimation on GSTR-1 vs 3B or credit vs 2B differences</td><td>Early, from the portal</td></tr><tr><td>DRC-01A</td><td>Intimation of tax ascertained as payable, before a show cause notice</td><td>Pre-notice</td></tr><tr><td>DRC-01</td><td>Show cause notice (SCN) for tax, interest and penalty</td><td>Formal demand proposed</td></tr><tr><td>DRC-07</td><td>Order creating the demand</td><td>Final order</td></tr></tbody></table></div><p>A notice reaches you on the GST portal under <strong>Services › User Services › View Notices</strong>, and usually by email or SMS too. Check the portal regularly, because the time to reply runs from the date of the notice.</p><p class=\"key-fact\"><strong>Key fact:</strong> every notice has a reply date. Missing it can lead to an order passed without hearing you.</p>",
+        "watch": "notice-60"
+      },
+      {
+        "id": "asmt-10",
+        "label": "ASMT-10 scrutiny notice",
+        "question": "How do I reply to an ASMT-10 notice?",
+        "topic": "scrutiny",
+        "body": "<p>ASMT-10 is sent after an officer scrutinises your returns and finds differences, for example credit claimed higher than GSTR-2B or sales in GSTR-1 not matching GSTR-3B. It lists the discrepancies and asks you to explain.</p><ol class=\"g-steps\"><li>Download the notice and read each discrepancy.</li><li>Match every point against your records, GSTR-2B and returns.</li><li>Reply in <strong>ASMT-11</strong> within 30 days of the notice, with documents. The officer can allow more time on request.</li><li>If you accept a point, pay the tax and interest with DRC-03 and say so in the reply.</li><li>The officer closes the matter in ASMT-12 if satisfied, or may start further action.</li></ol><p>A clear, point-by-point reply with documents closes most scrutiny notices without a demand.</p>",
+        "watch": null
+      },
+      {
+        "id": "drc-01a",
+        "label": "DRC-01A and portal intimations",
+        "question": "What is DRC-01A, DRC-01B or DRC-01C?",
+        "topic": "scrutiny",
+        "body": "<p><strong>DRC-01A</strong> is a pre-show-cause intimation. The officer tells you the tax they believe is payable and gives you a chance to pay or explain before a formal notice.</p><p><strong>DRC-01B</strong> and <strong>DRC-01C</strong> are intimations generated by the portal: for tax in GSTR-1 that is higher than in GSTR-3B, and for credit claimed in GSTR-3B that is higher than what GSTR-2B allows. You reply on the portal by paying the difference or giving the reason.</p><p>Paying the tax and interest shown, through DRC-03, within the time given usually ends the matter at this stage. If you disagree, reply with your reason and proof. Do not ignore these. They can lead to a show cause notice, and in some cases the portal can block filing of the next return until you respond.</p>",
+        "watch": null
+      },
+      {
+        "id": "scn",
+        "label": "Show cause notice DRC-01",
+        "question": "How do I reply to a GST show cause notice?",
+        "topic": "scn",
+        "body": "<p>A show cause notice (DRC-01) states the tax, interest and penalty the department proposes to demand, the period and the grounds. The law that applies depends on the year: sections 73 and 74 for earlier years, and section 74A from 2024-25 onwards.</p><ol class=\"g-steps\"><li>Read the grounds, amounts and the date by which to reply.</li><li>Prepare a written reply in <strong>DRC-06</strong>, with a ground-by-ground answer, working sheets and documents.</li><li>Upload the reply on the portal before the date in the notice. Ask in writing for more time if you need it.</li><li>Attend the personal hearing, in person or online, if one is fixed. Ask for a hearing if none is.</li><li>The officer passes an order in DRC-07 after considering your reply.</li></ol><p>You may also pay the tax and interest voluntarily using DRC-03 and tell the officer. Paying within the time the law gives can reduce or remove penalty. We check which route suits your case before you pay.</p><p class=\"inline-cta\">Received a show cause notice? <a href=\"#enquire\">Send it to us today</a></p>",
+        "watch": "scn-reply"
+      },
+      {
+        "id": "what-goes",
+        "label": "What a good reply contains",
+        "question": "What should a notice reply include?",
+        "topic": "scn",
+        "body": "<ul class=\"g-list\"><li>A short summary of your business and the period covered</li><li>A separate answer to each point in the notice, in the same order</li><li>A reconciliation or working sheet that shows your figures</li><li>Copies of invoices, e-way bills, bank proof, GSTR-2B extracts and ledgers that support you</li><li>The legal ground, such as circulars or case law, where it applies</li><li>A request for a personal hearing</li></ul><p>Keep the tone factual. Do not leave a point unanswered, because an unanswered point is usually treated as accepted.</p>",
+        "watch": null
+      },
+      {
+        "id": "deadlines",
+        "label": "Reply dates",
+        "question": "What is the time limit to reply to a GST notice?",
+        "topic": "scn",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Notice</th><th scope=\"col\">Reply form</th><th scope=\"col\">Time to reply</th></tr></thead><tbody><tr><td>ASMT-10</td><td>ASMT-11</td><td>30 days from the notice, extendable on request</td></tr><tr><td>DRC-01A</td><td>Part B of DRC-01A, or pay by DRC-03</td><td>As stated in the intimation</td></tr><tr><td>DRC-01</td><td>DRC-06</td><td>As stated in the notice, usually 30 days</td></tr><tr><td>Order DRC-07</td><td>Appeal APL-01</td><td>3 months from the date the order is communicated</td></tr></tbody></table></div><p>Always follow the date printed on your notice. If the date is too short, ask the officer in writing for more time before it expires.</p><p>An order passed without hearing you is easier to challenge in appeal, but it is far better to reply on time.</p>",
+        "watch": null
+      },
+      {
+        "id": "hearing",
+        "label": "Personal hearing",
+        "question": "Do I have to attend a hearing?",
+        "topic": "scn",
+        "body": "<p>Before passing an order against you, the officer must give you a chance to be heard. Hearings are held in person at the department's office or online, and notice of the date is given on the portal.</p><p>You can attend yourself or send an authorised representative, such as a chartered accountant or GST practitioner, with an authorisation letter. Bring the same documents you filed with your reply, and a short list of your main points.</p>",
+        "watch": null
+      },
+      {
+        "id": "order-appeal",
+        "label": "Appeals",
+        "question": "Can I appeal against a GST order?",
+        "topic": "appeal",
+        "body": "<p>Yes. If an order goes against you, you can appeal at a high level as follows. Check each time limit against the order, because they are strict.</p><ul class=\"g-list\"><li><strong>First appeal:</strong> to the Appellate Authority on form APL-01, within <strong>3 months</strong> of the date the order is communicated, with a further month in some cases at the authority's discretion</li><li><strong>Pre-deposit:</strong> 10% of the disputed tax, up to a limit, must be paid before the appeal is filed, and the amount in dispute stays on hold</li><li><strong>Second appeal:</strong> to the GST Appellate Tribunal against the first appeal order, with its own time limit and deposit [confirm current Tribunal limits before filing]</li><li><strong>Beyond:</strong> High Court on questions of law, and in rare cases a writ petition</li></ul><p>An appeal is a legal document, so it must state the facts, the grounds and the relief you want. We prepare the appeal and the grounds, and guide you through the pre-deposit.</p><p class=\"key-fact\"><strong>Key fact:</strong> the 3-month appeal limit starts when the order is communicated, not when you open it. Do not wait.</p>",
+        "watch": null
+      },
+      {
+        "id": "avoid",
+        "label": "Avoiding notices",
+        "question": "How do I avoid getting GST notices?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li>Match credit with GSTR-2B every month and claim only matched credit</li><li>Compare GSTR-1 and GSTR-3B before filing</li><li>File every return on time, including nil returns</li><li>Keep invoices, e-way bills and payment proof for every claim</li><li>Check the portal for messages every week</li><li>Reply to every intimation, even small ones</li></ul><p>Most small business notices are about credit mismatches, tax short-paid on sales, or unfiled returns. See GST reconciliation to prevent them.</p>",
+        "watch": null
+      },
+      {
+        "id": "cost",
+        "label": "Cost",
+        "question": "How much does a GST notice reply cost?",
+        "topic": "basics",
+        "body": "<p>The government charges no fee to reply to a notice. Appeals need a pre-deposit, which is not a fee. It is part of the disputed tax.</p><p>MMDAI's fee is ₹2,999 plus GST for a simple notice such as ASMT-10 or DRC-01A, ₹7,999 plus GST for a show cause notice reply, and ₹9,999 plus GST for preparing and filing a first appeal. Large amounts, many periods or travel for hearings are quoted after we read the notice.</p>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "I got a GST notice. What should I do first?",
+      "Do not ignore it. Note the reply date, download the notice and any annexures, and send them to us or your tax adviser the same day."
+    ],
+    [
+      "What is an ASMT-10 notice?",
+      "It is a scrutiny notice listing differences the officer found in your returns. You reply in ASMT-11 within 30 days, with documents."
+    ],
+    [
+      "What is the difference between DRC-01A and DRC-01?",
+      "DRC-01A is an intimation before a formal notice. DRC-01 is the show cause notice itself, which you answer in DRC-06."
+    ],
+    [
+      "Can I pay the tax instead of replying?",
+      "Yes, using DRC-03, if you agree with the demand. Paying within the time allowed can reduce penalty. Get the amount checked first."
+    ],
+    [
+      "What if the reply date has passed?",
+      "Write to the officer for more time and reply as soon as possible. If an order is passed, you can still appeal within 3 months."
+    ],
+    [
+      "How long do I have to appeal a GST order?",
+      "3 months from the date the order is communicated, on form APL-01, with a pre-deposit of 10% of the disputed tax."
+    ],
+    [
+      "Do I need to attend the hearing?",
+      "You can attend yourself or send an authorised representative. Hearings may be online."
+    ],
+    [
+      "Do you handle GST notice replies in Ranchi and across India?",
+      "Yes. Our tax office is in Ranchi, and notices are handled online for clients across India. Hearings outside Jharkhand are quoted separately."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "GST reconciliation",
+      "text": "GSTR-2B, GSTR-1 vs 3B and annual return",
+      "href": "gst-reconciliation.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Monthly and quarterly GSTR-1 and 3B",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "GST registration amendment",
+      "text": "Change address, partners or details",
+      "href": "gst-amendment.html"
+    },
+    {
+      "title": "GST cancellation and revocation",
+      "text": "REG-16, GSTR-10 and REG-21",
+      "href": "gst-cancellation-revocation.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for GST and ITR",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "How to download a GST notice from the portal",
+      "meta": "3 min",
+      "href": "#"
+    },
+    {
+      "title": "ASMT-10 reply format with example points",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "DRC-03 voluntary payment: when to use it",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "GST appeal: APL-01 step by step",
+      "meta": "8 min",
+      "href": "#"
+    },
+    {
+      "title": "Notice for excess ITC: how to answer",
+      "meta": "6 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "GST notice reply consultant",
+      "href": "#"
+    },
+    {
+      "title": "ASMT-10 reply",
+      "href": "#"
+    },
+    {
+      "title": "DRC-01A reply",
+      "href": "#"
+    },
+    {
+      "title": "show cause notice GST reply",
+      "href": "#"
+    },
+    {
+      "title": "GST notice in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "GST notice in Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "GST appeal APL-01",
+      "href": "#"
+    },
+    {
+      "title": "DRC-03 payment",
+      "href": "#"
+    },
+    {
+      "title": "GST scrutiny notice",
+      "href": "#"
+    },
+    {
+      "title": "GST DRC-01 notice",
+      "href": "#"
+    },
+    {
+      "title": "GST notice for ITC mismatch",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Get your GST notice answered on time.",
+    "text": "Tell us a little about your business. Our Ranchi tax team calls you back within one working day."
+  },
+  "form": {
+    "title": "Send your GST notice",
+    "sub": "Your name and number. Our Ranchi tax team calls you within one working day.",
+    "business_types": [
+      [
+        "proprietor",
+        "Proprietor"
+      ],
+      [
+        "partnership",
+        "Partnership"
+      ],
+      [
+        "llp",
+        "LLP"
+      ],
+      [
+        "company",
+        "Company"
+      ],
+      [
+        "not-yet",
+        "Not set up yet"
+      ]
+    ],
+    "service_options": [
+      "Scrutiny notice (ASMT-10)",
+      "DRC-01A or DRC-01 show cause notice",
+      "Order or appeal",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Reply date noted the same day",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your GST login and records, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about GST notices",
+    "sub": "Answers about GST notices. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      3,
+      5
+    ]
+  }
+}

@@ -1,0 +1,762 @@
+{
+  "slug": "business-itr-filing",
+  "service": "Business and professional ITR",
+  "category": {
+    "name": "Taxation",
+    "href": "../index.html#division-taxation",
+    "url": "https://mmdai.in/taxation/"
+  },
+  "seo": {
+    "title": "Business & Professional ITR Filing | Ranchi | MMDAI",
+    "description": "ITR-3 and ITR-4 filing for shops, traders, freelancers and professionals across India: presumptive scheme, books, tax audit check. Ranchi office.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "File my business ITR",
+  "team": "our tax team",
+  "price": {
+    "fee": "₹3,999",
+    "suffix": "+ GST",
+    "summary": "Late fee ₹5,000 (₹1,000 up to ₹5 lakh income) if past the due date · filed in 3–5 working days"
+  },
+  "hero": {
+    "title": "Business and professional ITR filing",
+    "title_muted": "in Ranchi, done for you.",
+    "promise": "We choose between ITR-3 and ITR-4, apply the presumptive scheme where it fits, prepare your books, check if a tax audit is due and set your advance tax. You approve and e-verify.",
+    "facts": [
+      [
+        "Our fee",
+        "From ₹3,999 <small>+ GST</small>"
+      ],
+      [
+        "Government fee",
+        "Nil if filed by the due date. After it: ₹5,000 late fee (₹1,000 if income is up to ₹5 lakh)"
+      ],
+      [
+        "Time to file",
+        "3–5 working days after documents"
+      ],
+      [
+        "You will need",
+        "PAN, Aadhaar, bank statements, sales and expense records, GST returns if registered"
+      ]
+    ],
+    "urgency": "Business or professional income for FY 2025-26 and not filed? The belated return window closes on <strong>31 December 2026</strong>. A late fee applies, interest runs on unpaid tax, and business losses cannot be carried forward from a late return. Our general <a href=\"income-tax-return-filing.html\">income tax return filing</a> page covers every form and due date."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "business and professional returns filed"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[CA name]",
+        "signs tax audit reports, ICAI no. [000000]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "ITR-3 or ITR-4? Audit or not?",
+    "intro": "Three quick questions about your business year. See which form usually fits and whether an audit may apply.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "kind",
+        "legend": "1. What is your income from?",
+        "options": [
+          [
+            "trade",
+            "Shop, trading, contracting or services business"
+          ],
+          [
+            "prof",
+            "Profession or freelancing (doctor, CA, designer, developer)"
+          ]
+        ]
+      },
+      {
+        "name": "size",
+        "legend": "2. Turnover or gross receipts in the year",
+        "options": [
+          [
+            "u50",
+            "Up to ₹50 lakh"
+          ],
+          [
+            "50-200",
+            "₹50 lakh to ₹2 crore"
+          ],
+          [
+            "o200",
+            "Over ₹2 crore"
+          ]
+        ]
+      },
+      {
+        "name": "digital",
+        "legend": "3. How much of your money came in by bank or UPI?",
+        "options": [
+          [
+            "most",
+            "Nearly all (cash within 5%)"
+          ],
+          [
+            "cash",
+            "A fair share is cash"
+          ]
+        ],
+        "summary_prefix": "receipts"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "size": [
+            "o200"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "ITR-3 with books. A tax audit is likely.",
+        "text": "Section 44AD stops at ₹2 crore (₹3 crore with cash within 5%), so you keep full books and file ITR-3. A tax audit is needed above ₹1 crore of turnover, or ₹10 crore if cash is within 5% of receipts and payments."
+      },
+      {
+        "when": {
+          "kind": [
+            "prof"
+          ],
+          "size": [
+            "50-200"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Above the 44ADA limit. ITR-3 and a likely audit.",
+        "text": "Professionals can use 44ADA up to ₹50 lakh of receipts (₹75 lakh with cash within 5%). Above that you keep books, file ITR-3, and a tax audit applies above ₹50 lakh of receipts."
+      },
+      {
+        "when": {
+          "kind": [
+            "trade"
+          ],
+          "size": [
+            "50-200"
+          ]
+        },
+        "result": "yes",
+        "verdict": "ITR-4 under 44AD is possible. Compare it with books.",
+        "text": "Up to ₹2 crore (₹3 crore with digital receipts) you can declare 8% (6% on digital receipts) of turnover as profit and file ITR-4. If your real profit is lower, keeping books and filing ITR-3 may cost less tax, but may need an audit."
+      },
+      {
+        "when": {
+          "kind": [
+            "prof"
+          ]
+        },
+        "result": "yes",
+        "verdict": "44ADA and ITR-4 usually fit.",
+        "text": "Up to ₹50 lakh of receipts (₹75 lakh with cash within 5%), you can declare 50% of receipts as profit and file ITR-4 with no books or audit. Choose ITR-3 if your real expenses are above 50%."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "44AD and ITR-4 usually fit.",
+        "text": "At this size you can declare 8% of turnover (6% on bank or UPI receipts) as profit and file ITR-4. Filing ITR-3 with books is better if you made a loss, so that the loss can be carried forward."
+      }
+    ],
+    "yes_button": "File my business ITR",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies to you.",
+    "note": "General guidance based on the income tax law, not tax advice. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Filing ITR-4 under the presumptive scheme",
+    "hook": "Full walkthrough",
+    "length": "13:10",
+    "image": "intro-image.webp",
+    "heading": "Watch a business return being filed,",
+    "heading_muted": "from receipts to e-verification.",
+    "kicker": "MMDAI tax team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "What to keep ready: bank statements and sales records"
+      ],
+      [
+        "1:30",
+        "Turnover from the bank statement and GST returns"
+      ],
+      [
+        "3:45",
+        "ITR-3 or ITR-4: choosing the form"
+      ],
+      [
+        "6:10",
+        "Presumptive profit and the balance sheet details"
+      ],
+      [
+        "9:00",
+        "Advance tax, TDS and the tax payable"
+      ],
+      [
+        "11:30",
+        "Submitting and e-verifying"
+      ]
+    ],
+    "ladder_text": "Every step of an ITR-4, from turnover to e-verification."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents for a business or professional return",
+    "group_label": "Your work",
+    "groups": [
+      {
+        "key": "presumptive",
+        "label": "Presumptive (ITR-4)",
+        "items": [
+          "PAN and Aadhaar (linked to each other)",
+          "Bank statements for every business account",
+          "Total sales or receipts for the year, and how much came in digitally",
+          "GST returns, if registered",
+          "Details of loans, assets and capital for the balance sheet items in ITR-4",
+          "Interest certificates and any other income proofs"
+        ]
+      },
+      {
+        "key": "books",
+        "label": "With books (ITR-3)",
+        "items": [
+          "Sales and purchase registers or accounting data (Tally, Busy, Excel)",
+          "Bank statements, and loan and credit card statements",
+          "Stock value at the start and end of the year",
+          "Fixed asset list and purchase bills",
+          "Expense vouchers, rent agreement, salary and contractor records",
+          "TDS certificates, Form 26AS and advance tax challans"
+        ]
+      },
+      {
+        "key": "prof",
+        "label": "Professional",
+        "items": [
+          "PAN, Aadhaar and bank statements",
+          "Invoices or a list of fees received",
+          "Form 16A or TDS details from clients",
+          "Main expenses, if not using 44ADA",
+          "Registration details, such as ICAI or medical council",
+          "Investment and insurance proofs, for the old regime"
+        ]
+      },
+      {
+        "key": "audit",
+        "label": "Likely audit",
+        "items": [
+          "Everything in the books list",
+          "Previous year's audited accounts and audit report",
+          "Details of payments over limits in cash, and of loans taken and repaid in cash",
+          "Payments to MSME suppliers and the dates paid",
+          "GST reconciliation for the year",
+          "Stock records and quantitative details"
+        ]
+      }
+    ],
+    "foot": "Photos, PDFs or downloads on WhatsApp are enough. Nothing to courier."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Free call",
+        "We ask about turnover, receipts, books and your last return."
+      ],
+      [
+        "Share records",
+        "Send bank statements, sales records and GST returns on WhatsApp or email."
+      ],
+      [
+        "We prepare",
+        "We choose the form, prepare the accounts if needed, and check if an audit applies."
+      ],
+      [
+        "You approve",
+        "You see the profit, the tax or refund and the advance tax for next year."
+      ],
+      [
+        "File and e-verify",
+        "We file, you e-verify, and you get the acknowledgement."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "From bank statement to acknowledgement,",
+    "heading_muted": "you approve and e-verify.",
+    "rows": [
+      [
+        "ITR-3 or ITR-4 decision",
+        "We compare the presumptive scheme with actual books on your figures, and tell you which gives the lower tax and the lower workload."
+      ],
+      [
+        "Books and accounts",
+        "For ITR-3 we prepare the profit and loss account and balance sheet from your records, with depreciation and the disallowances the law requires."
+      ],
+      [
+        "Tax audit check",
+        "We tell you if a tax audit applies, before the date, and coordinate with our audit partner if it does."
+      ],
+      [
+        "Advance tax plan",
+        "We work out the instalments for the coming year so that you avoid interest under sections 234B and 234C."
+      ]
+    ],
+    "not_included": [
+      "The tax audit itself (audit fee quoted separately)",
+      "Replies to scrutiny or reassessment notices (quoted separately)",
+      "Monthly bookkeeping and GST returns (see our bookkeeping and GST return filing pages)"
+    ],
+    "figures": [
+      [
+        "₹2 crore",
+        "turnover limit for section 44AD, or ₹3 crore if cash is within 5%"
+      ],
+      [
+        "₹50 lakh",
+        "receipts limit for section 44ADA, or ₹75 lakh if cash is within 5%"
+      ],
+      [
+        "31 Aug",
+        "usual due date for business returns without a tax audit"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "If you are past the due date, the late fee goes to the government.",
+    "items": [
+      {
+        "name": "Presumptive, ITR-4",
+        "price": "₹3,999",
+        "items": [
+          "ITR-4 under 44AD, 44ADA or 44AE",
+          "Advance tax reminder for next year",
+          "AIS and Form 26AS matched"
+        ],
+        "recommended": true,
+        "suffix": "+ GST"
+      },
+      {
+        "name": "With books, ITR-3",
+        "price": "₹7,999",
+        "items": [
+          "ITR-3 with profit and loss and balance sheet",
+          "Depreciation and loss carry-forward",
+          "Audit applicability check"
+        ],
+        "recommended": false,
+        "suffix": "+ GST"
+      },
+      {
+        "name": "Tax audit cases",
+        "price": "On quote",
+        "items": [
+          "Everything in With books",
+          "Coordination with the auditor and Form 3CD data",
+          "Quoted after a look at your records"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "presumptive",
+      "title": "44AD and 44ADA in one minute",
+      "hook": "Who can use the presumptive scheme",
+      "length": "1:00",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "itr3-4",
+      "title": "ITR-3 or ITR-4?",
+      "hook": "The choice in one minute",
+      "length": "0:55",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "audit",
+      "title": "Do you need a tax audit?",
+      "hook": "The turnover limits explained",
+      "length": "1:05",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "advance",
+      "title": "Advance tax dates",
+      "hook": "Four dates and four percentages",
+      "length": "0:48",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "loss",
+      "title": "Carrying forward a business loss",
+      "hook": "Why the due date matters",
+      "length": "0:50",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "cash",
+      "title": "Cash rules for businesses",
+      "hook": "Limits that can add to your income",
+      "length": "0:58",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "44AD or books: when does each cost less tax?",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Freelancer tax: 44ADA, GST and advance tax",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Tax audit limits for FY 2025-26, in plain words",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Advance tax for a small business: a worked example",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Expenses that are not allowed: cash payments, MSME dues and more",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Business losses: set-off and carry-forward",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on presumptive tax, audit limits and advance tax, and the complete guide.",
+  "guide": {
+    "title": "Everything about business and professional ITR filing",
+    "intro": "ITR-3 or ITR-4, the presumptive scheme, books, tax audit limits and advance tax. Tap a question to open it.",
+    "reviewed": "Reviewed by [Tax lead name, qualification] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. 44AD",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Forms and schemes"
+      },
+      {
+        "key": "books",
+        "label": "Books and audit"
+      },
+      {
+        "key": "advance",
+        "label": "Advance tax"
+      },
+      {
+        "key": "dates",
+        "label": "Due dates"
+      },
+      {
+        "key": "after",
+        "label": "Refunds and notices"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "itr3-vs-itr4",
+        "label": "ITR-3 or ITR-4",
+        "question": "Which ITR form do business owners and professionals file?",
+        "topic": "basics",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Form</th><th scope=\"col\">Who files it</th></tr></thead><tbody><tr><td>ITR-4 (Sugam)</td><td>Resident individuals, HUFs and firms other than LLPs, with income up to ₹50 lakh, using the presumptive scheme (44AD, 44ADA or 44AE)</td></tr><tr><td>ITR-3</td><td>Individuals and HUFs with business or professional income who keep books, are over the ITR-4 limits, have losses to carry forward, or are partners in a firm</td></tr><tr><td>ITR-5</td><td>Firms, LLPs and associations of persons</td></tr><tr><td>ITR-6</td><td>Companies. See our company income tax filing page</td></tr></tbody></table></div><p>Partners in a firm file ITR-3, and the firm files ITR-5. If you also have salary, it goes in the same return. For other forms, see our general <a href=\"income-tax-return-filing.html\">income tax return filing</a> page.</p>",
+        "watch": "itr3-4"
+      },
+      {
+        "id": "presumptive-scheme",
+        "label": "Presumptive scheme",
+        "question": "What is the presumptive scheme (44AD, 44ADA, 44AE)?",
+        "topic": "basics",
+        "body": "<p>The presumptive scheme lets you declare a fixed share of turnover as profit, without books or audit. You still pay tax on that profit at slab rates.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Section</th><th scope=\"col\">Who</th><th scope=\"col\">Limit</th><th scope=\"col\">Profit declared</th></tr></thead><tbody><tr><td>44AD</td><td>Traders, shops, contractors and small businesses (not professionals or agents)</td><td>₹2 crore, or ₹3 crore if cash is within 5%</td><td>8% of turnover, or 6% of receipts by bank, UPI or cheque</td></tr><tr><td>44ADA</td><td>Doctors, lawyers, CAs, architects, engineers, designers, consultants</td><td>₹50 lakh, or ₹75 lakh if cash is within 5%</td><td>50% of gross receipts</td></tr><tr><td>44AE</td><td>Owners of up to 10 goods vehicles</td><td>No turnover limit</td><td>A fixed amount per vehicle per month</td></tr></tbody></table></div><p>From tax year 2026-27 the same schemes continue under the Income-tax Act, 2025, with new section numbers. Returns for FY 2025-26 use the 1961 Act numbers above. A business that opts out of 44AD must keep books for the next five years and may need a tax audit.</p><p class=\"key-fact\"><strong>Key fact:</strong> the presumptive scheme saves paperwork, not always tax. If your real profit is below 8% or 50%, books can lower your tax.</p>",
+        "watch": "presumptive"
+      },
+      {
+        "id": "books-needed",
+        "label": "Books of account",
+        "question": "What books must a business or professional keep?",
+        "topic": "books",
+        "body": "<p>Under the presumptive scheme you need no books under the Income-tax Act, but you should keep bank records and GST returns. Outside it, you must keep books that let your income be worked out.</p><ul class=\"g-list\"><li><strong>Business:</strong> a cash book, ledger, sales and purchase records, and stock records if you hold stock</li><li><strong>Professionals:</strong> a cash book, ledger and a record of fees received (with a daily case or visit register for specified professions)</li><li><strong>Keep them for six years</strong> from the end of the year</li></ul><p>Also remember two payment rules that can add to taxable income: payments to micro and small enterprise suppliers must be made within the agreed time (at most 45 days) to be allowed as a deduction in that year, and cash payments above the limit in the law are disallowed. We check both when we prepare your accounts.</p>",
+        "watch": null
+      },
+      {
+        "id": "tax-audit",
+        "label": "Tax audit limits",
+        "question": "When is a tax audit needed?",
+        "topic": "books",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Case</th><th scope=\"col\">Audit is needed if</th></tr></thead><tbody><tr><td>Business</td><td>Turnover is over ₹1 crore (₹10 crore if cash receipts and cash payments are each within 5%)</td></tr><tr><td>Profession</td><td>Gross receipts are over ₹50 lakh</td></tr><tr><td>Presumptive business (44AD)</td><td>You opted out of 44AD in an earlier year, and your income is above the exemption limit</td></tr><tr><td>Presumptive business (44AD) with profit below 8%</td><td>Profit is below the presumptive rate and income is above the exemption limit</td></tr><tr><td>Presumptive profession (44ADA)</td><td>Profit is below 50% and income is above the exemption limit</td></tr></tbody></table></div><p>The auditor is a chartered accountant, who signs the report. It is filed on the portal by 30 September, a month before the return. A tax audit is separate from any audit under the Companies Act or GST. The penalty for not getting a required audit is 0.5% of turnover, up to ₹1.5 lakh.</p><p class=\"inline-cta\">Close to a limit? <a href=\"#enquire\">Send us your turnover</a> and we will tell you before the date.</p>",
+        "watch": "audit"
+      },
+      {
+        "id": "regime-business",
+        "label": "Regime for business",
+        "question": "Which tax regime applies to a business or professional?",
+        "topic": "books",
+        "body": "<p>The new regime is the default. Business and professional income can use the old regime only by filing <strong>Form 10-IEA</strong> by the due date, and switching back to the new regime is possible only once. The old regime allows deductions such as 80C and 80D. Some business-linked deductions, such as an additional depreciation claim or a tax holiday under certain sections, are lost in the new regime.</p><p>Slab rates and the ₹12 lakh rebate are the same as for salaried people, but the rebate does not apply to capital gains taxed at special rates. We compare both regimes on your figures before you choose.</p>",
+        "watch": "itr3-4"
+      },
+      {
+        "id": "advance-tax",
+        "label": "Advance tax",
+        "question": "How is advance tax paid by businesses and professionals?",
+        "topic": "advance",
+        "body": "<p>If your tax after TDS is ₹10,000 or more in the year, you pay it in instalments during the year, not at the end.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Date</th><th scope=\"col\">Share of the year's tax paid by then</th></tr></thead><tbody><tr><td>15 June</td><td>15%</td></tr><tr><td>15 September</td><td>45%</td></tr><tr><td>15 December</td><td>75%</td></tr><tr><td>15 March</td><td>100%</td></tr></tbody></table></div><p>Under the presumptive scheme (44AD or 44ADA), you can pay it all in one instalment by 15 March. Short or late advance tax draws interest of 1% a month under sections 234B and 234C. The instalment dates stay the same under the Income-tax Act, 2025.</p>",
+        "watch": "advance"
+      },
+      {
+        "id": "due-dates-business",
+        "label": "Due dates",
+        "question": "What are the due dates for business returns?",
+        "topic": "dates",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Return</th><th scope=\"col\">FY 2025-26 (filed in 2026)</th><th scope=\"col\">Tax year 2026-27 (filed in 2027)</th></tr></thead><tbody><tr><td>Business or professional, no audit (ITR-3, ITR-4), and partners of such firms</td><td>31 August 2026</td><td>31 August 2027</td></tr><tr><td>Tax audit cases</td><td>31 October 2026, extended to 21 November 2026</td><td>31 October 2027</td></tr><tr><td>Belated return</td><td>31 December 2026</td><td>31 December 2027</td></tr><tr><td>Revised return</td><td>31 March 2027</td><td>31 March 2028</td></tr></tbody></table></div><p>The government sometimes extends due dates, so check the e-filing portal close to the deadline. Late filing costs ₹5,000 (₹1,000 if income is up to ₹5 lakh), 1% a month interest on unpaid tax, and the loss of business loss carry-forward.</p>",
+        "watch": null
+      },
+      {
+        "id": "business-loss",
+        "label": "Losses",
+        "question": "Can I carry forward a business loss?",
+        "topic": "after",
+        "body": "<p>Yes, but only if you file the return by the due date. A business loss can be set off against other income in the same year (except salary), and the balance carried forward for eight years against business profit. Unabsorbed depreciation can be carried forward without limit.</p><p>Under the presumptive scheme there is no loss to carry forward, because profit is a fixed share of turnover. If you expect a loss, file ITR-3 with books.</p>",
+        "watch": "loss"
+      },
+      {
+        "id": "cash-rules",
+        "label": "Cash rules",
+        "question": "Which cash rules affect a business return?",
+        "topic": "after",
+        "body": "<ul class=\"g-list\"><li>Cash expenses above ₹10,000 a day to one person are disallowed as a deduction</li><li>Cash loans or deposits of ₹20,000 or more are not allowed, and attract a penalty</li><li>Cash receipts of ₹2 lakh or more from one person in a day, event or transaction attract a penalty</li><li>Cash deposits of ₹1 crore or more in current accounts in the year make a return compulsory</li></ul><p>These are the commonest reasons a business return draws a question. We check your bank and cash records against them before filing.</p>",
+        "watch": "cash"
+      },
+      {
+        "id": "why-mmdai-business",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for a business return?",
+        "topic": "after",
+        "body": "<ul class=\"g-list\"><li><strong>Both routes compared.</strong> We work out tax under 44AD or 44ADA and under actual books, and tell you which is lower.</li><li><strong>Audit known early.</strong> We tell you if an audit applies, before the date.</li><li><strong>Advance tax planned.</strong> You get the instalment dates and amounts for next year.</li><li><strong>One person to call.</strong> Our office is on Argora-Kathal More Road, Ranchi, and we file for businesses across India.</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Should a freelancer file ITR-3 or ITR-4?",
+      "ITR-4 under 44ADA if gross receipts are up to ₹50 lakh (₹75 lakh with cash within 5%) and you are happy to declare 50% of receipts as profit. ITR-3 if your real expenses are higher or receipts are above the limit."
+    ],
+    [
+      "Do I need to keep books under section 44AD?",
+      "The Income-tax Act does not require books under 44AD, but keep bank records, invoices and GST returns, as they support the turnover you declare."
+    ],
+    [
+      "When is a tax audit compulsory?",
+      "For business, when turnover is above ₹1 crore (₹10 crore if cash is within 5% of receipts and payments). For professionals, when gross receipts are above ₹50 lakh. Opting out of the presumptive scheme can also trigger one."
+    ],
+    [
+      "Is advance tax compulsory for a small business?",
+      "Yes, if your tax after TDS is ₹10,000 or more. Under 44AD or 44ADA you can pay it in one instalment by 15 March."
+    ],
+    [
+      "Can I still file my business return for FY 2025-26?",
+      "Yes, as a belated return until 31 December 2026, with a late fee. Business losses cannot be carried forward from a late return."
+    ],
+    [
+      "Do I need GST returns to file my ITR?",
+      "Not to file, but your turnover in the ITR should match your GST returns. A mismatch is a common reason for a notice."
+    ],
+    [
+      "Can a salaried person with a side business file ITR-1?",
+      "No. Business or professional income needs ITR-3 or ITR-4, with salary reported in the same return."
+    ],
+    [
+      "Does the Income-tax Act, 2025 change the presumptive scheme?",
+      "Not in substance. The schemes continue from tax year 2026-27 with new section numbers. Returns for FY 2025-26 still use sections 44AD, 44ADA and 44AE."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Income tax return filing",
+      "text": "All ITR forms, due dates and late filing",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "ITR filing for salaried",
+      "text": "Form 16, HRA and regime choice",
+      "href": "salaried-itr-filing.html"
+    },
+    {
+      "title": "Company income tax filing",
+      "text": "ITR-6 and tax audit for companies",
+      "href": "company-income-tax-filing.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for ITR and audit",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Monthly and quarterly returns, filed on time",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "TDS return filing",
+      "text": "Quarterly TDS returns and corrections",
+      "href": "tds-return-filing.html"
+    },
+    {
+      "title": "Udyam registration",
+      "text": "MSME registration for small businesses",
+      "href": "udyam-registration.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Presumptive taxation under 44AD and 44ADA",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Tax audit limits explained",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Advance tax: dates and amounts",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Business losses and carry-forward",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Cash rules every business should know",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "ITR filing for business in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "ITR-3 filing online",
+      "href": "#"
+    },
+    {
+      "title": "ITR-4 presumptive filing",
+      "href": "#"
+    },
+    {
+      "title": "CA for professional ITR in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Freelancer ITR filing",
+      "href": "#"
+    },
+    {
+      "title": "Section 44AD turnover limit",
+      "href": "#"
+    },
+    {
+      "title": "Section 44ADA for doctors",
+      "href": "#"
+    },
+    {
+      "title": "Tax audit limit for business",
+      "href": "#"
+    },
+    {
+      "title": "Advance tax for small business",
+      "href": "#"
+    },
+    {
+      "title": "ITR for a partner in a firm",
+      "href": "#"
+    },
+    {
+      "title": "Business loss carry forward",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "File your business or professional ITR today.",
+    "text": "Tell us your turnover and what you do. Our Ranchi tax team calls you back within one working day."
+  },
+  "form": {
+    "title": "File your business or professional ITR",
+    "sub": "Your name and number. Our Ranchi tax team calls you within one working day.",
+    "business_types": [
+      [
+        "trade",
+        "Shop, trader or contractor"
+      ],
+      [
+        "prof",
+        "Professional or freelancer"
+      ],
+      [
+        "partner",
+        "Partner in a firm"
+      ],
+      [
+        "mfg",
+        "Manufacturer or service business"
+      ],
+      [
+        "other",
+        "Other"
+      ]
+    ],
+    "service_options": [
+      "ITR filing for this year",
+      "Belated or revised return",
+      "Tax audit check",
+      "Advance tax plan",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Presumptive and books compared",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your PAN, bank statements and accounts, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about business ITR",
+    "sub": "Answers about business and professional returns. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      2,
+      3,
+      4
+    ]
+  }
+}

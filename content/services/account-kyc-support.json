@@ -34,7 +34,7 @@
       ],
       [
         "Time to finish",
-        "1–5 working days, by request <em class=\"m-sample\">Sample</em>"
+        "1–5 working days, by request"
       ],
       [
         "You will need",
@@ -612,7 +612,7 @@
         "label": "After a holder's death",
         "question": "How are shares in a Bajaj Broking account claimed after a holder dies?",
         "topic": "transfer",
-        "body": "<p>This is called transmission. The claimant, a nominee, a surviving joint holder or a legal heir, applies to the DP with a transmission request form, a death certificate, their own KYC and a demat account. A nominee or joint holder has the simplest route.</p><p>If there is no nominee, a will, a legal heir certificate, a succession certificate, an indemnity or a no-objection from other heirs may be needed. SEBI allows a simpler set of papers for small-value holdings. The exact list depends on the case, and Bajaj Broking decides what it accepts.</p>",
+        "body": "<p>This is called transmission. The claimant, a nominee, a surviving joint holder or a legal heir, applies to the DP with a transmission request form, a death certificate, their own KYC and a demat account. A nominee or joint holder has the simplest route.</p><p>If there is no nominee, a will, proof of who the legal heirs are, an indemnity or an affidavit-cum-NOC from other heirs may be needed. SEBI's 2026 framework, effective 19 August 2026, removed mandatory probate, allows simplified papers up to ₹30 lakh in demat, and gives 21 calendar days to process a claim once all papers are in. The exact list depends on the case, and Bajaj Broking decides what it accepts. See <a href=\"transmission-of-shares.html\">Transmission of shares</a>.</p>",
         "watch": "after-death"
       },
       {

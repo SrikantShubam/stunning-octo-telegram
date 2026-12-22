@@ -1,0 +1,796 @@
+{
+  "slug": "partnership-registration",
+  "service": "Partnership firm registration",
+  "category": {
+    "name": "Business Consulting",
+    "href": "../index.html#division-consulting",
+    "url": "https://mmdai.in/business-consulting/"
+  },
+  "seo": {
+    "title": "Partnership Firm Registration in Ranchi, India | MMDAI",
+    "description": "Partnership firm registration online across India. MMDAI's Ranchi team drafts your partnership deed, files with the Registrar of Firms and gets PAN.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Start partnership registration",
+  "team": "our business consulting team",
+  "price": {
+    "fee": "₹3,999",
+    "suffix": "+ GST",
+    "summary": "Partnership deed, Registrar of Firms filing and PAN · Stamp duty and government fee extra · [__ working days] (₹1,999 for the deed only)"
+  },
+  "hero": {
+    "title": "Partnership firm registration",
+    "title_muted": "in Ranchi, done for you.",
+    "promise": "We draft your partnership deed, file it with the Registrar of Firms and apply for the firm's PAN. You get a deed that fits how you work, and the registration certificate.",
+    "facts": [
+      [
+        "Our fee",
+        "₹3,999 + GST <small>(₹1,999 deed only)</small>"
+      ],
+      [
+        "Stamp duty and fee",
+        "At cost. Jharkhand stamp duty [₹__], Registrar fee [₹__]"
+      ],
+      [
+        "Time to certificate",
+        "[__ working days]"
+      ],
+      [
+        "You will need",
+        "PAN and ID and address proof of each partner"
+      ]
+    ],
+    "urgency": "Registration is optional, but an unregistered firm cannot sue a customer or another partner to enforce a right. Register early, before a dispute starts."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "firms registered"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Name]",
+        "checks every deed, [qualification and membership no.]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Is a partnership firm right for you?",
+    "intro": "Three quick questions. See whether a partnership fits, or whether an LLP or company suits you better.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "team",
+        "legend": "1. How many people will own the business?",
+        "options": [
+          [
+            "solo",
+            "Just me"
+          ],
+          [
+            "two",
+            "Two"
+          ],
+          [
+            "more",
+            "Three or more"
+          ]
+        ]
+      },
+      {
+        "name": "risk",
+        "legend": "2. How risky is the business?",
+        "options": [
+          [
+            "low",
+            "Low: a small shop, service or trading business"
+          ],
+          [
+            "high",
+            "High: big contracts, large loans or credit sales"
+          ]
+        ],
+        "summary_prefix": "risk"
+      },
+      {
+        "name": "funding",
+        "legend": "3. Will you raise money from outside investors for shares?",
+        "options": [
+          [
+            "investors",
+            "Yes"
+          ],
+          [
+            "self",
+            "No, we fund it ourselves or with loans"
+          ]
+        ],
+        "summary_prefix": "investors"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "team": [
+            "solo"
+          ]
+        },
+        "result": "no",
+        "verdict": "A partnership needs at least two people.",
+        "text": "One person cannot form a partnership. A sole proprietorship is the simplest start, and a one person company gives limited liability."
+      },
+      {
+        "when": {
+          "funding": [
+            "investors"
+          ]
+        },
+        "result": "no",
+        "verdict": "A private limited company fits better.",
+        "text": "A partnership cannot issue shares, and most investors back only companies. If you will take equity funding, incorporate as a private company."
+      },
+      {
+        "when": {
+          "risk": [
+            "high"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Consider an LLP instead.",
+        "text": "In a partnership firm, each partner is personally liable for the firm's debts without limit. With large contracts or loans, an LLP protects your personal assets. We compare both on a free call."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "Yes, a partnership fits.",
+        "text": "Two or more partners, self-funded and low-risk is the usual partnership case. It is quick and cheap to set up, and there is little yearly compliance beyond tax."
+      }
+    ],
+    "yes_button": "Start partnership registration",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what fits.",
+    "note": "General guidance based on the Indian Partnership Act, 1932, not legal advice. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Partnership deed and registration, step by step",
+    "hook": "Full walkthrough",
+    "length": "9:40",
+    "image": "intro-image.webp",
+    "heading": "Watch how a firm is registered,",
+    "heading_muted": "from deed to certificate.",
+    "kicker": "MMDAI business consulting team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "Before you start: what to keep ready"
+      ],
+      [
+        "1:30",
+        "What goes into a partnership deed"
+      ],
+      [
+        "3:20",
+        "Stamp duty and signing the deed"
+      ],
+      [
+        "5:10",
+        "Application to the Registrar of Firms"
+      ],
+      [
+        "7:00",
+        "PAN, bank account and GST for the firm"
+      ],
+      [
+        "8:30",
+        "Changes after registration"
+      ]
+    ],
+    "ladder_text": "Every step, from deed to certificate."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "What we need from you",
+    "group_label": "Your situation",
+    "groups": [
+      {
+        "key": "partners",
+        "label": "Each partner",
+        "items": [
+          "PAN card",
+          "Aadhaar or passport, driving licence or voter ID as ID proof",
+          "Proof of residence: a recent bank statement or utility bill in the partner's name",
+          "Passport-size photograph",
+          "A working mobile number and email",
+          "Capital each partner will put in, and share of profit"
+        ]
+      },
+      {
+        "key": "firm",
+        "label": "The firm",
+        "items": [
+          "Firm name, with two or three options in order of preference",
+          "Nature of the business",
+          "Principal place of business address",
+          "Profit-sharing ratio, interest on capital and any partner salary",
+          "Who signs on the bank account, and any limits on their powers"
+        ]
+      },
+      {
+        "key": "office",
+        "label": "Place of business",
+        "items": [
+          "Proof of the address: a recent electricity or water bill or property tax receipt",
+          "If owned: ownership document or sale deed copy",
+          "If rented: rent agreement and a no-objection letter from the owner",
+          "A home address is accepted with the same proofs"
+        ]
+      },
+      {
+        "key": "existing",
+        "label": "Already running as a firm",
+        "items": [
+          "Existing partnership deed, if any",
+          "Firm's PAN and GST details",
+          "Latest accounts and capital of each partner",
+          "Details of any change of partners to be recorded"
+        ]
+      }
+    ],
+    "foot": "Photos or scans on WhatsApp are enough. We prepare the deed for your approval before anything is signed."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Six steps. You approve each one.",
+    "items": [
+      [
+        "Free call",
+        "We confirm a partnership suits you and note the partners, capital and profit-sharing."
+      ],
+      [
+        "Share documents",
+        "Send PAN, ID and address proofs on WhatsApp or email."
+      ],
+      [
+        "We draft the deed",
+        "We prepare a partnership deed for your approval, with the clauses you need."
+      ],
+      [
+        "Stamp and sign",
+        "The deed is printed on stamp paper of the right value and signed by all partners."
+      ],
+      [
+        "We file with the Registrar",
+        "We submit the application with the deed to the Registrar of Firms, with the fee."
+      ],
+      [
+        "Certificate, PAN and bank",
+        "You receive the registration certificate. We apply for PAN and help with the bank account."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We handle it from deed to certificate.",
+    "heading_muted": "You sign and approve.",
+    "rows": [
+      [
+        "Structure check",
+        "We confirm a partnership suits you compared with an LLP or a company, and set capital, profit share and roles."
+      ],
+      [
+        "Partnership deed",
+        "We draft a deed covering profit sharing, partner duties, bank operation, admission, retirement and dispute settlement."
+      ],
+      [
+        "Registration",
+        "We prepare and file the application with the Registrar of Firms and follow it up until the certificate is issued."
+      ],
+      [
+        "PAN and bank",
+        "We apply for the firm's PAN and give you a checklist for the current account, GST and other registrations."
+      ]
+    ],
+    "not_included": [
+      "Stamp duty and the Registrar's fee (paid at actual cost)",
+      "Bank account opening, GST registration and trade licence (separate services)",
+      "Income tax return and accounts, unless you add bookkeeping",
+      "Changes to the deed after registration (a separate, small fee)"
+    ],
+    "figures": [
+      [
+        "2",
+        "partners needed at the least"
+      ],
+      [
+        "50",
+        "partners allowed at the most, as the Companies Act limit for a firm"
+      ],
+      [
+        "₹0",
+        "minimum capital required by law"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "Stamp duty and the Registrar's fee are paid at actual cost.",
+    "items": [
+      {
+        "name": "Partnership deed only",
+        "price": "₹1,999",
+        "items": [
+          "Custom partnership deed",
+          "Stamp paper guidance",
+          "One round of changes"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Deed + Registrar of Firms registration",
+        "price": "₹3,999",
+        "items": [
+          "Everything in Deed only",
+          "Application to the Registrar of Firms",
+          "PAN for the firm"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Registration + bank and GST help",
+        "price": "₹5,999",
+        "items": [
+          "Everything in Deed + registration",
+          "Current account paperwork",
+          "GST registration, if you need it"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "pf-60",
+      "title": "Partnership firm in 60 seconds",
+      "hook": "What it is and who it suits",
+      "length": "0:58",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "pf-vs-llp",
+      "title": "Partnership or LLP?",
+      "hook": "Three differences that matter",
+      "length": "0:55",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "pf-deed",
+      "title": "The partnership deed",
+      "hook": "Clauses never to skip",
+      "length": "1:02",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "pf-liability",
+      "title": "Partner liability",
+      "hook": "What unlimited liability means",
+      "length": "0:47",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "pf-register",
+      "title": "Why register the firm",
+      "hook": "The right a firm loses if not",
+      "length": "0:41",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "pf-change",
+      "title": "Adding or removing a partner",
+      "hook": "What to file and when",
+      "length": "0:52",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Partnership firm or LLP: which one for a family business?",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "What goes into a good partnership deed",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Why you should register your partnership firm",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "How a partnership firm is taxed",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Adding or removing a partner: the steps",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Converting a partnership firm into an LLP",
+      "read_time": "6 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on partnership deeds and firm taxes, and the complete guide.",
+  "guide": {
+    "title": "Everything about partnership firm registration",
+    "intro": "What a partnership is, what the deed must say, how registration works, the costs and what comes after. Tap a question to open it.",
+    "reviewed": "Reviewed by [Name, qualification] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. stamp duty",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "choose",
+        "label": "Partnership or other structure"
+      },
+      {
+        "key": "process",
+        "label": "Deed and registration"
+      },
+      {
+        "key": "cost",
+        "label": "Cost and time"
+      },
+      {
+        "key": "after",
+        "label": "After registration"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is",
+        "label": "What is a partnership firm?",
+        "question": "What is a partnership firm?",
+        "topic": "basics",
+        "body": "<p>A partnership is a business owned by two or more people who agree to share its profits. It runs under the Indian Partnership Act, 1932. The agreement between the partners is the <strong>partnership deed</strong>.</p><p>A firm is not a separate legal entity from its partners. The partners own the business assets together, and each partner can bind the firm by acting in the ordinary course of business.</p>",
+        "watch": "pf-60"
+      },
+      {
+        "id": "who",
+        "label": "Who can form one",
+        "question": "How many partners can a firm have?",
+        "topic": "basics",
+        "body": "<p>You need at least two partners. A firm can have up to 50 partners under the Companies Act, 2013 and its rules. Partners must be adults of sound mind. A minor can be admitted only to the benefits of the firm, not as a full partner.</p><p>A deed can be oral in law, but a written and stamped deed is what banks, the tax department and the Registrar ask for.</p>",
+        "watch": null
+      },
+      {
+        "id": "liability",
+        "label": "Liability of partners",
+        "question": "How far are partners personally liable?",
+        "topic": "basics",
+        "body": "<p>Every partner is liable for the firm's debts <strong>without limit</strong>, and jointly with the others. If the firm cannot pay, a creditor can recover from the partners' personal assets, including a partner who did not sign the contract.</p><p>This is the main reason to consider an LLP for a business with credit sales, big contracts or bank loans.</p>",
+        "watch": "pf-liability"
+      },
+      {
+        "id": "benefits",
+        "label": "Benefits",
+        "question": "What are the benefits of a partnership firm?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>Quick and cheap to start:</strong> a stamped deed is enough to begin trading.</li><li><strong>Little compliance:</strong> no board meetings and no company filings. Tax and GST apply as for any business.</li><li><strong>Flexibility:</strong> partners set profit sharing and roles in the deed, and change them by agreement.</li><li><strong>Shared effort and capital:</strong> partners pool money, skills and contacts.</li><li><strong>Easy to get a bank account and PAN</strong> in the firm's name.</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "vs-llp",
+        "label": "Partnership vs LLP",
+        "question": "How is a partnership firm different from an LLP?",
+        "topic": "choose",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Partnership firm</th><th scope=\"col\">LLP</th></tr></thead><tbody><tr><td>Legal status</td><td>Not separate from the partners</td><td>Separate legal entity</td></tr><tr><td>Liability</td><td>Unlimited, personal</td><td>Limited to the agreed contribution</td></tr><tr><td>Registration</td><td>Optional, with the Registrar of Firms</td><td>Compulsory, with the Registrar of Companies</td></tr><tr><td>Yearly compliance</td><td>Tax and GST only</td><td>Form 11 and Form 8, plus tax return</td></tr><tr><td>Cost to start</td><td>Low</td><td>Higher</td></tr></tbody></table></div><p>A partnership suits a small family business with little risk. An LLP suits one that signs large contracts or borrows. Read the <a href=\"llp-registration.html\">LLP registration</a> page for the full comparison.</p><p class=\"inline-cta\">Torn between the two? <a href=\"#enquire\">Ask our business consulting team</a>, it is free.</p>",
+        "watch": "pf-vs-llp"
+      },
+      {
+        "id": "vs-others",
+        "label": "Partnership vs proprietorship vs company",
+        "question": "Partnership, proprietorship or private company: which fits?",
+        "topic": "choose",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Proprietorship</th><th scope=\"col\">Partnership</th><th scope=\"col\">Private company</th></tr></thead><tbody><tr><td>Owners</td><td>1</td><td>2 or more</td><td>2 or more shareholders</td></tr><tr><td>Registration</td><td>None as such</td><td>Optional</td><td>Compulsory</td></tr><tr><td>Liability</td><td>Unlimited</td><td>Unlimited</td><td>Limited to shares</td></tr><tr><td>Outside investors</td><td>No</td><td>No</td><td>Yes</td></tr><tr><td>Yearly compliance</td><td>Lowest</td><td>Low</td><td>Highest</td></tr></tbody></table></div><p>If you plan to raise investor money, choose a company. If you work alone, a <a href=\"sole-proprietorship.html\">sole proprietorship</a> is simpler. Two or more partners funding a small business usually suit a partnership or an LLP.</p>",
+        "watch": null
+      },
+      {
+        "id": "deed",
+        "label": "The partnership deed",
+        "question": "What should a partnership deed contain?",
+        "topic": "process",
+        "body": "<p>A good deed covers:</p><ul class=\"g-list\"><li>Name of the firm, the business and the principal place of business</li><li>Names and addresses of all partners and the date the firm begins</li><li>Capital of each partner, and whether partners can add more</li><li>Profit and loss sharing ratio</li><li>Interest on capital and any salary to working partners</li><li>Who may operate the bank account and sign contracts, with any limits</li><li>Admission, retirement and death of a partner</li><li>How disputes are settled, for example by arbitration</li><li>Duration of the firm, or that it is at will</li></ul><p>Without a deed, the default rules of the Partnership Act apply, such as equal profit sharing. That rarely suits partners who put in unequal money or time.</p>",
+        "watch": "pf-deed"
+      },
+      {
+        "id": "stamp",
+        "label": "Stamp duty",
+        "question": "How much stamp duty is payable on a partnership deed in Jharkhand?",
+        "topic": "cost",
+        "body": "<p>Stamp duty on a partnership deed is set by each state. In Jharkhand it is [₹__, confirm the current rate for the deed type and capital]. We confirm the exact amount before you sign, and show it in your quote.</p><p>Stamp duty is paid on top of our fee, at actual cost. The deed is signed on stamp paper of the right value, or the duty is paid by an e-stamp.</p>",
+        "watch": null
+      },
+      {
+        "id": "documents",
+        "label": "Documents required",
+        "question": "What documents are required for partnership registration?",
+        "topic": "process",
+        "body": "<p>Each partner needs a PAN, an ID proof, an address proof and a photograph. For the place of business, send an electricity or water bill or a property tax receipt, and a rent agreement with a no-objection letter if the premises are rented. You also need the stamped partnership deed, and the firm's name and business.</p>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "process",
+        "label": "The registration process",
+        "question": "How is a partnership firm registered?",
+        "topic": "process",
+        "body": "<ol class=\"g-steps\"><li><strong>Draft and sign the deed</strong> on stamp paper of the right value, signed by all partners.</li><li><strong>Prepare the application</strong> for the Registrar of Firms with the firm's name, place of business, partners and date of joining.</li><li><strong>File it with the deed</strong> and the fee. We confirm in your quote whether the Jharkhand Registrar accepts the filing online or in person [confirm].</li><li><strong>Registration:</strong> the Registrar records the firm and issues a certificate.</li><li><strong>PAN:</strong> apply for the firm's PAN, then open a current account.</li></ol><p>Registration is under section 58 of the Indian Partnership Act, 1932. It can be done at any time, not only when the firm starts.</p>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "why-register",
+        "label": "Why register",
+        "question": "Is registration of a partnership firm compulsory?",
+        "topic": "process",
+        "body": "<p>No. A firm can run without registration. But an unregistered firm, or its partner, cannot file a suit in court against a third party, or against a partner, to enforce a right from a contract. A defendant can still sue the firm. Registration removes that handicap.</p><p>Banks, suppliers and government tenders often ask for a registered firm, so most firms register.</p>",
+        "watch": "pf-register"
+      },
+      {
+        "id": "cost-time",
+        "label": "Cost and time",
+        "question": "How much does partnership registration cost and how long does it take?",
+        "topic": "cost",
+        "body": "<p>MMDAI's fee starts at ₹1,999 plus GST for the deed only, and ₹3,999 for the deed with Registrar of Firms registration and PAN. Stamp duty and the Registrar's fee [₹__] are extra, at actual cost.</p><p>The deed can be ready in two to three working days after we have your details. The Registrar's time depends on the office: [__ working days]. A typical all-in total with stamp duty and fees is [₹__ all-in].</p>",
+        "watch": null
+      },
+      {
+        "id": "after",
+        "label": "After registration",
+        "question": "What happens after the firm is registered?",
+        "topic": "after",
+        "body": "<ul class=\"g-list\"><li>Open a current account in the firm's name with the deed, certificate and PAN</li><li>Register for GST if your turnover or activity needs it</li><li>Register on Udyam if you are a micro, small or medium business, using the <a href=\"udyam-registration.html\">Udyam registration</a> service</li><li>Get a trade licence or other local permits for your activity</li><li>Keep books of account and file the firm's income tax return each year</li><li>Tell the Registrar of any change of partners or address</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "tax",
+        "label": "Tax",
+        "question": "How is a partnership firm taxed?",
+        "topic": "after",
+        "body": "<p>A partnership firm pays income tax at a flat 30% on profit, plus surcharge and cess where they apply. Partners are not taxed again on their share of the profit. Interest on capital and salary to working partners can be deducted within the limits in the Income-tax law, and the deed must allow them.</p><p>The Income-tax Act, 2025 applies from 1 April 2026. We check the firm's rate and the partner deduction limits under it when we file your return.</p>",
+        "watch": null
+      },
+      {
+        "id": "change",
+        "label": "Changes",
+        "question": "How do I add or remove a partner?",
+        "topic": "after",
+        "body": "<p>The deed sets how a partner joins or leaves. In practice you sign a deed of admission or retirement, or a new deed, and tell the Registrar of Firms of the change. The firm's bank, PAN and GST records must be updated too. A retiring partner stays liable for old debts until public notice is given.</p><p class=\"inline-cta\">Changing partners? <a href=\"#enquire\">Ask our business consulting team</a>, it is free.</p>",
+        "watch": "pf-change"
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for partnership registration?",
+        "topic": "cost",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> Our office is on Argora-Kathal More Road, and you can call or WhatsApp the person handling your file.</li><li><strong>Checked before it is filed.</strong> A senior team member reviews the deed and the application.</li><li><strong>Fees shown in full.</strong> Our fee, stamp duty and the Registrar's fee are listed separately before you pay.</li><li><strong>One firm for what comes next.</strong> GST, bookkeeping and tax returns are handled by the same team.</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Final checklist",
+        "question": "Final checklist before you apply",
+        "topic": "process",
+        "body": "<ul class=\"g-list\"><li>At least two partners who agree on capital and profit share</li><li>PAN, ID, address proof and photograph of each partner</li><li>Two or three firm name options</li><li>Place of business address, with proof and rent papers if rented</li><li>A clear business activity</li><li>Who will operate the bank account</li><li>Time to sign the deed on stamp paper</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "How many partners are needed for a partnership firm?",
+      "At least two. A firm can have up to 50 partners."
+    ],
+    [
+      "Is partnership firm registration online?",
+      "It depends on the Registrar's office. We confirm in your quote whether the Jharkhand Registrar of Firms accepts it online [confirm]. We handle the filing either way."
+    ],
+    [
+      "Is registration compulsory?",
+      "No. But an unregistered firm cannot sue third parties to enforce a right from a contract, so most firms register."
+    ],
+    [
+      "Is there a minimum capital?",
+      "No. The law sets no minimum. Partners agree the capital in the deed."
+    ],
+    [
+      "What is the stamp duty on a partnership deed in Jharkhand?",
+      "It is [₹__], set by the state. We confirm it before you sign and show it in your quote."
+    ],
+    [
+      "Are partners personally liable?",
+      "Yes, without limit and jointly. If this worries you, consider an LLP."
+    ],
+    [
+      "Can a partnership firm be converted into an LLP?",
+      "Yes. A registered firm can convert to an LLP. See our LLP registration page."
+    ],
+    [
+      "Can a minor be a partner?",
+      "A minor can be admitted only to the benefits of the firm, not as a full partner, and is not personally liable."
+    ],
+    [
+      "Does a partnership firm need a PAN and a bank account?",
+      "Yes. The firm gets its own PAN and a current account in its name, and we help with both."
+    ],
+    [
+      "Does the firm need GST registration?",
+      "Only if turnover or the activity needs it. We check this with you after registration."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "LLP registration",
+      "text": "Limited liability for partners",
+      "href": "llp-registration.html"
+    },
+    {
+      "title": "Udyam registration",
+      "text": "MSME registration for small businesses",
+      "href": "udyam-registration.html"
+    },
+    {
+      "title": "GST registration",
+      "text": "Get a GSTIN for your firm",
+      "href": "gst-registration-improved.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "Yearly return for your firm",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books for your firm",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "Private limited company registration",
+      "text": "Incorporate a company",
+      "href": "private-limited-company-registration.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Partnership deed: clauses to include",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Partnership or LLP?",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Registering a firm with the Registrar of Firms",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "How to dissolve a partnership firm",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Admitting a new partner: the steps",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Partnership firm registration in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Partnership firm registration in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Partnership firm registration in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "Partnership firm registration online",
+      "href": "#"
+    },
+    {
+      "title": "Partnership deed format",
+      "href": "#"
+    },
+    {
+      "title": "Partnership registration documents",
+      "href": "#"
+    },
+    {
+      "title": "Partnership firm registration fees",
+      "href": "#"
+    },
+    {
+      "title": "Partnership vs LLP",
+      "href": "#"
+    },
+    {
+      "title": "Registrar of Firms Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "Convert partnership to LLP",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start your partnership registration today.",
+    "text": "Tell us a little about your business. Our Ranchi business consulting team calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your partnership registration",
+    "sub": "Your name and number. Our Ranchi business consulting team calls you within one working day.",
+    "business_types": [
+      [
+        "new",
+        "New business, two or more partners"
+      ],
+      [
+        "existing",
+        "Existing firm, not yet registered"
+      ],
+      [
+        "change",
+        "Change of partners in a registered firm"
+      ],
+      [
+        "not-sure",
+        "Not sure which structure"
+      ]
+    ],
+    "service_options": [
+      "Partnership deed only",
+      "Deed + registration",
+      "Registration + bank and GST help",
+      "Convert to an LLP",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Government fee shown separately",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about partnerships",
+    "sub": "Answers about partnership registration. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      2,
+      4,
+      5
+    ]
+  }
+}

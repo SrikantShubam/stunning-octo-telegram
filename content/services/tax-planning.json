@@ -1,0 +1,750 @@
+{
+  "slug": "tax-planning",
+  "service": "Tax planning",
+  "category": {
+    "name": "Taxation",
+    "href": "../index.html#division-taxation",
+    "url": "https://mmdai.in/taxation/"
+  },
+  "seo": {
+    "title": "Tax Planning Consultant in Ranchi, India | MMDAI",
+    "description": "Legal tax planning for individuals and businesses across India: regime comparison, deductions, advance tax and capital gains timing. Ranchi office.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Plan my tax",
+  "team": "our tax team",
+  "price": {
+    "fee": "₹2,999",
+    "suffix": "+ GST",
+    "summary": "One-time plan for the year · ready in 3–4 working days after documents"
+  },
+  "hero": {
+    "title": "Tax planning consultant",
+    "title_muted": "in Ranchi, working for you.",
+    "promise": "We compare the old and new regime on your figures, find the deductions you can use, set your advance tax dates and time your capital gains. Legal planning only, using what the law allows.",
+    "facts": [
+      [
+        "Our fee",
+        "From ₹2,999 <small>+ GST</small>"
+      ],
+      [
+        "Government fee",
+        "Nil. Your plan may lower tax, but any tax due is paid to the government"
+      ],
+      [
+        "Time to plan",
+        "3–4 working days after documents"
+      ],
+      [
+        "You will need",
+        "Last return, salary or income details, investments and loan details"
+      ]
+    ],
+    "urgency": "The financial year ends on <strong>31 March 2027</strong>. The third advance tax instalment (75% of the year's tax) is due on <strong>15 December 2026</strong>, and deductions and capital gains moves must be made by 31 March to count for this year. The earlier you plan, the more options you have. To file a return, see our <a href=\"income-tax-return-filing.html\">income tax return filing</a> page."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "tax plans made"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[CA name]",
+        "reviews every plan, ICAI no. [000000]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Where could planning help you?",
+    "intro": "Three quick questions. See what a plan would usually look at for you.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "income",
+        "legend": "1. Where does most of your income come from?",
+        "options": [
+          [
+            "salary",
+            "Salary"
+          ],
+          [
+            "business",
+            "Business or profession"
+          ],
+          [
+            "gains",
+            "Investments and capital gains"
+          ]
+        ]
+      },
+      {
+        "name": "regime",
+        "legend": "2. Which regime are you on now?",
+        "options": [
+          [
+            "new",
+            "New regime"
+          ],
+          [
+            "old",
+            "Old regime"
+          ],
+          [
+            "unsure",
+            "I am not sure"
+          ]
+        ]
+      },
+      {
+        "name": "spend",
+        "legend": "3. Do you pay rent, a home loan or invest for tax saving?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "No"
+          ]
+        ],
+        "summary_prefix": "deductions"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "regime": [
+            "unsure"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Start with a regime comparison.",
+        "text": "The regime sets which deductions you can use at all. We work out your tax both ways on your figures. If you are a salaried person, your employer's TDS may be using a regime you did not choose."
+      },
+      {
+        "when": {
+          "income": [
+            "gains"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Timing of gains matters.",
+        "text": "Long-term gains on listed shares and equity funds are tax-free up to ₹1.25 lakh a year. Gains and losses can be matched and timed before 31 March. We map your sales against these limits, and against section 54 and 54EC for property."
+      },
+      {
+        "when": {
+          "income": [
+            "business"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Advance tax and the scheme choice come first.",
+        "text": "Business owners pay tax through the year, and the presumptive or books choice changes the tax. We set instalment dates, check audit limits and plan expenses and payments that must be made by 31 March."
+      },
+      {
+        "when": {
+          "spend": [
+            "yes"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Old regime may pay. Compare.",
+        "text": "Rent (HRA), home loan interest, 80C, 80D and NPS are allowed only in the old regime. If they add up to a large amount, the old regime can be lower. We check it on your figures."
+      },
+      {
+        "when": {},
+        "result": "maybe",
+        "verdict": "Often the new regime, with little to plan.",
+        "text": "With few deductions, the new regime usually gives the lower tax. A plan can still help with employer NPS, the timing of income and advance tax."
+      }
+    ],
+    "yes_button": "Plan my tax",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies to you.",
+    "note": "General guidance based on the income tax law, not tax advice. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Planning your tax for the year, step by step",
+    "hook": "Full walkthrough",
+    "length": "12:45",
+    "image": "intro-image.webp",
+    "heading": "Watch a tax plan being built,",
+    "heading_muted": "from regime to 31 March.",
+    "kicker": "MMDAI tax team · Tutorial",
+    "cta_lead": "Rather not plan it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "What a tax plan covers, and what it does not"
+      ],
+      [
+        "1:30",
+        "Estimating the year's income"
+      ],
+      [
+        "3:40",
+        "Old and new regime side by side"
+      ],
+      [
+        "6:15",
+        "Deductions that fit your situation"
+      ],
+      [
+        "9:00",
+        "Advance tax dates and amounts"
+      ],
+      [
+        "11:00",
+        "A checklist for 31 March"
+      ]
+    ],
+    "ladder_text": "Every step of a tax plan, from your income estimate to 31 March."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents for your tax plan",
+    "group_label": "Your income",
+    "groups": [
+      {
+        "key": "salaried",
+        "label": "Salaried",
+        "items": [
+          "Last year's ITR and this year's payslips",
+          "Form 16 of last year, or the latest annual statement",
+          "Rent receipts and home loan statement",
+          "Details of EPF, PPF, insurance premium and NPS",
+          "Health insurance premium proofs",
+          "Employer benefit details (NPS, meal card, bonus plans)"
+        ]
+      },
+      {
+        "key": "business",
+        "label": "Business or professional",
+        "items": [
+          "Last year's ITR and computation",
+          "Profit and loss to date, and an estimate to 31 March",
+          "Bank statements, loans and fixed assets",
+          "GST returns to date",
+          "Advance tax challans paid so far",
+          "Planned purchases or expenses before 31 March"
+        ]
+      },
+      {
+        "key": "investor",
+        "label": "Investor",
+        "items": [
+          "Capital gains statement from your broker or CAMS/KFintech",
+          "Holding details: purchase date and cost of each investment",
+          "Losses brought forward from earlier years",
+          "Details of any property sale or purchase planned",
+          "Dividends and interest income to date"
+        ]
+      },
+      {
+        "key": "seniors",
+        "label": "Senior citizen or family",
+        "items": [
+          "Pension and interest income details",
+          "Bank and post office interest certificates",
+          "Medical insurance and medical expense proofs",
+          "Family members' incomes, if gifts or HUF are part of the plan"
+        ]
+      }
+    ],
+    "foot": "Photos, PDFs or downloads on WhatsApp are enough. Nothing to courier."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Free call",
+        "We ask about your income, regime and what you plan to buy, sell or invest."
+      ],
+      [
+        "Share documents",
+        "Send last year's return, income details and proofs."
+      ],
+      [
+        "We model the year",
+        "We estimate the tax under both regimes and test the options the law allows."
+      ],
+      [
+        "You decide",
+        "You get a clear plan with tax in rupees for each option. You choose what to act on."
+      ],
+      [
+        "Follow through",
+        "We set advance tax reminders and a checklist for 31 March."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "A written plan for your year,",
+    "heading_muted": "and you decide what to act on.",
+    "rows": [
+      [
+        "Regime comparison",
+        "We work out the tax under the old and new regime on your estimated income for the full year, and show the gap in rupees."
+      ],
+      [
+        "Deduction map",
+        "We list the deductions you can use, the limit for each and the date by which each must be paid or invested."
+      ],
+      [
+        "Advance tax calendar",
+        "We set the four instalment dates and amounts, so that you avoid interest under sections 234B and 234C."
+      ],
+      [
+        "Capital gains timing",
+        "We map your gains and losses against the exemption limit and the holding periods, so you can see the tax effect before you sell."
+      ]
+    ],
+    "not_included": [
+      "Filing the return (see our income tax return filing pages)",
+      "Recommending specific investment products",
+      "Advice on structures meant to hide income or avoid tax unlawfully, which we do not give"
+    ],
+    "figures": [
+      [
+        "15 Dec",
+        "third advance tax instalment, 75% of the year's tax"
+      ],
+      [
+        "₹1.25 lakh",
+        "long-term gains tax-free each year on listed shares and equity funds"
+      ],
+      [
+        "31 Mar",
+        "last date for most deductions and moves to count for the year"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "Legal planning only. We do not help hide income or evade tax.",
+    "items": [
+      {
+        "name": "One-time regime and deduction plan",
+        "price": "₹2,999",
+        "items": [
+          "Old vs new regime on your figures",
+          "Deduction map with limits and dates",
+          "Written summary of options"
+        ],
+        "recommended": true,
+        "suffix": "+ GST"
+      },
+      {
+        "name": "Capital gains plan",
+        "price": "₹4,999",
+        "items": [
+          "Everything in One-time plan",
+          "Gains and losses mapped before you sell",
+          "Holding periods and section 54 and 54EC check"
+        ],
+        "recommended": false,
+        "suffix": "+ GST"
+      },
+      {
+        "name": "Year-round plan",
+        "price": "₹7,999",
+        "items": [
+          "Everything in Capital gains plan",
+          "Advance tax calendar with reminders",
+          "Mid-year review and a 31 March checklist"
+        ],
+        "recommended": false,
+        "suffix": "+ GST"
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "plan-60",
+      "title": "Tax planning in 60 seconds",
+      "hook": "What it is and what it is not",
+      "length": "0:58",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "regime",
+      "title": "Old or new regime?",
+      "hook": "A quick way to compare",
+      "length": "1:05",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "deductions",
+      "title": "Deductions in the old regime",
+      "hook": "80C, 80D, NPS and home loan",
+      "length": "1:00",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "advance",
+      "title": "Advance tax dates",
+      "hook": "Four dates, four percentages",
+      "length": "0:48",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "gains",
+      "title": "Time your capital gains",
+      "hook": "The ₹1.25 lakh rule",
+      "length": "0:55",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "march",
+      "title": "31 March checklist",
+      "hook": "What must be done by year end",
+      "length": "0:52",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Old or new regime: when does each cost less tax?",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Deductions that survive in the old regime",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Advance tax: dates, amounts and interest",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Planning capital gains: the ₹1.25 lakh limit and loss set-off",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Selling a house: section 54, 54EC and timing",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Tax planning under the Income-tax Act, 2025",
+      "read_time": "6 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on regimes, deductions, advance tax and capital gains, and the complete guide.",
+  "guide": {
+    "title": "Everything about tax planning in India",
+    "intro": "What legal tax planning is, regime choice, deductions, advance tax and capital gains timing. Tap a question to open it.",
+    "reviewed": "Reviewed by [Tax lead name, qualification] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. 80C",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "regime",
+        "label": "Regime and deductions"
+      },
+      {
+        "key": "advance",
+        "label": "Advance tax"
+      },
+      {
+        "key": "gains",
+        "label": "Capital gains timing"
+      },
+      {
+        "key": "limits",
+        "label": "Limits and the new Act"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-tax-planning",
+        "label": "What it is",
+        "question": "What is tax planning, and how is it different from tax evasion?",
+        "topic": "basics",
+        "body": "<p>Tax planning means arranging your income, investments and payments within the law, so that you use the deductions, exemptions and timing the law gives you. Tax evasion means hiding income or making false claims, and it is a crime with heavy penalties.</p><ul class=\"g-list\"><li><strong>Planning:</strong> choosing the regime that costs less, claiming a deduction you are eligible for, selling an investment in the year that suits you</li><li><strong>Evasion:</strong> leaving out income, inflating expenses, using fake receipts or bills</li></ul><p>We do only the first. Every item in your plan is supported by a section of the law and by documents you hold. For filing, see our <a href=\"income-tax-return-filing.html\">income tax return filing</a> page.</p>",
+        "watch": "plan-60"
+      },
+      {
+        "id": "regime-compare",
+        "label": "Old vs new regime",
+        "question": "How do I choose between the old and new regime?",
+        "topic": "regime",
+        "body": "<p>The new regime has lower rates and a ₹75,000 standard deduction for salaried people, and the rebate makes income up to ₹12 lakh tax-free (₹12.75 lakh for salary). The old regime has higher rates, but allows deductions such as HRA, 80C, 80D and home loan interest.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">If you have</th><th scope=\"col\">The old regime may pay when</th><th scope=\"col\">Check</th></tr></thead><tbody><tr><td>HRA and rent</td><td>Rent is a large share of salary</td><td>HRA formula and landlord PAN</td></tr><tr><td>Home loan</td><td>Interest is close to ₹2 lakh</td><td>Self-occupied limit</td></tr><tr><td>80C, 80D, NPS</td><td>Together they are large</td><td>Each limit</td></tr><tr><td>Few deductions</td><td>Rarely</td><td>The new regime usually wins</td></tr></tbody></table></div><p class=\"key-fact\"><strong>Key fact:</strong> the break-even point depends on your income and deductions. A common mistake is to choose by habit. We calculate it each year.</p>",
+        "watch": "regime"
+      },
+      {
+        "id": "deductions-list",
+        "label": "Deductions",
+        "question": "Which deductions can I use?",
+        "topic": "regime",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Deduction</th><th scope=\"col\">Limit</th><th scope=\"col\">Regime</th></tr></thead><tbody><tr><td>80C: EPF, PPF, ELSS, life insurance premium, tuition fees, home loan principal</td><td>₹1.5 lakh</td><td>Old</td></tr><tr><td>80CCD(1B): NPS, own contribution</td><td>₹50,000 extra</td><td>Old</td></tr><tr><td>80CCD(2): employer NPS contribution</td><td>Up to 14% of salary (new), 10% (old)</td><td>Both</td></tr><tr><td>80D: health insurance premium</td><td>₹25,000, or ₹50,000 for senior citizens (more for parents)</td><td>Old</td></tr><tr><td>Home loan interest, self-occupied</td><td>₹2 lakh</td><td>Old</td></tr><tr><td>80E: education loan interest</td><td>No limit on amount, for 8 years</td><td>Old</td></tr><tr><td>80TTA: savings interest</td><td>₹10,000 (₹50,000 for seniors under 80TTB)</td><td>Old</td></tr><tr><td>Standard deduction (salary)</td><td>₹75,000 new, ₹50,000 old</td><td>Both</td></tr></tbody></table></div><p>The Income-tax Act, 2025 applies from tax year 2026-27, with new section numbers. We carry each limit over to the new section, and confirm the current limit before you act. Mutual fund investments are subject to market risks, read all scheme related documents carefully. We do not recommend products. We tell you what qualifies for a deduction.</p>",
+        "watch": "deductions"
+      },
+      {
+        "id": "advance-tax-plan",
+        "label": "Advance tax",
+        "question": "When must I pay advance tax?",
+        "topic": "advance",
+        "body": "<p>If your tax after TDS is ₹10,000 or more in a year, you pay it in instalments. Salaried people with only salary usually have none, because TDS covers it, but interest, rent, capital gains and side income add up.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Date</th><th scope=\"col\">Share of the year's tax paid by then</th></tr></thead><tbody><tr><td>15 June</td><td>15%</td></tr><tr><td>15 September</td><td>45%</td></tr><tr><td>15 December</td><td>75%</td></tr><tr><td>15 March</td><td>100%</td></tr></tbody></table></div><p>Short or late payment draws interest of 1% a month under sections 234B and 234C. Resident senior citizens without business income are exempt. Business owners under the presumptive scheme (44AD or 44ADA) can pay in one instalment by 15 March. A good plan estimates the year's income and splits the tax evenly.</p>",
+        "watch": "advance"
+      },
+      {
+        "id": "gains-timing",
+        "label": "Capital gains timing",
+        "question": "How can I time capital gains to pay less tax?",
+        "topic": "gains",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Asset</th><th scope=\"col\">Short term</th><th scope=\"col\">Long term</th></tr></thead><tbody><tr><td>Listed shares and equity funds</td><td>Up to 12 months: 20%</td><td>Over 12 months: 12.5% on gains above ₹1.25 lakh a year</td></tr><tr><td>Property, gold, unlisted shares</td><td>Up to 24 months: slab rate</td><td>Over 24 months: 12.5% without indexation</td></tr></tbody></table></div><ul class=\"g-list\"><li><strong>Use the ₹1.25 lakh each year.</strong> Long-term gains up to this limit are tax-free, but the limit does not carry over to the next year</li><li><strong>Match losses to gains.</strong> Short-term losses can be set off against any gain. Long-term losses only against long-term gains. Unused losses can be carried forward for 8 years if the return is filed on time</li><li><strong>Watch the holding period.</strong> Selling a day before the long-term period ends can change the rate from 20% to 12.5%</li></ul><p>Selling is not always wise only for tax reasons. Plan the tax effect, but make the investment decision on your own judgement, or with your adviser.</p>",
+        "watch": "gains"
+      },
+      {
+        "id": "house-gains",
+        "label": "Property gains",
+        "question": "How can I save tax on a property sale?",
+        "topic": "gains",
+        "body": "<ul class=\"g-list\"><li><strong>Section 54:</strong> reinvest the long-term gain on a house into another residential house, bought one year before or two years after the sale, or built within three years. The exemption is capped at ₹10 crore</li><li><strong>Section 54EC:</strong> invest gains from land or buildings in notified bonds within six months, up to ₹50 lakh in a year, locked in for five years</li><li><strong>Capital Gains Account Scheme:</strong> deposit unused gains before the return due date to keep the exemption while you buy or build</li></ul><p>These dates are strict. If you are selling property, tell us before you sign the sale deed, as the plan changes with the purchase date and your other income.</p>",
+        "watch": "gains"
+      },
+      {
+        "id": "year-end",
+        "label": "31 March checklist",
+        "question": "What should I do before 31 March?",
+        "topic": "limits",
+        "body": "<ul class=\"g-list\"><li>Compare both regimes once more on your actual year-to-date income</li><li>Complete 80C, 80D and NPS payments, if you are in the old regime</li><li>Pay the last advance tax instalment, due 15 March</li><li>Book gains or losses you have planned, within the ₹1.25 lakh limit</li><li>Collect rent receipts and loan certificates</li><li>Check that your employer has the right regime and proofs on file</li><li>For businesses: pay MSME suppliers within the allowed time, and make any planned asset purchases</li></ul><p>Under the new regime, most of the list falls away, but advance tax, gains timing and employer NPS still apply.</p>",
+        "watch": "march"
+      },
+      {
+        "id": "new-act-planning",
+        "label": "Income-tax Act, 2025",
+        "question": "How does the Income-tax Act, 2025 affect my planning?",
+        "topic": "limits",
+        "body": "<p>The Income-tax Act, 2025 replaces the 1961 Act from 1 April 2026. It uses one <strong>tax year</strong> in place of the financial year and assessment year, and renumbers the sections. Slabs, the rebate and most deductions stay the same for tax year 2026-27.</p><p>For planning, this means the year ending 31 March 2027 is tax year 2026-27, and you file for it in 2027. Deductions you know as 80C or 80D continue under new section numbers. The FY 2025-26 return, filed in 2026, is still under the 1961 Act.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai-planning",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for tax planning?",
+        "topic": "limits",
+        "body": "<ul class=\"g-list\"><li><strong>Both regimes in rupees.</strong> You see the tax each way on your figures.</li><li><strong>Lawful options only.</strong> Every item rests on a section of the law and on your documents.</li><li><strong>Dates, not just advice.</strong> You get advance tax dates and a 31 March checklist.</li><li><strong>One person to call.</strong> Our office is on Argora-Kathal More Road, Ranchi, and we plan for clients across India.</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Is tax planning legal?",
+      "Yes, when it uses deductions, exemptions and timing that the law allows. Hiding income or making false claims is evasion, which is a crime. We do only legal planning."
+    ],
+    [
+      "Which is better, the old or new regime?",
+      "It depends on your deductions. The new regime has lower rates, and the old regime allows HRA, 80C, 80D and home loan interest. We compare both on your figures."
+    ],
+    [
+      "Can I still save tax for this financial year?",
+      "Yes, until 31 March 2027, through the old regime deductions, the timing of capital gains and your advance tax. The third advance tax instalment is due on 15 December."
+    ],
+    [
+      "What is advance tax, and who pays it?",
+      "It is tax paid in instalments during the year when your tax after TDS is ₹10,000 or more. Business owners, investors and people with large interest or rent income often pay it."
+    ],
+    [
+      "How can I reduce tax on capital gains?",
+      "By using the ₹1.25 lakh yearly exemption on long-term equity gains, setting off losses, watching the holding period, and using section 54 or 54EC for property gains."
+    ],
+    [
+      "Do you recommend investments to save tax?",
+      "No. We tell you which deductions you can use and the limits. The choice of investment is yours, or your adviser's. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+    ],
+    [
+      "Does the Income-tax Act, 2025 change tax planning?",
+      "The slabs, rebate and most deductions stay the same for tax year 2026-27, under new section numbers. Planning for the year ending 31 March 2027 follows the new Act."
+    ],
+    [
+      "Will the plan lower my tax by a fixed amount?",
+      "No. We cannot promise a result. We show the tax under each option on your figures, and you decide what to act on."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Income tax return filing",
+      "text": "All ITR forms, due dates and late filing",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "ITR filing for salaried",
+      "text": "Form 16, HRA and regime choice",
+      "href": "salaried-itr-filing.html"
+    },
+    {
+      "title": "Business and professional ITR",
+      "text": "ITR-3, ITR-4 and advance tax",
+      "href": "business-itr-filing.html"
+    },
+    {
+      "title": "Company income tax filing",
+      "text": "ITR-6, MAT and 22% regime",
+      "href": "company-income-tax-filing.html"
+    },
+    {
+      "title": "Mutual fund investment",
+      "text": "Open or review a mutual fund account",
+      "href": "mutual-fund-investment.html"
+    },
+    {
+      "title": "Retirement planning",
+      "text": "Plan for income after work",
+      "href": "retirement-planning.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books for business owners",
+      "href": "bookkeeping-and-accounting.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Old vs new tax regime: how to compare",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Advance tax: dates and interest",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Capital gains on shares and mutual funds",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Section 54 and 54EC for property sales",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "31 March tax checklist",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Tax planning consultant in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Tax planning in Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "Tax saving options for salaried",
+      "href": "#"
+    },
+    {
+      "title": "Old vs new tax regime comparison",
+      "href": "#"
+    },
+    {
+      "title": "Advance tax calculator",
+      "href": "#"
+    },
+    {
+      "title": "Capital gains tax planning",
+      "href": "#"
+    },
+    {
+      "title": "How to save tax on property sale",
+      "href": "#"
+    },
+    {
+      "title": "80C deduction list",
+      "href": "#"
+    },
+    {
+      "title": "Tax planning for business owners",
+      "href": "#"
+    },
+    {
+      "title": "31 March tax saving checklist",
+      "href": "#"
+    },
+    {
+      "title": "CA for tax planning in Ranchi",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Plan your tax for this year.",
+    "text": "Tell us a little about your income. Our Ranchi tax team calls you back within one working day."
+  },
+  "form": {
+    "title": "Plan your tax",
+    "sub": "Your name and number. Our Ranchi tax team calls you within one working day.",
+    "business_types": [
+      [
+        "salaried",
+        "Salaried"
+      ],
+      [
+        "professional",
+        "Professional or freelancer"
+      ],
+      [
+        "business",
+        "Business owner"
+      ],
+      [
+        "investor",
+        "Investor"
+      ],
+      [
+        "other",
+        "Other"
+      ]
+    ],
+    "service_options": [
+      "Old vs new regime comparison",
+      "Advance tax plan",
+      "Capital gains plan",
+      "Year-round tax plan",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Legal planning only",
+      "Both regimes compared",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your PAN, income and investment details, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about tax planning",
+    "sub": "Answers about tax planning. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

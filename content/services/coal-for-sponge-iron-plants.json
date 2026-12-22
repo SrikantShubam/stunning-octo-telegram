@@ -1,0 +1,810 @@
+{
+  "service": "Coal for sponge iron plants",
+  "seo": {
+    "title": "Coal for Sponge Iron Plants in India | MMDAI",
+    "description": "Non-coking coal for sponge iron (DRI) kilns: fixed carbon, ash and reactivity checked, per-tonne quotes. Supply across India, coal desk in Ranchi.",
+    "noindex": true
+  },
+  "cta": "Request a quote",
+  "hero": {
+    "title": "Coal for sponge iron plants",
+    "title_muted": "specified by the number, quoted per tonne.",
+    "promise": "For DRI and sponge iron kilns that need non-coking coal to a written specification. Tell us your kiln, size range and limits for fixed carbon, ash, volatile matter and reactivity. We arrange domestic coal, and imported coal where asked, for a blend if your plant uses one. You get one delivered price per tonne. Supply depends on [grades and sources MMDAI can supply].",
+    "facts": [
+      [
+        "Our price",
+        "On quote <small>per tonne</small>"
+      ],
+      [
+        "Minimum order",
+        "[Minimum order]"
+      ],
+      [
+        "Time to quote",
+        "1 working day"
+      ],
+      [
+        "You will need",
+        "GSTIN, PAN, plant address, coal specification"
+      ]
+    ],
+    "urgency": "GST on coal is <strong>18%</strong> with no compensation cess. TCS is <strong>2%</strong> unless you give an end-use declaration. Every quote shows both separately."
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Which supply route fits your plant?",
+    "intro": "Three quick questions. See whether a spot lot, a contract or a blend plan suits your kiln.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "spec",
+        "legend": "1. Do you have a written coal specification?",
+        "options": [
+          [
+            "yes",
+            "Yes: fixed carbon, ash, volatile matter, size"
+          ],
+          [
+            "no",
+            "Not yet"
+          ]
+        ],
+        "summary_prefix": "specification"
+      },
+      {
+        "name": "volume",
+        "legend": "2. How much do you need?",
+        "options": [
+          [
+            "once",
+            "A few truckloads, one time"
+          ],
+          [
+            "regular",
+            "Regular supply, truck by truck"
+          ],
+          [
+            "large",
+            "Large, regular, rake-sized loads"
+          ]
+        ],
+        "summary_prefix": "need"
+      },
+      {
+        "name": "source",
+        "legend": "3. What coal do you use now?",
+        "options": [
+          [
+            "domestic",
+            "Domestic coal only"
+          ],
+          [
+            "blend",
+            "A blend with imported coal"
+          ],
+          [
+            "unsure",
+            "Not sure"
+          ]
+        ],
+        "summary_prefix": "coal now"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "volume": [
+            "large"
+          ]
+        },
+        "result": "yes",
+        "verdict": "A monthly or long-term contract fits.",
+        "text": "At this scale, a contract with a fixed specification and a delivery plan protects you from short supply and price swings. Rail movement is planned alongside it."
+      },
+      {
+        "when": {
+          "source": [
+            "blend"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Share your blend and we check what we can supply.",
+        "text": "Send your blend ratio and the specification of each coal. We say which part we can supply and which part you source separately. [Imported coal availability]"
+      },
+      {
+        "when": {
+          "volume": [
+            "once"
+          ],
+          "spec": [
+            "yes"
+          ]
+        },
+        "result": "yes",
+        "verdict": "A spot order fits.",
+        "text": "Send the specification and delivery place. We quote a per-tonne price valid for a stated period. No contract is needed."
+      },
+      {
+        "when": {
+          "spec": [
+            "yes"
+          ]
+        },
+        "result": "yes",
+        "verdict": "A monthly contract fits.",
+        "text": "With regular needs and a fixed specification, a monthly contract gives steady supply with a price reviewed each month."
+      },
+      {
+        "when": {},
+        "result": "maybe",
+        "verdict": "Start with a trial lot and a lab test.",
+        "text": "Send a lab report of the coal your kiln runs on today. We agree a specification, then try a spot lot before a contract."
+      }
+    ],
+    "yes_button": "Request a quote",
+    "other_button": "Talk to the coal desk",
+    "wait": "Answer all three to see which supply mode fits.",
+    "note": "General guidance, not a commitment to supply. Prices, grades and availability are confirmed on the quote."
+  },
+  "video": {
+    "key": "sponge-explained",
+    "title": "How a coal order for a sponge iron plant works",
+    "hook": "Full explainer",
+    "length": "10:20",
+    "image": "divisions/coal-trading.webp",
+    "heading": "Watch how a DRI coal order runs,",
+    "heading_muted": "from specification to weighbridge slip.",
+    "cta_lead": "Ready to ask for a price?",
+    "chapters": [
+      [
+        "0:00",
+        "What a DRI coal quote contains"
+      ],
+      [
+        "1:30",
+        "Fixed carbon, ash and volatile matter"
+      ],
+      [
+        "3:30",
+        "Reactivity and size: what to specify"
+      ],
+      [
+        "5:30",
+        "Domestic and imported coal blends"
+      ],
+      [
+        "7:15",
+        "Quality checks before dispatch"
+      ],
+      [
+        "9:00",
+        "Invoice, GST and payment"
+      ]
+    ],
+    "ladder_text": "Every step of a sponge iron coal order, from specification to payment.",
+    "kicker": "MMDAI coal trading desk · Explainer"
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "What a sponge iron buyer provides",
+    "group_label": "Plant type",
+    "groups": [
+      {
+        "key": "kiln",
+        "label": "Rotary kiln DRI plant",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly coal consumption in tonnes",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "Kiln size and the size range your feed needs",
+          "Limits for fixed carbon, ash, volatile matter and sulphur",
+          "Reactivity and ash fusion limits, if your process sets them",
+          "Pollution board consent, if the supplier asks",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      },
+      {
+        "key": "integrated",
+        "label": "Integrated steel plant with DRI",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly coal consumption in tonnes",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "Share of coal for the DRI unit and for other units",
+          "Size range your DRI feed needs",
+          "Limits for fixed carbon, ash, volatile matter and sulphur",
+          "Reactivity and ash fusion limits, if your process sets them",
+          "Pollution board consent, if the supplier asks",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      },
+      {
+        "key": "other",
+        "label": "Other sponge iron unit",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Plant or delivery address, and the nearest railway station",
+          "Monthly coal consumption in tonnes",
+          "Delivery mode: road, rail siding or ex-mine pickup",
+          "What the coal feeds, and the unit's design coal",
+          "Limits for fixed carbon, ash, volatile matter and sulphur",
+          "Reactivity and ash fusion limits, if your process sets them",
+          "Pollution board consent, if the supplier asks",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      }
+    ],
+    "foot": "A lab report of the coal your kiln runs on today is the best specification. Photos or scans on WhatsApp are enough."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps from enquiry to delivery.",
+    "items": [
+      [
+        "Share your need",
+        "Send your specification, quantity and delivery place."
+      ],
+      [
+        "We quote",
+        "You get a per-tonne price with taxes, delivery terms and how long it holds."
+      ],
+      [
+        "Agree the specification",
+        "Limits for fixed carbon, ash, volatile matter, size and reactivity are written into the order, with how the coal will be tested."
+      ],
+      [
+        "We arrange and dispatch",
+        "Coal is lined up, checked, loaded and moved with an e-way bill and weighbridge slips."
+      ],
+      [
+        "Delivery and billing",
+        "You receive the coal, check it against the specification, and pay as agreed."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "One desk for the coal, the checks and the truck.",
+    "heading_muted": "You deal with one person.",
+    "rows": [
+      [
+        "Specification help",
+        "We turn your kiln's needs into a written fixed carbon, ash, volatile matter and size specification a supplier can meet."
+      ],
+      [
+        "Sourcing from [Sourcing regions]",
+        "We arrange coal of the agreed grade from suppliers we have checked [Supplier checking process] in [Sourcing regions] and keep you informed on availability. Each lot comes with [Origin documents per lot: for example the mine or siding challan and delivery order]."
+      ],
+      [
+        "Quality checks",
+        "Sampling and testing are agreed up front, so that a disagreement is settled by a test and not by argument."
+      ],
+      [
+        "Dispatch and paperwork",
+        "Loading, e-way bills, weighbridge slips and tax invoices are handled by the desk."
+      ]
+    ],
+    "not_included": [
+      "Coal bought in your own name at CIL or SCCL e-auctions or linkage auctions (we can guide you, but registration is yours)",
+      "Unloading, stacking and yard handling at your plant",
+      "Plant licences and pollution board consents"
+    ],
+    "figures": [
+      [
+        "18%",
+        "GST on coal since 22 September 2025"
+      ],
+      [
+        "2%",
+        "TCS on coal under the Income-tax Act, 2025, unless end use is declared"
+      ],
+      [
+        "₹0",
+        "compensation cess now, after it was removed"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a supply mode.",
+    "heading_muted": "Every price is quoted per tonne.",
+    "items": [
+      {
+        "name": "Spot order",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "One-time order",
+          "Price valid for a stated period",
+          "Specification agreed on the quote"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Monthly contract",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "Fixed monthly quantity",
+          "Price reviewed each month",
+          "Quality checks on every lot"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Long-term contract",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "6–12 months or more",
+          "Price formula agreed up front",
+          "Rail planning for rake-sized loads"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "dri-60",
+      "title": "Coal for DRI in 60 seconds",
+      "hook": "What a sponge iron kiln asks for",
+      "length": "0:58",
+      "image": "divisions/coal-trading.webp"
+    },
+    {
+      "key": "fc-ash",
+      "title": "Fixed carbon and ash",
+      "hook": "Why both numbers matter",
+      "length": "0:50",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "reactivity",
+      "title": "Coal reactivity in plain words",
+      "hook": "Why DRI plants ask for it",
+      "length": "0:55",
+      "image": "divisions/coal-trading.webp"
+    },
+    {
+      "key": "blend",
+      "title": "Imported and domestic blends",
+      "hook": "Why plants mix coals",
+      "length": "0:45",
+      "image": "hero-image.webp"
+    },
+    {
+      "key": "tax",
+      "title": "Coal tax in 2026",
+      "hook": "18% GST, 2% TCS",
+      "length": "0:40",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "moisture",
+      "title": "Why wet coal costs you",
+      "hook": "Moisture and weighbridge slips",
+      "length": "1:00",
+      "image": "divisions/taxation.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "What a sponge iron kiln asks of its coal",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Fixed carbon, ash and volatile matter: reading a DRI coal report",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Coal reactivity: what it is and how it is tested",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Domestic or imported coal for DRI: how a blend works",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "What changed in coal GST in September 2025",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "How CIL e-auctions work for a mid-size buyer",
+      "read_time": "7 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on DRI coal, tax and how coal is sold, and the complete guide.",
+  "guide": {
+    "title": "Everything about buying coal for a sponge iron plant",
+    "intro": "What a DRI kiln needs from its coal, how to write the specification, and how coal is sold and taxed. Tap a question to open it.",
+    "search_placeholder": "Search the guide, e.g. reactivity",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "DRI coal basics"
+      },
+      {
+        "key": "spec",
+        "label": "Quality and size"
+      },
+      {
+        "key": "buy",
+        "label": "How coal is sold"
+      },
+      {
+        "key": "tax",
+        "label": "Tax and payment"
+      },
+      {
+        "key": "order",
+        "label": "Ordering from us"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "coal-in-dri",
+        "label": "Coal in a sponge iron plant",
+        "question": "Why do sponge iron plants use coal?",
+        "topic": "basics",
+        "body": "<p>Sponge iron, also called direct reduced iron (DRI), is made by heating iron ore with coal in a rotary kiln, without melting it. The coal does two jobs. It supplies the carbon that removes oxygen from the ore, and it supplies heat.</p><p>Plants use <strong>non-coking (thermal) coal</strong> for this. The kiln is sensitive to coal quality, so the specification matters more than the grade label.</p>",
+        "watch": "sponge-explained"
+      },
+      {
+        "id": "noncoking-for-dri",
+        "label": "Non-coking coal for DRI",
+        "question": "What kind of coal does a DRI kiln need?",
+        "topic": "basics",
+        "body": "<p>A DRI kiln wants non-coking coal with high fixed carbon, low ash, moderate volatile matter and good reactivity, in a size the kiln feed can handle. Some plants also inject finer coal through the kiln shell. Your plant's design coal sets the numbers. [Your plant's design specification]</p><p>If you do not have the design coal, a lab report of the coal that works well today is the next best thing.</p>",
+        "watch": "dri-60"
+      },
+      {
+        "id": "fixed-carbon",
+        "label": "Fixed carbon",
+        "question": "What is fixed carbon and why does a DRI plant ask for it?",
+        "topic": "spec",
+        "body": "<p>Fixed carbon is the solid carbon left in coal after moisture and volatile matter burn off. In a DRI kiln it is the part that does the reducing. Higher fixed carbon usually means more reduction per tonne of coal.</p><p>Write a minimum fixed carbon on the order, and state the basis (as received, air-dried or dry). The same coal reads differently on each. [Fixed carbon limit: from your plant]</p>",
+        "watch": "fc-ash"
+      },
+      {
+        "id": "ash-dri",
+        "label": "Ash",
+        "question": "How much does ash matter for sponge iron?",
+        "topic": "spec",
+        "body": "<p>Ash does not burn. It dilutes the useful part of the coal, adds to kiln waste, and can form deposits in the kiln. Ash also ends up in the sponge iron. Ash fusion temperature tells you whether the ash softens and sticks at kiln temperatures. Low-ash coal costs more per tonne, so many plants weigh ash against price.</p><p>Write a maximum ash limit and, where your process needs it, an ash fusion limit. [Ash and fusion limits: from your plant]</p><p>Washing can lower ash. See our <a href=\"washed-coal-supply.html\">washed coal supply</a> page.</p>",
+        "watch": "fc-ash"
+      },
+      {
+        "id": "volatile-matter",
+        "label": "Volatile matter",
+        "question": "What is volatile matter in coal?",
+        "topic": "spec",
+        "body": "<p>Volatile matter is the share of coal that leaves as gas when it is heated. It helps coal ignite and burn, and supplies part of the kiln's heat. Too little makes coal slow to light. Too much can burn off early in the kiln and leave less carbon for reduction.</p><p>Ask for the range your kiln works with, not only a maximum. [Volatile matter range: from your plant]</p>",
+        "watch": null
+      },
+      {
+        "id": "reactivity",
+        "label": "Reactivity",
+        "question": "What is coal reactivity?",
+        "topic": "spec",
+        "body": "<p>Reactivity describes how readily the coal's carbon reacts with carbon dioxide at kiln temperatures. A more reactive coal gives faster reduction. Lower-rank coals tend to be more reactive, and plants running a less reactive coal often blend it with a more reactive one.</p><p>There is no single reactivity number that every plant uses. Agree the test method and limit with your lab before the order. [Reactivity test method and limit]</p>",
+        "watch": null
+      },
+      {
+        "id": "size-sponge",
+        "label": "Coal size",
+        "question": "What size should coal be for a DRI kiln?",
+        "topic": "spec",
+        "body": "<p>A DRI kiln usually takes sized coal in a range for the feed end, and finer coal where it is blown in. A size range is written with limits for oversize and fines, because fines can be carried out with the gas before they react. [Size ranges and limits: confirm from your kiln operator]</p><p>Our <a href=\"coal-sourcing-and-quality-testing.html\">coal sourcing and testing page</a> has size labels.</p>",
+        "watch": null
+      },
+      {
+        "id": "write-spec",
+        "label": "Writing a DRI specification",
+        "question": "How do I write a coal specification for my kiln?",
+        "topic": "spec",
+        "body": "<p>Fill these lines from your plant's design or a lab report of the coal that works today:</p><ol class=\"g-steps\"><li>Minimum fixed carbon, in %, and the basis it is measured on</li><li>Maximum ash, in %, and an ash fusion limit if needed</li><li>Volatile matter range, in %</li><li>Maximum total moisture, in %</li><li>Maximum sulphur, in %</li><li>Size range, with the limit for oversize and fines</li><li>Reactivity limit and test method, if you use one</li><li>How the coal will be sampled, which lab tests it, and what happens if a lot fails</li></ol><p class=\"key-fact\"><strong>Key fact:</strong> a specification that says only 'G10 coal' leaves too much open. Grades are bands on GCV and say little about fixed carbon or reactivity.</p>",
+        "watch": "sponge-explained"
+      },
+      {
+        "id": "imported-vs-domestic",
+        "label": "Imported or domestic coal",
+        "question": "Imported or domestic coal for DRI?",
+        "topic": "buy",
+        "body": "<p>Many plants use domestic non-coking coal, and some blend it with imported coal to lift quality or fill a supply gap. Imported coal adds customs duty, port and inland transport costs, and depends on the rupee and global prices.</p><p>We quote domestic coal first. For imported coal or a blend, ask for a separate quote. [Imported coal availability]</p>",
+        "watch": "blend"
+      },
+      {
+        "id": "how-sold",
+        "label": "How coal is sold in India",
+        "question": "How is coal sold in India?",
+        "topic": "buy",
+        "body": "<p>Coal in India is sold through fuel supply agreements and linkages, CIL and SCCL e-auctions, linkage auctions for non-regulated sectors, private and captive mines, and imports. The CoalSETU window, approved by the Cabinet on 12 December 2025, opens linkage auctions to any domestic buyer for own use, washing or export. Traders are excluded and resale is not allowed. Rules change often, so check current Ministry of Coal and CIL notices.</p><p>A plant with no linkage usually buys through e-auctions or from a supplier. We source from [Sourcing regions] and name the supplier for your lot. We do not own mines, depots or trucks.</p>",
+        "watch": null
+      },
+      {
+        "id": "supply-modes",
+        "label": "Spot, monthly and long-term supply",
+        "question": "Spot order, monthly contract or long-term contract?",
+        "topic": "buy",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Mode</th><th scope=\"col\">Best when</th><th scope=\"col\">Trade-off</th></tr></thead><tbody><tr><td>Spot order</td><td>A trial or a gap in supply</td><td>Price follows the market on the day</td></tr><tr><td>Monthly contract</td><td>Steady use, a fixed specification</td><td>Quantity is committed, price reviewed monthly</td></tr><tr><td>Long-term contract</td><td>Large regular use, rakes</td><td>Price formula agreed up front, longer commitment</td></tr></tbody></table></div>",
+        "watch": null
+      },
+      {
+        "id": "gst-coal",
+        "label": "GST on coal",
+        "question": "What is the GST rate on coal in 2026?",
+        "topic": "tax",
+        "body": "<p>Coal (HSN 2701) was taxed at 5% GST plus a compensation cess of ₹400 a tonne. GST on coal became <strong>18%</strong> with no cess from <strong>22 September 2025</strong>.</p><p class=\"key-fact\"><strong>Key fact:</strong> any old quote or contract that mentions the ₹400 cess is out of date. A registered buyer can claim the 18% GST as input tax credit if the coal is used for taxable business.</p><p>Sales to another state carry IGST instead of CGST and SGST. Confirm rates with your tax adviser before signing a long-term contract.</p>",
+        "watch": "tax"
+      },
+      {
+        "id": "tcs-coal",
+        "label": "TCS on coal",
+        "question": "Is tax collected at source on coal sales?",
+        "topic": "tax",
+        "body": "<p>Section 394 of the Income-tax Act, 2025 requires the seller to collect tax at source (TCS) on the sale of coal, lignite and iron ore: <strong>2%</strong> from 1 April 2026 (earlier 1%). It is shown on the invoice, and the buyer can claim it as a credit against income tax.</p><p>No TCS is collected when a buyer who uses the coal for manufacturing, processing or generating power, and not for trading, gives the prescribed end-use declaration. [Declaration form and conditions: confirm against the current Income-tax Rules]</p>",
+        "watch": null
+      },
+      {
+        "id": "payment-terms",
+        "label": "Payment terms",
+        "question": "What are the payment terms for coal?",
+        "topic": "tax",
+        "body": "<p>Coal is usually paid for in advance or against dispatch, because CIL and SCCL themselves take payment before delivery. Credit is given only to buyers with a track record, and is agreed in writing.</p><p>Our terms are set on each quote: [Payment terms].</p>",
+        "watch": null
+      },
+      {
+        "id": "buyer-docs",
+        "label": "What a buyer provides",
+        "question": "What do I need to provide to buy coal?",
+        "topic": "order",
+        "body": "<ul class=\"g-list\"><li>GSTIN and PAN of the buying entity</li><li>Plant address and nearest railway station</li><li>Monthly consumption and delivery mode</li><li>Specification, or a lab report of your current coal</li><li>Any pollution board consent your plant needs</li><li>Declaration of end use for TCS, where applicable</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "quality-checks",
+        "label": "Quality and disputes",
+        "question": "What if the coal does not match the specification?",
+        "topic": "order",
+        "body": "<p>Agree the test before the order. Usual practice is a sample drawn at loading or unloading, divided in three: one for each party and one sealed for an independent lab. The lab's report decides.</p><p>If the report shows the coal outside the limits, the order states the remedy: a price discount, rejection or replacement. Weighbridge slips from both ends settle weight disputes.</p><p class=\"inline-cta\">Want this written into your order? <a href=\"#enquire\">Request a quote</a>, it is free.</p><p>Remedy terms for the order: [Claim window: claims within __ days of delivery]. [Lab appointment policy]. [Who pays the lab]. [Weight paid for: loading or gate weighbridge].</p>",
+        "watch": null
+      }
+    ],
+    "reviewed": "Reviewed by [Coal trading lead name, role] · Updated 13 Dec 2026"
+  },
+  "faqs": [
+    [
+      "Do you supply coal for sponge iron plants?",
+      "Yes, [grades and sources MMDAI can supply for DRI]. Send your specification and monthly quantity, and we say what we can supply."
+    ],
+    [
+      "Do you own coal mines, washeries or rakes?",
+      "We do not own mines, washeries, depots, wagons or trucks. We source from [named suppliers] and coordinate transporters and the railway process."
+    ],
+    [
+      "What coal quality does a DRI kiln need?",
+      "It depends on the kiln design. Typical limits cover fixed carbon, ash, volatile matter, size and reactivity. [Your plant's design specification]. Send a lab report and we compare."
+    ],
+    [
+      "Can you supply imported coal or a blend?",
+      "[Imported coal availability]. Send your blend ratio and we say which part we can supply."
+    ],
+    [
+      "What is the minimum order?",
+      "[Minimum order]. For a single truck lot the minimum is [Minimum truck lot]."
+    ],
+    [
+      "How fast do I get a quote?",
+      "Usually within 1 working day [Sample] if you send your specification, quantity and delivery place."
+    ],
+    [
+      "Is the price per tonne inclusive of GST?",
+      "The quote shows the price, 18% GST, freight and any TCS separately."
+    ],
+    [
+      "Is TCS charged on coal for a sponge iron plant?",
+      "TCS is 2% under the Income-tax Act, 2025. It is not collected where you give the prescribed end-use declaration for manufacturing. [Confirm declaration conditions against current rules]"
+    ],
+    [
+      "How is the quality checked?",
+      "By sampling and testing as agreed in the order, including an independent lab where you ask for it."
+    ],
+    [
+      "Can you supply to plants in Jharkhand, Odisha or Chhattisgarh?",
+      "[Delivery areas and modes: road or rail to your siding]. Sales to another state carry IGST, and the movement needs an interstate e-way bill."
+    ],
+    [
+      "Can I pay on credit?",
+      "Credit is considered for regular buyers after a trial. Terms are written on the quote."
+    ]
+  ],
+  "enquire": {
+    "title": "Request a DRI coal quote.",
+    "text": "Tell us your specification, size and quantity. Our coal trading desk calls you back within one working day."
+  },
+  "form": {
+    "title": "Request a DRI coal quote",
+    "sub": "Your name and number. Our coal trading desk calls you within one working day.",
+    "business_types": [
+      [
+        "kiln",
+        "Rotary kiln DRI plant"
+      ],
+      [
+        "integrated",
+        "Integrated steel plant with DRI"
+      ],
+      [
+        "other",
+        "Other sponge iron unit"
+      ],
+      [
+        "not-sure",
+        "Not sure"
+      ]
+    ],
+    "service_options": [
+      "Spot order",
+      "Monthly contract",
+      "Long-term contract",
+      "Not sure yet"
+    ],
+    "promises": [
+      "No obligation to buy",
+      "Quote shows price, taxes and delivery terms",
+      "Specification agreed in writing"
+    ],
+    "privacy": "[Your document policy: who sees your GSTIN, PAN and plant details, and when they are deleted]",
+    "privacy_sample": true,
+    "submit": "Send, and get my quote"
+  },
+  "chat": {
+    "button": "Ask about DRI coal",
+    "sub": "Answers about coal for sponge iron plants. A person takes over when needed.",
+    "faq_questions": [
+      2,
+      3,
+      6,
+      7
+    ]
+  },
+  "slug": "coal-for-sponge-iron-plants",
+  "category": {
+    "name": "Coal Trading",
+    "href": "../index.html#division-coal",
+    "url": "https://mmdai.in/coal-trading/"
+  },
+  "sample_note": "",
+  "team": "our coal trading desk",
+  "price": {
+    "fee": "On quote",
+    "suffix": "",
+    "summary": "Priced per tonne · Quote in 1 working day [Sample]"
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "Coal supply orders arranged"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Coal trading lead name]",
+        "reviews every quote, [role and qualification]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "related_services": [
+    {
+      "title": "Industrial coal supply",
+      "text": "Spot and contract supply per tonne",
+      "href": "industrial-coal-supply.html"
+    },
+    {
+      "title": "Thermal coal supply",
+      "text": "Non-coking coal for kilns, boilers and power",
+      "href": "thermal-coal-supply.html"
+    },
+    {
+      "title": "Bulk coal supply",
+      "text": "Volume supply for continuous operations",
+      "href": "bulk-coal-supply.html"
+    },
+    {
+      "title": "Coal sourcing by grade and specification",
+      "text": "Sourcing tuned to your GCV, ash and moisture limits",
+      "href": "coal-sourcing-and-quality-testing.html"
+    },
+    {
+      "title": "Coal logistics coordination",
+      "text": "Movement, tracking and documentation",
+      "href": "coal-logistics-and-dispatch.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Claim input tax credit on coal purchases",
+      "href": "gst-return-filing.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Coal grades and GCV bands explained",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Proximate analysis: ash, moisture, volatile matter",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "GST and TCS on coal in 2026",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "How to check a coal consignment on delivery",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "What a DRI kiln asks of its coal",
+      "meta": "7 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Coal for sponge iron plant",
+      "href": "#"
+    },
+    {
+      "title": "Sponge iron coal supplier in Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "DRI kiln coal specification",
+      "href": "#"
+    },
+    {
+      "title": "Non-coking coal for sponge iron",
+      "href": "#"
+    },
+    {
+      "title": "Coal supplier in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Coal supplier in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Imported coal for sponge iron",
+      "href": "#"
+    },
+    {
+      "title": "Fixed carbon in coal",
+      "href": "#"
+    },
+    {
+      "title": "Coal GST rate",
+      "href": "#"
+    },
+    {
+      "title": "Coal trading company in Jharkhand",
+      "href": "#"
+    }
+  ]
+}

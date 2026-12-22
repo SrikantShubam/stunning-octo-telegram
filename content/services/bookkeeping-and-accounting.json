@@ -30,7 +30,7 @@
       ],
       [
         "Reports",
-        "Quarterly on Starter. Monthly, by the 7th, from Growth <em class=\"m-sample\">Sample</em>"
+        "Quarterly on Starter. Monthly, by the 7th, from Growth"
       ],
       [
         "Software",
@@ -649,7 +649,7 @@
         "label": "How we work",
         "question": "How does MMDAI keep my books each month?",
         "topic": "work",
-        "body": "<ol class=\"g-steps\"><li><strong>By the 3rd:</strong> you upload last month's bills and bank statements to a shared folder or send them on WhatsApp.</li><li><strong>Posting:</strong> our team posts every entry and flags anything unclear.</li><li><strong>Reconciliation:</strong> bank and GSTR-2B are matched before GST returns are due.</li><li><strong>By the 7th (Growth and above; Starter gets quarterly reports):</strong> you receive the profit and loss, balance sheet and a short list of open items. <em class=\"m-sample\">Sample</em></li><li><strong>Questions:</strong> one named accountant answers on call or WhatsApp.</li></ol><p>Nothing is paid or filed from your accounts without your approval.</p>",
+        "body": "<ol class=\"g-steps\"><li><strong>By the 3rd:</strong> you upload last month's bills and bank statements to a shared folder or send them on WhatsApp.</li><li><strong>Posting:</strong> our team posts every entry and flags anything unclear.</li><li><strong>Reconciliation:</strong> bank and GSTR-2B are matched before GST returns are due.</li><li><strong>By the 7th (Growth and above; Starter gets quarterly reports):</strong> you receive the profit and loss, balance sheet and a short list of open items.</li><li><strong>Questions:</strong> one named accountant answers on call or WhatsApp.</li></ol><p>Nothing is paid or filed from your accounts without your approval.</p>",
         "watch": null
       },
       {

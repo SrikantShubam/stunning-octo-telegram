@@ -4,6 +4,8 @@
   var panel = document.getElementById("mm-panel");
   if (trigger && panel) {
     var variant = panel.getAttribute("data-mm-variant");
+    /* ?theme=dark previews the dark colours (for the coming dark theme; see review/mobile-menu.html) */
+    if (new URLSearchParams(location.search).get("theme") === "dark") document.documentElement.setAttribute("data-theme", "dark");
     var phone = window.matchMedia("(max-width: 960px)");
     var tabs = function () { return !phone.matches && variant !== "b"; };
 
@@ -61,39 +63,92 @@
     (phone.addEventListener ? phone.addEventListener("change", reset) : phone.addListener(reset));
 
     document.addEventListener("click", function (e) {
-      if (!phone.matches && trigger.getAttribute("aria-expanded") === "true" && !e.target.closest(".mm-item")) setOpen(false);
+      if (!phone.matches && trigger.getAttribute("aria-expanded") === "true" && !e.target.closest(".mm-item, .mm-search-item")) setOpen(false);
     });
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && trigger.getAttribute("aria-expanded") === "true") { setOpen(false); trigger.focus(); }
     });
 
-    /* search across all services (variant C) */
-    var input = panel.querySelector("[data-mm-search]");
-    var results = panel.querySelector("[data-mm-results]");
+    /* search across all services. Two boxes share one index: the one at the top of the dropdown / phone menu,
+       and on desktop a header bar that takes the place of the nav links (search button or "/") */
     var indexEl = panel.querySelector("[data-mm-index]");
-    if (input && results && indexEl) {
+    if (indexEl) {
       var index = JSON.parse(indexEl.textContent);
-      input.addEventListener("input", function () {
-        var q = input.value.trim().toLowerCase();
-        results.textContent = "";
-        if (!q) { results.hidden = true; return; }
-        var hits = index.filter(function (r) { return (r[0] + " " + r[2]).toLowerCase().indexOf(q) > -1; }).slice(0, 8);
-        if (!hits.length) {
-          var li = document.createElement("li");
-          li.className = "mm-noresult";
-          li.textContent = "No service matches. Try another word, or ask us on WhatsApp.";
-          results.appendChild(li);
-        }
-        hits.forEach(function (r) {
-          var li = document.createElement("li");
-          var a = document.createElement("a");
-          a.href = r[1];
-          var s = document.createElement("strong"); s.textContent = r[0];
-          var em = document.createElement("em"); em.textContent = r[2];
-          a.appendChild(s); a.appendChild(em); li.appendChild(a); results.appendChild(li);
+      /* index links are relative to /services/; the "All services" link says where that is from this page */
+      var foot = panel.querySelector(".mm-foot a");
+      var base = foot ? foot.getAttribute("href").replace(/index\.html$/, "") : "";
+      var bind = function (input, results) {
+        var render = function () {
+          var words = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+          results.textContent = "";
+          if (!words.length) { results.hidden = true; return; }
+          var hits = index.filter(function (r) {
+            var text = (r[0] + " " + r[2] + " " + r[3] + " " + (r[4] || "")).toLowerCase();
+            return words.every(function (w) { return text.indexOf(w) > -1; });
+          }).sort(function (x, y) {
+            return (x[0].toLowerCase().indexOf(words[0]) === 0 ? 0 : 1) - (y[0].toLowerCase().indexOf(words[0]) === 0 ? 0 : 1);
+          }).slice(0, 8);
+          if (!hits.length) {
+            var li = document.createElement("li");
+            li.className = "mm-noresult";
+            li.textContent = "No service matches. Try another word, or ask us on WhatsApp.";
+            results.appendChild(li);
+          }
+          hits.forEach(function (r) {
+            var li = document.createElement("li");
+            var a = document.createElement("a");
+            a.href = base + r[1];
+            var st = document.createElement("strong"); st.textContent = r[0];
+            var em = document.createElement("em"); em.textContent = r[3] ? r[2] + " · " + r[3] : r[2];
+            a.appendChild(st); a.appendChild(em); li.appendChild(a); results.appendChild(li);
+          });
+          results.hidden = false;
+        };
+        input.addEventListener("input", render);
+        input.addEventListener("keydown", function (e) {
+          var links = Array.prototype.slice.call(results.querySelectorAll("a"));
+          if (e.key === "Enter" && links[0]) { e.preventDefault(); location.href = links[0].href; }
+          if (e.key === "ArrowDown" && links[0]) { e.preventDefault(); links[0].focus(); }
         });
-        results.hidden = false;
+        results.addEventListener("keydown", function (e) {
+          var links = Array.prototype.slice.call(results.querySelectorAll("a"));
+          var i = links.indexOf(document.activeElement);
+          if (e.key === "ArrowDown" && i < links.length - 1) { e.preventDefault(); links[i + 1].focus(); }
+          if (e.key === "ArrowUp") { e.preventDefault(); (i > 0 ? links[i - 1] : input).focus(); }
+        });
+      };
+      document.querySelectorAll(".mm-header .mm-search").forEach(function (box) {
+        var input = box.querySelector("[data-mm-search]"), results = box.querySelector("[data-mm-results]");
+        if (input && results) bind(input, results);
       });
+
+      var bar = document.querySelector("[data-mm-hsearch]");
+      var sbtn = document.querySelector(".mm-search-btn");
+      var header = document.querySelector(".mm-header");
+      if (bar && sbtn && header) {
+        var barInput = bar.querySelector("[data-mm-search]");
+        var barResults = bar.querySelector("[data-mm-results]");
+        var setSearch = function (on) {
+          if (on) setOpen(false);
+          bar.hidden = !on;
+          header.classList.toggle("is-searching", on);
+          sbtn.setAttribute("aria-expanded", String(on));
+          if (on) setTimeout(function () { barInput.focus(); }, 30);
+          else { barInput.value = ""; barResults.hidden = true; barResults.textContent = ""; }
+        };
+        sbtn.addEventListener("click", function () { setSearch(true); });
+        bar.querySelector(".mm-hsearch-close").addEventListener("click", function () { setSearch(false); sbtn.focus(); });
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && !bar.hidden) { setSearch(false); sbtn.focus(); }
+          if (e.key === "/" && !phone.matches && bar.hidden && !/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) && !e.target.isContentEditable) {
+            e.preventDefault(); setSearch(true);
+          }
+        });
+        document.addEventListener("click", function (e) {
+          if (!bar.hidden && !e.target.closest("[data-mm-hsearch], .mm-search-btn")) setSearch(false);
+        });
+        (phone.addEventListener ? phone.addEventListener("change", function () { setSearch(false); }) : null);
+      }
     }
   }
 

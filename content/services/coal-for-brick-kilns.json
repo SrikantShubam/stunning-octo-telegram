@@ -1,0 +1,801 @@
+{
+  "service": "Coal for brick kilns",
+  "seo": {
+    "title": "Coal for Brick Kilns: Supplier in Ranchi, India | MMDAI",
+    "description": "Coal for brick kiln owners, with per-tonne quotes, GCV and size checked, GST and e-way bill covered. India-wide supply, coal desk in Ranchi, Jharkhand.",
+    "noindex": true
+  },
+  "cta": "Request a quote",
+  "hero": {
+    "title": "Coal for brick kilns",
+    "title_muted": "quoted per tonne, delivered to your kiln.",
+    "promise": "Looking for a coal for brick kiln supplier? Tell us your kiln type, monthly burn and delivery place. We arrange coal of the size and heat value your kiln needs, plan lots around the firing season, and quote one delivered price per tonne with GST shown separately. Supply depends on [grades MMDAI can source for kilns].",
+    "facts": [
+      [
+        "Our price",
+        "On quote <small>per tonne</small>"
+      ],
+      [
+        "Minimum order",
+        "[Minimum truck lot]"
+      ],
+      [
+        "Time to quote",
+        "1 working day"
+      ],
+      [
+        "You will need",
+        "GSTIN, PAN, kiln address, size and GCV need"
+      ]
+    ],
+    "urgency": "GST on coal is <strong>18%</strong> with no compensation cess. Each lot moves with an <strong>e-way bill</strong>. Every quote shows tax and freight separately."
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Which coal order fits your kiln?",
+    "intro": "Three quick questions. See whether a season order or a regular monthly order suits your kiln.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "kiln",
+        "legend": "1. What kind of kiln do you run?",
+        "options": [
+          [
+            "zigzag",
+            "Zigzag kiln"
+          ],
+          [
+            "fixed",
+            "Fixed chimney or other kiln"
+          ],
+          [
+            "unsure",
+            "Not sure"
+          ]
+        ],
+        "summary_prefix": "kiln"
+      },
+      {
+        "name": "season",
+        "legend": "2. When do you fire?",
+        "options": [
+          [
+            "season",
+            "Mainly in the dry season"
+          ],
+          [
+            "year",
+            "All year round"
+          ]
+        ],
+        "summary_prefix": "firing"
+      },
+      {
+        "name": "spec",
+        "legend": "3. Do you know your coal size and GCV?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "Not yet"
+          ]
+        ],
+        "summary_prefix": "specification"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "season": [
+            "season"
+          ],
+          "spec": [
+            "yes"
+          ]
+        },
+        "result": "yes",
+        "verdict": "A season order fits.",
+        "text": "Send your size, GCV and the quantity you plan to burn. We quote a per-tonne price and plan lots before the firing season starts, when demand rises."
+      },
+      {
+        "when": {
+          "season": [
+            "season"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "A season order, once we set the size and GCV.",
+        "text": "Tell us how many bricks you fire and what coal you burn now. We suggest a size range and GCV, and a lab test of your current coal helps."
+      },
+      {
+        "when": {
+          "season": [
+            "year"
+          ],
+          "spec": [
+            "yes"
+          ]
+        },
+        "result": "yes",
+        "verdict": "A monthly order fits.",
+        "text": "With steady firing and a known specification, a monthly order gives regular lots and a price reviewed each month."
+      },
+      {
+        "when": {
+          "kiln": [
+            "unsure"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Tell us how the kiln is built.",
+        "text": "Zigzag and fixed kilns burn coal differently. Send a photo or the kiln details, and we suggest a size and grade range."
+      },
+      {
+        "when": {},
+        "result": "maybe",
+        "verdict": "Start with a trial lot.",
+        "text": "Try one or two truckloads while we agree your specification. Once the coal fires well, move to a regular order."
+      }
+    ],
+    "yes_button": "Request a quote",
+    "other_button": "Talk to the coal desk",
+    "wait": "Answer all three to see which order fits your kiln.",
+    "note": "General guidance, not a commitment to supply. Prices, grades and availability are confirmed on the quote."
+  },
+  "video": {
+    "key": "kiln-explained",
+    "title": "How a coal order for a brick kiln works",
+    "hook": "Full explainer",
+    "length": "10:20",
+    "image": "divisions/coal-trading.webp",
+    "heading": "Watch how a kiln order runs,",
+    "heading_muted": "from size and GCV to weighbridge slip.",
+    "cta_lead": "Ready to ask for a price?",
+    "chapters": [
+      [
+        "0:00",
+        "What a kiln coal quote contains"
+      ],
+      [
+        "1:30",
+        "Size and GCV for a zigzag kiln"
+      ],
+      [
+        "3:30",
+        "Season order or monthly order"
+      ],
+      [
+        "5:30",
+        "Checking a lot before it is loaded"
+      ],
+      [
+        "7:15",
+        "E-way bill and weighbridge slip"
+      ],
+      [
+        "9:00",
+        "Invoice, GST and payment"
+      ]
+    ],
+    "ladder_text": "Every step of a kiln coal order, from specification to payment.",
+    "kicker": "MMDAI coal trading desk · Explainer"
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "What a kiln owner provides",
+    "group_label": "Kiln type",
+    "groups": [
+      {
+        "key": "zigzag",
+        "label": "Zigzag kiln",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Kiln and delivery address, and the nearest railway station",
+          "Monthly or season coal consumption in tonnes",
+          "Required GCV, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road or ex-mine pickup",
+          "Kiln size and bricks fired per month",
+          "Pollution board consent for the kiln, if applicable",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      },
+      {
+        "key": "fixed",
+        "label": "Fixed chimney or other kiln",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Kiln and delivery address, and the nearest railway station",
+          "Monthly or season coal consumption in tonnes",
+          "Required GCV, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road or ex-mine pickup",
+          "Kiln type and the coal you burn now",
+          "Pollution board consent for the kiln, if applicable",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      },
+      {
+        "key": "other",
+        "label": "Other brick or tile unit",
+        "items": [
+          "GSTIN and PAN of the buying entity",
+          "Kiln and delivery address, and the nearest railway station",
+          "Monthly or season coal consumption in tonnes",
+          "Required GCV, moisture and size (a lab report of your current coal helps)",
+          "Delivery mode: road or ex-mine pickup",
+          "What the coal fires: bricks, tiles or other",
+          "Pollution board consent for the kiln, if applicable",
+          "Prescribed end-use declaration, if you want TCS not collected"
+        ]
+      }
+    ],
+    "foot": "A lab report of the coal you burn today is the best specification. Photos or scans on WhatsApp are enough."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps from enquiry to your kiln yard.",
+    "items": [
+      [
+        "Share your need",
+        "Send the kiln type, size and GCV need, quantity and delivery place."
+      ],
+      [
+        "We quote",
+        "You get a per-tonne price with GST, freight and how long the price holds."
+      ],
+      [
+        "Agree the specification",
+        "GCV, moisture and size limits are written into the order, with how the coal will be tested."
+      ],
+      [
+        "We arrange and dispatch",
+        "Coal is lined up, checked, loaded and moved with an e-way bill and weighbridge slips."
+      ],
+      [
+        "Delivery and billing",
+        "You receive the coal, check it against the specification, and pay as agreed."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "One desk for the coal, the checks and the truck.",
+    "heading_muted": "You deal with one person.",
+    "rows": [
+      [
+        "Specification help",
+        "We turn what your kiln burns into a written size, GCV and moisture limit a supplier can meet."
+      ],
+      [
+        "Sourcing from [Sourcing regions]",
+        "We arrange coal of the agreed grade from suppliers we have checked [Supplier checking process] in [Sourcing regions] and keep you informed on availability. Each lot comes with [Origin documents per lot: for example the mine or siding challan and delivery order]."
+      ],
+      [
+        "Quality checks",
+        "Sampling and testing are agreed up front, so that a disagreement is settled by a test and not by argument."
+      ],
+      [
+        "Dispatch and paperwork",
+        "Loading, e-way bills, weighbridge slips and tax invoices are handled by the desk."
+      ]
+    ],
+    "not_included": [
+      "Unloading, stacking and yard handling at your kiln",
+      "Kiln licences and pollution board consents",
+      "Coal bought in your own name at CIL or SCCL e-auctions (we can guide you, but registration is yours)"
+    ],
+    "figures": [
+      [
+        "18%",
+        "GST on coal since 22 September 2025"
+      ],
+      [
+        "₹0",
+        "compensation cess now, after it was removed"
+      ],
+      [
+        "₹50,000",
+        "consignment value above which an e-way bill is generally needed"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a supply mode.",
+    "heading_muted": "Every price is quoted per tonne.",
+    "items": [
+      {
+        "name": "Trial lot",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "One or two truckloads",
+          "Price valid for a stated period",
+          "Size and GCV agreed on the quote"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Monthly order",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "Fixed monthly quantity",
+          "Price reviewed each month",
+          "Quality checks on every lot"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Season order",
+        "price": "On quote",
+        "suffix": "",
+        "items": [
+          "Quantity planned for the firing season",
+          "Lots timed before peak demand",
+          "Price terms agreed up front"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "kiln-60",
+      "title": "Coal for a kiln in 60 seconds",
+      "hook": "Size, heat and moisture",
+      "length": "0:58",
+      "image": "divisions/coal-trading.webp"
+    },
+    {
+      "key": "gcv",
+      "title": "Reading GCV for a kiln",
+      "hook": "What the number tells you",
+      "length": "0:50",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "size",
+      "title": "Coal size for zigzag kilns",
+      "hook": "Why fines and lumps both cost",
+      "length": "0:55",
+      "image": "divisions/coal-trading.webp"
+    },
+    {
+      "key": "season",
+      "title": "Buying before the season",
+      "hook": "Why timing matters",
+      "length": "0:45",
+      "image": "hero-image.webp"
+    },
+    {
+      "key": "tax",
+      "title": "Coal tax in 2026",
+      "hook": "18% GST and no cess",
+      "length": "0:40",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "moisture",
+      "title": "Why wet coal costs you",
+      "hook": "Moisture and weighbridge slips",
+      "length": "1:00",
+      "image": "divisions/taxation.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Zigzag kiln coal: size, GCV and what to ask for",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Season order or monthly order for a brick kiln",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Slack, steam or sized coal: what a kiln can burn",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "What changed in coal GST in September 2025",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "E-way bill for coal: a short guide",
+      "read_time": "4 min read",
+      "href": "#"
+    },
+    {
+      "title": "How to check a coal truck at your kiln gate",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on kiln coal, tax and delivery checks, and the complete guide.",
+  "guide": {
+    "title": "Everything about buying coal for a brick kiln",
+    "intro": "What a kiln needs, how seasonal demand affects supply, how coal is taxed, and what you provide. Tap a question to open it.",
+    "search_placeholder": "Search the guide, e.g. zigzag",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Kiln coal basics"
+      },
+      {
+        "key": "spec",
+        "label": "GCV and size"
+      },
+      {
+        "key": "buy",
+        "label": "Seasons and supply"
+      },
+      {
+        "key": "tax",
+        "label": "Tax and e-way bill"
+      },
+      {
+        "key": "order",
+        "label": "Ordering from us"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "coal-for-brick-kiln",
+        "label": "Coal for a brick kiln",
+        "question": "What coal do brick kilns burn?",
+        "topic": "basics",
+        "body": "<p>Brick kilns burn non-coking (thermal) coal, often a lower grade or slack coal, because the kiln needs steady heat at a low cost per unit of heat. Some kilns blend coal with other fuels. What your kiln can burn depends on its design and your local pollution board rules.</p><p>Tell us what you burn now and how the bricks come out. We suggest a grade and size range from there.</p>",
+        "watch": "kiln-explained"
+      },
+      {
+        "id": "zigzag-needs",
+        "label": "What a zigzag kiln needs",
+        "question": "What does a zigzag kiln need from its coal?",
+        "topic": "basics",
+        "body": "<p>A zigzag kiln moves hot air through the brick stack in a zigzag path, so it fires more evenly and uses less coal than an old fixed-chimney kiln. It is the cleaner technology that pollution regulators ask brick makers to use. Check your state pollution control board for the current rule that applies to you.</p><p>For the coal, a zigzag kiln wants an even size and steady heat. Too many fines choke the air path, and large lumps burn slowly and unevenly. Your kiln builder's guidance on size comes first, and we match the coal to it. [Size range for your kiln: confirm with your kiln builder]</p>",
+        "watch": "size"
+      },
+      {
+        "id": "gcv-for-kilns",
+        "label": "GCV for kilns",
+        "question": "What GCV should kiln coal have?",
+        "topic": "spec",
+        "body": "<p>GCV (gross calorific value, in kcal/kg) tells you how much heat a kilogram of coal gives. A higher GCV costs more per tonne but needs fewer tonnes. Compare offers per unit of heat, not per tonne alone.</p><p>Write a minimum GCV for your kiln as a tested number, not only a grade. Coal grades are bands, and a lot can test lower than the label. [GCV range for your kiln: confirm from your current coal's lab report]</p><p>Our <a href=\"coal-sourcing-and-quality-testing.html\">coal sourcing and testing page</a> has the grade table.</p>",
+        "watch": "gcv"
+      },
+      {
+        "id": "size-range",
+        "label": "Size range",
+        "question": "What size range should kiln coal be?",
+        "topic": "spec",
+        "body": "<p>A coal size is a range, such as 0 to 50 mm, with a limit for fines and oversize. Brick kilns often feed coal by hand or through fixed feed points, so an even size helps control the fire.</p><p>Write the range your kiln feed needs, and the share of fines you accept. [Size range and fines limit: from your kiln builder]</p>",
+        "watch": "size"
+      },
+      {
+        "id": "moisture-ash",
+        "label": "Moisture and ash",
+        "question": "How much do moisture and ash matter for bricks?",
+        "topic": "spec",
+        "body": "<p>Moisture is water you pay for by weight and cannot burn. Ash is what is left after burning, and it adds to your kiln waste. Wet coal also gives less heat per tonne, and monsoon coal is often wetter.</p><p>Ask which basis a test report uses (as received or air-dried), and set a maximum moisture on the order. A weighbridge slip at your gate settles weight disputes.</p>",
+        "watch": "moisture"
+      },
+      {
+        "id": "seasonal-demand",
+        "label": "Seasonal demand",
+        "question": "Why does coal get harder to buy before the firing season?",
+        "topic": "buy",
+        "body": "<p>Brick firing in most of India runs in the dry months, roughly from after the monsoon until the rains return. Many kilns buy at the same time, so lots, trucks and prices tighten. The exact months depend on your state and weather.</p><p>Planning a season order early helps you lock quantity and delivery dates. We state in the quote what we can supply and when. [Lead time before the season]</p>",
+        "watch": "season"
+      },
+      {
+        "id": "supply-modes-kiln",
+        "label": "Trial, monthly or season order",
+        "question": "How should I order coal for my kiln?",
+        "topic": "buy",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Order</th><th scope=\"col\">Best when</th><th scope=\"col\">Trade-off</th></tr></thead><tbody><tr><td>Trial lot</td><td>A new kiln or a new coal</td><td>Price follows the market on the day</td></tr><tr><td>Monthly order</td><td>Steady firing, known specification</td><td>Quantity is committed, price reviewed monthly</td></tr><tr><td>Season order</td><td>You fire for a fixed season</td><td>Larger commitment, planned lots</td></tr></tbody></table></div><p>Many kiln owners start with a trial lot to check the coal in the fire, then move to a monthly or season order.</p>",
+        "watch": "kiln-explained"
+      },
+      {
+        "id": "how-sold",
+        "label": "How coal is sold in India",
+        "question": "How is coal sold in India?",
+        "topic": "buy",
+        "body": "<p>Coal in India is sold through fuel supply agreements and linkages, CIL and SCCL e-auctions, linkage auctions for non-regulated sectors, private and captive mines, and imports. The CoalSETU window, approved by the Cabinet on 12 December 2025, opens linkage auctions to any domestic buyer for own use, washing or export. Traders are excluded and resale is not allowed. Rules change often, so check current Ministry of Coal and CIL notices.</p><p>A plant with no linkage usually buys through e-auctions or from a supplier. We source from [Sourcing regions] and name the supplier for your lot. We do not own mines, depots or trucks.</p>",
+        "watch": null
+      },
+      {
+        "id": "gst-on-coal",
+        "label": "GST on coal",
+        "question": "What is the GST rate on coal for a brick kiln?",
+        "topic": "tax",
+        "body": "<p>Coal (HSN 2701) was taxed at 5% GST plus a compensation cess of ₹400 a tonne. GST on coal became <strong>18%</strong> with no cess from <strong>22 September 2025</strong>. Any old quote that mentions the cess is out of date.</p><p>If your brick business is a regular GST-registered taxpayer, you can claim the 18% as input tax credit on a valid tax invoice. Whether you can claim depends on your registration and scheme, so confirm with your tax adviser. Sales to another state carry IGST instead of CGST and SGST.</p>",
+        "watch": "tax"
+      },
+      {
+        "id": "eway-bill-coal",
+        "label": "E-way bill for coal",
+        "question": "Do I need an e-way bill for a coal truck?",
+        "topic": "tax",
+        "body": "<p>An e-way bill is generally needed when goods worth more than ₹50,000 move by road. A truck of coal is almost always above that. The supplier or the person moving the goods generates it, and the driver carries it with the tax invoice.</p><p>Rules for movement inside a state can differ. We prepare e-way bills for the lots we supply. [Confirm state rules for your delivery state]</p>",
+        "watch": null
+      },
+      {
+        "id": "tcs-coal",
+        "label": "TCS on coal",
+        "question": "Is tax collected at source on coal sales?",
+        "topic": "tax",
+        "body": "<p>Section 394 of the Income-tax Act, 2025 requires the seller to collect tax at source (TCS) on the sale of coal, lignite and iron ore: <strong>2%</strong> from 1 April 2026 (earlier 1%). It is shown on the invoice, and the buyer can claim it as a credit against income tax.</p><p>No TCS is collected when a buyer who uses the coal for manufacturing, processing or generating power, and not for trading, gives the prescribed end-use declaration. [Declaration form and conditions: confirm against the current Income-tax Rules]</p>",
+        "watch": null
+      },
+      {
+        "id": "price-factors",
+        "label": "What sets the price",
+        "question": "What decides the price of a tonne of kiln coal?",
+        "topic": "tax",
+        "body": "<ul class=\"g-list\"><li><strong>Grade and GCV:</strong> more heat costs more per tonne</li><li><strong>Size:</strong> sized coal costs more than slack or run-of-mine</li><li><strong>Source:</strong> mine or siding, and whether the coal is washed</li><li><strong>Transport:</strong> distance, mode, and whether the price is at the mine or delivered</li><li><strong>Taxes:</strong> 18% GST, plus TCS where applicable</li><li><strong>Season:</strong> demand rises before the firing season</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "buyer-docs",
+        "label": "What a kiln owner provides",
+        "question": "What do I need to provide to buy coal?",
+        "topic": "order",
+        "body": "<ul class=\"g-list\"><li>GSTIN and PAN of the buying entity</li><li>Kiln address and nearest railway station</li><li>Monthly or season consumption and delivery mode</li><li>Size and GCV need, or a lab report of your current coal</li><li>Pollution board consent for the kiln, if applicable</li><li>Declaration of end use for TCS, where applicable</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "quality-checks",
+        "label": "Quality and disputes",
+        "question": "What if the coal does not match the specification?",
+        "topic": "order",
+        "body": "<p>Agree the test before the order. Usual practice is a sample drawn at loading or unloading, divided in three: one for each party and one sealed for an independent lab. The lab's report decides.</p><p>If the report shows the coal outside the limits, the order states the remedy: a price discount, rejection or replacement. Weighbridge slips from both ends settle weight disputes.</p><p class=\"inline-cta\">Want this written into your order? <a href=\"#enquire\">Request a quote</a>, it is free.</p><p>Remedy terms for the order: [Claim window: claims within __ days of delivery]. [Lab appointment policy]. [Who pays the lab]. [Weight paid for: loading or gate weighbridge].</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Checklist before you ask for a quote",
+        "question": "What should I have ready before I ask for a quote?",
+        "topic": "order",
+        "body": "<ul class=\"g-list\"><li>Kiln type, address and delivery mode</li><li>Monthly or season quantity in tonnes</li><li>Required GCV, moisture and size</li><li>GSTIN and PAN</li><li>Payment terms you can accept</li><li>How soon you need the first lot</li></ul>",
+        "watch": null
+      }
+    ],
+    "reviewed": "Reviewed by [Coal trading lead name, role] · Updated 13 Dec 2026"
+  },
+  "faqs": [
+    [
+      "Do you supply coal for brick kilns?",
+      "Yes, [grades MMDAI can source for kilns]. Send your kiln type, size and GCV need, and monthly quantity, and we say what we can supply."
+    ],
+    [
+      "Do you own coal mines, depots or trucks?",
+      "We do not own mines, depots or trucks. We source from [named suppliers] and coordinate transporters. The quote names the supplier and transport arrangement for your lot."
+    ],
+    [
+      "What is the minimum order for a kiln?",
+      "[Minimum order]. For a single truck lot the minimum is [Minimum truck lot]. Tell us your quantity and we say whether we can serve it."
+    ],
+    [
+      "What coal size and GCV does a zigzag kiln need?",
+      "It depends on your kiln design, and your kiln builder's guidance comes first. [Size range and GCV for zigzag kilns]. A lab report of your current coal also helps."
+    ],
+    [
+      "How fast do I get a quote?",
+      "Usually within 1 working day [Sample] if you send size, GCV need, quantity and delivery place."
+    ],
+    [
+      "Is the price per tonne inclusive of GST?",
+      "The quote shows the price, 18% GST, freight and any TCS separately, so you can compare it clearly."
+    ],
+    [
+      "Do I need an e-way bill for coal?",
+      "Generally yes, when the consignment is worth more than ₹50,000. We prepare the e-way bill for lots we supply."
+    ],
+    [
+      "Can I claim GST input credit on coal?",
+      "If you are a regular GST-registered taxpayer and the coal is used for taxable business, yes. You need a tax invoice with our GSTIN and the correct HSN code."
+    ],
+    [
+      "Can you deliver to my kiln in Ranchi or Jharkhand?",
+      "Yes, [delivery areas] by road. We quote freight with the coal."
+    ],
+    [
+      "Do you supply brick kilns outside Jharkhand?",
+      "[Supply outside Jharkhand: states and modes covered]. Sales to another state carry IGST, and the movement needs an interstate e-way bill. Tell us your state and kiln, and we quote the route."
+    ],
+    [
+      "Can I order before the firing season?",
+      "Yes. A season order lets us plan lots and delivery dates ahead of peak demand. Terms are on the quote."
+    ],
+    [
+      "Can I pay on credit?",
+      "Credit is considered for regular buyers after a trial. Terms are written on the quote."
+    ]
+  ],
+  "enquire": {
+    "title": "Request a kiln coal quote.",
+    "text": "Tell us your kiln type, coal size and monthly quantity. Our coal trading desk calls you back within one working day."
+  },
+  "form": {
+    "title": "Request a kiln coal quote",
+    "sub": "Your name and number. Our coal trading desk calls you within one working day.",
+    "business_types": [
+      [
+        "zigzag",
+        "Zigzag kiln"
+      ],
+      [
+        "fixed",
+        "Fixed chimney or other kiln"
+      ],
+      [
+        "other",
+        "Other brick or tile unit"
+      ],
+      [
+        "not-sure",
+        "Not sure"
+      ]
+    ],
+    "service_options": [
+      "Trial lot",
+      "Monthly order",
+      "Season order",
+      "Not sure yet"
+    ],
+    "promises": [
+      "No obligation to buy",
+      "Quote shows price, taxes and delivery terms",
+      "Specification agreed in writing"
+    ],
+    "privacy": "[Your document policy: who sees your GSTIN, PAN and plant details, and when they are deleted]",
+    "privacy_sample": true,
+    "submit": "Send, and get my quote"
+  },
+  "chat": {
+    "button": "Ask about kiln coal",
+    "sub": "Answers about coal for brick kilns. A person takes over when needed.",
+    "faq_questions": [
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "slug": "coal-for-brick-kilns",
+  "category": {
+    "name": "Coal Trading",
+    "href": "../index.html#division-coal",
+    "url": "https://mmdai.in/coal-trading/"
+  },
+  "sample_note": "",
+  "team": "our coal trading desk",
+  "price": {
+    "fee": "On quote",
+    "suffix": "",
+    "summary": "Priced per tonne · Quote in 1 working day [Sample]"
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "Kiln coal orders arranged"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Coal trading lead name]",
+        "reviews every quote, [role and qualification]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "related_services": [
+    {
+      "title": "Industrial coal supply",
+      "text": "Spot and contract supply per tonne",
+      "href": "industrial-coal-supply.html"
+    },
+    {
+      "title": "Thermal coal supply",
+      "text": "Non-coking coal for kilns, boilers and power",
+      "href": "thermal-coal-supply.html"
+    },
+    {
+      "title": "Bulk coal supply",
+      "text": "Volume supply for continuous operations",
+      "href": "bulk-coal-supply.html"
+    },
+    {
+      "title": "Coal sourcing by grade and specification",
+      "text": "Sourcing tuned to your GCV, ash and moisture limits",
+      "href": "coal-sourcing-and-quality-testing.html"
+    },
+    {
+      "title": "Coal logistics coordination",
+      "text": "Movement, tracking and documentation",
+      "href": "coal-logistics-and-dispatch.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Claim input tax credit on coal purchases",
+      "href": "gst-return-filing.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Coal grades and GCV bands explained",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Proximate analysis: ash, moisture, volatile matter",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "GST and TCS on coal in 2026",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "How to check a coal consignment on delivery",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Zigzag kiln coal: size and GCV",
+      "meta": "6 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Coal for brick kiln supplier",
+      "href": "#"
+    },
+    {
+      "title": "Coal for brick kiln in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Zigzag kiln coal",
+      "href": "#"
+    },
+    {
+      "title": "Brick kiln coal price per tonne",
+      "href": "#"
+    },
+    {
+      "title": "Coal supplier in Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "Slack coal for brick kiln",
+      "href": "#"
+    },
+    {
+      "title": "GST on coal 2026",
+      "href": "#"
+    },
+    {
+      "title": "E-way bill for coal",
+      "href": "#"
+    },
+    {
+      "title": "Steam coal for brick kiln",
+      "href": "#"
+    },
+    {
+      "title": "How to buy coal for a brick kiln",
+      "href": "#"
+    }
+  ]
+}

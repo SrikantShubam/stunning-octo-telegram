@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loading screen variants | MMDAI review</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../css/styles.css?v=22">
+  <link rel="stylesheet" href="../css/loader.css?v=3">
+  <style>
+    body { background: #fff; }
+    .rv { max-width: 1400px; margin: 0 auto; padding: 40px 24px 80px; }
+    .rv h1 { margin: 0 0 8px; font-size: 34px; font-weight: 500; letter-spacing: -.02em; }
+    .rv > p { margin: 0 0 32px; color: #5c5c5c; }
+    .rv-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+    .rv-item h2 { display: flex; justify-content: space-between; align-items: center; margin: 14px 0 4px; font-size: 20px; font-weight: 500; }
+    .rv-item p { margin: 0; color: #5c5c5c; font-size: 15px; line-height: 1.5; }
+    .rv-item button { padding: 6px 14px; border: 1px solid #d9d9d9; border-radius: 999px; background: none; font: inherit; font-size: 14px; cursor: pointer; }
+    @media (max-width: 1000px) { .rv-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main class="rv">
+    <h1>Loading screen: three options</h1>
+    <p>Each plays on a loop. On the real site it shows only until the page has loaded, then reveals the page.</p>
+    <div class="rv-grid">
+      <section class="rv-item">
+        <div class="ld-stage" data-stage>
+          <div class="ld-page"><i></i><i></i><i></i><i></i></div>
+          <template>
+            <div class="ld ld-a" role="status" aria-label="Loading MMDAI">
+              <div class="ld-a-core"><svg viewBox="0 0 132 132" aria-hidden="true"><circle class="ld-track" cx="66" cy="66" r="62"/><circle class="ld-ring" cx="66" cy="66" r="62"/></svg><img class="ld-mark" src="../assets/img/mmdai-footer-mark.png" alt="" width="56" height="46"></div>
+              <div class="ld-a-word"><img src="../assets/img/mmdai-footer-wordmark.png" alt="MMDAI" width="116" height="25"></div>
+            </div>
+          </template>
+        </div>
+        <h2>A. Mark and ring <button type="button" data-replay>Replay</button></h2>
+        <p>The MMDAI mark appears inside a green ring that fills as the page loads, then the screen lifts away like a curtain. Quiet and quick.</p>
+      </section>
+      <section class="rv-item">
+        <div class="ld-stage" data-stage>
+          <div class="ld-page"><i></i><i></i><i></i><i></i></div>
+          <template>
+            <div class="ld ld-b" role="status" aria-label="Loading MMDAI">
+              <div class="ld-b-in">
+                <div class="ld-b-word" aria-hidden="true"><span>M</span><span>M</span><span>D</span><span>A</span><span>I</span></div>
+                <div class="ld-b-line"><i></i></div>
+                <p class="ld-b-tag">Ranchi · Serving all of India</p>
+              </div>
+            </div>
+          </template>
+        </div>
+        <h2>B. Wordmark and split <button type="button" data-replay>Replay</button></h2>
+        <p>The letters of MMDAI rise one by one, a green line fills underneath, then the screen splits open top and bottom to show the page.</p>
+      </section>
+      <section class="rv-item">
+        <div class="ld-stage" data-stage>
+          <div class="ld-page"><i></i><i></i><i></i><i></i></div>
+          <template>
+            <div class="ld ld-c" role="status" aria-label="Loading MMDAI">
+              <div class="ld-c-top"><div class="ld-c-logo"><span class="ld-c-ring"><svg viewBox="0 0 64 64" aria-hidden="true"><circle class="ld-track" cx="32" cy="32" r="30"/><circle class="ld-ring" cx="32" cy="32" r="30"/></svg><img src="../assets/img/mmdai-footer-mark.png" alt="" width="30" height="25"></span><img class="ld-c-word" src="../assets/img/mmdai-footer-wordmark.png" alt="MMDAI" width="122" height="26"></div></div>
+              <div class="ld-c-bot">
+                <div class="ld-c-mid"><p>One team for</p><div class="ld-c-divs"><ul><li>Taxation</li><li>Business consulting</li><li>Software and web</li><li>Coal trading</li><li>Investing</li><li>Broking</li></ul></div></div>
+                <span class="ld-c-num" data-count>0</span>
+              </div>
+            </div>
+          </template>
+        </div>
+        <h2>C. Counter and divisions <button type="button" data-replay>Replay</button></h2>
+        <p>The ring around the logo and the counter fill to 100% while the six divisions tick past, then the screen fades out. Tells people what MMDAI does before they see a page.</p>
+      </section>
+    </div>
+  </main>
+  <script src="../js/loader.js?v=1"></script>
+  <script>
+    document.querySelectorAll('[data-stage]').forEach(function (s) {
+      var timer;
+      function play() {
+        var old = s.querySelector('.ld'); if (old) old.remove();
+        var el = s.querySelector('template').content.firstElementChild.cloneNode(true);
+        s.appendChild(el); MMDAILoader.run(el);
+        clearTimeout(timer); timer = setTimeout(play, 4600);
+      }
+      s.closest('.rv-item').querySelector('[data-replay]').addEventListener('click', play);
+      play();
+    });
+  </script>
+</body>
+</html>

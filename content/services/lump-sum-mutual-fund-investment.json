@@ -1,0 +1,794 @@
+{
+  "slug": "lump-sum-mutual-fund-investment",
+  "service": "Lump sum mutual fund investment",
+  "category": {
+    "name": "Financial Services",
+    "href": "../index.html#division-financial",
+    "url": "https://mmdai.in/financial-services/"
+  },
+  "seo": {
+    "title": "Lump Sum Mutual Fund Investment in Ranchi | MMDAI",
+    "description": "Lump sum mutual fund investment explained and set up: KYC, folio, payment and nominee by our Ranchi team, across India. Subject to market risks.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Book a call",
+  "team": "our financial services team",
+  "price": {
+    "fee": "No separate fee",
+    "suffix": "",
+    "summary": "Our commission is built into regular-plan costs, which you pay. Shown in writing."
+  },
+  "hero": {
+    "title": "Lump sum mutual fund investment",
+    "title_muted": "in Ranchi, set up properly.",
+    "promise": "We explain how a one-time investment works, complete your KYC and set up the folio, payment and nominee. You choose the scheme and the amount. We do not promise returns.",
+    "facts": [
+      [
+        "Our fee",
+        "No separate fee <small>commission shown in writing</small>"
+      ],
+      [
+        "Set-up time",
+        "[__] working days"
+      ],
+      [
+        "Minimum amount",
+        "Varies by scheme; the scheme document states it"
+      ],
+      [
+        "You will need",
+        "PAN, Aadhaar, bank proof, nominee details"
+      ]
+    ],
+    "urgency": "Mutual fund investments are subject to market risks, read all scheme related documents carefully. A lump sum is fully exposed to the market from the day it is invested. It does not guarantee a return."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "SIPs set up"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Lead name]",
+        "reviews every client file, [qualification], [AMFI ARN-000000]"
+      ]
+    ],
+    "note": "Replace with your real figures and registrations.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Is a lump sum the right shape for your money?",
+    "intro": "Three quick questions about the money and your plans for it. This tells you what to think about first. It is not advice on what to buy.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "source",
+        "legend": "1. Where is the money from?",
+        "options": [
+          [
+            "salary",
+            "Bonus, savings or maturity"
+          ],
+          [
+            "sale",
+            "Sale of property, business or shares"
+          ],
+          [
+            "windfall",
+            "Inheritance or gift"
+          ]
+        ]
+      },
+      {
+        "name": "need",
+        "legend": "2. Might you need this money within the next 3 years?",
+        "options": [
+          [
+            "no",
+            "No"
+          ],
+          [
+            "maybe",
+            "Maybe"
+          ],
+          [
+            "yes",
+            "Yes"
+          ]
+        ],
+        "summary_prefix": "need within 3 years"
+      },
+      {
+        "name": "reserve",
+        "legend": "3. Do you have an emergency fund of about six months of expenses?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "No"
+          ]
+        ],
+        "summary_prefix": "emergency fund"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "reserve": [
+            "no"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Sort the emergency fund first.",
+        "text": "A common planning order is to keep an emergency fund in a safe, easy-to-reach place before investing. The decision is yours, and we explain how a lump sum works either way."
+      },
+      {
+        "when": {
+          "need": [
+            "yes"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Money needed soon needs extra thought.",
+        "text": "Money you will need within a few years can lose value if the market falls at the wrong time. Book a call and we explain the risk and the options, including how a transfer plan spreads the entry."
+      },
+      {
+        "when": {
+          "need": [
+            "maybe"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Think about the time frame.",
+        "text": "Equity-oriented schemes are usually considered for longer periods. We explain how the risk-o-meter and the scheme's category relate to the time you may need the money."
+      },
+      {
+        "when": {
+          "source": [
+            "sale"
+          ]
+        },
+        "result": "yes",
+        "verdict": "A large amount: tax and timing matter.",
+        "text": "If the money is from a sale, there may be capital gains tax and a due date. Check this with your chartered accountant. We explain how a lump sum and a transfer plan work."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "Nothing here needs sorting first.",
+        "text": "On the call we check your KYC, explain the categories, costs and risks, and set up the folio and payment. You choose the scheme, and nothing is filed until you approve it."
+      }
+    ],
+    "yes_button": "Book a call",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see where you stand.",
+    "note": "General information, not investment advice. We do not recommend schemes. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+  },
+  "video": {
+    "key": "lump-setup",
+    "title": "Making a lump sum investment, step by step",
+    "hook": "Full walkthrough",
+    "length": "9:00",
+    "image": "divisions/financial-services.webp",
+    "heading": "Watch a lump sum investment,",
+    "heading_muted": "from KYC to units allotted.",
+    "kicker": "MMDAI financial services team · Tutorial",
+    "cta_lead": "Want us to set it up with you?",
+    "chapters": [
+      [
+        "0:00",
+        "What a lump sum is, and what it is not"
+      ],
+      [
+        "1:30",
+        "KYC and the folio"
+      ],
+      [
+        "3:10",
+        "Payment and cut-off time"
+      ],
+      [
+        "4:50",
+        "Lump sum, SIP or STP"
+      ],
+      [
+        "6:40",
+        "Exit load and tax in short"
+      ],
+      [
+        "8:10",
+        "Reading your statement"
+      ]
+    ],
+    "ladder_text": "From the first instruction to the first statement."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents by investor type",
+    "group_label": "Investor type",
+    "groups": [
+      {
+        "key": "resident",
+        "label": "Resident individual",
+        "items": [
+          "PAN card",
+          "Aadhaar, with the linked mobile number",
+          "Cancelled cheque or bank statement",
+          "Passport-size photograph",
+          "Nominee details"
+        ]
+      },
+      {
+        "key": "nri",
+        "label": "NRI",
+        "items": [
+          "PAN card and passport",
+          "Overseas and Indian address proofs",
+          "NRE or NRO account proof for the payment",
+          "FATCA and tax-residency declaration",
+          "Nominee details"
+        ]
+      },
+      {
+        "key": "minor",
+        "label": "Minor",
+        "items": [
+          "Child's birth certificate and PAN",
+          "Guardian's PAN, Aadhaar and KYC",
+          "Bank proof, as the fund house allows",
+          "Nominee details, if any"
+        ]
+      },
+      {
+        "key": "huf-company",
+        "label": "HUF or company",
+        "items": [
+          "PAN of the HUF or company",
+          "Constitution papers and authority letter or resolution",
+          "KYC of the Karta or authorised signatories",
+          "Bank proof in the entity's name"
+        ]
+      }
+    ],
+    "foot": "Scans or photos are enough to begin."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You choose each one.",
+    "items": [
+      [
+        "Free call",
+        "We understand your goal, time frame and the amount."
+      ],
+      [
+        "KYC check",
+        "We check your KYC status and finish it if needed."
+      ],
+      [
+        "Explanation",
+        "We explain categories, costs and the risk-o-meter. You read the scheme documents."
+      ],
+      [
+        "Application and payment",
+        "You choose the scheme and amount. We help with the forms. You pay from your own bank account."
+      ],
+      [
+        "Units and statements",
+        "Units are allotted at the applicable NAV. You get statements from the fund house."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "Set-up and support, handled.",
+    "heading_muted": "The choice stays with you.",
+    "rows": [
+      [
+        "KYC and folio",
+        "Check, complete and open the folio."
+      ],
+      [
+        "Application and nominee",
+        "Forms filled correctly, payment from your own account, nominee set up."
+      ],
+      [
+        "Plain-English explanation",
+        "Lump sum, SIP and STP, costs, tax and the risk-o-meter. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+      ],
+      [
+        "Service after the investment",
+        "Help with statements, further purchases, redemption requests and changes."
+      ]
+    ],
+    "not_included": [
+      "Naming or recommending a scheme to buy or sell",
+      "Fee-based investment advice (needs a SEBI Registered Investment Adviser)",
+      "Tax filing (see our income tax return filing service)"
+    ],
+    "figures": [
+      [
+        "₹0",
+        "separate fee to you; our commission is built into regular-plan costs"
+      ],
+      [
+        "Applicable NAV",
+        "units are bought at the NAV that applies to your payment and the fund's cut-off time"
+      ],
+      [
+        "12 months",
+        "holding period that separates short and long term for equity funds"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick how to start.",
+    "heading_muted": "No separate fee. Our commission is built into regular-plan costs, which you pay, and is shown in writing.",
+    "items": [
+      {
+        "name": "Lump sum set-up",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "KYC check",
+          "Folio and payment",
+          "Nominee set-up"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Lump sum with explanation",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Everything in lump sum set-up",
+          "Plain-English session on costs, tax and risk",
+          "Commission shown in writing"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Lump sum with STP",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Set-up of a transfer plan",
+          "Explanation of exit load and tax effects",
+          "Review of an existing holding"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "lump-60",
+      "title": "Lump sum in 60 seconds",
+      "hook": "What it is and what it is not",
+      "length": "0:58",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "lump-nav",
+      "title": "Which NAV do you get?",
+      "hook": "Cut-off time, in plain words",
+      "length": "0:50",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "lump-vs-sip",
+      "title": "Lump sum or SIP",
+      "hook": "How the two differ",
+      "length": "1:00",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "lump-stp",
+      "title": "Lump sum with an STP",
+      "hook": "Entering in stages",
+      "length": "0:55",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "lump-risk",
+      "title": "Reading the risk-o-meter",
+      "hook": "Six levels, in plain words",
+      "length": "0:50",
+      "image": "intro-image.webp"
+    },
+    {
+      "key": "lump-exit",
+      "title": "Exit load explained",
+      "hook": "Why it matters on redemption",
+      "length": "0:45",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Lump sum or SIP: how to think about it",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Which NAV applies to your payment",
+      "read_time": "4 min read",
+      "href": "#"
+    },
+    {
+      "title": "How lump sum gains are taxed",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Exit load: what it is and when it applies",
+      "read_time": "4 min read",
+      "href": "#"
+    },
+    {
+      "title": "Emergency fund first: how much and where",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Investing a bonus or sale proceeds: the questions to ask",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on lump sum versus SIP, NAV cut-offs, exit load and tax, and the complete guide.",
+  "guide": {
+    "title": "Everything about lump sum mutual fund investing",
+    "intro": "What a lump sum investment is, how to make one, the costs, tax and risks. Tap a question to open it. Mutual fund investments are subject to market risks, read all scheme related documents carefully.",
+    "reviewed": "Reviewed by [Lead name, qualification, registration] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. cut-off time",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics and risk"
+      },
+      {
+        "key": "start",
+        "label": "Investing a lump sum"
+      },
+      {
+        "key": "choices",
+        "label": "Lump sum, SIP, STP"
+      },
+      {
+        "key": "costs",
+        "label": "Costs and tax"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-lump-sum",
+        "label": "What is a lump sum?",
+        "question": "What is a lump sum mutual fund investment?",
+        "topic": "basics",
+        "body": "<p>A lump sum investment means putting a larger amount into a mutual fund scheme at one time, instead of in monthly instalments. All of the money buys units at one NAV, the net asset value on the day your payment is accepted.</p><p>It is a way of investing, not a product. The scheme you choose decides the risk. A lump sum does not guarantee a gain and does not protect against loss.</p><p class=\"key-fact\"><strong>Key fact:</strong> Mutual fund investments are subject to market risks, read all scheme related documents carefully.</p>",
+        "watch": "lump-60"
+      },
+      {
+        "id": "how-works",
+        "label": "How it works",
+        "question": "How does a lump sum investment work?",
+        "topic": "basics",
+        "body": "<ol class=\"g-steps\"><li>You choose a scheme and an amount, after reading the scheme documents.</li><li>You complete KYC and the application, and pay from your own bank account.</li><li>Units are allotted at the NAV that applies to your payment, depending on the time it is received and the fund's cut-off time.</li><li>The fund house sends a statement and you can see the units in your folio.</li><li>You can add more money later or redeem units, subject to exit load and tax.</li></ol>",
+        "watch": "lump-nav"
+      },
+      {
+        "id": "lump-vs-sip",
+        "label": "Lump sum or SIP",
+        "question": "Should I invest a lump sum or use a SIP?",
+        "topic": "choices",
+        "body": "<p>A lump sum suits people who have a larger amount at once, such as a bonus, a maturity or a sale of property. A SIP suits people who invest from monthly income.</p><p>A lump sum is fully exposed to the market from day one. A SIP builds your exposure over time, so the entry price is spread. Neither is better in every case. We explain the difference so you can choose what suits your cash flow and your comfort with loss. We do not tell you which scheme to buy. See our <a href=\"sip-investment.html\">SIP investment</a> page.</p>",
+        "watch": "lump-vs-sip"
+      },
+      {
+        "id": "stp-option",
+        "label": "Lump sum with STP",
+        "question": "Can I enter in stages instead of all at once?",
+        "topic": "choices",
+        "body": "<p>Yes. Some people park the amount in a low-risk scheme of a fund house and move a fixed part into another scheme of the same fund house at set intervals. This is a systematic transfer plan (STP).</p><p>Each transfer is a redemption and a purchase, so exit load and tax can apply. See our <a href=\"stp-investment-support.html\">STP investment support</a> page.</p>",
+        "watch": "lump-stp"
+      },
+      {
+        "id": "amount",
+        "label": "Minimum amount",
+        "question": "How much is the minimum for a lump sum?",
+        "topic": "start",
+        "body": "<p>The minimum differs by scheme and fund house. The scheme document states the minimum first purchase and the minimum for later purchases.</p><p>Invest only money you do not need for your near-term expenses, and keep your emergency fund separate.</p>",
+        "watch": null
+      },
+      {
+        "id": "start",
+        "label": "How to start",
+        "question": "How do I make a lump sum investment through MMDAI?",
+        "topic": "start",
+        "body": "<ol class=\"g-steps\"><li>Book a free call. We understand your goal, time frame and comfort with loss.</li><li>We check your KYC and complete it if needed.</li><li>We explain the categories, costs, the risk-o-meter and the scheme documents. You choose.</li><li>We help you fill the application. You pay from your own bank account to the fund house.</li><li>Units are allotted and the statement follows.</li></ol><p>Nothing is submitted until you approve it.</p>",
+        "watch": "lump-60"
+      },
+      {
+        "id": "kyc",
+        "label": "KYC",
+        "question": "Do I need KYC before investing?",
+        "topic": "start",
+        "body": "<p>Yes. Every mutual fund investment needs KYC. If your KYC is validated on the KRA records, it works across fund houses. KYC rules change from time to time. We confirm the position that applies on the day you apply.</p><p>See our <a href=\"mutual-fund-investment.html\">mutual fund investment</a> page for the full KYC steps.</p>",
+        "watch": null
+      },
+      {
+        "id": "payment",
+        "label": "Payment",
+        "question": "How do I pay, and whose account must it come from?",
+        "topic": "start",
+        "body": "<p>Pay by net banking, UPI, or a cheque or transfer from your own bank account. Fund houses match the payer to the investor, so avoid paying from a relative's or a friend's account.</p><p>Large amounts may need extra proof of the source of money. Keep your bank statement ready.</p>",
+        "watch": null
+      },
+      {
+        "id": "nav",
+        "label": "Which NAV",
+        "question": "Which NAV will I get?",
+        "topic": "start",
+        "body": "<p>For most schemes, if your money is received and available before the cut-off time on a business day, you get that day's NAV. If it arrives later, you get the next business day's NAV. The cut-off times are stated in the scheme document.</p><p>Liquid and overnight schemes follow different rules. Check the scheme document for the scheme you consider.</p>",
+        "watch": "lump-nav"
+      },
+      {
+        "id": "costs",
+        "label": "Costs",
+        "question": "What does a lump sum investment cost?",
+        "topic": "costs",
+        "body": "<ul class=\"g-list\"><li><strong>Expense ratio:</strong> charged inside the scheme every day. Direct plans cost less than regular plans.</li><li><strong>Exit load:</strong> may apply if you redeem units within the stated period. The scheme document states it.</li><li><strong>Our fee:</strong> no separate fee. As a mutual fund distributor, we earn a commission from the fund house on regular plans. It is built into the plan's expense ratio, so you bear it, and we show the amount in writing. Direct plans carry no commission.</li><li><strong>Stamp duty:</strong> a small government charge on purchases, included in the amount you pay.</li></ul><p>Fee-based advice needs a SEBI Registered Investment Adviser and is not part of this service.</p>",
+        "watch": "lump-exit"
+      },
+      {
+        "id": "tax",
+        "label": "Tax on gains",
+        "question": "How are lump sum gains taxed?",
+        "topic": "costs",
+        "body": "<p>Tax applies when you redeem units, not when you buy. The gain is the sale value less the purchase cost, and the rate depends on the fund type and how long you held the units.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Fund type</th><th scope=\"col\">Holding period of the units</th><th scope=\"col\">Tax for a resident individual, FY 2026–27</th></tr></thead><tbody><tr><td>Equity-oriented</td><td>12 months or less</td><td>20% short-term capital gains</td></tr><tr><td>Equity-oriented</td><td>More than 12 months</td><td>12.5% on gains above ₹1.25 lakh a year</td></tr><tr><td>Debt-oriented (bought on or after 1 April 2023)</td><td>Any</td><td>At your slab rate</td></tr></tbody></table></div><p>These rates carry over to the Income-tax Act, 2025, which took effect on 1 April 2026. Rules for other fund types differ. Confirm with your chartered accountant.</p>",
+        "watch": null
+      },
+      {
+        "id": "risk",
+        "label": "Risks",
+        "question": "What are the risks of a lump sum?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li>Unit value can fall below what you invested.</li><li>Equity schemes can swing sharply. Debt schemes have interest-rate and credit risk.</li><li>Nothing here guarantees a gain or a regular payment.</li><li>Check the risk-o-meter and read the scheme documents.</li></ul><p>Past performance does not indicate future results.</p><p>With a lump sum the whole amount is exposed at one entry price. If the market falls soon after you invest, the fall applies to the full amount.</p>",
+        "watch": "lump-risk"
+      },
+      {
+        "id": "nomination",
+        "label": "Nomination",
+        "question": "Do I need a nominee?",
+        "topic": "start",
+        "body": "<p>SEBI rules ask for a nominee on a new folio, or a formal opt-out in the way the fund house allows. We recommend naming one. It makes it easier for your family to claim the units.</p><p>A nominee is a trustee for the legal heirs, and the law of succession decides who owns the units.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for a lump sum?",
+        "topic": "costs",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> Our office is on Argora-Kathal More Road.</li><li><strong>No separate fee.</strong> Our commission is built into regular-plan costs, which you pay. We show it in writing.</li><li><strong>We explain. You choose.</strong> We do not name a scheme to buy or promise a result.</li><li><strong>Set-up handled.</strong> KYC, folio, payment and nominee.</li></ul><p>Registrations: [AMFI ARN-000000], [NISM Series V-A certificate no.]. We offer only the fund houses we are empanelled with, not every fund house or scheme in the market.</p><p>MMDAI is not a SEBI Registered Investment Adviser. For advice on your own plan, consult one.</p><p>We will never ask you to move provident or pension money, or sell you insurance or an annuity.</p><p>If you have a complaint, write to us first. You can also file it on SEBI's SCORES portal (scores.sebi.gov.in).</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Checklist",
+        "question": "Final checklist before you invest a lump sum",
+        "topic": "start",
+        "body": "<ul class=\"g-list\"><li>Validated KYC, or time to complete it</li><li>A bank account in your own name</li><li>Money you will not need for your near-term expenses</li><li>Six months of expenses set aside separately, as a common guide</li><li>Health and term cover, if others depend on you</li><li>The scheme documents and the risk-o-meter of the scheme you consider</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Is a lump sum investment safe?",
+      "A lump sum is a way of investing, not a safe product. Risk depends on the scheme. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+    ],
+    [
+      "Is a lump sum better than a SIP?",
+      "Neither is better in every case. A lump sum suits a larger amount available at once. A SIP suits monthly income. We explain both and you choose."
+    ],
+    [
+      "What is the minimum lump sum for a mutual fund?",
+      "It varies by scheme and fund house. The scheme document states the minimum amount."
+    ],
+    [
+      "Which NAV will I get?",
+      "Usually the NAV of the day if your money is received before the cut-off time on a business day. Otherwise the next business day. Check the scheme document."
+    ],
+    [
+      "Do I pay you anything?",
+      "No separate fee. Our commission is built into regular-plan costs, which you pay. We show the amount in writing. Direct plans carry no commission; you can buy them from the fund house yourself."
+    ],
+    [
+      "Can I invest a lump sum through an STP?",
+      "Yes. You can invest in one scheme and move a fixed amount to another scheme of the same fund house at set intervals. Exit load and tax can apply on each transfer."
+    ],
+    [
+      "Is there a lock-in on a lump sum?",
+      "Not in most schemes. Tax-saving (ELSS) schemes have a three-year lock-in. Check the scheme document."
+    ],
+    [
+      "Do I need a demat account?",
+      "No. Units are held in a folio with the fund house, unless you choose to hold them in demat form."
+    ],
+    [
+      "Can I invest from an NRI account?",
+      "Yes, through an NRE or NRO account, with the extra declarations and documents NRIs need. Rules vary by fund house."
+    ],
+    [
+      "What if I have a complaint?",
+      "If you have a complaint, write to us first. You can also file it on SEBI's SCORES portal (scores.sebi.gov.in). MMDAI is not a SEBI Registered Investment Adviser. For advice on your own plan, consult one."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "SIP investment",
+      "text": "Invest every month, with set-up handled",
+      "href": "sip-investment.html"
+    },
+    {
+      "title": "STP investment support",
+      "text": "Move money between schemes in stages",
+      "href": "stp-investment-support.html"
+    },
+    {
+      "title": "Mutual fund investment",
+      "text": "KYC, folio and nominee, explained",
+      "href": "mutual-fund-investment.html"
+    },
+    {
+      "title": "SWP investment support",
+      "text": "Regular withdrawals from your units",
+      "href": "swp-investment-support.html"
+    },
+    {
+      "title": "Retirement planning",
+      "text": "Understand EPF, PPF, NPS and mutual funds",
+      "href": "retirement-planning.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Lump sum or SIP: how to think about it",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Which NAV applies to you",
+      "meta": "4 min",
+      "href": "#"
+    },
+    {
+      "title": "Direct vs regular plan",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Mutual fund KYC explained",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "How exit load works",
+      "meta": "4 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Lump sum mutual fund investment in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Lump sum investment in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Lump sum investment in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Lump sum investment in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "Lump sum vs SIP",
+      "href": "#"
+    },
+    {
+      "title": "Lump sum with STP",
+      "href": "#"
+    },
+    {
+      "title": "Mutual fund NAV cut-off time",
+      "href": "#"
+    },
+    {
+      "title": "Lump sum for NRI",
+      "href": "#"
+    },
+    {
+      "title": "Mutual fund exit load",
+      "href": "#"
+    },
+    {
+      "title": "Invest bonus in mutual fund",
+      "href": "#"
+    },
+    {
+      "title": "Lump sum minimum amount",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start with a free call.",
+    "text": "Tell us a little about yourself. Our Ranchi financial services team calls you back within one working day. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+  },
+  "form": {
+    "title": "Book a lump sum call",
+    "sub": "Your name and number. Our Ranchi financial services team calls you within one working day.",
+    "business_types": [
+      [
+        "resident",
+        "Resident individual"
+      ],
+      [
+        "nri",
+        "NRI"
+      ],
+      [
+        "minor",
+        "Minor (through a guardian)"
+      ],
+      [
+        "huf-company",
+        "HUF or company"
+      ],
+      [
+        "not-sure",
+        "Not sure yet"
+      ]
+    ],
+    "service_options": [
+      "Lump sum set-up",
+      "Lump sum with explanation",
+      "Lump sum with STP",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Commission disclosed in writing",
+      "No scheme is pushed"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about lump sums",
+    "sub": "Answers about lump sum investing. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      3,
+      4
+    ]
+  }
+}

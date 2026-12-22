@@ -1,0 +1,786 @@
+{
+  "slug": "stp-investment-support",
+  "service": "STP investment support",
+  "category": {
+    "name": "Financial Services",
+    "href": "../index.html#division-financial",
+    "url": "https://mmdai.in/financial-services/"
+  },
+  "seo": {
+    "title": "STP Investment Support, Systematic Transfer Plan | MMDAI",
+    "description": "Systematic transfer plan explained and set up by our Ranchi team across India: source and target scheme, date and amount. Subject to market risks.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Book a call",
+  "team": "our financial services team",
+  "price": {
+    "fee": "No separate fee",
+    "suffix": "",
+    "summary": "Our commission is built into regular-plan costs, which you pay. Shown in writing."
+  },
+  "hero": {
+    "title": "STP investment support",
+    "title_muted": "in Ranchi, explained and set up.",
+    "promise": "We explain how a systematic transfer plan works and help you set it up: source scheme, target scheme, date and amount. You choose the schemes. We do not promise returns.",
+    "facts": [
+      [
+        "Our fee",
+        "No separate fee <small>commission shown in writing</small>"
+      ],
+      [
+        "Set-up time",
+        "[__] working days"
+      ],
+      [
+        "Minimum STP",
+        "Varies by scheme; the scheme document states it"
+      ],
+      [
+        "You will need",
+        "Existing folio, KYC, nominee details"
+      ]
+    ],
+    "urgency": "Mutual fund investments are subject to market risks, read all scheme related documents carefully. An STP is a method, not a guarantee. Each transfer is a redemption and a purchase, so exit load and tax can apply."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "SIPs set up"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Lead name]",
+        "reviews every client file, [qualification], [AMFI ARN-000000]"
+      ]
+    ],
+    "note": "Replace with your real figures and registrations.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Is an STP worth discussing for your money?",
+    "intro": "Three quick questions about your money and its time frame. This tells you what to look at first. It is not advice on what to buy.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "holding",
+        "legend": "1. Where is the money now?",
+        "options": [
+          [
+            "lowrisk",
+            "In a debt, liquid or similar scheme"
+          ],
+          [
+            "bank",
+            "In my bank account"
+          ],
+          [
+            "equity",
+            "In an equity-oriented scheme"
+          ]
+        ]
+      },
+      {
+        "name": "exit",
+        "legend": "2. Do you know the exit load and tax on the scheme you would move out of?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "Not yet"
+          ]
+        ],
+        "summary_prefix": "exit load and tax"
+      },
+      {
+        "name": "horizon",
+        "legend": "3. How long can the money stay invested?",
+        "options": [
+          [
+            "long",
+            "More than 5 years"
+          ],
+          [
+            "mid",
+            "3 to 5 years"
+          ],
+          [
+            "short",
+            "Under 3 years"
+          ]
+        ],
+        "summary_prefix": "time frame"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "holding": [
+            "bank"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Start with a scheme first.",
+        "text": "An STP moves money between two schemes of the same fund house, so the money must first be invested in one of them. We explain how to set up the first investment and the transfer."
+      },
+      {
+        "when": {
+          "horizon": [
+            "short"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "A short time frame needs care.",
+        "text": "If you may need the money within three years, an equity-oriented target can lose value at the wrong time. Book a call and we explain the risk and the choices."
+      },
+      {
+        "when": {
+          "exit": [
+            "no"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Check exit load and tax first.",
+        "text": "Every transfer is a redemption from the source scheme. Exit load can apply, and gains are taxable. We help you read the scheme document and explain the tax in general terms."
+      },
+      {
+        "when": {
+          "holding": [
+            "equity"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Moving from equity needs a reason.",
+        "text": "Moving out of an equity-oriented scheme can trigger tax on gains. Check your holding period and gains before you decide. We explain how the transfer is taxed."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "Nothing here needs sorting first.",
+        "text": "On the call we check your folio and KYC, explain how the transfer works, and set it up. You choose the schemes, and nothing is filed until you approve it."
+      }
+    ],
+    "yes_button": "Book a call",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see where you stand.",
+    "note": "General information, not investment advice. We do not recommend schemes. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+  },
+  "video": {
+    "key": "stp-setup",
+    "title": "Setting up an STP, step by step",
+    "hook": "Full walkthrough",
+    "length": "9:10",
+    "image": "divisions/financial-services.webp",
+    "heading": "Watch an STP being set up,",
+    "heading_muted": "from first investment to last transfer.",
+    "kicker": "MMDAI financial services team · Tutorial",
+    "cta_lead": "Want us to set it up with you?",
+    "chapters": [
+      [
+        "0:00",
+        "What an STP is, and what it is not"
+      ],
+      [
+        "1:30",
+        "Source and target scheme"
+      ],
+      [
+        "3:20",
+        "Fixed, capital appreciation and flexible STP"
+      ],
+      [
+        "5:00",
+        "Choosing the date and the amount"
+      ],
+      [
+        "6:30",
+        "Exit load and tax on each transfer"
+      ],
+      [
+        "8:10",
+        "Reading your statement"
+      ]
+    ],
+    "ladder_text": "From the first instruction to the last transfer."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents by investor type",
+    "group_label": "Investor type",
+    "groups": [
+      {
+        "key": "resident",
+        "label": "Resident individual",
+        "items": [
+          "PAN card",
+          "Existing folio number",
+          "Aadhaar, with the linked mobile number",
+          "Cancelled cheque or bank statement",
+          "Nominee details, if not already added"
+        ]
+      },
+      {
+        "key": "nri",
+        "label": "NRI",
+        "items": [
+          "PAN card and passport",
+          "Overseas and Indian address proofs",
+          "NRE or NRO account proof, for the first investment",
+          "FATCA and tax-residency declaration",
+          "Nominee details"
+        ]
+      },
+      {
+        "key": "minor",
+        "label": "Minor",
+        "items": [
+          "Child's birth certificate and PAN",
+          "Guardian's PAN, Aadhaar and KYC",
+          "Bank proof, if the first investment is still to be made",
+          "Nominee details, if any"
+        ]
+      },
+      {
+        "key": "huf-company",
+        "label": "HUF or company",
+        "items": [
+          "PAN of the HUF or company",
+          "Constitution papers and authority letter or resolution",
+          "KYC of the Karta or authorised signatories",
+          "Bank proof in the entity's name"
+        ]
+      }
+    ],
+    "foot": "Scans or photos are enough to begin."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You choose each one.",
+    "items": [
+      [
+        "Free call",
+        "We understand your goal, time frame and the amount."
+      ],
+      [
+        "Folio and KYC check",
+        "We check your KYC and folio, or help you open one."
+      ],
+      [
+        "Explanation",
+        "We explain the STP types, exit load, tax and the risk of the target scheme."
+      ],
+      [
+        "STP instruction",
+        "You choose the schemes, amount, date and number of transfers. We help with the form."
+      ],
+      [
+        "Transfers and statements",
+        "Transfers run on your dates. You get statements from the fund house."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "Set-up and support, handled.",
+    "heading_muted": "The choice stays with you.",
+    "rows": [
+      [
+        "Folio and KYC",
+        "Check, complete and open the folio if needed."
+      ],
+      [
+        "STP instruction",
+        "Source and target scheme, amount, date and period set up correctly."
+      ],
+      [
+        "Plain-English explanation",
+        "STP types, exit load, tax on each transfer and the risk-o-meter. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+      ],
+      [
+        "Changes and service",
+        "Help to change, pause or stop an STP, and with statements."
+      ]
+    ],
+    "not_included": [
+      "Naming or recommending a scheme to buy or sell",
+      "Fee-based investment advice (needs a SEBI Registered Investment Adviser)",
+      "Tax filing (see our income tax return filing service)"
+    ],
+    "figures": [
+      [
+        "₹0",
+        "separate fee to you; our commission is built into regular-plan costs"
+      ],
+      [
+        "Same fund house",
+        "an STP moves money between schemes of one fund house"
+      ],
+      [
+        "Each transfer",
+        "is a redemption and a purchase, so exit load and tax can apply"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick how to start.",
+    "heading_muted": "No separate fee. Our commission is built into regular-plan costs, which you pay, and is shown in writing.",
+    "items": [
+      {
+        "name": "STP set-up",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Folio and KYC check",
+          "STP instruction",
+          "Date and amount set-up"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "STP with explanation",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Everything in STP set-up",
+          "Plain-English session on exit load, tax and risk",
+          "Commission shown in writing"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Review of an existing STP",
+        "price": "No separate fee",
+        "suffix": "",
+        "items": [
+          "Check of dates and balances",
+          "Change, pause or stop",
+          "Explanation of tax effects"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "stp-60",
+      "title": "STP in 60 seconds",
+      "hook": "What it is and what it is not",
+      "length": "0:58",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "stp-types",
+      "title": "Types of STP",
+      "hook": "Fixed, capital appreciation, flexible",
+      "length": "1:00",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "stp-vs-sip",
+      "title": "STP and SIP",
+      "hook": "How the two differ",
+      "length": "0:50",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "stp-tax",
+      "title": "Tax on an STP",
+      "hook": "Each transfer is a sale",
+      "length": "0:55",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "stp-exit",
+      "title": "Exit load and your STP",
+      "hook": "Why it matters",
+      "length": "0:45",
+      "image": "intro-image.webp"
+    },
+    {
+      "key": "stp-stop",
+      "title": "Stopping an STP",
+      "hook": "What happens to your units",
+      "length": "0:40",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "STP vs SIP: how they differ",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Types of STP, in plain words",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "How an STP is taxed, transfer by transfer",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Exit load and your STP",
+      "read_time": "4 min read",
+      "href": "#"
+    },
+    {
+      "title": "Entering the market in stages: what to think about",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "What to do when an STP transfer fails",
+      "read_time": "4 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on STP types, tax, exit load and the difference from a SIP, and the complete guide.",
+  "guide": {
+    "title": "Everything about STP investing",
+    "intro": "What an STP is, how to set one up, the types, costs, tax and risks. Tap a question to open it. Mutual fund investments are subject to market risks, read all scheme related documents carefully.",
+    "reviewed": "Reviewed by [Lead name, qualification, registration] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. exit load",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics and risk"
+      },
+      {
+        "key": "start",
+        "label": "Starting an STP"
+      },
+      {
+        "key": "types",
+        "label": "Types and features"
+      },
+      {
+        "key": "costs",
+        "label": "Costs and tax"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is-stp",
+        "label": "What is an STP?",
+        "question": "What is a systematic transfer plan (STP)?",
+        "topic": "basics",
+        "body": "<p>A systematic transfer plan (STP) moves a fixed amount at set intervals from one mutual fund scheme to another scheme of the same fund house. For example, a person may hold money in a debt scheme and move a part of it to an equity scheme every month.</p><p>An STP is a method, not a product. It does not guarantee a gain and does not protect against loss.</p><p class=\"key-fact\"><strong>Key fact:</strong> Mutual fund investments are subject to market risks, read all scheme related documents carefully.</p>",
+        "watch": "stp-60"
+      },
+      {
+        "id": "how-works",
+        "label": "How an STP works",
+        "question": "How does an STP work?",
+        "topic": "basics",
+        "body": "<ol class=\"g-steps\"><li>You invest a lump sum in the source scheme.</li><li>You give a one-time instruction: the target scheme, the amount, the date and the number of transfers.</li><li>On each date, units of the source scheme are redeemed at that day's NAV.</li><li>The amount is used to buy units of the target scheme at that day's NAV.</li><li>You get a statement. You can change or stop the STP.</li></ol>",
+        "watch": "stp-60"
+      },
+      {
+        "id": "stp-vs-sip",
+        "label": "STP or SIP",
+        "question": "How is an STP different from a SIP?",
+        "topic": "basics",
+        "body": "<p>A SIP takes money from your bank account every month. An STP takes money from a scheme you already hold. A lump sum holder may use an STP to enter another scheme in stages.</p><p>Both spread the entry price over time. Neither removes market risk. See our <a href=\"sip-investment.html\">SIP investment</a> page.</p>",
+        "watch": "stp-vs-sip"
+      },
+      {
+        "id": "types",
+        "label": "Types of STP",
+        "question": "What types of STP are there?",
+        "topic": "types",
+        "body": "<ul class=\"g-list\"><li><strong>Fixed STP:</strong> the same amount each time.</li><li><strong>Capital appreciation STP:</strong> only the gain in the source scheme is moved.</li><li><strong>Flexible STP:</strong> the amount changes by a formula you choose, where the fund house offers it.</li></ul><p>Not every fund house offers all types. The scheme document or the fund house states what is available.</p>",
+        "watch": "stp-types"
+      },
+      {
+        "id": "same-house",
+        "label": "Same fund house",
+        "question": "Can I move money to a scheme of another fund house?",
+        "topic": "types",
+        "body": "<p>No. An STP works only between schemes of the same fund house. To move money to another fund house, you redeem and then invest again. That is a separate sale and purchase, with its own exit load and tax.</p>",
+        "watch": null
+      },
+      {
+        "id": "start",
+        "label": "How to start",
+        "question": "How do I set up an STP through MMDAI?",
+        "topic": "start",
+        "body": "<ol class=\"g-steps\"><li>Book a free call. We understand your goal and time frame.</li><li>We check your KYC and folio.</li><li>We explain the types, exit load, tax and the risk-o-meter of the target scheme. You choose.</li><li>We help you fill the STP form.</li><li>Transfers begin on your dates.</li></ol><p>Nothing is submitted until you approve it.</p>",
+        "watch": "stp-60"
+      },
+      {
+        "id": "minimum",
+        "label": "Minimum amount",
+        "question": "What is the minimum for an STP?",
+        "topic": "start",
+        "body": "<p>The minimum amount and the minimum number of transfers differ by scheme and fund house. The scheme document states them. The source scheme also needs enough balance for every transfer.</p>",
+        "watch": null
+      },
+      {
+        "id": "frequency",
+        "label": "Date and frequency",
+        "question": "How often can transfers happen?",
+        "topic": "start",
+        "body": "<p>Many fund houses offer daily, weekly, monthly or quarterly transfers. The choice is yours. If the date is a holiday, the transfer happens on the next business day.</p><p>A more frequent STP spreads the entry over more dates. The cost, tax and risk effects still apply to each transfer.</p>",
+        "watch": null
+      },
+      {
+        "id": "stop",
+        "label": "Change or stop",
+        "question": "Can I change or stop an STP?",
+        "topic": "types",
+        "body": "<p>Yes. You give the fund house or your distributor a request within the fund house's notice period before the next transfer. Units already transferred stay in the target scheme. Units not yet transferred stay in the source scheme.</p>",
+        "watch": "stp-stop"
+      },
+      {
+        "id": "costs",
+        "label": "Costs",
+        "question": "What does an STP cost?",
+        "topic": "costs",
+        "body": "<ul class=\"g-list\"><li><strong>Exit load:</strong> may apply when units leave the source scheme. The scheme document states it.</li><li><strong>Expense ratio:</strong> charged inside each scheme. Direct plans cost less than regular plans.</li><li><strong>Our fee:</strong> no separate fee. As a mutual fund distributor, we earn a commission from the fund house on regular plans. It is built into the plan's expense ratio, so you bear it, and we show the amount in writing.</li></ul><p>Fee-based advice needs a SEBI Registered Investment Adviser and is not part of this service.</p>",
+        "watch": "stp-exit"
+      },
+      {
+        "id": "tax",
+        "label": "Tax on an STP",
+        "question": "How is an STP taxed?",
+        "topic": "costs",
+        "body": "<p>Every transfer is a redemption from the source scheme. Tax applies to the gain on the units redeemed, and the rate depends on the fund type and how long those units were held. The earliest units are sold first.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Fund type</th><th scope=\"col\">Holding period of the units</th><th scope=\"col\">Tax for a resident individual, FY 2026–27</th></tr></thead><tbody><tr><td>Equity-oriented</td><td>12 months or less</td><td>20% short-term capital gains</td></tr><tr><td>Equity-oriented</td><td>More than 12 months</td><td>12.5% on gains above ₹1.25 lakh a year</td></tr><tr><td>Debt-oriented (bought on or after 1 April 2023)</td><td>Any</td><td>At your slab rate</td></tr></tbody></table></div><p>These rates carry over to the Income-tax Act, 2025, which took effect on 1 April 2026. Rules for other fund types differ. Confirm with your chartered accountant.</p>",
+        "watch": "stp-tax"
+      },
+      {
+        "id": "risk",
+        "label": "Risks",
+        "question": "What are the risks of an STP?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li>Unit value can fall below what you invested.</li><li>Equity schemes can swing sharply. Debt schemes have interest-rate and credit risk.</li><li>Nothing here guarantees a gain or a regular payment.</li><li>Check the risk-o-meter and read the scheme documents.</li></ul><p>Past performance does not indicate future results.</p><p>The target scheme carries its own risk. An STP only changes when you enter it.</p>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI for an STP?",
+        "topic": "costs",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> Our office is on Argora-Kathal More Road.</li><li><strong>No separate fee.</strong> Our commission is built into regular-plan costs, which you pay. We show it in writing.</li><li><strong>We explain. You choose.</strong> We do not name a scheme to buy or promise a result.</li></ul><p>Registrations: [AMFI ARN-000000], [NISM Series V-A certificate no.]. We offer only the fund houses we are empanelled with, not every fund house or scheme in the market.</p><p>MMDAI is not a SEBI Registered Investment Adviser. For advice on your own plan, consult one.</p><p>If you have a complaint, write to us first. You can also file it on SEBI's SCORES portal (scores.sebi.gov.in).</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Checklist",
+        "question": "Final checklist before you set up an STP",
+        "topic": "start",
+        "body": "<ul class=\"g-list\"><li>Validated KYC and an existing folio</li><li>The exit load and tax position of the source scheme</li><li>The scheme documents and risk-o-meter of the target scheme</li><li>Enough balance in the source scheme for every transfer</li><li>Your own time frame for the money</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "What is an STP in a mutual fund?",
+      "A systematic transfer plan moves a fixed amount at set intervals from one scheme to another scheme of the same fund house. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+    ],
+    [
+      "Is an STP better than a SIP?",
+      "They do different things. A SIP invests from your bank account. An STP moves money you already hold. We explain both and you choose."
+    ],
+    [
+      "Is there tax on an STP?",
+      "Yes, in general. Each transfer is a redemption, so gains on the units moved can be taxed. The rate depends on the fund type and holding period. Confirm with your chartered accountant."
+    ],
+    [
+      "Is there exit load on an STP?",
+      "It can apply on units leaving the source scheme within the scheme's exit load period. The scheme document states it."
+    ],
+    [
+      "Can I move to another fund house through an STP?",
+      "No. An STP works within one fund house."
+    ],
+    [
+      "Do I pay you anything?",
+      "No separate fee. Our commission is built into regular-plan costs, which you pay. We show the amount in writing."
+    ],
+    [
+      "Can I stop an STP any time?",
+      "Yes, with a request within the fund house's notice period, before the next transfer date."
+    ],
+    [
+      "What happens if the source balance runs out?",
+      "The last transfer is of whatever is available, or it fails, depending on the fund house. Check the scheme terms."
+    ],
+    [
+      "How many transfers should I choose?",
+      "There is no right number. It depends on your time frame and comfort. We explain the effects so you can choose."
+    ],
+    [
+      "What if I have a complaint?",
+      "If you have a complaint, write to us first. You can also file it on SEBI's SCORES portal (scores.sebi.gov.in). MMDAI is not a SEBI Registered Investment Adviser. For advice on your own plan, consult one."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "SIP investment",
+      "text": "Invest every month, with set-up handled",
+      "href": "sip-investment.html"
+    },
+    {
+      "title": "Lump sum mutual fund investment",
+      "text": "A one-time investment, explained and set up",
+      "href": "lump-sum-mutual-fund-investment.html"
+    },
+    {
+      "title": "SWP investment support",
+      "text": "Regular withdrawals from your units",
+      "href": "swp-investment-support.html"
+    },
+    {
+      "title": "Mutual fund investment",
+      "text": "KYC, folio and nominee, explained",
+      "href": "mutual-fund-investment.html"
+    },
+    {
+      "title": "Retirement planning",
+      "text": "Understand EPF, PPF, NPS and mutual funds",
+      "href": "retirement-planning.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "STP vs SIP: the difference",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Types of STP",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "How an STP is taxed",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Direct vs regular plan",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Mutual fund KYC explained",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "STP investment in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "STP in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "STP in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "STP in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "What is STP in mutual fund",
+      "href": "#"
+    },
+    {
+      "title": "STP vs SIP",
+      "href": "#"
+    },
+    {
+      "title": "Types of STP",
+      "href": "#"
+    },
+    {
+      "title": "STP tax rules",
+      "href": "#"
+    },
+    {
+      "title": "Flexible STP",
+      "href": "#"
+    },
+    {
+      "title": "STP exit load",
+      "href": "#"
+    },
+    {
+      "title": "STP for lump sum",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start with a free call.",
+    "text": "Tell us a little about yourself. Our Ranchi financial services team calls you back within one working day. Mutual fund investments are subject to market risks, read all scheme related documents carefully."
+  },
+  "form": {
+    "title": "Book an STP call",
+    "sub": "Your name and number. Our Ranchi financial services team calls you within one working day.",
+    "business_types": [
+      [
+        "resident",
+        "Resident individual"
+      ],
+      [
+        "nri",
+        "NRI"
+      ],
+      [
+        "minor",
+        "Minor (through a guardian)"
+      ],
+      [
+        "huf-company",
+        "HUF or company"
+      ],
+      [
+        "not-sure",
+        "Not sure yet"
+      ]
+    ],
+    "service_options": [
+      "STP set-up",
+      "STP with explanation",
+      "Review of an existing STP",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Commission disclosed in writing",
+      "No scheme is pushed"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about STPs",
+    "sub": "Answers about how STPs work. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

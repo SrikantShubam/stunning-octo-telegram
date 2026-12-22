@@ -1,0 +1,757 @@
+{
+  "slug": "gst-cancellation-revocation",
+  "service": "GST cancellation and revocation",
+  "category": {
+    "name": "Taxation",
+    "href": "../index.html#division-taxation",
+    "url": "https://mmdai.in/taxation/"
+  },
+  "seo": {
+    "title": "GST Cancellation and Revocation | Ranchi, India | MMDAI",
+    "description": "Cancel your GST registration (REG-16), file the final return GSTR-10 or revoke a cancelled GSTIN (REG-21). Online from MMDAI's Ranchi tax office.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Start cancellation",
+  "team": "our tax team",
+  "price": {
+    "fee": "₹1,499",
+    "suffix": "+ GST",
+    "summary": "With GSTR-10 ₹2,999 · Revocation ₹2,999 · Govt fee nil"
+  },
+  "hero": {
+    "title": "GST cancellation and revocation",
+    "title_muted": "in Ranchi, with the final return done properly.",
+    "promise": "We check your pending returns, file the cancellation application in REG-16 and prepare your final return GSTR-10. If your GSTIN was cancelled by the officer, we prepare the revocation in REG-21.",
+    "facts": [
+      [
+        "Our fee",
+        "₹1,499 <small>+ GST</small>"
+      ],
+      [
+        "Government fee",
+        "Nil"
+      ],
+      [
+        "Timeline",
+        "Application filed within [__ working days] of returns being clear"
+      ],
+      [
+        "You will need",
+        "GST portal login, pending return details, stock and credit position"
+      ]
+    ],
+    "urgency": "Revocation must be applied for within <strong>30 days</strong> of the cancellation order, which senior officers can extend up to 90 days. Check the order date on the portal today."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "GST cancellations and revocations handled"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[CA name]",
+        "reviews every file, ICAI no. [000000]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Cancel or revoke?",
+    "intro": "Three quick questions. See which application fits and what to clear first.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "situation",
+        "legend": "1. What is your situation?",
+        "options": [
+          [
+            "close",
+            "I want to close my GSTIN"
+          ],
+          [
+            "cancelled",
+            "The officer cancelled it"
+          ],
+          [
+            "notice",
+            "I got a cancellation notice (REG-17)"
+          ]
+        ]
+      },
+      {
+        "name": "returns",
+        "legend": "2. Are your returns up to date?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "No, some are pending"
+          ],
+          [
+            "unsure",
+            "Not sure"
+          ]
+        ]
+      },
+      {
+        "name": "time",
+        "legend": "3. For a cancelled GSTIN: how long ago was the order?",
+        "options": [
+          [
+            "under30",
+            "Within 30 days"
+          ],
+          [
+            "30-90",
+            "31 to 90 days"
+          ],
+          [
+            "over90",
+            "Over 90 days"
+          ],
+          [
+            "na",
+            "Not applicable"
+          ]
+        ],
+        "summary_prefix": "order"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "situation": [
+            "notice"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Reply to the REG-17 notice in 7 working days.",
+        "text": "File your reply in REG-18 with the pending returns, if any. If the reply is accepted, the notice is dropped in REG-20."
+      },
+      {
+        "when": {
+          "situation": [
+            "cancelled"
+          ],
+          "time": [
+            "over90"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "The revocation window may be over.",
+        "text": "The time limit is 30 days, extendable to 90 days in all. After that, an appeal or a fresh registration is the path. Send us the order for a free check."
+      },
+      {
+        "when": {
+          "situation": [
+            "cancelled"
+          ],
+          "returns": [
+            "no",
+            "unsure"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Clear pending returns, then file REG-21.",
+        "text": "Pending returns up to the cancellation date, with tax, interest and late fee, must be filed first. We list them from the portal."
+      },
+      {
+        "when": {
+          "situation": [
+            "cancelled"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Apply for revocation in REG-21 now.",
+        "text": "File within 30 days of the order (extendable to 90 in all) and explain the default. The officer decides in 30 days."
+      },
+      {
+        "when": {
+          "situation": [
+            "close"
+          ],
+          "returns": [
+            "no",
+            "unsure"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "File the pending returns first.",
+        "text": "Pending returns must be filed and dues paid before cancellation. We check the portal and quote for the catch-up."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "File REG-16, then GSTR-10.",
+        "text": "Apply for cancellation, pay the credit on stock held and file the final return GSTR-10 within 3 months."
+      }
+    ],
+    "yes_button": "Start cancellation",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies.",
+    "note": "General guidance based on the GST law, not tax advice. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Cancelling a GSTIN and filing GSTR-10",
+    "hook": "Full walkthrough",
+    "length": "11:50",
+    "image": "intro-image.webp",
+    "heading": "Watch a cancellation end to end,",
+    "heading_muted": "from REG-16 to GSTR-10.",
+    "kicker": "MMDAI tax team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "Before you apply: returns and dues"
+      ],
+      [
+        "1:30",
+        "Filing REG-16"
+      ],
+      [
+        "4:00",
+        "Stock and credit on closure"
+      ],
+      [
+        "6:20",
+        "The officer's order REG-19"
+      ],
+      [
+        "8:00",
+        "Filing GSTR-10"
+      ],
+      [
+        "10:10",
+        "Revocation REG-21 in brief"
+      ]
+    ],
+    "ladder_text": "GST cancellation, final return and revocation on the portal."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents for your type of case",
+    "group_label": "Case",
+    "groups": [
+      {
+        "key": "close",
+        "label": "Closing a GSTIN",
+        "items": [
+          "Reason for closure and the date",
+          "Stock, capital goods and credit balance on that date",
+          "Last return filed and tax paid",
+          "Closing balance sheet or stock list",
+          "Proof of transfer, if the business was sold",
+          "GST portal login, or OTP access for us"
+        ]
+      },
+      {
+        "key": "revoke",
+        "label": "Revocation",
+        "items": [
+          "Cancellation order and the date it was served",
+          "Notice (REG-17) and reply, if any",
+          "List of pending returns",
+          "Proof of tax, interest and late fee paid",
+          "Reason for the default, with any evidence",
+          "GST portal login, or OTP access for us"
+        ]
+      },
+      {
+        "key": "final",
+        "label": "GSTR-10",
+        "items": [
+          "Cancellation order or acknowledgement",
+          "Stock and capital goods list at the date",
+          "Credit ledger balance",
+          "Last return filed",
+          "Pending dues, if any",
+          "GST portal login, or OTP access for us"
+        ]
+      }
+    ],
+    "foot": "Photos, Excel sheets or PDFs on WhatsApp or email are enough. Nothing to courier."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Tell us the position",
+        "Share your situation and the portal login or OTP access."
+      ],
+      [
+        "We check returns and dues",
+        "We list pending returns, tax and credit to reverse."
+      ],
+      [
+        "We prepare the application",
+        "REG-16, GSTR-10 or REG-21 is drafted with the reason and the proof."
+      ],
+      [
+        "You approve",
+        "You check every figure. Nothing is filed until you approve it."
+      ],
+      [
+        "Filed and followed up",
+        "We file, answer officer queries and track the order."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We handle it from the portal check to the order.",
+    "heading_muted": "You approve every filing.",
+    "rows": [
+      [
+        "Portal check",
+        "We list pending returns, notices and dues so nothing blocks the application."
+      ],
+      [
+        "Application",
+        "We prepare and file REG-16, or REG-21 for revocation, with reasons and proof."
+      ],
+      [
+        "Final return",
+        "We prepare GSTR-10 with the stock and credit position."
+      ],
+      [
+        "Officer follow-up",
+        "We answer REG-17, REG-23 and other officer queries and track the order."
+      ]
+    ],
+    "not_included": [
+      "Pending returns, tax, interest and late fee (quoted after the portal check, see GST return filing)",
+      "Replies to notices on past periods (see GST notices and replies)",
+      "Appeals against orders",
+      "Closing the business with the Registrar or other bodies"
+    ],
+    "figures": [
+      [
+        "3 months",
+        "to file GSTR-10"
+      ],
+      [
+        "30 days",
+        "to apply for revocation, extendable to 90"
+      ],
+      [
+        "7 working days",
+        "to reply to REG-17 or REG-23"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "The government fee is nil.",
+    "items": [
+      {
+        "name": "Cancellation",
+        "price": "₹1,499",
+        "suffix": "+ GST",
+        "items": [
+          "REG-16 application",
+          "Check of pending returns",
+          "Officer query replies"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Cancellation with final return",
+        "price": "₹2,999",
+        "suffix": "+ GST",
+        "items": [
+          "REG-16 application",
+          "GSTR-10 prepared and filed",
+          "Credit reversal worked out"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Revocation",
+        "price": "₹2,999",
+        "suffix": "+ GST",
+        "items": [
+          "REG-21 application",
+          "REG-24 reply if the officer asks",
+          "Pending returns quoted separately"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "cancel-60",
+      "title": "GST cancellation in 60 seconds",
+      "hook": "REG-16 and GSTR-10",
+      "length": "0:58",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "revoke-21",
+      "title": "Revoking a cancelled GSTIN",
+      "hook": "REG-21 step by step",
+      "length": "1:02",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "reg17",
+      "title": "Got a REG-17 notice?",
+      "hook": "Reply in 7 days",
+      "length": "0:50",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "itc-stock",
+      "title": "Credit on stock when you close",
+      "hook": "What you pay back",
+      "length": "0:55",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "gstr10-late",
+      "title": "Final return: do not miss it",
+      "hook": "3 months",
+      "length": "0:45",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "new-gstin",
+      "title": "Revocation missed: what next",
+      "hook": "Appeal or new GSTIN",
+      "length": "0:48",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "How to cancel your GST registration online",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "GSTR-10 final return: who files and when",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "REG-17 show cause notice: how to reply",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Revoking GST cancellation: REG-21 explained",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Credit reversal on closing a business",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Behind on returns? Fix it before cancellation",
+      "read_time": "6 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on REG-16, GSTR-10 and REG-21, and the complete guide.",
+  "guide": {
+    "title": "Everything about GST cancellation and revocation",
+    "intro": "When you can cancel, what must be filed, how the officer can cancel and how to get a cancelled GSTIN back. Tap a question to open it.",
+    "reviewed": "Reviewed by [Tax lead name, qualification] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. GSTR-10",
+    "topics": [
+      {
+        "key": "cancel",
+        "label": "Cancelling your GSTIN"
+      },
+      {
+        "key": "final",
+        "label": "Final return and after"
+      },
+      {
+        "key": "revoke",
+        "label": "Officer cancellation and revocation"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "when-cancel",
+        "label": "When to cancel",
+        "question": "When can I cancel my GST registration?",
+        "topic": "cancel",
+        "body": "<p>You can apply to cancel your GSTIN when your business has closed, been sold, merged or changed its constitution, or when you are no longer required to be registered, for example your turnover is below the limit and the registration was voluntary.</p><p>Cancellation can also be started by the tax officer, usually for not filing returns for a long time. That case is covered below under revocation.</p><p class=\"key-fact\"><strong>Key fact:</strong> until the registration is cancelled, returns stay due, even if the business is closed. Nil returns and late fees keep building.</p>",
+        "watch": "cancel-60"
+      },
+      {
+        "id": "reg-16",
+        "label": "Applying in REG-16",
+        "question": "How do I apply for GST cancellation?",
+        "topic": "cancel",
+        "body": "<ol class=\"g-steps\"><li>File every pending return up to the date you apply, and pay any tax, interest and late fee.</li><li>Go to <strong>Services › Registration › Application for Cancellation of Registration</strong>.</li><li>Give the reason, the date from which you want cancellation and details of stock and credit on hand.</li><li>Sign with EVC or DSC and file <strong>REG-16</strong>.</li><li>Reply to any query from the officer (notice REG-03) with REG-04 on the portal.</li><li>The officer passes the cancellation order (REG-19) with the effective date.</li></ol><p>The date of cancellation can be earlier than the date of application only if the officer agrees. Do not keep issuing tax invoices after the date you asked for.</p>",
+        "watch": null
+      },
+      {
+        "id": "itc-reversal",
+        "label": "Stock and credit at cancellation",
+        "question": "What happens to my input tax credit on cancellation?",
+        "topic": "cancel",
+        "body": "<p>When registration is cancelled, you must pay an amount equal to the input tax credit on stock, semi-finished goods and capital goods still held, or the tax on those goods if that is higher. This is paid through the last return or with DRC-03.</p><p>The credit you reverse is not recoverable later. Plan the closure date with this in mind. For example, closing a business with large unsold stock triggers a payment.</p><p>Cancellation does not cancel tax you already owe. Past liability stays, and notices can still follow for earlier periods.</p>",
+        "watch": null
+      },
+      {
+        "id": "gstr-10",
+        "label": "Final return GSTR-10",
+        "question": "What is GSTR-10 and when is it due?",
+        "topic": "final",
+        "body": "<p><strong>GSTR-10</strong> is the final return. It reports the stock and credit position at cancellation and any last tax due. File it within <strong>3 months</strong> of the date of cancellation or the date of the cancellation order, whichever is later.</p><ul class=\"g-list\"><li>It is filed after cancellation, and is needed whether or not you made sales in the last period</li><li>Composition taxpayers file it too</li><li>Input service distributors, TDS and TCS deductors and non-resident taxpayers do not file it</li><li>A late GSTR-10 attracts a late fee for each day</li></ul><p>If GSTR-10 is skipped, the department can issue notices and recover the tax it believes is due.</p>",
+        "watch": null
+      },
+      {
+        "id": "officer-cancel",
+        "label": "Cancellation by the officer",
+        "question": "What if the officer starts the cancellation?",
+        "topic": "revoke",
+        "body": "<p>The officer can issue a show cause notice in <strong>REG-17</strong> for reasons such as not filing returns for six months, not starting business within six months of registration or issuing invoices without supplying goods.</p><ol class=\"g-steps\"><li>Reply to the notice in <strong>REG-18</strong> within 7 working days.</li><li>If the officer is satisfied, the proceedings are dropped in REG-20.</li><li>If not, the registration is cancelled in REG-19, with a date from which it applies.</li></ol><p>A reply with the missing returns attached usually settles it. If you miss the reply, cancellation follows.</p>",
+        "watch": null
+      },
+      {
+        "id": "revocation",
+        "label": "Revocation REG-21",
+        "question": "How do I get a cancelled GSTIN back?",
+        "topic": "revoke",
+        "body": "<p>If the officer cancelled your registration, you can apply to revoke it in <strong>form REG-21</strong>.</p><ol class=\"g-steps\"><li>File all pending returns, up to the date of cancellation, and pay the tax, interest and late fee.</li><li>Apply in REG-21 within <strong>30 days</strong> of the cancellation order. Senior officers can extend this, up to 90 days in all.</li><li>Explain the reason for the default. The officer decides in 30 days.</li><li>If the officer is satisfied, an order revoking the cancellation is issued in REG-22.</li><li>If not, a show cause notice in <strong>REG-23</strong> is sent. Reply in REG-24 within 7 working days.</li><li>If the revocation is rejected in REG-05, you can appeal.</li></ol><p>Revocation is available only where the officer cancelled the registration. If you applied for cancellation yourself and want to continue, you ask the officer to drop it before the order, or you register afresh.</p><p class=\"key-fact\"><strong>Key fact:</strong> the 30 days start from the date the cancellation order is served on you. Check the portal for the order date at once.</p>",
+        "watch": null
+      },
+      {
+        "id": "not-revoke",
+        "label": "If revocation is not possible",
+        "question": "What if the revocation time has passed?",
+        "topic": "revoke",
+        "body": "<p>If the time is over, the options are an appeal to the Appellate Authority against the cancellation order, within the time limit in the Act, or a fresh registration with a new GSTIN.</p><p>A fresh registration means new invoices, bank and customer records, and no link to old credit. It is the last resort. File all pending returns for the old GSTIN even then, because the dues remain.</p>",
+        "watch": null
+      },
+      {
+        "id": "what-after",
+        "label": "After cancellation",
+        "question": "What must I do after the GSTIN is cancelled?",
+        "topic": "final",
+        "body": "<ul class=\"g-list\"><li>Stop issuing tax invoices from the effective date</li><li>File GSTR-10 within 3 months</li><li>Pay the credit reversal on stock and capital goods</li><li>Keep records for the period the law requires</li><li>Close e-way bill and e-invoice access, and tell customers and suppliers</li><li>Update your Udyam, bank and other records</li></ul><p>Records of the closed business must be kept for the period required by law, normally 72 months from the due date of the annual return.</p>",
+        "watch": null
+      },
+      {
+        "id": "cost",
+        "label": "Cost",
+        "question": "How much does GST cancellation cost?",
+        "topic": "cancel",
+        "body": "<p>The government charges no fee for cancellation or revocation. You pay only the tax, interest and late fee for the returns that must be filed first.</p><p>MMDAI's fee is ₹1,499 plus GST for the cancellation application, ₹2,999 plus GST for cancellation with the final return GSTR-10, and ₹2,999 plus GST for a revocation application. Filing pending returns first is quoted after we see the portal.</p>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "How do I cancel my GST registration?",
+      "File pending returns, then apply in REG-16 on the portal. The officer passes the order and you file GSTR-10 within 3 months."
+    ],
+    [
+      "Do I have to file returns after closing my business?",
+      "Yes, until the registration is cancelled. Then file GSTR-10, the final return."
+    ],
+    [
+      "What is GSTR-10?",
+      "It is the final return, due within 3 months of the cancellation date or the order, whichever is later."
+    ],
+    [
+      "What is REG-21?",
+      "The form to apply for revocation of a cancellation made by the officer. It must be filed within 30 days of the order, extendable up to 90 days in all."
+    ],
+    [
+      "Can I revoke a cancellation I applied for myself?",
+      "Revocation is meant for cancellations made by the officer. If you want to continue, talk to us before the order, or consider a fresh registration."
+    ],
+    [
+      "What happens to my input tax credit on cancellation?",
+      "You pay an amount equal to the credit on stock and capital goods you still hold, or the tax on them if higher."
+    ],
+    [
+      "Is there a government fee to cancel or revoke GST?",
+      "No. You pay only pending tax, interest and late fee."
+    ],
+    [
+      "Do you handle GST cancellation in Ranchi and across India?",
+      "Yes. Our tax office is in Ranchi and the work is done online for clients across India."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "GST return filing",
+      "text": "Monthly and quarterly GSTR-1 and 3B",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "GST notices and replies",
+      "text": "ASMT-10, DRC-01, SCN replies and appeals",
+      "href": "gst-notices.html"
+    },
+    {
+      "title": "GST registration amendment",
+      "text": "Change address, partners or details",
+      "href": "gst-amendment.html"
+    },
+    {
+      "title": "GST reconciliation",
+      "text": "GSTR-2B, GSTR-1 vs 3B and annual return",
+      "href": "gst-reconciliation.html"
+    },
+    {
+      "title": "GST registration",
+      "text": "New GSTIN, done for you",
+      "href": "gst-registration-improved.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, ready for GST and ITR",
+      "href": "bookkeeping-and-accounting.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Closing a business: GST checklist",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "REG-16 step by step",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "GSTR-10 filing guide",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "REG-21 revocation: documents and timeline",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Fresh GST registration after cancellation",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "GST cancellation",
+      "href": "#"
+    },
+    {
+      "title": "GST cancellation online",
+      "href": "#"
+    },
+    {
+      "title": "GST revocation",
+      "href": "#"
+    },
+    {
+      "title": "REG-21 revocation",
+      "href": "#"
+    },
+    {
+      "title": "GSTR-10 final return",
+      "href": "#"
+    },
+    {
+      "title": "cancel GST registration in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "GST cancellation in Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "REG-16 GST",
+      "href": "#"
+    },
+    {
+      "title": "cancelled GST number restore",
+      "href": "#"
+    },
+    {
+      "title": "GST cancellation for non-filing",
+      "href": "#"
+    },
+    {
+      "title": "REG-17 notice reply",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Close or restore your GSTIN properly.",
+    "text": "Tell us a little about your business. Our Ranchi tax team calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your GST cancellation or revocation",
+    "sub": "Your name and number. Our Ranchi tax team calls you within one working day.",
+    "business_types": [
+      [
+        "proprietor",
+        "Proprietor"
+      ],
+      [
+        "partnership",
+        "Partnership"
+      ],
+      [
+        "llp",
+        "LLP"
+      ],
+      [
+        "company",
+        "Company"
+      ],
+      [
+        "not-yet",
+        "Not set up yet"
+      ]
+    ],
+    "service_options": [
+      "Cancel my GSTIN",
+      "Revoke a cancelled GSTIN",
+      "Reply to a cancellation notice",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Pending returns checked first",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your GST login and records, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about GST cancellation",
+    "sub": "Answers about GST cancellation. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      3,
+      5
+    ]
+  }
+}

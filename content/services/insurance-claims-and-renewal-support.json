@@ -1,0 +1,800 @@
+{
+  "slug": "insurance-claims-and-renewal-support",
+  "service": "Insurance claims and renewal support",
+  "category": {
+    "name": "Financial Services",
+    "href": "../index.html#division-financial",
+    "url": "https://mmdai.in/financial-services/"
+  },
+  "seo": {
+    "title": "Insurance Claim and Renewal Support in Ranchi | MMDAI",
+    "description": "Help with insurance claim paperwork, follow-up and renewals, and the route to Bima Bharosa and the Ombudsman. Ranchi office, India-wide.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Book a call",
+  "team": "our financial services team",
+  "price": {
+    "fee": "[₹__]",
+    "suffix": "",
+    "summary": "[Fee to be confirmed.] We help with paperwork and follow-up. We are not your insurer and do not decide claims."
+  },
+  "hero": {
+    "title": "Insurance claims and renewal support",
+    "title_muted": "in Ranchi, paperwork and follow-up.",
+    "promise": "We help you gather claim documents, fill forms, follow up with your insurer and keep renewals on time. The insurer decides the claim. We do not promise a claim will be paid.",
+    "facts": [
+      [
+        "Our fee",
+        "[₹__] <small>to be confirmed</small>"
+      ],
+      [
+        "First reply",
+        "[__] working days"
+      ],
+      [
+        "Policies",
+        "Health, life, motor, home, travel"
+      ],
+      [
+        "You will need",
+        "Policy copy, ID, claim papers, bank proof"
+      ]
+    ],
+    "urgency": "MMDAI helps with paperwork and follow-up only. The insurer assesses and decides every claim. For a cashless hospital claim, call the insurer or the hospital's insurance desk first."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "SIPs set up"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Lead name]",
+        "reviews every client file, [qualification], [AMFI ARN-000000]"
+      ]
+    ],
+    "note": "Replace with your real figures and registrations.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Where does your insurance matter stand?",
+    "intro": "Three quick questions about your situation. This tells you what to do first. It is not legal advice.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "matter",
+        "legend": "1. What do you need help with?",
+        "options": [
+          [
+            "claim",
+            "A claim"
+          ],
+          [
+            "renewal",
+            "A renewal or a lapsed policy"
+          ],
+          [
+            "complaint",
+            "A rejected or delayed claim, or a complaint"
+          ]
+        ]
+      },
+      {
+        "name": "filed",
+        "legend": "2. Have you already told the insurer?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "no",
+            "Not yet"
+          ]
+        ],
+        "summary_prefix": "insurer informed"
+      },
+      {
+        "name": "papers",
+        "legend": "3. Do you have the policy copy and the claim papers?",
+        "options": [
+          [
+            "yes",
+            "Yes"
+          ],
+          [
+            "partly",
+            "Partly"
+          ],
+          [
+            "no",
+            "No"
+          ]
+        ],
+        "summary_prefix": "papers"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "matter": [
+            "complaint"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Write to the insurer first, then escalate.",
+        "text": "Complain in writing to the insurer's grievance officer first. If you do not get a reply in 30 days or you are not satisfied, you can go to Bima Bharosa or the Insurance Ombudsman. We help you prepare the papers."
+      },
+      {
+        "when": {
+          "matter": [
+            "claim"
+          ],
+          "filed": [
+            "no"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Inform the insurer now.",
+        "text": "Policies have a time limit for informing the insurer of a claim. Check your policy, and inform the insurer in writing without delay. We help with the forms and the documents."
+      },
+      {
+        "when": {
+          "papers": [
+            "no"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Gather the papers first.",
+        "text": "The insurer needs the policy copy, your ID and the claim documents. On a call we give you a list for your type of claim and help you collect it."
+      },
+      {
+        "when": {
+          "matter": [
+            "renewal"
+          ]
+        },
+        "result": "yes",
+        "verdict": "Check the due date and grace period.",
+        "text": "Policies have a grace period, but it is not the same for each policy, and cover may stop if you miss it. We help you check the date and the renewal steps."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "Your paperwork is a good start.",
+        "text": "On the call we check the documents against the insurer's list, help with the forms and plan the follow-up. The insurer decides the claim."
+      }
+    ],
+    "yes_button": "Book a call",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see where you stand.",
+    "note": "General information, not legal advice. MMDAI does not decide or guarantee claims."
+  },
+  "video": {
+    "key": "claim-steps",
+    "title": "Making an insurance claim, step by step",
+    "hook": "Full walkthrough",
+    "length": "9:20",
+    "image": "divisions/financial-services.webp",
+    "heading": "Watch a claim followed through,",
+    "heading_muted": "from intimation to settlement.",
+    "kicker": "MMDAI financial services team · Tutorial",
+    "cta_lead": "Want us to follow your claim with you?",
+    "chapters": [
+      [
+        "0:00",
+        "What we can and cannot do"
+      ],
+      [
+        "1:30",
+        "Informing the insurer"
+      ],
+      [
+        "3:10",
+        "Documents for health and life claims"
+      ],
+      [
+        "5:00",
+        "Following up with the insurer"
+      ],
+      [
+        "6:40",
+        "If the claim is rejected or delayed"
+      ],
+      [
+        "8:20",
+        "Renewals and grace periods"
+      ]
+    ],
+    "ladder_text": "From the first intimation to the settlement."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents by type of matter",
+    "group_label": "Type of matter",
+    "groups": [
+      {
+        "key": "health",
+        "label": "Health claim",
+        "items": [
+          "Policy copy and health card",
+          "Photo ID of the patient",
+          "Hospital bills, discharge summary and reports",
+          "Prescriptions and pharmacy bills",
+          "Cancelled cheque for reimbursement"
+        ]
+      },
+      {
+        "key": "life",
+        "label": "Life claim (by a nominee)",
+        "items": [
+          "Policy document",
+          "Death certificate",
+          "Nominee's ID and address proof",
+          "Claimant's bank proof",
+          "Medical or police papers, if the insurer asks"
+        ]
+      },
+      {
+        "key": "motor",
+        "label": "Motor claim",
+        "items": [
+          "Policy copy and RC",
+          "Driving licence",
+          "FIR, if needed",
+          "Photos of the damage and repair estimate",
+          "Claim form"
+        ]
+      },
+      {
+        "key": "renewal",
+        "label": "Renewal",
+        "items": [
+          "Policy number",
+          "Renewal notice, if received",
+          "Details of any change in health, address or vehicle",
+          "Payment method",
+          "Nominee details"
+        ]
+      }
+    ],
+    "foot": "Scans or photos are enough to begin. The insurer's own list decides what it needs."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. The insurer decides the claim.",
+    "items": [
+      [
+        "Free call",
+        "We understand your policy, your matter and the dates."
+      ],
+      [
+        "Document check",
+        "We check your papers against the insurer's list and note what is missing."
+      ],
+      [
+        "Forms and submission",
+        "We help you fill the forms. You approve and submit them to the insurer."
+      ],
+      [
+        "Follow-up",
+        "We help you track the claim with the insurer and reply to queries."
+      ],
+      [
+        "Outcome or escalation",
+        "If the claim is delayed or rejected, we help you write the grievance and prepare the papers for escalation."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "Paperwork and follow-up, handled.",
+    "heading_muted": "The insurer decides the claim.",
+    "rows": [
+      [
+        "Document checklist",
+        "A list for your type of claim and a check of what you have."
+      ],
+      [
+        "Forms and intimation",
+        "Help to fill the forms and inform the insurer in writing."
+      ],
+      [
+        "Follow-up",
+        "Help to track the claim and answer the insurer's queries."
+      ],
+      [
+        "Renewals and grievance papers",
+        "Renewal reminders and steps, and help to write a grievance to the insurer and prepare an escalation."
+      ]
+    ],
+    "not_included": [
+      "Deciding, approving or guaranteeing a claim",
+      "Selling, brokering or advising on a policy",
+      "Legal representation before a court or consumer commission",
+      "Medical or legal advice"
+    ],
+    "figures": [
+      [
+        "[₹__]",
+        "our fee; to be confirmed"
+      ],
+      [
+        "30 days",
+        "wait for the insurer's reply before you can escalate a complaint beyond the insurer"
+      ],
+      [
+        "Grace period",
+        "varies by policy; check your policy document"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick how to start.",
+    "heading_muted": "[Fees to be confirmed.] We help with paperwork and follow-up. We are not your insurer.",
+    "items": [
+      {
+        "name": "Claim paperwork help",
+        "price": "[₹__]",
+        "suffix": "",
+        "items": [
+          "Document checklist",
+          "Forms and intimation",
+          "One round of follow-up"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Claim follow-up",
+        "price": "[₹__]",
+        "suffix": "",
+        "items": [
+          "Everything in claim paperwork help",
+          "Follow-up with the insurer",
+          "Replies to queries"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Renewal support",
+        "price": "[₹__]",
+        "suffix": "",
+        "items": [
+          "Due-date check",
+          "Renewal steps",
+          "Reminder for the next year"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "claim-60",
+      "title": "A claim in 60 seconds",
+      "hook": "The steps, in plain words",
+      "length": "0:58",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "claim-cashless",
+      "title": "Cashless or reimbursement",
+      "hook": "How the two differ",
+      "length": "1:00",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "claim-reject",
+      "title": "If a claim is rejected",
+      "hook": "What you can do next",
+      "length": "0:55",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "renew-grace",
+      "title": "Grace period explained",
+      "hook": "What it means for cover",
+      "length": "0:45",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "bima-bharosa",
+      "title": "Bima Bharosa in short",
+      "hook": "Where to complain",
+      "length": "0:50",
+      "image": "intro-image.webp"
+    },
+    {
+      "key": "ombudsman",
+      "title": "Insurance Ombudsman",
+      "hook": "When to go there",
+      "length": "0:55",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "How to make a health insurance claim, step by step",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Cashless or reimbursement: how they differ",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Why claims are rejected, and what you can do",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Renewal and grace period: what you need to know",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Bima Bharosa and the Ombudsman: how to complain",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "A nominee's guide to a life insurance claim",
+      "read_time": "6 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on claims, renewals, grievances and the Ombudsman, and the complete guide.",
+  "guide": {
+    "title": "Everything about insurance claims and renewals",
+    "intro": "How a claim works, what to do when it is delayed or rejected, how renewals work, and where to complain. Tap a question to open it. MMDAI helps with paperwork and follow-up only.",
+    "reviewed": "Reviewed by [Lead name, qualification, registration] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. grace period",
+    "topics": [
+      {
+        "key": "claims",
+        "label": "Claims"
+      },
+      {
+        "key": "renewals",
+        "label": "Renewals"
+      },
+      {
+        "key": "complaints",
+        "label": "If it goes wrong"
+      },
+      {
+        "key": "about",
+        "label": "About our help"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-we-do",
+        "label": "What we do",
+        "question": "What can MMDAI do, and what can't it do?",
+        "topic": "about",
+        "body": "<p>We help you collect documents, fill forms, inform the insurer, follow up and keep renewals on time. We help you write a grievance and prepare papers for escalation.</p><p>The insurer assesses and decides every claim. We do not approve, guarantee or pay claims. We are not your insurer, agent or broker. [IRDAI registration, if any, to be added.]</p>",
+        "watch": null
+      },
+      {
+        "id": "claim-steps",
+        "label": "Claim steps",
+        "question": "How does an insurance claim work?",
+        "topic": "claims",
+        "body": "<ol class=\"g-steps\"><li>Inform the insurer as soon as you can, in writing, within the time your policy states.</li><li>For a health claim, choose cashless at a network hospital or reimbursement afterwards.</li><li>Submit the claim form and documents the insurer lists.</li><li>The insurer may ask questions or call for more documents.</li><li>The insurer settles, partly settles or rejects the claim, and states the reason in writing.</li></ol><p>Keep copies of everything you send.</p>",
+        "watch": "claim-60"
+      },
+      {
+        "id": "health",
+        "label": "Health claim",
+        "question": "What do I need for a health insurance claim?",
+        "topic": "claims",
+        "body": "<p>Usually the policy and health card, photo ID, the hospital's bills and discharge summary, reports, prescriptions and a cancelled cheque for reimbursement. The insurer's list decides.</p><p>For cashless claims at a network hospital, the hospital's insurance desk sends the request to the insurer. IRDAI rules ask insurers to decide cashless requests quickly. Ask the insurer for the current timelines.</p>",
+        "watch": "claim-cashless"
+      },
+      {
+        "id": "life",
+        "label": "Life claim",
+        "question": "How does a life insurance claim work for a nominee?",
+        "topic": "claims",
+        "body": "<p>The nominee informs the insurer and submits the policy document, the death certificate, ID and bank proof, and any other papers the insurer asks for. The insurer has a time limit to settle once it has all papers. It may investigate in some cases, such as an early death.</p><p>The nominee receives the money as a trustee for the legal heirs.</p>",
+        "watch": null
+      },
+      {
+        "id": "motor",
+        "label": "Motor claim",
+        "question": "What do I need for a motor claim?",
+        "topic": "claims",
+        "body": "<p>Inform the insurer quickly. File an FIR if the loss involves theft, a third party or major damage. Take photos, and avoid moving the vehicle more than needed. Submit the claim form, RC, licence and repair estimate.</p>",
+        "watch": null
+      },
+      {
+        "id": "timelines",
+        "label": "Time limits",
+        "question": "How long does the insurer have to settle?",
+        "topic": "claims",
+        "body": "<p>IRDAI rules set time limits for insurers to settle or reject claims after they receive all the documents. The limits differ by type of policy, so check the insurer's claim page or the current IRDAI regulations.</p><p>If the insurer wants an investigation, it must tell you. Interest may be due on a delay, as the rules state.</p>",
+        "watch": null
+      },
+      {
+        "id": "rejected",
+        "label": "Rejected claim",
+        "question": "What can I do if a claim is rejected?",
+        "topic": "complaints",
+        "body": "<ul class=\"g-list\"><li>Ask the insurer for the rejection reason in writing.</li><li>Check the reason against your policy wording and the papers you sent.</li><li>Write to the insurer's grievance officer with your reasons and papers.</li><li>If you have no reply in 30 days or you are not satisfied, go to Bima Bharosa or the Insurance Ombudsman.</li><li>You can also approach a consumer commission.</li></ul><p>We help you read the letter and prepare your papers. We do not promise a result.</p>",
+        "watch": "claim-reject"
+      },
+      {
+        "id": "bima-bharosa",
+        "label": "Bima Bharosa",
+        "question": "What is Bima Bharosa?",
+        "topic": "complaints",
+        "body": "<p>Bima Bharosa is IRDAI's online complaint system. You register your complaint with the insurer's details, and it is tracked. It is where you take a complaint after the insurer's own grievance process.</p><p>Use the official IRDAI website for it. We will never ask you to pay to file a complaint.</p>",
+        "watch": "bima-bharosa"
+      },
+      {
+        "id": "ombudsman",
+        "label": "Ombudsman",
+        "question": "When can I go to the Insurance Ombudsman?",
+        "topic": "complaints",
+        "body": "<p>The Insurance Ombudsman handles complaints about claims and other service issues. You must first complain to the insurer in writing. If the insurer does not reply in 30 days or rejects your complaint, you may go to the Ombudsman within one year of the insurer's reply. The matter must not be before a court or consumer commission at the same time.</p><p>There is a limit on the value of the claim. Check the current limit and the office that covers Jharkhand on the Ombudsman's official website.</p>",
+        "watch": "ombudsman"
+      },
+      {
+        "id": "renewal",
+        "label": "Renewals",
+        "question": "How do renewals work?",
+        "topic": "renewals",
+        "body": "<p>Pay the premium by the due date. A grace period usually follows, but cover may stop during it, and the length differs by policy. If you miss it, the policy lapses, and you may need to restart with fresh terms and waiting periods.</p><p>Many insurers send a renewal notice and offer auto-pay. Tell the insurer about any change in health, address or vehicle.</p>",
+        "watch": "renew-grace"
+      },
+      {
+        "id": "changes",
+        "label": "Changes",
+        "question": "Can I change my policy at renewal?",
+        "topic": "renewals",
+        "body": "<p>You can often change the sum insured, add members or move to another insurer at renewal, subject to the insurer's rules. Moving may bring new waiting periods on the new parts. Read the policy wording first. We help with the forms. We do not advise on which policy to buy.</p>",
+        "watch": null
+      },
+      {
+        "id": "tax",
+        "label": "Tax",
+        "question": "Is there tax on a premium or a claim?",
+        "topic": "renewals",
+        "body": "<p>Premiums on some health policies may qualify for a tax deduction under the rules that apply to you. Life insurance maturity and death proceeds are taxed or exempt under specific conditions. GST treatment of premiums has changed in the past. Confirm the current rules with your chartered accountant.</p>",
+        "watch": null
+      },
+      {
+        "id": "fees",
+        "label": "Our fee",
+        "question": "What does MMDAI charge?",
+        "topic": "about",
+        "body": "<p>Our fee is [₹__], confirmed in writing before we start. It is for paperwork and follow-up. It does not depend on the claim being paid.</p><p>We do not take any part of your claim money.</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Checklist",
+        "question": "Final checklist before you claim or renew",
+        "topic": "claims",
+        "body": "<ul class=\"g-list\"><li>Policy number and copy</li><li>The insurer's helpline and claim intimation steps</li><li>Photo ID and bank proof</li><li>Documents the insurer lists</li><li>Copies of everything you send, and the dates</li><li>A written record of each call and reply</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "complaint",
+        "label": "Complaint",
+        "question": "What if I have a complaint about MMDAI?",
+        "topic": "about",
+        "body": "<p>Write to us first. [Complaint contact to be added.]</p>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "How do I make an insurance claim?",
+      "Inform the insurer in writing within the time your policy states, then submit the claim form and documents. We help with the checklist, forms and follow-up. The insurer decides the claim."
+    ],
+    [
+      "Can you get my claim approved?",
+      "No. The insurer assesses and decides every claim. We help you present it correctly and follow up. We do not promise an outcome."
+    ],
+    [
+      "What if my claim is rejected?",
+      "Ask for the reason in writing, check it against your policy, and write to the insurer's grievance officer. If unresolved, you can go to Bima Bharosa or the Insurance Ombudsman."
+    ],
+    [
+      "What is Bima Bharosa?",
+      "It is IRDAI's online system for policyholder complaints. Use the official IRDAI website for it."
+    ],
+    [
+      "When can I go to the Insurance Ombudsman?",
+      "After you complain to the insurer in writing and get no reply within 30 days or are not satisfied. The Ombudsman has a value limit and a time limit. Check the official website."
+    ],
+    [
+      "What happens if I miss a renewal?",
+      "A grace period usually applies, but cover may stop during it. If the policy lapses, you may need to restart with fresh terms and waiting periods."
+    ],
+    [
+      "Do you sell insurance?",
+      "No. We help with claims, renewals and paperwork. [IRDAI registration, if any, to be added.]"
+    ],
+    [
+      "How much do you charge?",
+      "[₹__], confirmed in writing before we start. It does not depend on the claim being paid."
+    ],
+    [
+      "Do you handle cashless claims?",
+      "We help with the paperwork and follow-up. The hospital and the insurer handle the cashless approval."
+    ],
+    [
+      "What if I have a complaint about MMDAI?",
+      "Write to us first. [Complaint contact to be added.]"
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Regular income planning",
+      "text": "Options for regular money, explained neutrally",
+      "href": "regular-income-planning.html"
+    },
+    {
+      "title": "Retirement planning",
+      "text": "Understand EPF, PPF, NPS and mutual funds",
+      "href": "retirement-planning.html"
+    },
+    {
+      "title": "Mutual fund investment",
+      "text": "KYC, folio and nominee, explained",
+      "href": "mutual-fund-investment.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "SIP investment",
+      "text": "Invest every month, with set-up handled",
+      "href": "sip-investment.html"
+    },
+    {
+      "title": "Account KYC support",
+      "text": "Complete or update your KYC",
+      "href": "account-kyc-support.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Health insurance claim, step by step",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Why claims are rejected",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Grace period and lapse",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Bima Bharosa and the Ombudsman",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "A nominee's guide to a life claim",
+      "meta": "6 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Insurance claim help in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Health insurance claim rejected",
+      "href": "#"
+    },
+    {
+      "title": "Insurance renewal reminder",
+      "href": "#"
+    },
+    {
+      "title": "Insurance grace period",
+      "href": "#"
+    },
+    {
+      "title": "Bima Bharosa complaint",
+      "href": "#"
+    },
+    {
+      "title": "Insurance Ombudsman Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "Cashless claim denied",
+      "href": "#"
+    },
+    {
+      "title": "Life insurance claim for nominee",
+      "href": "#"
+    },
+    {
+      "title": "Motor insurance claim documents",
+      "href": "#"
+    },
+    {
+      "title": "Insurance claim follow-up",
+      "href": "#"
+    },
+    {
+      "title": "Lapsed policy revival",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start with a free call.",
+    "text": "Tell us a little about your policy and the matter. Our Ranchi financial services team calls you back within one working day. We help with paperwork and follow-up only."
+  },
+  "form": {
+    "title": "Book an insurance support call",
+    "sub": "Your name and number. Our Ranchi financial services team calls you within one working day.",
+    "business_types": [
+      [
+        "health",
+        "Health insurance"
+      ],
+      [
+        "life",
+        "Life insurance"
+      ],
+      [
+        "motor",
+        "Motor insurance"
+      ],
+      [
+        "other",
+        "Other policy"
+      ],
+      [
+        "not-sure",
+        "Not sure yet"
+      ]
+    ],
+    "service_options": [
+      "Claim paperwork help",
+      "Claim follow-up",
+      "Renewal support",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing submitted until you approve it",
+      "Fee confirmed in writing first",
+      "We do not decide or guarantee claims"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about claims",
+    "sub": "Answers about claims and renewals. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      4
+    ]
+  }
+}

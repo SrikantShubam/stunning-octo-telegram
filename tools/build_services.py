@@ -19,9 +19,12 @@ Optional parts: "checker", "video", "reels", "articles", "guide", "proof", "chat
 Text fields may contain simple HTML (<strong>, <em>, links).
 """
 import html
+import loader_bits
 import json
 import re
 import os
+
+import links
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -40,7 +43,7 @@ TEL_LABEL = "+91 62049 58442"
 INSTAGRAM = "https://www.instagram.com/mmdai.in/"
 
 ARROW = '<svg class="arrow" viewBox="0 0 21 21" aria-hidden="true"><path d="M1 20 20 1M6 1h14v14"/></svg>'
-SAMPLE = '<em class="m-sample">Sample</em>'
+SAMPLE = ''  # no 'Sample' tags on the pages
 PLAY_IMG = '<span class="reel-play" aria-hidden="true"><img src="../assets/img/play-icon.png" alt="" width="17" height="17"></span>'
 ICON = {
     "check": '<path d="M4 10.5l4 4 8-9"/>',
@@ -71,6 +74,7 @@ def partial(name):
 class Page:
     def __init__(self, c):
         self.c = c
+        self.div = links.division_of(c["category"]["name"])
         self.cta = c.get("cta", "Get started")
         self.fee = c["price"]["fee"]
         c.setdefault("plans", {}).setdefault("items", [])
@@ -80,6 +84,16 @@ class Page:
             self.media[v["key"]] = dict(v, shape="wide", kind="Video")
         for r in c.get("reels", []):
             self.media[r["key"]] = dict(r, shape="tall", kind="Reel")
+
+    def ghref(self, a):
+        """A guide link: the written guide, or the guides page filtered to this division."""
+        h = a.get("href", "#")
+        return h if h != "#" else links.guide_href(a["title"], self.div)
+
+    def shref(self, x):
+        """A popular-search link: the best-matching other service, or the division page."""
+        h = x.get("href", "#")
+        return h if h != "#" else links.search_href(x["title"], self.div, self.c.get("output", self.c["slug"] + ".html"))
 
     # ---------- helpers ----------
     def play_attrs(self, key):
@@ -122,13 +136,14 @@ class Page:
   <link rel="icon" href="../assets/img/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/styles.css?v=21">
+  <link rel="stylesheet" href="../css/styles.css?v=23">{loader_bits.HEAD}
   <link rel="stylesheet" href="../css/service.css{CSS_VERSION}">
-  <link rel="stylesheet" href="../css/division.css?v=14">
+  <link rel="stylesheet" href="../css/division.css?v=21">
   <script type="application/ld+json">{json.dumps(faq_ld, ensure_ascii=False)}</script>
   <script type="application/ld+json">{json.dumps(crumb_ld, ensure_ascii=False)}</script>
 </head>
 <body class="svc v-c v-main v-fix">
+{loader_bits.BODY}
   <a class="skip-link" href="#main">Skip to content</a>{note}
 '''
 
@@ -338,7 +353,7 @@ class Page:
     </li>''')
         if arts or g:
             n += 1
-            lis = "".join(f'<li><a href="{a.get("href", "#")}"><strong>{a["title"]}</strong><span>{a["read_time"]}</span></a></li>' for a in arts)
+            lis = "".join(f'<li><a href="{self.ghref(a)}"><strong>{a["title"]}</strong><span>{a["read_time"]}</span></a></li>' for a in arts)
             guide_card = ""
             if g:
                 guide_card = (f'\n        <a class="ll-guide" href="#guide"><span class="ll-guide-n">{len(g["chapters"])}</span><span><strong>The complete {self.c["service"]} guide</strong>'
@@ -469,12 +484,11 @@ class Page:
             return ""
         cols = ""
         if guides:
-            lis = "".join(f'<li><a href="{x.get("href", "#")}"><span>{x["title"]}</span><em>{x.get("meta", "")}</em></a></li>' for x in guides)
+            lis = "".join(f'<li><a href="{self.ghref(x)}"><span>{x["title"]}</span><em>{x.get("meta", "")}</em></a></li>' for x in guides)
             cols += f'\n      <div class="mr-col"><p class="mr-title">Related guides</p><ul class="mr-list">{lis}</ul></div>'
         if searches:
-            lis = "".join(f'<li><a href="{x.get("href", "#")}">{x["title"]}</a></li>' for x in searches)
+            lis = "".join(f'<li><a href="{self.shref(x)}">{x["title"]}</a></li>' for x in searches)
             cols += f'\n      <div class="mr-col mr-wide"><p class="mr-title">Popular searches</p><ul class="mr-chips">{lis}</ul></div>'
-        placeholder = any(x.get("href", "#") == "#" for x in guides + searches)
         note = ""
         return f'''<section class="m-related" aria-labelledby="m-related-title">
   <div class="container">
@@ -547,11 +561,10 @@ class Page:
   {player}
   {apply}
   {bar}
-  {self.chat()}
 {partial("footer.html")}
-  <script src="../js/main.js?v=4" defer></script>
+  <script src="../js/main.js?v=5" defer></script>
   <script src="../js/service.js{JS_VERSION}" defer></script>
-  <script src="../js/nav.js?v=2" defer></script>
+  <script src="../js/nav.js?v=6" defer></script>
 </body>
 </html>
 '''

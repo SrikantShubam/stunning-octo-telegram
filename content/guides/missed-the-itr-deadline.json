@@ -1,0 +1,149 @@
+{
+  "_note": "One guide (blog post). Blocks render in order; every block type is optional. See tools/build_guides.py for the block types.",
+  "slug": "missed-the-itr-deadline",
+  "title": "Missed the deadline? Belated, revised and updated returns",
+  "division": "taxation",
+  "dek": "What happens when you file your income tax return late, how to fix a mistake in one you have filed, and when an updated return is the only way left.",
+  "read_time": "5 min read",
+  "published": "13 Dec 2026",
+  "updated": "13 Dec 2026",
+  "author": {
+    "name": "MMDAI tax team",
+    "role": "Taxation division"
+  },
+  "reviewer": {
+    "name": "[Tax lead name]",
+    "role": "[qualification]"
+  },
+  "tags": [
+    "Income tax",
+    "ITR",
+    "Late filing",
+    "Updated return"
+  ],
+  "cover": {
+    "src": "divisions/taxation.webp",
+    "alt": "A tax professional checking returns at a desk",
+    "caption": ""
+  },
+  "audio": {
+    "src": "",
+    "tts": true
+  },
+  "takeaways": [
+    "For FY 2025-26, a late (belated) return can be filed until 31 December 2026, with a late fee of up to ₹5,000.",
+    "A revised return fixes a mistake in a return you filed. For FY 2025-26 the window runs until 31 March 2027.",
+    "After both windows close, an updated return (ITR-U) is the only option, and it costs 25% to 70% extra tax.",
+    "Filing late also means interest on unpaid tax and losing the right to carry forward most losses."
+  ],
+  "blocks": [
+    {
+      "type": "section",
+      "id": "due-dates",
+      "heading": "What are the ITR due dates?",
+      "html": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Who</th><th scope=\"col\">FY 2025-26 (filed in 2026)</th><th scope=\"col\">Tax year 2026-27 (filed in 2027)</th></tr></thead><tbody><tr><td>Salaried people, pensioners and others without business income (ITR-1, ITR-2)</td><td>31 July 2026</td><td>31 July 2027</td></tr><tr><td>Business and professional income, no audit (ITR-3, ITR-4), and partners of such firms</td><td>31 August 2026</td><td>31 August 2027</td></tr><tr><td>Businesses needing a tax audit, companies</td><td>31 October 2026, extended to 21 November 2026</td><td>31 October 2027</td></tr><tr><td>Belated return</td><td>31 December 2026</td><td>31 December 2027</td></tr><tr><td>Revised return</td><td>31 March 2027</td><td>31 March 2028</td></tr></tbody></table></div><p>The 31 August date for non-audit business cases and the 31 March date for revised returns were brought in by Budget 2026. The government sometimes extends due dates, so check the e-filing portal close to the deadline.</p>"
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Check the portal near the deadline",
+      "text": "The government sometimes extends due dates. Check the e-filing portal in the last week before you file."
+    },
+    {
+      "type": "section",
+      "id": "late-filing",
+      "heading": "What happens if I file my return late?",
+      "html": "<ul class=\"g-list\"><li><strong>Late fee:</strong> ₹5,000, or ₹1,000 if your total income is up to ₹5 lakh (section 234F of the old Act, section 428 of the new Act). There is no fee if your income is below the exemption limit.</li><li><strong>Interest:</strong> 1% a month on unpaid tax from the due date until you pay (section 234A), on top of interest for short advance tax.</li><li><strong>Losses:</strong> business and capital losses cannot be carried forward from a late return. Only house property loss can.</li><li><strong>Regime:</strong> you lose the option to choose the old regime if you have no business income.</li><li><strong>Refund:</strong> no interest is paid on the refund for the delay you caused.</li></ul>"
+    },
+    {
+      "type": "video",
+      "youtube": "",
+      "title": "Filing your ITR on the portal, step by step",
+      "length": "14:20",
+      "poster": "intro-image.webp",
+      "chapters": [
+        [
+          "0:00",
+          "Before you start: what to keep ready"
+        ],
+        [
+          "1:20",
+          "Logging in and downloading AIS and Form 26AS"
+        ],
+        [
+          "3:40",
+          "Choosing the form and the tax regime"
+        ],
+        [
+          "6:15",
+          "Checking the pre-filled income and adding what is missing"
+        ],
+        [
+          "9:30",
+          "Deductions, tax paid and the final computation"
+        ]
+      ]
+    },
+    {
+      "type": "section",
+      "id": "belated-revised",
+      "heading": "What are belated and revised returns?",
+      "html": "<p>A <strong>belated return</strong> is a return filed after the due date. For FY 2025-26 it can be filed until <strong>31 December 2026</strong>, or before the assessment is completed if that is earlier, with the late fee.</p><p>A <strong>revised return</strong> corrects a return already filed, for example to add missed interest or fix a deduction. For FY 2025-26 it can be filed until <strong>31 March 2027</strong>. Budget 2026 extended this window from nine to twelve months, but a revised return filed after 31 December carries a fee of ₹1,000 or ₹5,000 depending on income. You can revise more than once.</p><p class=\"key-fact\"><strong>Key fact:</strong> belated and revised returns for FY 2024-25 and earlier can no longer be filed. For those years, only an updated return is possible.</p>"
+    },
+    {
+      "type": "image",
+      "src": "divisions/financial-services.webp",
+      "alt": "Reviewing documents before filing a revised return",
+      "caption": "A revised return replaces the original in full, so check every figure again, not only the one you are fixing."
+    },
+    {
+      "type": "section",
+      "id": "updated-return",
+      "heading": "What is an updated return (ITR-U)?",
+      "html": "<p>An updated return lets you report income you missed, or file a return you never filed, after the belated and revised windows have closed. It can be filed within 48 months from the end of the assessment year. For FY 2025-26, that is until 31 March 2031.</p><p>You pay extra tax on top of the tax and interest due:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Filed within</th><th scope=\"col\">Extra tax</th></tr></thead><tbody><tr><td>12 months</td><td>25% of the tax and interest</td></tr><tr><td>24 months</td><td>50%</td></tr><tr><td>36 months</td><td>60%</td></tr><tr><td>48 months</td><td>70%</td></tr></tbody></table></div><p>An updated return cannot lower your tax, raise a refund or increase a loss, and only one is allowed per year. It cannot be filed once a search or certain proceedings have begun for that year.</p>"
+    },
+    {
+      "type": "quote",
+      "text": "[A line from the tax lead on filing late]",
+      "cite": "[Tax lead name, role]"
+    },
+    {
+      "type": "download",
+      "title": "Late filing checklist",
+      "text": "Documents to keep ready before a belated or updated return.",
+      "file": "",
+      "size": "PDF"
+    }
+  ],
+  "faqs": [
+    [
+      "Can I still file my return for FY 2025-26?",
+      "Yes, as a belated return until 31 December 2026, with a late fee. After that, only an updated return with extra tax is possible."
+    ],
+    [
+      "Do I need Form 16 to file my return?",
+      "It helps, but it is not essential. Your salary and TDS can be taken from payslips, Form 26AS and AIS if your employer has not issued Form 16."
+    ],
+    [
+      "How long does an income tax refund take?",
+      "Often a few weeks after e-verification for simple returns. Delays usually come from an unvalidated bank account, an inoperative PAN or a mismatch with AIS."
+    ]
+  ],
+  "services": [
+    {
+      "title": "Income tax return filing",
+      "text": "Late, revised and updated returns, filed for you",
+      "href": "../services/income-tax-return-filing.html"
+    },
+    {
+      "title": "Income tax notices",
+      "text": "Replies to notices for late or wrong returns",
+      "href": "../services/income-tax-notices.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, so next year is on time",
+      "href": "../services/bookkeeping-and-accounting.html"
+    }
+  ]
+}

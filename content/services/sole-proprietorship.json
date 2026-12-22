@@ -1,0 +1,770 @@
+{
+  "slug": "sole-proprietorship",
+  "service": "Sole proprietorship setup",
+  "category": {
+    "name": "Business Consulting",
+    "href": "../index.html#division-consulting",
+    "url": "https://mmdai.in/business-consulting/"
+  },
+  "seo": {
+    "title": "Sole Proprietorship Setup in Ranchi, India | MMDAI",
+    "description": "Start a sole proprietorship anywhere in India. MMDAI's Ranchi team sets up Udyam, GST, shop licence and a current account. See documents and fees.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Start my proprietorship",
+  "team": "our business consulting team",
+  "price": {
+    "fee": "₹1,499",
+    "suffix": "+ GST",
+    "summary": "Udyam, shop and establishment filing and a current account checklist · Government fees extra · [__ working days] (₹2,999 with GST registration)"
+  },
+  "hero": {
+    "title": "Sole proprietorship setup",
+    "title_muted": "in Ranchi, done for you.",
+    "promise": "A sole proprietorship has no registration of its own. We set up the registrations your business needs: Udyam, shop and establishment licence, GST if required, and a current account.",
+    "facts": [
+      [
+        "Our fee",
+        "₹1,499 + GST <small>(₹2,999 with GST)</small>"
+      ],
+      [
+        "Government fee",
+        "Udyam is free. Shop licence and others at cost [₹__]"
+      ],
+      [
+        "Time to set up",
+        "[__ working days]"
+      ],
+      [
+        "You will need",
+        "PAN, Aadhaar and proof of your business address"
+      ]
+    ],
+    "urgency": "You can start trading as a proprietor today. Register early for Udyam and GST so banks and buyers take you seriously. GST is required once turnover crosses the limit, or if your activity needs it."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "proprietors set up"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Name]",
+        "checks every filing, [qualification and membership no.]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Is a sole proprietorship right for you?",
+    "intro": "Three quick questions. See whether a proprietorship fits, or whether another structure suits you better.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "team",
+        "legend": "1. Who will own the business?",
+        "options": [
+          [
+            "solo",
+            "Just me"
+          ],
+          [
+            "partners",
+            "Me and one or more partners"
+          ]
+        ]
+      },
+      {
+        "name": "risk",
+        "legend": "2. How risky is the business?",
+        "options": [
+          [
+            "low",
+            "Low: a small shop, service or freelance work"
+          ],
+          [
+            "high",
+            "High: large contracts, big loans or credit sales"
+          ]
+        ],
+        "summary_prefix": "risk"
+      },
+      {
+        "name": "funding",
+        "legend": "3. Will you raise money from investors for shares?",
+        "options": [
+          [
+            "investors",
+            "Yes"
+          ],
+          [
+            "self",
+            "No, I fund it myself or with loans"
+          ]
+        ],
+        "summary_prefix": "investors"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "team": [
+            "partners"
+          ]
+        },
+        "result": "no",
+        "verdict": "A partnership or LLP fits better.",
+        "text": "A proprietorship has one owner. With partners, register a partnership firm or an LLP, and put the profit sharing in writing."
+      },
+      {
+        "when": {
+          "funding": [
+            "investors"
+          ]
+        },
+        "result": "no",
+        "verdict": "A private limited company fits better.",
+        "text": "A proprietorship cannot issue shares. If you will take equity funding, incorporate as a private company."
+      },
+      {
+        "when": {
+          "risk": [
+            "high"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "A proprietorship works, but your assets are at risk.",
+        "text": "You are personally liable for all business debts, with no limit. With big contracts or loans, a one person company or a private company protects your home and savings. We compare them on a free call."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "Yes, a sole proprietorship fits.",
+        "text": "One owner, low risk and no outside investors is the usual proprietorship case. It is the simplest and cheapest way to start, with the least compliance."
+      }
+    ],
+    "yes_button": "Start my proprietorship",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what fits.",
+    "note": "General guidance, not legal advice. We confirm it free on a call."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Setting up a sole proprietorship, step by step",
+    "hook": "Full walkthrough",
+    "length": "8:20",
+    "image": "intro-image.webp",
+    "heading": "Watch how to set up,",
+    "heading_muted": "from first day to current account.",
+    "kicker": "MMDAI business consulting team · Tutorial",
+    "cta_lead": "Rather not do it yourself?",
+    "chapters": [
+      [
+        "0:00",
+        "Before you start: what to keep ready"
+      ],
+      [
+        "1:15",
+        "Udyam registration in minutes"
+      ],
+      [
+        "2:50",
+        "Do you need GST?"
+      ],
+      [
+        "4:30",
+        "Shop and establishment registration"
+      ],
+      [
+        "6:00",
+        "Opening a current account"
+      ],
+      [
+        "7:15",
+        "Taxes and books for a proprietor"
+      ]
+    ],
+    "ladder_text": "Every registration a proprietor needs, in order."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "What we need from you",
+    "group_label": "Your situation",
+    "groups": [
+      {
+        "key": "owner",
+        "label": "You, the owner",
+        "items": [
+          "PAN card",
+          "Aadhaar card, linked to your mobile number",
+          "Passport-size photograph",
+          "A working mobile number and email",
+          "Your bank account details"
+        ]
+      },
+      {
+        "key": "business",
+        "label": "The business",
+        "items": [
+          "Trade name, if you want one",
+          "Nature of the business and what you sell",
+          "Address of the place of business",
+          "Expected turnover for the year"
+        ]
+      },
+      {
+        "key": "premises",
+        "label": "Place of business",
+        "items": [
+          "Proof of the address: a recent electricity or water bill or property tax receipt",
+          "If owned: ownership document",
+          "If rented: rent agreement and a no-objection letter from the owner",
+          "A home address is accepted with the same proofs"
+        ]
+      },
+      {
+        "key": "existing",
+        "label": "Already trading",
+        "items": [
+          "Existing GST or Udyam details, if any",
+          "Bank statements for the business",
+          "Latest sales and purchase records",
+          "Any licences already held"
+        ]
+      }
+    ],
+    "foot": "Photos or scans on WhatsApp are enough. We tell you which registrations you actually need, so you pay for nothing extra."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You approve each one.",
+    "items": [
+      [
+        "Free call",
+        "We learn what you sell and where, and tell you which registrations you need."
+      ],
+      [
+        "Share documents",
+        "Send PAN, Aadhaar and address proof on WhatsApp or email."
+      ],
+      [
+        "Udyam registration",
+        "We register your business on the Udyam portal. There is no government fee."
+      ],
+      [
+        "Shop licence and GST",
+        "We file the shop and establishment registration, and GST if you need it."
+      ],
+      [
+        "Current account",
+        "We prepare your papers and guide you through opening a current account in your trade name."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We handle the registrations.",
+    "heading_muted": "You run the business.",
+    "rows": [
+      [
+        "Needs check",
+        "We tell you which registrations your business needs, and which it does not, so you do not pay for extras."
+      ],
+      [
+        "Udyam",
+        "We register your business on the Udyam portal, so you can get priority sector loans and MSME benefits. See <a href=\"udyam-registration.html\">Udyam registration</a>."
+      ],
+      [
+        "Shop and establishment",
+        "We file the shop and establishment registration with the labour department for your area [confirm applicability to your activity]."
+      ],
+      [
+        "Bank and GST",
+        "We prepare the current account papers. In the ₹2,999 plan we also file GST registration. See <a href=\"gst-registration-improved.html\">GST registration</a>."
+      ]
+    ],
+    "not_included": [
+      "Government fees such as the shop licence fee (paid at actual cost)",
+      "Trade licence, FSSAI or other activity licences (separate services)",
+      "Monthly bookkeeping and GST returns, unless you add them",
+      "Income tax return filing"
+    ],
+    "figures": [
+      [
+        "1",
+        "owner. A sole proprietorship is not a separate legal entity"
+      ],
+      [
+        "₹0",
+        "government fee for Udyam registration"
+      ],
+      [
+        "None",
+        "separate registration is required for the proprietorship itself"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "Pick a plan.",
+    "heading_muted": "Government fees are paid at actual cost.",
+    "items": [
+      {
+        "name": "Starter",
+        "price": "₹1,499",
+        "items": [
+          "Needs check call",
+          "Udyam registration",
+          "Shop and establishment filing"
+        ],
+        "recommended": false
+      },
+      {
+        "name": "Starter + GST",
+        "price": "₹2,999",
+        "items": [
+          "Everything in Starter",
+          "GST registration",
+          "Current account checklist"
+        ],
+        "recommended": true
+      },
+      {
+        "name": "Complete setup",
+        "price": "₹4,499",
+        "items": [
+          "Everything in Starter + GST",
+          "First month bookkeeping setup",
+          "Help with the first GST return"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "sp-60",
+      "title": "Sole proprietorship in 60 seconds",
+      "hook": "What it is and who it suits",
+      "length": "0:58",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "sp-vs-pvt",
+      "title": "Proprietorship or company?",
+      "hook": "Three differences that matter",
+      "length": "0:55",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "sp-udyam",
+      "title": "Udyam for proprietors",
+      "hook": "Free, and why you should",
+      "length": "0:47",
+      "image": "divisions/taxation.webp"
+    },
+    {
+      "key": "sp-gst",
+      "title": "Do I need GST?",
+      "hook": "The turnover limits in plain words",
+      "length": "1:02",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "sp-bank",
+      "title": "Current account for a proprietor",
+      "hook": "What the bank asks for",
+      "length": "0:41",
+      "image": "divisions/software-and-web.webp"
+    },
+    {
+      "key": "sp-tax",
+      "title": "Tax for a proprietor",
+      "hook": "Why your tax slab matters",
+      "length": "0:52",
+      "image": "divisions/broking.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Sole proprietorship or partnership: how to choose",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Sole proprietorship or one person company",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Which registrations does a proprietor need?",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "Do you need GST as a small proprietor?",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Opening a current account for a proprietorship",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Closing or converting a proprietorship",
+      "read_time": "6 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on registrations and taxes for proprietors, and the complete guide.",
+  "guide": {
+    "title": "Everything about setting up a sole proprietorship",
+    "intro": "What a proprietorship is, which registrations you need, the costs and what comes after. Tap a question to open it.",
+    "reviewed": "Reviewed by [Name, qualification] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. GST",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "choose",
+        "label": "Proprietorship or other structure"
+      },
+      {
+        "key": "process",
+        "label": "Registrations"
+      },
+      {
+        "key": "cost",
+        "label": "Cost and time"
+      },
+      {
+        "key": "after",
+        "label": "Tax and growth"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is",
+        "label": "What is a sole proprietorship?",
+        "question": "What is a sole proprietorship?",
+        "topic": "basics",
+        "body": "<p>A sole proprietorship is a business owned and run by one person. It is the simplest form of business in India. The owner and the business are the same in law.</p><p>You are personally responsible for everything the business does, including its debts.</p>",
+        "watch": "sp-60"
+      },
+      {
+        "id": "registration",
+        "label": "Is registration needed?",
+        "question": "How do you register a sole proprietorship?",
+        "topic": "basics",
+        "body": "<p>You do not. There is <strong>no registration</strong> for a sole proprietorship, and no certificate of incorporation. You start by trading under your own name or a trade name.</p><p>What you do need are registrations for the business activity: Udyam, a shop and establishment registration, GST if required, and a current account. They give the business an identity banks and buyers accept.</p>",
+        "watch": null
+      },
+      {
+        "id": "who",
+        "label": "Who it suits",
+        "question": "Who is a sole proprietorship right for?",
+        "topic": "basics",
+        "body": "<p>Freelancers, small traders, shopkeepers, consultants, home-based sellers and small service providers often start as proprietors. It suits one owner, low risk and no outside investors.</p><p>It is a poor fit for businesses that need partners, outside investment or protection of personal assets.</p>",
+        "watch": null
+      },
+      {
+        "id": "benefits",
+        "label": "Benefits and limits",
+        "question": "What are the benefits and limits of a proprietorship?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>Simple to start:</strong> no incorporation, and you can begin trading at once.</li><li><strong>Low cost:</strong> few filings and no company fees.</li><li><strong>Full control:</strong> you decide everything.</li><li><strong>Taxed as you:</strong> profit is added to your income, with no separate business return.</li><li><strong>Limit:</strong> liability is unlimited, so your personal assets can be used to pay business debts.</li><li><strong>Limit:</strong> you cannot issue shares or bring in investors.</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "vs-others",
+        "label": "Proprietorship vs other structures",
+        "question": "Proprietorship, partnership, LLP or company: which fits?",
+        "topic": "choose",
+        "body": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Proprietorship</th><th scope=\"col\">Partnership</th><th scope=\"col\">Private company</th></tr></thead><tbody><tr><td>Owners</td><td>1</td><td>2 or more</td><td>2 or more shareholders</td></tr><tr><td>Registration</td><td>None as such</td><td>Optional</td><td>Compulsory</td></tr><tr><td>Liability</td><td>Unlimited</td><td>Unlimited</td><td>Limited</td></tr><tr><td>Investors</td><td>No</td><td>No</td><td>Yes</td></tr><tr><td>Yearly compliance</td><td>Lowest</td><td>Low</td><td>Highest</td></tr></tbody></table></div><p>See the pages on <a href=\"partnership-registration.html\">partnership firm registration</a>, <a href=\"llp-registration.html\">LLP registration</a> and <a href=\"opc-registration.html\">OPC registration</a>.</p><p class=\"inline-cta\">Unsure which fits? <a href=\"#enquire\">Ask our business consulting team</a>, it is free.</p>",
+        "watch": "sp-vs-pvt"
+      },
+      {
+        "id": "convert",
+        "label": "Moving to a company later",
+        "question": "Can I change a proprietorship into a company later?",
+        "topic": "choose",
+        "body": "<p>Yes. A proprietorship can be taken over by a company or an LLP as the business grows. The assets, licences, GST and contracts must be moved to the new entity, and the process is more work than starting as one. If you expect investors or fast growth, consider starting as a company.</p>",
+        "watch": null
+      },
+      {
+        "id": "udyam",
+        "label": "Udyam registration",
+        "question": "Do I need Udyam registration?",
+        "topic": "process",
+        "body": "<p>Udyam registration is free, and done online with your Aadhaar and PAN. It is not compulsory for every proprietor, but it gives you an MSME certificate that banks use for priority sector loans, and some government schemes ask for it. Buyers also use it to decide whether the MSME payment time limits apply to what they owe you.</p><p>Read more on the <a href=\"udyam-registration.html\">Udyam registration</a> page.</p>",
+        "watch": "sp-udyam"
+      },
+      {
+        "id": "gst",
+        "label": "GST",
+        "question": "When do I need GST registration?",
+        "topic": "process",
+        "body": "<p>GST registration is compulsory once your yearly turnover crosses ₹40 lakh for goods or ₹20 lakh for services. Lower limits apply in some special category states, and some businesses must register whatever their turnover, for example when selling across states or through e-commerce sites [confirm for your activity].</p><p>You can also register by choice, for example to give buyers an input tax credit. Read more on the <a href=\"gst-registration-improved.html\">GST registration</a> page.</p>",
+        "watch": "sp-gst"
+      },
+      {
+        "id": "shop",
+        "label": "Shop and establishment",
+        "question": "What is the shop and establishment registration?",
+        "topic": "process",
+        "body": "<p>The Jharkhand shops and establishments law requires many shops, offices and commercial places to register with the labour department [confirm the current rules and thresholds for your activity]. It sets rules for working hours, holidays and staff.</p><p>The registration is often used as address and business proof for a current account. We confirm whether it applies to you.</p>",
+        "watch": "walkthrough"
+      },
+      {
+        "id": "bank",
+        "label": "Current account",
+        "question": "How do I open a current account for a proprietorship?",
+        "topic": "process",
+        "body": "<p>Banks usually ask for your PAN and Aadhaar, a photograph, proof of the business address, and one business proof such as an Udyam certificate, a GST registration or a shop licence. The account is opened in the trade name, with you as the signatory.</p><p>Keep business and personal money apart. It makes your books, your taxes and a loan application much easier.</p>",
+        "watch": "sp-bank"
+      },
+      {
+        "id": "cost-time",
+        "label": "Cost and time",
+        "question": "How much does it cost to set up a sole proprietorship?",
+        "topic": "cost",
+        "body": "<p>MMDAI's fee starts at ₹1,499 plus GST for the Udyam and shop licence filings, and ₹2,999 with GST registration. Government fees such as the shop licence fee [₹__] are extra, at actual cost. Udyam has no government fee.</p><p>Most registrations finish in [__ working days] once your documents are ready. A typical all-in total is [₹__ all-in].</p>",
+        "watch": null
+      },
+      {
+        "id": "tax",
+        "label": "Tax",
+        "question": "How is a sole proprietor taxed?",
+        "topic": "after",
+        "body": "<p>The profit of the business is added to your other income and taxed at your slab rates. There is no separate tax for the business. If your turnover is small, a presumptive scheme may let you declare profit at a fixed share of turnover with fewer books, but limits and conditions apply.</p><p>The Income-tax Act, 2025 applies from 1 April 2026, and we check which scheme suits you when we file your return. See <a href=\"income-tax-return-filing.html\">income tax return filing</a>.</p>",
+        "watch": "sp-tax"
+      },
+      {
+        "id": "after",
+        "label": "After setting up",
+        "question": "What should I do after setting up?",
+        "topic": "after",
+        "body": "<ul class=\"g-list\"><li>Keep a separate bank account and a record of every sale and expense</li><li>File GST returns on time if you are registered</li><li>File your income tax return every year</li><li>Display your Udyam number and GSTIN on invoices</li><li>Get any extra licence your activity needs, such as a food or trade licence</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "why-mmdai",
+        "label": "Why MMDAI",
+        "question": "Why choose MMDAI to set up a proprietorship?",
+        "topic": "cost",
+        "body": "<ul class=\"g-list\"><li><strong>A team in Ranchi you can visit.</strong> Our office is on Argora-Kathal More Road, and you can call or WhatsApp the person handling your file.</li><li><strong>Only what you need.</strong> We tell you which registrations apply, so you pay for nothing extra.</li><li><strong>Fees shown in full.</strong> Our fee and the government fees are listed separately before you pay.</li><li><strong>One firm for what comes next.</strong> GST returns, bookkeeping and tax are handled by the same team.</li></ul>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Final checklist",
+        "question": "Final checklist before you start",
+        "topic": "process",
+        "body": "<ul class=\"g-list\"><li>PAN and Aadhaar linked to your mobile number</li><li>A trade name, if you want one</li><li>Proof of the business address</li><li>A clear description of what you sell</li><li>A bank account, or a plan to open a current account</li><li>An idea of your yearly turnover, to decide on GST</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Is there a registration for a sole proprietorship?",
+      "No. A proprietorship has no registration of its own. You register the business for Udyam, GST and a shop licence as your activity needs."
+    ],
+    [
+      "Do I need GST as a sole proprietor?",
+      "Only above the turnover limit (₹40 lakh for goods, ₹20 lakh for services), or if your activity needs it. We check this with you."
+    ],
+    [
+      "Is Udyam registration compulsory?",
+      "No, but it is free and helps with bank loans and government schemes."
+    ],
+    [
+      "Can I open a current account without registration?",
+      "Banks usually ask for a business proof such as Udyam, GST or a shop licence. We tell you what your bank wants."
+    ],
+    [
+      "Is a sole proprietor personally liable?",
+      "Yes, without limit. Your personal assets can be used to pay business debts."
+    ],
+    [
+      "Can a sole proprietorship have a trade name?",
+      "Yes. You can trade under a name, and the bank account and GST can use it. Check that it does not copy someone's trademark."
+    ],
+    [
+      "Can I run a sole proprietorship along with a job?",
+      "Often yes, but check your employment terms. Your business profit is added to your salary for tax."
+    ],
+    [
+      "Can I hire staff?",
+      "Yes. You may then need PF, ESI and shop licence registrations, depending on headcount."
+    ],
+    [
+      "Can a proprietorship raise investor money?",
+      "Not by issuing shares. If you plan to raise equity, a private limited company is the usual choice."
+    ],
+    [
+      "How long does the setup take?",
+      "Most registrations take [__ working days] once your documents are ready."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Udyam registration",
+      "text": "MSME registration for small businesses",
+      "href": "udyam-registration.html"
+    },
+    {
+      "title": "GST registration",
+      "text": "Get a GSTIN for your business",
+      "href": "gst-registration-improved.html"
+    },
+    {
+      "title": "GST return filing",
+      "text": "Monthly and quarterly GST returns",
+      "href": "gst-return-filing.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "Yearly return for a proprietor",
+      "href": "income-tax-return-filing.html"
+    },
+    {
+      "title": "Bookkeeping and accounting",
+      "text": "Monthly books, kept for you",
+      "href": "bookkeeping-and-accounting.html"
+    },
+    {
+      "title": "OPC registration",
+      "text": "Limited liability for one owner",
+      "href": "opc-registration.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Sole proprietorship or OPC?",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Which registrations does a proprietor need?",
+      "meta": "6 min",
+      "href": "#"
+    },
+    {
+      "title": "Open a current account: what banks ask",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Do you need GST?",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "How to close a proprietorship",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Sole proprietorship registration in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Sole proprietorship registration in Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Sole proprietorship registration in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "Proprietorship registration online",
+      "href": "#"
+    },
+    {
+      "title": "Proprietorship documents required",
+      "href": "#"
+    },
+    {
+      "title": "Proprietorship vs partnership",
+      "href": "#"
+    },
+    {
+      "title": "Proprietorship vs private limited",
+      "href": "#"
+    },
+    {
+      "title": "Current account for proprietorship",
+      "href": "#"
+    },
+    {
+      "title": "Shop and establishment registration Jharkhand",
+      "href": "#"
+    },
+    {
+      "title": "How to start a small business in India",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Set up your proprietorship today.",
+    "text": "Tell us a little about your business. Our Ranchi business consulting team calls you back within one working day."
+  },
+  "form": {
+    "title": "Set up your sole proprietorship",
+    "sub": "Your name and number. Our Ranchi business consulting team calls you within one working day.",
+    "business_types": [
+      [
+        "new",
+        "New business, just me"
+      ],
+      [
+        "existing",
+        "Already trading, not registered"
+      ],
+      [
+        "change",
+        "Moving from a proprietorship to a company"
+      ],
+      [
+        "not-sure",
+        "Not sure which structure"
+      ]
+    ],
+    "service_options": [
+      "Starter (Udyam and shop licence)",
+      "Starter + GST",
+      "Complete setup",
+      "Move to a company or LLP",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you approve it",
+      "Government fee shown separately",
+      "Fee shown in full"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about proprietorships",
+    "sub": "Answers about setting up a proprietorship. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      4
+    ]
+  }
+}

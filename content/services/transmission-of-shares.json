@@ -1,0 +1,796 @@
+{
+  "slug": "transmission-of-shares",
+  "service": "Transmission of shares",
+  "category": {
+    "name": "Broking",
+    "href": "../index.html#division-broking",
+    "url": "https://mmdai.in/broking/"
+  },
+  "seo": {
+    "title": "Transmission of Shares After Death in India | MMDAI",
+    "description": "Claim shares of a deceased holder, demat or paper. MMDAI, authorised person of Bajaj Broking, prepares the papers from Ranchi, across India.",
+    "noindex": true
+  },
+  "sample_note": "",
+  "cta": "Start the claim",
+  "team": "our broking desk",
+  "price": {
+    "fee": "₹0",
+    "suffix": "from MMDAI",
+    "summary": "DP charges by Bajaj Broking: [As per Bajaj Broking's tariff]"
+  },
+  "hero": {
+    "title": "Transmission of shares",
+    "title_muted": "after a holder's death, with the papers ready.",
+    "promise": "We tell you which route fits, list the documents and follow the claim up. Demat shares go through the depository participant. Paper shares go through the company's registrar.",
+    "facts": [
+      [
+        "Our fee",
+        "₹0 <small>from MMDAI</small>"
+      ],
+      [
+        "Broker charges",
+        "[As per Bajaj Broking's tariff]"
+      ],
+      [
+        "Time to finish",
+        "Up to 21 days after full papers, often longer in practice"
+      ],
+      [
+        "You will need",
+        "Death certificate, claimant's KYC and demat account"
+      ]
+    ],
+    "urgency": "Shares stay in the deceased's name until the claim is done. Start with the death certificate and a demat account in the claimant's name."
+  },
+  "proof": {
+    "items": [
+      [
+        "[000+]",
+        "accounts and applications we have helped with"
+      ],
+      [
+        "[4.9 ★]",
+        "Google rating, [00] reviews"
+      ],
+      [
+        "[Name]",
+        "reviews every file, [qualification and registration no.]"
+      ]
+    ],
+    "note": "Replace with your real figures.",
+    "sample": true
+  },
+  "checker": {
+    "label": "Free check · 3 questions",
+    "title": "Which route fits your claim?",
+    "intro": "Three quick questions. See the route and papers that apply.",
+    "open_label": "Check in 3 taps",
+    "questions": [
+      {
+        "name": "form",
+        "legend": "1. How are the shares held?",
+        "options": [
+          [
+            "demat",
+            "In a demat account"
+          ],
+          [
+            "paper",
+            "As paper certificates"
+          ],
+          [
+            "both",
+            "Both"
+          ]
+        ]
+      },
+      {
+        "name": "claimant",
+        "legend": "2. Who is claiming?",
+        "options": [
+          [
+            "nominee",
+            "A nominee"
+          ],
+          [
+            "joint",
+            "A surviving joint holder"
+          ],
+          [
+            "heir",
+            "A legal heir, no nominee"
+          ],
+          [
+            "will",
+            "Someone named in a will"
+          ]
+        ]
+      },
+      {
+        "name": "where",
+        "legend": "3. Which broker holds the demat account?",
+        "options": [
+          [
+            "bajaj",
+            "Bajaj Broking"
+          ],
+          [
+            "other",
+            "Another broker"
+          ],
+          [
+            "na",
+            "No demat account, paper only"
+          ]
+        ],
+        "summary_prefix": "account at"
+      }
+    ],
+    "rules": [
+      {
+        "when": {
+          "form": [
+            "demat",
+            "both"
+          ],
+          "where": [
+            "other"
+          ]
+        },
+        "result": "no",
+        "verdict": "That claim goes to the other broker.",
+        "text": "MMDAI is an Authorised Person of Bajaj Broking only, so we cannot lodge a claim with another DP. We can tell you what papers to expect. Paper holdings are claimed with the registrar, and we can help with those."
+      },
+      {
+        "when": {
+          "form": [
+            "paper"
+          ],
+          "claimant": [
+            "will",
+            "heir"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "Longer route: the registrar decides.",
+        "text": "Without a nominee or joint holder, the registrar asks for more papers, such as an affidavit-cum-NOC from other heirs. The list depends on the value. We list them for your case."
+      },
+      {
+        "when": {
+          "form": [
+            "paper",
+            "both"
+          ]
+        },
+        "result": "yes",
+        "verdict": "The registrar handles the paper shares.",
+        "text": "You claim paper shares with the company's registrar. The shares are credited to the claimant's demat account. We list the papers and prepare the forms."
+      },
+      {
+        "when": {
+          "claimant": [
+            "will",
+            "heir"
+          ]
+        },
+        "result": "maybe",
+        "verdict": "More papers are needed.",
+        "text": "With no nominee or joint holder, the papers depend on the value and on whether there is a will. Simplified limits apply to smaller holdings. We check which one fits."
+      },
+      {
+        "when": {},
+        "result": "yes",
+        "verdict": "This is the simplest route.",
+        "text": "A nominee or surviving joint holder claims with a request form, a death certificate and their own KYC and demat account. We prepare the request and follow it up with Bajaj Broking."
+      }
+    ],
+    "yes_button": "Start the claim",
+    "other_button": "Get a free check",
+    "wait": "Answer all three to see what applies to you.",
+    "note": "General guidance based on SEBI's 2026 transmission framework. The DP or registrar decides each claim. Investments in securities market are subject to market risks, read all the related documents carefully before investing."
+  },
+  "video": {
+    "key": "walkthrough",
+    "title": "Claiming shares after a holder's death",
+    "hook": "Full walkthrough",
+    "length": "10:40",
+    "image": "divisions/broking.webp",
+    "heading": "Watch how a claim works,",
+    "heading_muted": "from the death certificate to the demat credit.",
+    "kicker": "MMDAI broking desk · Tutorial",
+    "cta_lead": "Rather have us prepare the papers?",
+    "chapters": [
+      [
+        "0:00",
+        "Finding what the person held"
+      ],
+      [
+        "1:40",
+        "Nominee, joint holder or heir"
+      ],
+      [
+        "3:30",
+        "Demat claims through the DP"
+      ],
+      [
+        "5:20",
+        "Paper shares through the registrar"
+      ],
+      [
+        "7:30",
+        "Smaller holdings: simplified limits"
+      ],
+      [
+        "9:10",
+        "Checking the credit"
+      ]
+    ],
+    "ladder_text": "Every step of claiming demat and paper shares after a death."
+  },
+  "documents": {
+    "label": "What you will need",
+    "title": "Documents for your claim",
+    "group_label": "Claimant",
+    "groups": [
+      {
+        "key": "nominee",
+        "label": "Nominee",
+        "items": [
+          "Death certificate of the holder",
+          "Transmission request form",
+          "Nominee's PAN and KYC",
+          "Nominee's demat account details",
+          "Client master list or holding statement of the deceased"
+        ]
+      },
+      {
+        "key": "joint",
+        "label": "Surviving joint holder",
+        "items": [
+          "Death certificate of the other holder",
+          "Transmission request form",
+          "Your PAN and KYC",
+          "Your demat account in your own name",
+          "Holding statement of the joint account"
+        ]
+      },
+      {
+        "key": "heir",
+        "label": "Legal heir, no nominee",
+        "items": [
+          "Death certificate of the holder",
+          "Papers that show who the legal heirs are",
+          "Affidavit-cum-NOC from other heirs, where asked",
+          "Claimant's PAN, KYC and demat account",
+          "Indemnity, where asked"
+        ]
+      },
+      {
+        "key": "will",
+        "label": "Will",
+        "items": [
+          "Death certificate of the holder",
+          "Copy of the will",
+          "Claimant's PAN, KYC and demat account",
+          "Affidavit or NOC, where asked",
+          "Indemnity, where asked"
+        ]
+      },
+      {
+        "key": "paper",
+        "label": "Paper shares",
+        "items": [
+          "Original share certificates",
+          "Death certificate",
+          "Claim form for the registrar",
+          "Claimant's PAN, KYC and demat account",
+          "Folio numbers and holder details"
+        ]
+      }
+    ],
+    "foot": "Photos or scans on WhatsApp are enough for review. The DP or registrar may need originals. Hand over certificates only at [Bajaj Broking service point / courier address]. MMDAI never takes them."
+  },
+  "steps": {
+    "label": "How it works",
+    "title": "Five steps. You do two of them.",
+    "items": [
+      [
+        "Free call",
+        "We ask what was held and who is claiming."
+      ],
+      [
+        "Holdings found",
+        "We help you list the demat accounts, folios and certificates."
+      ],
+      [
+        "Papers ready",
+        "We list the documents and prepare the forms."
+      ],
+      [
+        "You sign and hand over",
+        "You sign the forms and submit originals only where asked. MMDAI never takes certificates."
+      ],
+      [
+        "We follow up",
+        "We track the claim with the DP or registrar and tell you the outcome."
+      ]
+    ]
+  },
+  "included": {
+    "heading": "We prepare it and follow it up.",
+    "heading_muted": "The DP or registrar decides the claim.",
+    "rows": [
+      [
+        "Route chosen",
+        "We tell you whether the claim goes to the DP or the registrar, and which limits apply."
+      ],
+      [
+        "Papers listed",
+        "We list the exact documents for a nominee, joint holder, heir or will."
+      ],
+      [
+        "Forms prepared",
+        "We fill the request forms with you. You sign them."
+      ],
+      [
+        "Follow-up",
+        "We track the claim and tell you if anything is returned, with the reason."
+      ]
+    ],
+    "not_included": [
+      "Deciding the claim: the DP and the registrar do this",
+      "Legal advice on succession or a will: we do not give it",
+      "Advice on whether to hold or sell the shares: we do not give it",
+      "Accepting certificates, money or securities in MMDAI's name"
+    ],
+    "figures": [
+      [
+        "21 days",
+        "to process once all papers are in"
+      ],
+      [
+        "₹30 lakh",
+        "simplified demat limit"
+      ],
+      [
+        "₹10 lakh",
+        "simplified physical limit"
+      ]
+    ]
+  },
+  "plans": {
+    "heading": "What our help costs.",
+    "heading_muted": "Nothing. Broker charges are Bajaj Broking's.",
+    "items": [
+      {
+        "name": "What we do for you",
+        "price": "₹0",
+        "suffix": "from MMDAI",
+        "items": [
+          "Route and limits explained for your case",
+          "Documents listed for a nominee, joint holder, heir or will",
+          "Request forms filled with you",
+          "Follow-up with Bajaj Broking and the registrar"
+        ],
+        "recommended": false
+      }
+    ]
+  },
+  "reels": [
+    {
+      "key": "what-is",
+      "title": "What is transmission?",
+      "hook": "Not a sale, not a transfer",
+      "length": "0:55",
+      "image": "divisions/broking.webp"
+    },
+    {
+      "key": "nominee",
+      "title": "When there is a nominee",
+      "hook": "The simplest route",
+      "length": "1:00",
+      "image": "reel-thumbnail-2.webp"
+    },
+    {
+      "key": "no-nominee",
+      "title": "When there is no nominee",
+      "hook": "What heirs may be asked for",
+      "length": "0:50",
+      "image": "divisions/financial-services.webp"
+    },
+    {
+      "key": "paper",
+      "title": "Paper shares of the deceased",
+      "hook": "The registrar's role",
+      "length": "0:45",
+      "image": "divisions/business-consulting.webp"
+    },
+    {
+      "key": "small",
+      "title": "Smaller holdings",
+      "hook": "Simplified limits",
+      "length": "0:58",
+      "image": "intro-image.webp"
+    },
+    {
+      "key": "tax",
+      "title": "Tax after inheriting shares",
+      "hook": "Cost and holding period",
+      "length": "0:52",
+      "image": "hero-image.webp"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Transmission of shares after death: a checklist",
+      "read_time": "8 min read",
+      "href": "#"
+    },
+    {
+      "title": "Nominee or legal heir: who gets the shares?",
+      "read_time": "6 min read",
+      "href": "#"
+    },
+    {
+      "title": "What SEBI changed in 2026 for transmission",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Inherited paper shares: the registrar route",
+      "read_time": "7 min read",
+      "href": "#"
+    },
+    {
+      "title": "Do you need probate for shares?",
+      "read_time": "5 min read",
+      "href": "#"
+    },
+    {
+      "title": "Tax on inherited shares",
+      "read_time": "5 min read",
+      "href": "#"
+    }
+  ],
+  "learn_read_text": "Articles on claiming shares and the complete guide.",
+  "guide": {
+    "title": "Everything about transmission of shares",
+    "intro": "How shares pass to a nominee, joint holder or legal heir, which papers are needed and how long it takes. Tap a question to open it.",
+    "reviewed": "Reviewed by [Compliance officer name, qualification] · Updated 14 Dec 2026",
+    "search_placeholder": "Search the guide, e.g. death certificate",
+    "topics": [
+      {
+        "key": "basics",
+        "label": "Basics"
+      },
+      {
+        "key": "demat",
+        "label": "Demat shares"
+      },
+      {
+        "key": "paper",
+        "label": "Paper shares"
+      },
+      {
+        "key": "cases",
+        "label": "Cases and cost"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "what-is",
+        "label": "What it is",
+        "question": "What is transmission of shares?",
+        "topic": "basics",
+        "body": "<p>Transmission is the change of a holding after a holder's death. The shares move from the deceased's name to a nominee, a surviving joint holder or a legal heir. It is not a sale.</p><p>It is different from a transfer, where a living holder gives or sells shares.</p>",
+        "watch": "what-is"
+      },
+      {
+        "id": "who-opens",
+        "label": "Who does what",
+        "question": "Who handles the claim, MMDAI or Bajaj Broking?",
+        "topic": "basics",
+        "body": "<p>For demat shares held at Bajaj Broking, the claim goes to Bajaj Broking as depository participant. For paper shares, it goes to the company's registrar and transfer agent (RTA). MMDAI lists the papers, prepares the forms and follows up. We never hold money, certificates or shares.</p><p><strong>Check us.</strong> Bajaj Broking Ltd, SEBI Reg. [INZ000000000], DP ID [IN-DP-000-0000], [CDSL/NSDL]. MMDAI is an Authorised Person of Bajaj Broking, NSE registration AP3054006333, which you can look up on the exchange website.</p><p>MMDAI is paid by Bajaj Broking for introducing and servicing clients. You pay MMDAI nothing.</p>",
+        "watch": null
+      },
+      {
+        "id": "routes",
+        "label": "Which route",
+        "question": "Which route applies to me?",
+        "topic": "basics",
+        "body": "<ul class=\"g-list\"><li><strong>Nominee:</strong> the simplest route, with the fewest papers</li><li><strong>Surviving joint holder:</strong> the holding passes to the survivor</li><li><strong>Legal heir or will:</strong> more papers, depending on the value</li></ul><p>See <a href=\"nominee-update.html\">Nominee update</a> for how a nomination is made.</p>",
+        "watch": "nominee"
+      },
+      {
+        "id": "demat",
+        "label": "Demat route",
+        "question": "How do I claim demat shares?",
+        "topic": "demat",
+        "body": "<ol class=\"g-steps\"><li>The claimant opens a demat account in their own name, if they do not have one.</li><li>Get the deceased's client ID or a recent holding statement.</li><li>Fill the transmission request form with the death certificate and the claimant's KYC.</li><li>Submit it to the DP of the deceased's account. For Bajaj Broking, we prepare it and follow up.</li><li>The shares are credited to the claimant's demat account. Check your statement.</li></ol><p>For other brokers, the request goes to that broker's DP.</p>",
+        "watch": "nominee"
+      },
+      {
+        "id": "time",
+        "label": "How long",
+        "question": "How long does transmission take?",
+        "topic": "demat",
+        "body": "<p>Under SEBI's 2026 framework, effective 19 August 2026, entities must process a claim within 21 calendar days of receiving all required documents. They must also give reasons for any delay or rejection. Missing papers stop the clock, so completeness matters.</p><p>Real timing varies by company and DP. We follow up and tell you where the claim is.</p>",
+        "watch": null
+      },
+      {
+        "id": "limits",
+        "label": "Simplified limits",
+        "question": "What are the simplified limits?",
+        "topic": "demat",
+        "body": "<p>SEBI's 2026 framework eases the papers for smaller holdings. The simplified route applies up to <strong>₹30 lakh</strong> for demat holdings and <strong>₹10 lakh</strong> for physical holdings. A quicker route applies to very small claims by immediate family, up to ₹30,000 in demat and ₹10,000 in physical form.</p><p>Above these limits, more papers are asked for. A listed company may set a higher physical limit. Check the current circular or ask us.</p>",
+        "watch": null
+      },
+      {
+        "id": "probate",
+        "label": "Probate and will",
+        "question": "Do I need probate for the shares?",
+        "topic": "cases",
+        "body": "<p>The 2026 framework removed mandatory probate of the will as a condition. Other papers may still be asked for, such as an affidavit-cum-NOC from other heirs. A single affidavit-cum-NOC replaces several separate ones, and common forms are used.</p><p>If heirs dispute the claim, a court order may be needed. We do not give legal advice.</p>",
+        "watch": null
+      },
+      {
+        "id": "paper",
+        "label": "Paper shares",
+        "question": "How do I claim paper shares?",
+        "topic": "paper",
+        "body": "<p>Paper shares are claimed with the company's registrar, not the DP. You send the claim form, the death certificate, the claimant's KYC, the original certificates and any papers for your case. After the claim is accepted, the shares are credited to the claimant's demat account. Transmitted physical shares must be held in demat form.</p><p>Hand certificates only to the registrar or at [Bajaj Broking service point / courier address]. MMDAI never takes them. See <a href=\"dematerialisation-of-shares.html\">Dematerialisation</a> for old certificates.</p>",
+        "watch": null
+      },
+      {
+        "id": "proof",
+        "label": "Death certificate",
+        "question": "What counts as proof of death?",
+        "topic": "paper",
+        "body": "<p>A death certificate issued by the local authority is the standard proof. The 2026 framework also accepts QR-code-enabled death certificates. A certificate from abroad can be verified through an overseas branch of an Indian bank, or a foreign bank with a correspondent tie to an Indian bank.</p>",
+        "watch": null
+      },
+      {
+        "id": "many",
+        "label": "Many holdings",
+        "question": "What if the person held shares in many places?",
+        "topic": "cases",
+        "body": "<p>Each demat account, folio and certificate needs its own claim. List the DP and client ID for demat accounts, the folio numbers for paper shares and the mutual fund folios. Old statements, dividend warrants and the person's PAN help find them.</p>",
+        "watch": null
+      },
+      {
+        "id": "mf",
+        "label": "Mutual funds",
+        "question": "Does this cover mutual fund units?",
+        "topic": "cases",
+        "body": "<p>Mutual fund units are claimed with the fund house or its registrar under their own forms. MMDAI is a mutual fund distributor, ARN [ARN-xxxxx]. Mutual fund investments are subject to market risks, read all scheme related documents carefully.</p><p>See <a href=\"mutual-fund-investment.html\">Mutual fund investment</a>.</p>",
+        "watch": null
+      },
+      {
+        "id": "tax",
+        "label": "Tax",
+        "question": "Is there tax when shares are transmitted?",
+        "topic": "cases",
+        "body": "<p>Transmission by inheritance is not a sale, so it does not create tax by itself. When the claimant later sells, the cost and holding period generally come from the previous owner. A tax professional can confirm your case. Our <a href=\"income-tax-return-filing.html\">tax team</a> can help.</p>",
+        "watch": null
+      },
+      {
+        "id": "cost",
+        "label": "Cost",
+        "question": "What does it cost?",
+        "topic": "cases",
+        "body": "<p>MMDAI charges nothing for its help. The DP and registrar may charge fees, which are [As per Bajaj Broking's tariff] for Bajaj Broking. Stamp or indemnity costs may arise in some cases.</p>",
+        "watch": null
+      },
+      {
+        "id": "checklist",
+        "label": "Final checklist",
+        "question": "Final checklist before you apply",
+        "topic": "demat",
+        "body": "<ul class=\"g-list\"><li>Death certificate</li><li>Claimant's PAN, KYC and a demat account in their own name</li><li>Client ID or holding statement of the deceased</li><li>Nominee, will or heir papers, as your case needs</li><li>Original certificates, for paper shares</li><li>Contact details of other heirs, if an NOC is asked</li></ul>",
+        "watch": null
+      }
+    ]
+  },
+  "faqs": [
+    [
+      "Does MMDAI claim the shares for me?",
+      "MMDAI is an authorised person of Bajaj Broking (NSE registration AP3054006333). The DP or registrar decides the claim. MMDAI lists the papers, prepares the forms and follows it up."
+    ],
+    [
+      "What is needed after a holder dies?",
+      "A transmission request, the death certificate, and the claimant's KYC and demat account. A nominee or joint holder has the simplest route."
+    ],
+    [
+      "How long does transmission take?",
+      "SEBI's 2026 framework allows 21 calendar days from receipt of all required papers. Missing papers add time."
+    ],
+    [
+      "Do I need probate?",
+      "Probate is no longer mandatory under SEBI's 2026 framework. Other papers, such as an affidavit-cum-NOC, may be asked for."
+    ],
+    [
+      "What are the simplified limits?",
+      "Up to ₹30 lakh for demat and ₹10 lakh for physical holdings. Very small claims by immediate family have a quicker route."
+    ],
+    [
+      "How do I claim paper shares?",
+      "Through the company's registrar, with the original certificates and claim papers. The shares are credited to your demat account."
+    ],
+    [
+      "Can I claim if there is no nominee?",
+      "Yes, as a legal heir, with more papers. The list depends on the value and on whether there is a will."
+    ],
+    [
+      "Is there a fee for MMDAI's help?",
+      "MMDAI charges nothing. Bajaj Broking's own fees are [As per Bajaj Broking's tariff]."
+    ],
+    [
+      "Can I send certificates or money to a person at MMDAI?",
+      "No. Hand certificates only to the registrar or at [Bajaj Broking service point / courier address]. Never send money to MMDAI or its staff."
+    ],
+    [
+      "Can you tell us whether to sell the inherited shares?",
+      "No. We do not give tips or recommendations. Investments in securities market are subject to market risks, read all the related documents carefully before investing."
+    ]
+  ],
+  "related_services": [
+    {
+      "title": "Nominee update",
+      "text": "Add or change a nominee on your account",
+      "href": "nominee-update.html"
+    },
+    {
+      "title": "Account KYC and support",
+      "text": "KYC updates, bank changes, transfers and closure",
+      "href": "account-kyc-support.html"
+    },
+    {
+      "title": "Dematerialisation of physical shares",
+      "text": "Convert paper certificates into demat form",
+      "href": "dematerialisation-of-shares.html"
+    },
+    {
+      "title": "Demat account opening",
+      "text": "Open the account that holds your shares",
+      "href": "demat-account-opening.html"
+    },
+    {
+      "title": "Mutual fund investment",
+      "text": "Direct and regular plans, explained and set up",
+      "href": "mutual-fund-investment.html"
+    },
+    {
+      "title": "Income tax return filing",
+      "text": "ITR for individuals, firms and companies",
+      "href": "income-tax-return-filing.html"
+    }
+  ],
+  "related_guides": [
+    {
+      "title": "Shares of a deceased holder: how to claim",
+      "meta": "8 min",
+      "href": "#"
+    },
+    {
+      "title": "What SEBI changed in 2026",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Affidavit-cum-NOC, explained",
+      "meta": "5 min",
+      "href": "#"
+    },
+    {
+      "title": "Inherited paper shares",
+      "meta": "7 min",
+      "href": "#"
+    },
+    {
+      "title": "Tax on inherited shares",
+      "meta": "5 min",
+      "href": "#"
+    }
+  ],
+  "popular_searches": [
+    {
+      "title": "Transmission of shares in Ranchi",
+      "href": "#"
+    },
+    {
+      "title": "Shares after death in Jamshedpur",
+      "href": "#"
+    },
+    {
+      "title": "Transmission of shares Dhanbad",
+      "href": "#"
+    },
+    {
+      "title": "Claim shares of deceased in Bokaro",
+      "href": "#"
+    },
+    {
+      "title": "Transmission of shares documents",
+      "href": "#"
+    },
+    {
+      "title": "Nominee claim demat",
+      "href": "#"
+    },
+    {
+      "title": "Legal heir shares claim",
+      "href": "#"
+    },
+    {
+      "title": "Transmission of physical shares",
+      "href": "#"
+    },
+    {
+      "title": "Transmission form demat",
+      "href": "#"
+    },
+    {
+      "title": "Shares of deceased without nominee",
+      "href": "#"
+    },
+    {
+      "title": "Transmission of shares time",
+      "href": "#"
+    }
+  ],
+  "enquire": {
+    "title": "Start the claim today.",
+    "text": "Tell us who held the shares. Our Ranchi broking desk calls you back within one working day."
+  },
+  "form": {
+    "title": "Start your share claim",
+    "sub": "Your name and number. Our Ranchi broking desk calls you within one working day.",
+    "business_label": "Who is claiming?",
+    "business_types": [
+      [
+        "nominee",
+        "Nominee"
+      ],
+      [
+        "joint",
+        "Joint holder"
+      ],
+      [
+        "heir",
+        "Legal heir"
+      ],
+      [
+        "will",
+        "Will"
+      ],
+      [
+        "unsure",
+        "Not sure"
+      ]
+    ],
+    "service_options": [
+      "Transmission of demat shares",
+      "Transmission of paper shares",
+      "Something else"
+    ],
+    "submit": "Send, and get my call back",
+    "promises": [
+      "Nothing filed until you sign",
+      "No fee taken by MMDAI",
+      "Charges shown by Bajaj Broking up front"
+    ],
+    "privacy": "[Your document policy: who sees your PAN and Aadhaar, and when they are deleted]",
+    "privacy_sample": true
+  },
+  "chat": {
+    "button": "Ask about transmission",
+    "sub": "Answers about claiming shares. A person takes over when needed.",
+    "faq_questions": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

@@ -21,14 +21,14 @@
       ],
       [
         "Time to quote",
-        "2 working days <em class=\"m-sample\">Sample</em>"
+        "2 working days"
       ],
       [
         "You will need",
         "GSTIN, PAN, monthly volume, specification, delivery plan"
       ]
     ],
-    "urgency": "For rake-sized volumes, <strong>plan 4–8 weeks ahead</strong> <em class=\"m-sample\">Sample</em>. Rail allotment, sidings and supplier lots take longer to line up than a truck order."
+    "urgency": "For rake-sized volumes, <strong>plan 4–8 weeks ahead</strong>. Rail allotment, sidings and supplier lots take longer to line up than a truck order."
   },
   "checker": {
     "label": "Free check · 3 questions",
