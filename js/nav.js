@@ -1,11 +1,38 @@
 /* Services mega menu (desktop panel, phone accordions) and the division page filter */
 (function () {
+  /* Light/dark switch. A click saves the visitor's choice; until then the page follows the device,
+     including when the device changes while the page is open. The first theme is set in the page head. */
+  var root = document.documentElement;
+  var themeBtns = document.querySelectorAll("[data-theme-toggle]");
+  var device = window.matchMedia("(prefers-color-scheme: dark)");
+  var forced = /[?&]theme=(dark|light)/.test(location.search);
+  var saved = function () { try { return localStorage.mmdaiTheme; } catch (e) { return undefined; } };
+  var setTheme = function (dark) {
+    if (dark) root.setAttribute("data-theme", "dark"); else root.removeAttribute("data-theme");
+    themeBtns.forEach(function (b) {
+      var label = dark ? "Switch to light mode" : "Switch to dark mode";
+      b.setAttribute("aria-label", label); b.title = label;
+    });
+  };
+  setTheme(root.getAttribute("data-theme") === "dark");
+  themeBtns.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var dark = root.getAttribute("data-theme") !== "dark";
+      root.classList.add("theme-fade");
+      setTheme(dark);
+      setTimeout(function () { root.classList.remove("theme-fade"); }, 350);
+      try { localStorage.mmdaiTheme = dark ? "dark" : "light"; } catch (e) { /* private mode: lasts for this page */ }
+    });
+  });
+  var follow = function () { if (!forced && !/^(dark|light)$/.test(saved() || "")) setTheme(device.matches); };
+  if (device.addEventListener) device.addEventListener("change", follow); else device.addListener(follow);
+  /* another open tab changed it */
+  window.addEventListener("storage", function (e) { if (e.key === "mmdaiTheme" && !forced && e.newValue) setTheme(e.newValue === "dark"); });
+
   var trigger = document.querySelector(".mm-trigger");
   var panel = document.getElementById("mm-panel");
   if (trigger && panel) {
     var variant = panel.getAttribute("data-mm-variant");
-    /* ?theme=dark previews the dark colours (for the coming dark theme; see review/mobile-menu.html) */
-    if (new URLSearchParams(location.search).get("theme") === "dark") document.documentElement.setAttribute("data-theme", "dark");
     var phone = window.matchMedia("(max-width: 960px)");
     var tabs = function () { return !phone.matches && variant !== "b"; };
 

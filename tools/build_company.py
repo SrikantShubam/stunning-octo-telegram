@@ -13,7 +13,7 @@ import re
 from build_services import ARROW, IMG, ROOT, TEL, TEL_LABEL, WA, partial
 
 OUT = os.path.join(ROOT, "about")
-CSS_V = "?v=10"
+CSS_V = "?v=11"
 with open(os.path.join(ROOT, "content", "divisions.json"), encoding="utf-8") as f:
     DIVS = json.load(f)["divisions"]
 SVC_COUNT = len([n for n in os.listdir(os.path.join(ROOT, "content", "services")) if n.endswith(".json") and not n.startswith("_")])
@@ -104,8 +104,8 @@ def page(title, desc, body, cls):
   <meta name="robots" content="noindex">
   <link rel="icon" href="../assets/img/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/styles.css?v=23">{loader_bits.HEAD}
-  <link rel="stylesheet" href="../css/division.css?v=21">
+  <link rel="stylesheet" href="../css/styles.css?v=24">{loader_bits.HEAD}
+  <link rel="stylesheet" href="../css/division.css?v=22">
   <link rel="stylesheet" href="../css/company.css{CSS_V}">
 </head>
 <body class="dv co {cls}">
@@ -116,7 +116,7 @@ def page(title, desc, body, cls):
   </main>
 {partial("footer.html")}
   <script src="../js/main.js?v=5" defer></script>
-  <script src="../js/nav.js?v=6" defer></script>
+  <script src="../js/nav.js?v=8" defer></script>
 {profile_dialog()}
   {TEAM_JS}
 </body>

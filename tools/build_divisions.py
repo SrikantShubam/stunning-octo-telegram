@@ -22,8 +22,8 @@ import re
 
 from build_services import ARROW, CONTENT, ICON, IMG, OUT, ROOT, TEL, TEL_LABEL, WA, attr, partial
 
-CSS_V = "?v=21"
-JS_V = "?v=6"
+CSS_V = "?v=22"
+JS_V = "?v=8"
 CHEVRON = '<svg class="mm-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>'
 PIN = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 18s6-5.6 6-10A6 6 0 0 0 4 8c0 4.4 6 10 6 10z"/><circle cx="10" cy="8" r="2.2"/></svg>'
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
@@ -129,6 +129,14 @@ SEARCH_ALIASES = {
 }
 
 
+THEME_ICONS = ('<svg class="t-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>'
+               '<svg class="t-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></svg>')
+
+
+def theme_button(cls=""):
+    return f'<button class="theme-btn{cls}" type="button" data-theme-toggle aria-label="Switch to dark mode">{THEME_ICONS}</button>'
+
+
 def search_box(entries):
     """The menu's service search: a box, an empty results list, and the index nav.js searches.
     Index rows are [title, href (relative to /services/), division, group]."""
@@ -175,6 +183,7 @@ def menu(current=""):
       <a href="../index.html" class="brand" aria-label="MMDAI home">
         <img src="../assets/img/mmdai-header-logo.png" alt="MMDAI" width="148" height="31">
       </a>
+      {theme_button(" is-phone")}
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
@@ -195,6 +204,7 @@ def menu(current=""):
           <li><a href="../guides/index.html">Press &amp; Insights</a></li>
           <li><a href="../contact/index.html">Contact us</a></li>
           <li class="mm-search-item"><button class="mm-search-btn" type="button" aria-label="Search services" aria-expanded="false">{SEARCH_ICON}</button></li>
+          <li class="theme-item">{theme_button()}</li>
         </ul>
         <div class="mm-hsearch" data-mm-hsearch hidden><div class="mm-search">{SEARCH_ICON}<input type="search" placeholder="Search services, e.g. GST, demat, coal supply" aria-label="Search services" autocomplete="off" data-mm-search><ul class="mm-results" data-mm-results hidden></ul></div><button class="mm-hsearch-close" type="button" aria-label="Close search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
         {socials_row()}
@@ -216,7 +226,7 @@ def head(title, desc, extra=""):
   <meta name="robots" content="noindex">
   <link rel="icon" href="../assets/img/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/styles.css?v=23">{loader_bits.HEAD}
+  <link rel="stylesheet" href="../css/styles.css?v=24">{loader_bits.HEAD}
   <link rel="stylesheet" href="../css/division.css{CSS_V}">{extra}
 </head>'''
 
@@ -657,8 +667,8 @@ def update_home(header_html):
     h = re.sub(r'href="(?!https?:|#|mailto:|tel:|[a-z-]+/)([^"]+)"', r'href="services/\1"', h)
     home = re.sub(r'  <header class="site-header[^"]*">.*?</header>', lambda m: h.rstrip("\n"), home, count=1, flags=re.S)
     home = re.sub(r'\n  <link rel="stylesheet" href="css/division\.css[^"]*">', "", home)
-    home = home.replace('<link rel="stylesheet" href="css/styles.css?v=23">',
-                        f'<link rel="stylesheet" href="css/styles.css?v=23">\n  <link rel="stylesheet" href="css/division.css{CSS_V}">', 1)
+    home = home.replace('<link rel="stylesheet" href="css/styles.css?v=24">',
+                        f'<link rel="stylesheet" href="css/styles.css?v=24">\n  <link rel="stylesheet" href="css/division.css{CSS_V}">', 1)
     home = re.sub(r'\n  <script src="js/nav\.js[^"]*" defer></script>', "", home)
     home = home.replace('<script src="js/main.js?v=5" defer></script>',
                         f'<script src="js/main.js?v=5" defer></script>\n  <script src="js/nav.js{JS_V}" defer></script>', 1)

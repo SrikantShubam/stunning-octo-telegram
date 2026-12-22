@@ -33,7 +33,7 @@ CONTENT = os.path.join(ROOT, "content", "services")
 OUT = os.path.join(ROOT, "services")
 
 # Bump these when css/service.css or js/service.js change, so browsers fetch the new files
-CSS_VERSION = "?v=23"
+CSS_VERSION = "?v=24"
 JS_VERSION = "?v=24"
 
 IMG = "../assets/img/"
@@ -136,9 +136,9 @@ class Page:
   <link rel="icon" href="../assets/img/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/styles.css?v=23">{loader_bits.HEAD}
+  <link rel="stylesheet" href="../css/styles.css?v=24">{loader_bits.HEAD}
   <link rel="stylesheet" href="../css/service.css{CSS_VERSION}">
-  <link rel="stylesheet" href="../css/division.css?v=21">
+  <link rel="stylesheet" href="../css/division.css?v=22">
   <script type="application/ld+json">{json.dumps(faq_ld, ensure_ascii=False)}</script>
   <script type="application/ld+json">{json.dumps(crumb_ld, ensure_ascii=False)}</script>
 </head>
@@ -564,7 +564,7 @@ class Page:
 {partial("footer.html")}
   <script src="../js/main.js?v=5" defer></script>
   <script src="../js/service.js{JS_VERSION}" defer></script>
-  <script src="../js/nav.js?v=6" defer></script>
+  <script src="../js/nav.js?v=8" defer></script>
 </body>
 </html>
 '''

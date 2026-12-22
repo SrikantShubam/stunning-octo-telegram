@@ -16,7 +16,7 @@ from build_company import menu_header
 from build_services import ARROW, IMG, ROOT, partial
 
 OUT = os.path.join(ROOT, "press")
-CSS_V = "?v=3"
+CSS_V = "?v=4"
 ABOUT = ("MMDAI (MMD Anaalytics India Private Limited) was founded in 2024 in Ranchi, Jharkhand. Its six divisions cover "
          "taxation, business consulting, financial services, broking, software and web, and coal trading, for clients across India.")
 
@@ -44,8 +44,8 @@ def page(title, desc, body):
   <meta name="robots" content="noindex">
   <link rel="icon" href="../assets/img/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/styles.css?v=23">{loader_bits.HEAD}
-  <link rel="stylesheet" href="../css/division.css?v=21">
+  <link rel="stylesheet" href="../css/styles.css?v=24">{loader_bits.HEAD}
+  <link rel="stylesheet" href="../css/division.css?v=22">
   <link rel="stylesheet" href="../css/press.css{CSS_V}">
 </head>
 <body class="dv">
@@ -56,7 +56,7 @@ def page(title, desc, body):
   </main>
 {partial("footer.html")}
   <script src="../js/main.js?v=5" defer></script>
-  <script src="../js/nav.js?v=6" defer></script>
+  <script src="../js/nav.js?v=8" defer></script>
 </body>
 </html>
 '''

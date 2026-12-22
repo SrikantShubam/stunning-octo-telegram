@@ -13,7 +13,7 @@ import os
 from build_company import menu_header
 from build_services import ARROW, ROOT, TEL, TEL_LABEL, WA, partial
 
-CSS_V = "?v=1"
+CSS_V = "?v=2"
 REPLY = "[within one working day]"
 with open(os.path.join(ROOT, "content", "divisions.json"), encoding="utf-8") as f:
     DIVS = json.load(f)["divisions"]
@@ -37,8 +37,8 @@ def page(title, body, desc, root=False):
   <meta name="robots" content="noindex">
   <link rel="icon" href="../assets/img/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/styles.css?v=23">{loader_bits.HEAD}
-  <link rel="stylesheet" href="../css/division.css?v=21">
+  <link rel="stylesheet" href="../css/styles.css?v=24">{loader_bits.HEAD}
+  <link rel="stylesheet" href="../css/division.css?v=22">
   <link rel="stylesheet" href="../css/misc.css{CSS_V}">
 </head>
 <body class="dv ms">
@@ -49,7 +49,7 @@ def page(title, body, desc, root=False):
   </main>
 {partial("footer.html")}
   <script src="../js/main.js?v=5" defer></script>
-  <script src="../js/nav.js?v=6" defer></script>
+  <script src="../js/nav.js?v=8" defer></script>
 </body>
 </html>
 '''

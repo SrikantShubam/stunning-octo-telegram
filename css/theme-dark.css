@@ -1,0 +1,66 @@
+/* Dark theme, "Midnight glass": the hero's navy, a soft glow behind the page and see-through cards.
+   The other stylesheets name each colour's role with a light fallback, e.g.
+   background: var(--d-card, var(--white)), so light pages ignore this file; html[data-theme="dark"] fills the roles in.
+   Roles: page, bar (header), card, wash (hover/soft fill), band (cards that are dark in light mode too),
+   panel (menus and dialogs), solid / on-solid (strongest button), text, text-2, accent (green text), rule, veil, note, tint.
+   The theme is chosen by the head script in tools/loader_bits.py; js/nav.js runs the header switch. */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --d-page: #0a1220; --d-bar: #0c1626; --d-card: rgba(148,178,224,.12); --surface: rgba(148,178,224,.075); --d-wash: rgba(148,178,224,.16); --d-band: #14233a;
+  --d-text: #f1f5fb; --d-text-2: #c5cfde; --muted-dark: #a2b0c5; --muted: #8493aa; --line: rgba(148,178,224,.2); --d-rule: #5b6d88;
+  --d-panel: #101c2f; --d-edge: rgba(148,178,224,.2);
+  --d-solid: #f1f5fb; --d-on-solid: #0a1220; --d-solid-hover: #d3deee;
+  --d-accent: #45d3a2; --d-veil: rgba(10,18,32,.9); --d-clear: rgba(10,18,32,0);
+  --d-tint: rgba(11,173,119,.16); --d-note: #2a2412; --d-note-text: #ecd28a; --d-error: #ff8f8f; --d-avatar: #22334d;
+}
+[data-theme="dark"] body { background:
+  radial-gradient(900px 700px at 88% 8%, rgba(11,173,119,.13), transparent 70%),
+  radial-gradient(1000px 800px at 5% 75%, rgba(66,116,200,.15), transparent 70%), var(--d-page); background-attachment: fixed; }
+[data-theme="dark"] :is(.dv-card, .dv-local-areas, .m-util-card, .press-card, .co-hub-card, .co-leader, .pr-card, .ll-step, .sn-price, .contact-form) { box-shadow: inset 0 0 0 1px var(--d-edge); }
+
+/* things that float over the page need a solid fill, whatever the look */
+[data-theme="dark"] :is(.mm-panel, .mm-results, .m-apply, .co-dialog, .select select, .m-player) { background: var(--d-panel); }
+[data-theme="dark"] :is(.mm-hsearch .mm-search) { background: var(--d-panel); }
+[data-theme="dark"] .mm-panel { box-shadow: 0 30px 60px -20px #000; }
+[data-theme="dark"] body.mm-is-open::after { background: rgba(0,0,0,.6); }
+[data-theme="dark"] .mm-results { border-color: var(--line); box-shadow: 0 24px 50px -18px #000; }
+[data-theme="dark"] .mm-search input { color: var(--d-text); }
+[data-theme="dark"] .site-header.hero-progress { border-bottom-color: rgba(11,173,119,.28); }
+
+/* logos: light lettering in the header; one-colour partner logos turn white */
+[data-theme="dark"] .site-header .brand img { content: url("../assets/img/mmdai-header-logo-light.png"); }
+[data-theme="dark"] .trusted-logos img { filter: grayscale(1) brightness(0) invert(1); }
+@media (max-width: 960px) {
+  html[data-theme="dark"] .mm-header .site-nav { background: var(--d-page); }
+  html[data-theme="dark"] .mm-panel { background: none; box-shadow: none; }
+}
+/* chat widget follows the look */
+[data-theme="dark"] .cw-v3 .cw-panel { background: var(--d-panel); box-shadow: 0 30px 70px -20px #000, 0 0 0 1px var(--d-edge); }
+[data-theme="dark"] .cw-v3.is-open .cw-launch { background: var(--d-solid); color: var(--d-on-solid); }
+
+/* fixes the audit found */
+[data-theme="dark"] :is(.m-pills-light, .ct-composer) input:checked + span { color: var(--d-on-solid); }
+[data-theme="dark"] :is(.ct-more-body, .ct-segs) input:checked + span { color: #fff; }
+[data-theme="dark"] .ll-link { color: var(--d-accent) !important; }
+[data-theme="dark"] .calc-pitch-fee small { color: rgba(255,255,255,.72); }
+[data-theme="dark"] iframe[src*="google.com/maps"] { filter: invert(.9) hue-rotate(180deg) saturate(.7); }
+[data-theme="dark"] img[src*="instagram-icon-dark"] { filter: invert(1); }
+[data-theme="dark"] .co-partner-logo { background: var(--d-wash); }
+[data-theme="dark"] .ct-board { background: var(--d-panel); }
+[data-theme="dark"] .ld { background: var(--d-page); }
+
+/* ---------- Light/dark switch: beside search on desktop, beside the menu button on phones ---------- */
+.theme-btn { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 50%; color: var(--d-text, var(--ink)); transition: background-color .2s var(--ease), border-color .2s var(--ease), color .2s var(--ease); }
+.theme-btn:hover, .theme-btn:focus-visible { background: var(--green); border-color: var(--green); color: var(--white); }
+.theme-btn svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.theme-btn .t-sun, [data-theme="dark"] .theme-btn .t-moon { display: none; }
+[data-theme="dark"] .theme-btn .t-sun { display: block; }
+.theme-btn.is-phone { display: none; }
+@media (min-width: 961px) { .site-nav ul.mm-top > .theme-item { margin-left: calc(-1 * clamp(12px, 2vw, 30px)); } }
+@media (max-width: 960px) {
+  .theme-btn.is-phone { display: grid; width: 44px; height: 44px; margin-left: auto; margin-right: 4px; border-color: transparent; }
+  .theme-item { display: none; }
+}
+/* ease the colours for a moment when someone switches, not on page load */
+.theme-fade, .theme-fade *, .theme-fade *::before, .theme-fade *::after { transition: background-color .3s, color .3s, border-color .3s, fill .3s, stroke .3s !important; }
+@media (prefers-reduced-motion: reduce) { .theme-fade, .theme-fade *, .theme-fade *::before, .theme-fade *::after { transition: none !important; } }

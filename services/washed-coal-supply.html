@@ -9,13 +9,15 @@
   <link rel="icon" href="../assets/img/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/styles.css?v=23">
+  <link rel="stylesheet" href="../css/styles.css?v=24">
   <link rel="stylesheet" href="../css/loader.css?v=4">
   <link rel="stylesheet" href="../css/chat-widget.css?v=3">
+  <link rel="stylesheet" href="../css/theme-dark.css?v=3">
+  <script>(function(h,t){try{t=(/[?&]theme=(dark|light)/.exec(location.search)||[])[1]||localStorage.mmdaiTheme}catch(e){}if(t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches))h.setAttribute("data-theme","dark")})(document.documentElement)</script>
   <script>try{if(sessionStorage.mmdaiLd||/[?&]menu=open/.test(location.search))document.documentElement.classList.add("ld-seen");else sessionStorage.mmdaiLd=1}catch(e){}</script>
   <noscript><style>body>.ld{display:none}</style></noscript>
-  <link rel="stylesheet" href="../css/service.css?v=23">
-  <link rel="stylesheet" href="../css/division.css?v=21">
+  <link rel="stylesheet" href="../css/service.css?v=24">
+  <link rel="stylesheet" href="../css/division.css?v=22">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is washed coal?", "acceptedAnswer": {"@type": "Answer", "text": "Coal cleaned at a washery to remove stone and shale, so it has less ash. The rock removed is rejected as waste."}}, {"@type": "Question", "name": "Do you supply washed coal?", "acceptedAnswer": {"@type": "Answer", "text": "[Confirm washed coal availability]. Send your ash limit, size and quantity, and we say what we can supply on the quote."}}, {"@type": "Question", "name": "How much ash does washed coal have?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the source and the lot. Only a test report on the actual lot gives the number. [Ash range for washed coal MMDAI can source]"}}, {"@type": "Question", "name": "Is washed coal worth the extra cost?", "acceptedAnswer": {"@type": "Answer", "text": "It can be, when ash causes you trouble. Compare cost per unit of heat, and count the cost of ash handling. We tell you if the gain is small."}}, {"@type": "Question", "name": "Do you own washeries, mines or trucks?", "acceptedAnswer": {"@type": "Answer", "text": "We do not own washeries, mines, depots, wagons or trucks. We source from [named suppliers] and coordinate transporters."}}, {"@type": "Question", "name": "What is the minimum order?", "acceptedAnswer": {"@type": "Answer", "text": "[Minimum order]. For a single truck lot the minimum is [Minimum truck lot]."}}, {"@type": "Question", "name": "How fast do I get a quote?", "acceptedAnswer": {"@type": "Answer", "text": "Usually within 1 working day [Sample] if you send your ash limit, size, quantity and delivery place."}}, {"@type": "Question", "name": "Is the price per tonne inclusive of GST?", "acceptedAnswer": {"@type": "Answer", "text": "The quote shows the price, 18% GST, freight and any TCS separately."}}, {"@type": "Question", "name": "Who uses washed coal?", "acceptedAnswer": {"@type": "Answer", "text": "Mostly plants that care about ash: sponge iron, steel, cement and power. Brick kilns and small boilers often burn unwashed coal."}}, {"@type": "Question", "name": "How is the quality checked?", "acceptedAnswer": {"@type": "Answer", "text": "By sampling and testing as agreed in the order, including an independent lab where you ask for it."}}, {"@type": "Question", "name": "Do you supply outside Jharkhand?", "acceptedAnswer": {"@type": "Answer", "text": "[Supply outside Jharkhand: states and modes covered]. Sales to another state carry IGST, and the movement needs an interstate e-way bill."}}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mmdai.in/"}, {"@type": "ListItem", "position": 2, "name": "Coal Trading", "item": "https://mmdai.in/coal-trading/"}, {"@type": "ListItem", "position": 3, "name": "Washed coal supply"}]}</script>
 </head>
@@ -36,6 +38,7 @@
       <a href="../index.html" class="brand" aria-label="MMDAI home">
         <img src="../assets/img/mmdai-header-logo.png" alt="MMDAI" width="148" height="31">
       </a>
+      <button class="theme-btn is-phone" type="button" data-theme-toggle aria-label="Switch to dark mode"><svg class="t-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="t-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></svg></button>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
@@ -98,6 +101,7 @@
           <li><a href="../guides/index.html">Press &amp; Insights</a></li>
           <li><a href="../contact/index.html">Contact us</a></li>
           <li class="mm-search-item"><button class="mm-search-btn" type="button" aria-label="Search services" aria-expanded="false"><svg class="mm-sico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button></li>
+          <li class="theme-item"><button class="theme-btn" type="button" data-theme-toggle aria-label="Switch to dark mode"><svg class="t-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="t-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></svg></button></li>
         </ul>
         <div class="mm-hsearch" data-mm-hsearch hidden><div class="mm-search"><svg class="mm-sico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" placeholder="Search services, e.g. GST, demat, coal supply" aria-label="Search services" autocomplete="off" data-mm-search><ul class="mm-results" data-mm-results hidden></ul></div><button class="mm-hsearch-close" type="button" aria-label="Close search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
         <div class="mm-social"><p>Follow MMDAI</p><ul><li><a href="https://www.linkedin.com/company/mmd-anaalytics-india-private-limited/" target="_blank" rel="noopener" aria-label="MMDAI on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-7M12 13a3 3 0 0 1 6 0v4"/></svg></a></li><li><a href="https://www.instagram.com/mmdai.in/" target="_blank" rel="noopener" aria-label="MMDAI on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5v.01"/></svg></a></li><li><a href="https://wa.me/916204958442" target="_blank" rel="noopener" aria-label="MMDAI on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-2-2l.8-1-1-2z"/></svg></a></li></ul></div>
@@ -380,6 +384,6 @@
 
   <script src="../js/main.js?v=5" defer></script>
   <script src="../js/service.js?v=24" defer></script>
-  <script src="../js/nav.js?v=6" defer></script>
+  <script src="../js/nav.js?v=8" defer></script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-"""The page loader (design C) and the chat button (design 3), shared by every builder and by index.html.
+"""The page loader (design C), the chat button (design 3) and the light/dark choice, shared by every builder and by index.html.
 
 head(prefix) goes after the stylesheets; body(prefix) goes first inside <body>.
 prefix is the path to the site root: "../" for pages in a folder, "" for index.html.
@@ -9,11 +9,18 @@ and loader.css hides it on those pages before anything is drawn.
 LOADER_CSS_V = "?v=4"
 LOADER_JS_V = "?v=2"
 CHAT_V = "?v=3"
+THEME_V = "?v=3"
+# Picks light or dark before the page draws: the visitor's saved choice, else the device setting.
+# ?theme=dark or ?theme=light in the address forces one, for review pages.
+THEME_JS = '''
+  <script>(function(h,t){try{t=(/[?&]theme=(dark|light)/.exec(location.search)||[])[1]||localStorage.mmdaiTheme}catch(e){}if(t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches))h.setAttribute("data-theme","dark")})(document.documentElement)</script>'''
 
 
 def head(prefix="../"):
     return (f'\n  <link rel="stylesheet" href="{prefix}css/loader.css{LOADER_CSS_V}">'
             f'\n  <link rel="stylesheet" href="{prefix}css/chat-widget.css{CHAT_V}">'
+            f'\n  <link rel="stylesheet" href="{prefix}css/theme-dark.css{THEME_V}">'
+            + THEME_JS +
             '\n  <script>try{if(sessionStorage.mmdaiLd||/[?&]menu=open/.test(location.search))document.documentElement.classList.add("ld-seen");'
             'else sessionStorage.mmdaiLd=1}catch(e){}</script>'
             '\n  <noscript><style>body>.ld{display:none}</style></noscript>')
