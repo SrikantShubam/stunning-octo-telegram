@@ -37,7 +37,7 @@
       title: "Income Tax And GST Filing, Done Right And On Time",
       text: "ITR filing for salaried individuals, professionals and businesses, GST registration and monthly returns, and TDS compliance, prepared and filed by our tax team in Ranchi.",
       cta: "Explore Taxation",
-      href: "#division-taxation",
+      href: "services/taxation.html",
       image: "assets/img/hero-image.webp"
     },
     {
@@ -45,7 +45,7 @@
       title: "Websites And Software Built For How You Work",
       text: "Business websites, web applications and custom software, designed, built and maintained by our in-house development team.",
       cta: "Explore Software and Web",
-      href: "#division-software",
+      href: "services/software-web.html",
       image: "assets/img/divisions/software-and-web.webp"
     },
     {
@@ -53,7 +53,7 @@
       title: "Reliable Industrial Coal Supply From Jharkhand",
       text: "Coal sourcing for plants and manufacturers, with quality checks and dispatch coordinated by our trading team.",
       cta: "Explore Coal Trading",
-      href: "#division-coal",
+      href: "services/coal-trading.html",
       image: "assets/img/divisions/coal-trading.webp"
     },
     {
@@ -61,7 +61,7 @@
       title: "Register Your Business And Get Ready To Operate",
       text: "Company incorporation, registrations and licences, and the compliance work that keeps a new business on track.",
       cta: "Explore Business Consulting",
-      href: "#division-consulting",
+      href: "services/business-consulting.html",
       image: "assets/img/divisions/business-consulting.webp"
     },
     {
@@ -69,7 +69,7 @@
       title: "Plan Your Finances Around Your Goals",
       text: "Mutual funds, PMS and AIF guidance, and financial planning that starts with understanding your goals and risk appetite.",
       cta: "Explore Financial Services",
-      href: "#division-financial",
+      href: "services/financial-services.html",
       image: "assets/img/divisions/financial-services.webp"
     },
     {
@@ -77,7 +77,7 @@
       title: "Open Your Demat And Trading Account",
       text: "As an authorised partner of Bajaj Broking, we help you choose an account, prepare documents and complete the application.",
       cta: "Explore Broking",
-      href: "#broking",
+      href: "services/broking.html",
       image: "assets/img/divisions/broking.webp"
     }
   ];
@@ -204,24 +204,6 @@
       openItem(item, willOpen);
     });
   }
-
-  // Links to #division-* open that division in the accordion.
-  document.addEventListener("click", function (e) {
-    var a = e.target.closest('a[href^="#division-"]');
-    if (!a || !accordion) return;
-    var item = document.querySelector(a.getAttribute("href"));
-    if (item && !item.classList.contains("is-open")) {
-      accordion.querySelectorAll(".acc-item.is-open").forEach(function (o) { openItem(o, false); });
-      openItem(item, true);
-    }
-  });
-
-  /* ---------- Service buttons preselect the contact form ---------- */
-  var serviceSelect = document.getElementById("cf-service");
-  document.addEventListener("click", function (e) {
-    var el = e.target.closest("[data-service]");
-    if (el && serviceSelect) serviceSelect.value = el.dataset.service;
-  });
 
   /* ---------- Instagram reels: gentle auto-scroll with pause ---------- */
   var reels = document.querySelector("[data-reels]");

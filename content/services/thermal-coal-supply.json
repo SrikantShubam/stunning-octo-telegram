@@ -722,7 +722,7 @@
   "slug": "thermal-coal-supply",
   "category": {
     "name": "Coal Trading",
-    "href": "../index.html#division-coal",
+    "href": "../services/coal-trading.html",
     "url": "https://mmdai.in/coal-trading/"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",

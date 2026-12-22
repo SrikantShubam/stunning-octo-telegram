@@ -16,7 +16,7 @@
 [data-theme="dark"] body { background:
   radial-gradient(900px 700px at 88% 8%, rgba(11,173,119,.13), transparent 70%),
   radial-gradient(1000px 800px at 5% 75%, rgba(66,116,200,.15), transparent 70%), var(--d-page); background-attachment: fixed; }
-[data-theme="dark"] :is(.dv-card, .dv-local-areas, .m-util-card, .press-card, .co-hub-card, .co-leader, .pr-card, .ll-step, .sn-price, .contact-form) { box-shadow: inset 0 0 0 1px var(--d-edge); }
+[data-theme="dark"] :is(.dv-card, .dv-local-areas, .m-util-card, .press-card, .co-hub-card, .co-leader, .pr-card, .ll-step, .sn-price) { box-shadow: inset 0 0 0 1px var(--d-edge); }
 
 /* things that float over the page need a solid fill, whatever the look */
 [data-theme="dark"] :is(.mm-panel, .mm-results, .m-apply, .co-dialog, .select select, .m-player) { background: var(--d-panel); }
@@ -34,6 +34,13 @@
   html[data-theme="dark"] .mm-header .site-nav { background: var(--d-page); }
   html[data-theme="dark"] .mm-panel { background: none; box-shadow: none; }
 }
+/* Bajaj Broking partnership: light logo, brighter tiles, and one even panel instead of a fade to black */
+[data-theme="dark"] .partner-tile img[src*="mmdai-partner-logo"] { content: url("../assets/img/mmdai-partner-logo-light.png"); }
+[data-theme="dark"] .partner-tile { background: linear-gradient(160deg, #40567a, #2c3f5e); box-shadow: inset 0 0 0 1px rgba(190,212,245,.22); }
+[data-theme="dark"] .partner-panel { padding-top: clamp(24px, 6vw, 80px); background: var(--surface); box-shadow: inset 0 0 0 1px var(--d-edge); }
+@media (min-width: 961px) { [data-theme="dark"] .partner-x span { color: var(--d-text-2); } }
+@media (max-width: 960px) { [data-theme="dark"] .partner-x span { color: var(--d-on-solid); } }
+
 /* chat widget follows the look */
 [data-theme="dark"] .cw-v3 .cw-panel { background: var(--d-panel); box-shadow: 0 30px 70px -20px #000, 0 0 0 1px var(--d-edge); }
 [data-theme="dark"] .cw-v3.is-open .cw-launch { background: var(--d-solid); color: var(--d-on-solid); }

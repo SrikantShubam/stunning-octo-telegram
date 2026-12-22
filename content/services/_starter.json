@@ -1,7 +1,7 @@
 {
   "slug": "new-service",
   "service": "Service name",
-  "category": {"name": "Taxation", "href": "../index.html#division-taxation", "url": "https://mmdai.in/taxation/"},
+  "category": {"name": "Taxation", "href": "../services/taxation.html", "url": "https://mmdai.in/taxation/"},
   "seo": {
     "title": "Service Name in Ranchi: Process, Documents, Fees | MMDAI",
     "description": "One or two sentences for Google: what the service is, who it is for, and that MMDAI does it in Ranchi.",

@@ -226,7 +226,7 @@ def head(title, desc, extra=""):
   <meta name="robots" content="noindex">
   <link rel="icon" href="../assets/img/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/styles.css?v=24">{loader_bits.HEAD}
+  <link rel="stylesheet" href="../css/styles.css?v=25">{loader_bits.HEAD}
   <link rel="stylesheet" href="../css/division.css{CSS_V}">{extra}
 </head>'''
 
@@ -240,7 +240,7 @@ def page(title, desc, body, current="", body_cls="dv", extra_head="", extra_js="
   <main id="main">{body}
   </main>
 {partial("footer.html")}
-  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/main.js?v=6" defer></script>
   <script src="../js/nav.js{JS_V}" defer></script>{extra_js}
 </body>
 </html>
@@ -667,11 +667,11 @@ def update_home(header_html):
     h = re.sub(r'href="(?!https?:|#|mailto:|tel:|[a-z-]+/)([^"]+)"', r'href="services/\1"', h)
     home = re.sub(r'  <header class="site-header[^"]*">.*?</header>', lambda m: h.rstrip("\n"), home, count=1, flags=re.S)
     home = re.sub(r'\n  <link rel="stylesheet" href="css/division\.css[^"]*">', "", home)
-    home = home.replace('<link rel="stylesheet" href="css/styles.css?v=24">',
-                        f'<link rel="stylesheet" href="css/styles.css?v=24">\n  <link rel="stylesheet" href="css/division.css{CSS_V}">', 1)
+    home = home.replace('<link rel="stylesheet" href="css/styles.css?v=25">',
+                        f'<link rel="stylesheet" href="css/styles.css?v=25">\n  <link rel="stylesheet" href="css/division.css{CSS_V}">', 1)
     home = re.sub(r'\n  <script src="js/nav\.js[^"]*" defer></script>', "", home)
-    home = home.replace('<script src="js/main.js?v=5" defer></script>',
-                        f'<script src="js/main.js?v=5" defer></script>\n  <script src="js/nav.js{JS_V}" defer></script>', 1)
+    home = home.replace('<script src="js/main.js?v=6" defer></script>',
+                        f'<script src="js/main.js?v=6" defer></script>\n  <script src="js/nav.js{JS_V}" defer></script>', 1)
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(home)
     print("updated the header in index.html")

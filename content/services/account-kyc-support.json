@@ -3,7 +3,7 @@
   "service": "Account KYC and support",
   "category": {
     "name": "Broking",
-    "href": "../index.html#division-broking",
+    "href": "../services/broking.html",
     "url": "https://mmdai.in/broking/"
   },
   "seo": {
