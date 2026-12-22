@@ -155,6 +155,28 @@
   var blockIds = [];
   spyLinks.forEach(function (a) { if (blockIds.indexOf(a.dataset.spy) < 0) blockIds.push(a.dataset.spy); });
   var jumpTrack = document.querySelector(".m-jump-track");
+  /* Phone section row: arrows that slide it, each shown only while there is more that way */
+  if (jumpTrack) {
+    var jumpNav = jumpTrack.parentNode;
+    var jumpArrows = function () {
+      var x = jumpTrack.scrollLeft;
+      jumpNav.classList.toggle("has-prev", x > 4);
+      jumpNav.classList.toggle("has-next", x < jumpTrack.scrollWidth - jumpTrack.clientWidth - 4);
+    };
+    [["prev", "Show earlier sections", "M12 4 6 10l6 6", -1], ["next", "Show more sections", "m8 4 6 6-6 6", 1]].forEach(function (d) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "m-jump-btn m-jump-" + d[0];
+      b.setAttribute("aria-label", d[1]);
+      b.innerHTML = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="' + d[2] + '"/></svg>';
+      b.addEventListener("click", function () { jumpTrack.scrollBy({ left: d[3] * jumpTrack.clientWidth * 0.6, behavior: "smooth" }); });
+      jumpNav.insertBefore(b, d[3] < 0 ? jumpTrack : null);
+    });
+    jumpTrack.addEventListener("scroll", jumpArrows, { passive: true });
+    addEventListener("resize", jumpArrows);
+    addEventListener("load", jumpArrows);
+    jumpArrows();
+  }
   var lastBlock = null, lastChapter = null, ticking = false;
   var rail = document.querySelector(".sn-rail");
   var pctEl = document.querySelector("[data-read-pct]");
@@ -178,7 +200,7 @@
       var guideLi = document.querySelector('.m-sidenav [data-spy="guide"]');
       if (guideLi) guideLi.parentNode.classList.toggle("is-open", block === "guide");
       var chip = jumpTrack && jumpTrack.querySelector('[data-spy="' + block + '"]');
-      if (chip) jumpTrack.scrollTo({ left: chip.offsetLeft - 16, behavior: "smooth" });
+      if (chip) jumpTrack.scrollTo({ left: chip.offsetLeft - 60, behavior: "smooth" });
       /* Progress rail: sections passed are filled, the line runs to the current one */
       if (rail) {
         var items = Array.prototype.slice.call(rail.children), idx = -1;

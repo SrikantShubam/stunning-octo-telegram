@@ -9,7 +9,7 @@ and loader.css hides it on those pages before anything is drawn.
 
 LOADER_CSS_V = "?v=4"
 LOADER_JS_V = "?v=2"
-CHAT_V = "?v=3"
+CHAT_V = "?v=4"
 THEME_V = "?v=5"
 # Picks light or dark before the page draws: the visitor's saved choice, else the device setting.
 # ?theme=dark or ?theme=light in the address forces one, for review pages.

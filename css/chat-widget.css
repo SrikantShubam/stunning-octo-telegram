@@ -173,3 +173,5 @@
 .cw.is-open { z-index: 65; }
 @media (max-width: 960px) { body:has(.mobile-bar) > .cw { bottom: calc(84px + env(safe-area-inset-bottom)); } }
 @media (max-width: 960px) { body:has(.mobile-bar) > .cw .cw-panel { height: min(620px, calc(100vh - 190px)); } }
+/* Phones and tablets: the button is a round icon, so it covers less of the page */
+@media (max-width: 960px) { .cw-v3 .cw-launch, .cw-v3.is-open .cw-launch { width: 52px; height: 52px; padding: 0; } .cw-v3 .cw-launch span { display: none; } }

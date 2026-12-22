@@ -33,8 +33,8 @@ CONTENT = os.path.join(ROOT, "content", "services")
 OUT = os.path.join(ROOT, "services")
 
 # Bump these when css/service.css or js/service.js change, so browsers fetch the new files
-CSS_VERSION = "?v=26"
-JS_VERSION = "?v=24"
+CSS_VERSION = "?v=27"
+JS_VERSION = "?v=25"
 
 IMG = "../assets/img/"
 WA = "https://wa.me/916204958442"
