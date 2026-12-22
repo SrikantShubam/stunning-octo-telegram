@@ -15,7 +15,7 @@
   <link rel="stylesheet" href="css/chat-widget.css?v=3">
   <link rel="stylesheet" href="css/theme-dark.css?v=5">
   <script>(function(h,t){try{t=(/[?&]theme=(dark|light)/.exec(location.search)||[])[1]||localStorage.mmdaiTheme}catch(e){}if(t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches))h.setAttribute("data-theme","dark")})(document.documentElement)</script>
-  <script>try{if(sessionStorage.mmdaiLd||/[?&]menu=open/.test(location.search))document.documentElement.classList.add("ld-seen");else sessionStorage.mmdaiLd=1}catch(e){}</script>
+  <script>try{var n=performance.getEntriesByType("navigation")[0];if((sessionStorage.mmdaiLd&&!(n&&n.type==="reload"))||/[?&]menu=open/.test(location.search))document.documentElement.classList.add("ld-seen");else sessionStorage.mmdaiLd=1}catch(e){}</script>
   <noscript><style>body>.ld{display:none}</style></noscript>
 </head>
 <body>

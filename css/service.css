@@ -551,7 +551,7 @@ button.reel { padding: 0; border: 0; text-align: left; font: inherit; cursor: po
 .m-main .packages { margin-top: 0; }
 
 /* Side nav */
-.m-sidenav { position: sticky; top: 92px; max-height: calc(100vh - 108px); overflow-y: auto; scrollbar-width: thin; padding: 4px 6px 24px 0; display: grid; gap: 28px; }
+.m-sidenav { position: sticky; top: 92px; max-height: calc(100vh - 108px); overflow-y: auto; scrollbar-width: thin; padding: 4px 6px 24px 0; display: flex; flex-direction: column; gap: 28px; }
 .sn-price { padding: 22px; border-radius: 24px; background: var(--d-band, var(--charcoal)); color: var(--white); }
 .sn-name { font-size: 14px; color: #bdbdbd; }
 .sn-amount { margin-top: 4px; font-size: 14px; color: #bdbdbd; }
@@ -970,7 +970,7 @@ button.reel { padding: 0; border: 0; text-align: left; font: inherit; cursor: po
 .ll-steps { padding: 0; list-style: none; }
 
 /* ---------- Side nav, round 3: never wider than its column; Watch and read always in view ---------- */
-.m-sidenav { grid-template-columns: minmax(0, 1fr); display: flex; flex-direction: column; gap: 20px; overflow: hidden; }
+.m-sidenav { gap: 20px; overflow: hidden; }
 .m-sidenav > * { flex: none; min-width: 0; }
 /* If the screen is short, the section list scrolls inside itself instead of pushing Watch and read out of sight */
 .m-sidenav > .sn-nav { flex: 0 1 auto; min-height: 150px; display: flex; flex-direction: column; }

@@ -2,7 +2,8 @@
 
 head(prefix) goes after the stylesheets; body(prefix) goes first inside <body>.
 prefix is the path to the site root: "../" for pages in a folder, "" for index.html.
-The loader plays once per browser tab: a tiny head script marks later pages "ld-seen",
+The loader plays on the first page of a visit and on every refresh: a tiny head script
+marks pages reached by clicking around as "ld-seen",
 and loader.css hides it on those pages before anything is drawn.
 """
 
@@ -21,7 +22,7 @@ def head(prefix="../"):
             f'\n  <link rel="stylesheet" href="{prefix}css/chat-widget.css{CHAT_V}">'
             f'\n  <link rel="stylesheet" href="{prefix}css/theme-dark.css{THEME_V}">'
             + THEME_JS +
-            '\n  <script>try{if(sessionStorage.mmdaiLd||/[?&]menu=open/.test(location.search))document.documentElement.classList.add("ld-seen");'
+            '\n  <script>try{var n=performance.getEntriesByType("navigation")[0];if((sessionStorage.mmdaiLd&&!(n&&n.type==="reload"))||/[?&]menu=open/.test(location.search))document.documentElement.classList.add("ld-seen");'
             'else sessionStorage.mmdaiLd=1}catch(e){}</script>'
             '\n  <noscript><style>body>.ld{display:none}</style></noscript>')
 

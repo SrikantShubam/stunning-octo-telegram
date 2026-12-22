@@ -98,5 +98,5 @@
 .ld-stage .ld-c .ld-c-divs { font-size: 34px; }
 .ld-stage .ld-c .ld-c-num { font-size: 56px; }
 
-/* On the site: the loader plays once per tab; later pages hide it before first paint */
+/* On the site: plays on the first page and on refresh; pages reached by a click hide it before first paint */
 .ld-seen body > .ld { display: none; }
