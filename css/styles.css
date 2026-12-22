@@ -135,13 +135,14 @@ address { font-style: normal; }
 .site-nav ul a:hover::after, .site-nav ul a[aria-current="true"]::after { transform: scaleX(1); }
 
 .nav-toggle { display: none; width: 44px; height: 44px; position: relative; }
-.nav-toggle span { position: absolute; left: 10px; right: 10px; height: 2px; background: var(--d-text, var(--ink)); border-radius: 2px; transition: transform .3s var(--ease), opacity .2s; }
-.nav-toggle span:nth-child(1) { top: 14px; }
+/* borders, 8px apart: browsers round these evenly at every screen scale, unlike 2px boxes */
+.nav-toggle span { position: absolute; left: 10px; right: 10px; height: 0; border-top: 2px solid var(--d-text, var(--ink)); transition: transform .3s var(--ease), opacity .2s; }
+.nav-toggle span:nth-child(1) { top: 13px; }
 .nav-toggle span:nth-child(2) { top: 21px; }
-.nav-toggle span:nth-child(3) { top: 28px; }
-.nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.nav-toggle span:nth-child(3) { top: 29px; }
+.nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
 .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
-.nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+.nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
 
 /* ---------- Hero ---------- */
 .hero { position: relative; min-height: 860px; color: var(--white); overflow: hidden; display: flex; background: #0c1420; }

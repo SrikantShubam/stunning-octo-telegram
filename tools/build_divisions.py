@@ -229,7 +229,7 @@ def head(title, desc, extra=""):
   <meta name="robots" content="noindex">
   <link rel="icon" href="../assets/img/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/styles.css?v=26">{loader_bits.HEAD}
+  <link rel="stylesheet" href="../css/styles.css?v=27">{loader_bits.HEAD}
   <link rel="stylesheet" href="../css/division.css{CSS_V}">{extra}
 </head>'''
 
@@ -685,8 +685,8 @@ def update_home(header_html):
     h = re.sub(r'href="(?!https?:|#|mailto:|tel:|[a-z-]+/)([^"]+)"', r'href="services/\1"', h)
     home = re.sub(r'  <header class="site-header[^"]*">.*?</header>', lambda m: h.rstrip("\n"), home, count=1, flags=re.S)
     home = re.sub(r'\n  <link rel="stylesheet" href="css/division\.css[^"]*">', "", home)
-    home = home.replace('<link rel="stylesheet" href="css/styles.css?v=26">',
-                        f'<link rel="stylesheet" href="css/styles.css?v=26">\n  <link rel="stylesheet" href="css/division.css{CSS_V}">', 1)
+    home = home.replace('<link rel="stylesheet" href="css/styles.css?v=27">',
+                        f'<link rel="stylesheet" href="css/styles.css?v=27">\n  <link rel="stylesheet" href="css/division.css{CSS_V}">', 1)
     home = re.sub(r'\n  <script src="js/nav\.js[^"]*" defer></script>', "", home)
     home = home.replace('<script src="js/main.js?v=7" defer></script>',
                         f'<script src="js/main.js?v=7" defer></script>\n  <script src="js/nav.js{JS_V}" defer></script>', 1)

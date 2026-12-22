@@ -37,7 +37,7 @@ def page(title, body, desc, root=False):
   <meta name="robots" content="noindex">
   <link rel="icon" href="../assets/img/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/styles.css?v=26">{loader_bits.HEAD}
+  <link rel="stylesheet" href="../css/styles.css?v=27">{loader_bits.HEAD}
   <link rel="stylesheet" href="../css/division.css?v=23">
   <link rel="stylesheet" href="../css/misc.css{CSS_V}">
 </head>
