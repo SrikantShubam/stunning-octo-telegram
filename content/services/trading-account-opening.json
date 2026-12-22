@@ -9,7 +9,8 @@
   "seo": {
     "title": "Trading Account Opening Online in India | MMDAI",
     "description": "Open a trading account with Bajaj Broking. MMDAI, its authorised partner, explains segments, documents and charges from Ranchi, for clients across India.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "trading account opening"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Start my application",
@@ -244,7 +245,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents for your type of account",
+    "title": "Documents required to open a trading account",
     "group_label": "Applicant",
     "groups": [
       {
@@ -298,7 +299,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How trading account opening works. Five steps. You do two of them.",
     "items": [
       [
         "Free call",
@@ -365,7 +366,7 @@
     ]
   },
   "plans": {
-    "heading": "What our help costs.",
+    "heading": "Our fee to open a trading account.",
     "heading_muted": "Nothing. Broker charges are Bajaj Broking's.",
     "items": [
       {

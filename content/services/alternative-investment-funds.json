@@ -9,7 +9,8 @@
   "seo": {
     "title": "AIF Access for Eligible Investors in India | MMDAI",
     "description": "Learn how alternative investment funds work, with categories, minimums and risks. For eligible investors only. MMDAI is a distributor, not a fund manager.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "AIF investment"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Check eligibility",
@@ -244,7 +245,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents by investor type",
+    "title": "Documents required for AIF investment",
     "group_label": "Investor type",
     "groups": [
       {
@@ -293,7 +294,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. Nothing is signed without your approval.",
+    "title": "How investing in an AIF works. Five steps. Nothing is signed without your approval.",
     "items": [
       [
         "Free call",
@@ -360,7 +361,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick how to start.",
+    "heading": "AIF fees and how to start.",
     "heading_muted": "No separate fee. Any distribution fee is paid by the manager out of fund charges, which you bear, and is shown in writing.",
     "items": [
       {

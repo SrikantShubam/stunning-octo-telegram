@@ -9,7 +9,8 @@
   "seo": {
     "title": "PMS Access for Eligible Investors in India | MMDAI",
     "description": "Understand portfolio management services, eligibility and fees. MMDAI is a distributor and does not manage portfolios. Ranchi office, for eligible clients.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "PMS investment"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Book a call",
@@ -235,7 +236,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents by investor type",
+    "title": "Documents required for PMS investment",
     "group_label": "Investor type",
     "groups": [
       {
@@ -284,7 +285,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. Nothing is signed without your approval.",
+    "title": "How investing in PMS works. Five steps. Nothing is signed without your approval.",
     "items": [
       [
         "Free call",
@@ -351,7 +352,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick how to start.",
+    "heading": "PMS fees and how to start.",
     "heading_muted": "No separate fee. Any distribution fee is paid by the manager out of its charges, which you bear, and is shown in writing.",
     "items": [
       {

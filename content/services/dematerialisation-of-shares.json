@@ -9,7 +9,8 @@
   "seo": {
     "title": "Convert Physical Shares to Demat in India | MMDAI",
     "description": "Convert paper share certificates to demat through Bajaj Broking. MMDAI, its authorised partner, helps with forms and documents from Ranchi, across India.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "physical share to demat conversion"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Start the conversion",
@@ -240,7 +241,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents for your case",
+    "title": "Documents required to convert physical shares to demat",
     "group_label": "Holder",
     "groups": [
       {
@@ -303,7 +304,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How to convert physical shares to demat. Five steps. You do two of them.",
     "items": [
       [
         "Free certificate check",
@@ -370,7 +371,7 @@
     ]
   },
   "plans": {
-    "heading": "What our help costs.",
+    "heading": "Our fee to convert physical shares to demat.",
     "heading_muted": "Nothing. Broker charges are Bajaj Broking's.",
     "items": [
       {

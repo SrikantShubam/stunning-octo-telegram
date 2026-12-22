@@ -1,9 +1,10 @@
 {
   "service": "Coal logistics coordination",
   "seo": {
-    "title": "Coal Transport and Dispatch, Jharkhand | MMDAI",
+    "title": "Coal Transport and Logistics in Jharkhand | MMDAI",
     "description": "Coal movement from mine or siding to your plant by road or rail, with e-way bills, weighbridge records and tracking. Jharkhand desk, across India.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "coal transport and logistics"
   },
   "cta": "Request a quote",
   "hero": {
@@ -189,7 +190,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "What a buyer provides",
+    "title": "Details needed to plan coal transport",
     "group_label": "Buyer type",
     "groups": [
       {
@@ -249,7 +250,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps from order to gate.",
+    "title": "How coal transport works. Five steps from order to gate.",
     "items": [
       [
         "Share the movement",
@@ -315,7 +316,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick how we help.",
+    "heading": "Coal transport rates.",
     "heading_muted": "Freight is quoted per tonne by route.",
     "items": [
       {

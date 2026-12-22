@@ -9,7 +9,8 @@
   "seo": {
     "title": "Private Limited Company Registration in India | MMDAI",
     "description": "Register a private limited company online from anywhere in India. MMDAI's Ranchi company law team files SPICe+, MOA and AOA. See fees, documents and time.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "private limited company registration"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Start registration",
@@ -242,7 +243,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents for your company",
+    "title": "Documents required for company registration",
     "group_label": "Documents for",
     "groups": [
       {
@@ -292,7 +293,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How private limited company registration works. Five steps. You do two of them.",
     "items": [
       [
         "Free structure call",
@@ -359,7 +360,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "Private limited company registration fees.",
     "heading_muted": "Government fees are paid at cost.",
     "items": [
       {
@@ -738,7 +739,7 @@
     {
       "title": "GST registration",
       "text": "GSTIN for your new company",
-      "href": "gst-registration-improved.html"
+      "href": "gst-registration.html"
     },
     {
       "title": "Bookkeeping and accounting",

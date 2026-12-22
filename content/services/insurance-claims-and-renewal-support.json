@@ -9,7 +9,8 @@
   "seo": {
     "title": "Insurance Claim and Renewal Support in Ranchi | MMDAI",
     "description": "Help with insurance claim paperwork, follow-up and renewals, and the route to Bima Bharosa and the Ombudsman. Ranchi office, India-wide.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "insurance claim support"
   },
   "sample_note": "",
   "cta": "Book a call",
@@ -216,7 +217,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents by type of matter",
+    "title": "Documents required for an insurance claim",
     "group_label": "Type of matter",
     "groups": [
       {
@@ -268,7 +269,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. The insurer decides the claim.",
+    "title": "How insurance claim support works. Five steps. The insurer decides the claim.",
     "items": [
       [
         "Free call",
@@ -335,7 +336,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick how to start.",
+    "heading": "Insurance claim support fees and how to start.",
     "heading_muted": "[Fees to be confirmed.] We help with paperwork and follow-up. We are not your insurer.",
     "items": [
       {

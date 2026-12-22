@@ -7,9 +7,10 @@
     "url": "https://mmdai.in/taxation/"
   },
   "seo": {
-    "title": "Company Income Tax Return (ITR-6) Filing | MMDAI",
+    "title": "Company ITR-6 Filing Online | Ranchi, India | MMDAI",
     "description": "Company income tax return filing in India: ITR-6, tax audit, MAT, concessional 22% regime and transfer pricing check. MMDAI's Ranchi tax office.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "company ITR-6 filing"
   },
   "sample_note": "",
   "cta": "File my company's ITR",
@@ -212,7 +213,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents for your company's return",
+    "title": "Documents required for ITR-6 filing",
     "group_label": "Your company",
     "groups": [
       {
@@ -265,7 +266,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How company ITR-6 filing works. Five steps. You do two of them.",
     "items": [
       [
         "Free call",
@@ -331,7 +332,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "Company ITR-6 filing fees.",
     "heading_muted": "If you are past the due date, the late fee goes to the government.",
     "items": [
       {

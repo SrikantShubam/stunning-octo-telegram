@@ -7,9 +7,10 @@
     "url": "https://mmdai.in/financial-services/"
   },
   "seo": {
-    "title": "SIP Set-up and Mutual Fund SIP in Ranchi | MMDAI",
+    "title": "SIP Investment in Ranchi: Start a Mutual Fund SIP | MMDAI",
     "description": "Learn how a SIP works and get it set up: KYC, bank mandate and nominee handled by our Ranchi team, for clients across India. Subject to market risks.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "SIP investment"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Book a call",
@@ -209,7 +210,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents by investor type",
+    "title": "Documents required to start a SIP",
     "group_label": "Investor type",
     "groups": [
       {
@@ -259,7 +260,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You choose each one.",
+    "title": "How a SIP works. Five steps. You choose each one.",
     "items": [
       [
         "Free call",
@@ -325,7 +326,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick how to start.",
+    "heading": "SIP fees and how to start.",
     "heading_muted": "No separate fee. Our commission is built into regular-plan costs, which you pay, and is shown in writing.",
     "items": [
       {

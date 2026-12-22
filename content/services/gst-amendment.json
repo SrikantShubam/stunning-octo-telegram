@@ -9,7 +9,8 @@
   "seo": {
     "title": "GST Registration Amendment, REG-14 | Ranchi, India | MMDAI",
     "description": "Change address, partners, name or contact details on your GST registration. REG-14 core and non-core amendments done online from MMDAI's Ranchi tax office.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "GST registration amendment"
   },
   "sample_note": "",
   "cta": "Start my amendment",
@@ -247,7 +248,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents for your type of change",
+    "title": "Documents required for GST amendment",
     "group_label": "Type of change",
     "groups": [
       {
@@ -290,7 +291,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How a GST registration amendment works. Five steps. You do two of them.",
     "items": [
       [
         "Tell us the change",
@@ -357,7 +358,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "GST registration amendment fees.",
     "heading_muted": "The government fee is nil.",
     "items": [
       {
@@ -604,7 +605,7 @@
     {
       "title": "GST registration",
       "text": "New GSTIN, done for you",
-      "href": "gst-registration-improved.html"
+      "href": "gst-registration.html"
     },
     {
       "title": "GST return filing",

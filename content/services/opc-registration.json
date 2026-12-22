@@ -9,7 +9,8 @@
   "seo": {
     "title": "One Person Company (OPC) Registration in India | MMDAI",
     "description": "Register a one person company online from anywhere in India. MMDAI's Ranchi team files SPICe+, nominee and MOA. See fees, documents and timeline.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "OPC registration"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Start OPC registration",
@@ -223,7 +224,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "What we need from you",
+    "title": "Documents required for OPC registration",
     "group_label": "Who you are",
     "groups": [
       {
@@ -271,7 +272,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Six steps. You do two of them.",
+    "title": "How OPC registration works. Six steps. You do two of them.",
     "items": [
       [
         "Free eligibility call",
@@ -341,7 +342,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "OPC registration fees.",
     "heading_muted": "Government fee and stamp duty are paid at actual cost.",
     "items": [
       {
@@ -705,7 +706,7 @@
     {
       "title": "GST registration",
       "text": "Get a GSTIN for your company",
-      "href": "gst-registration-improved.html"
+      "href": "gst-registration.html"
     }
   ],
   "related_guides": [

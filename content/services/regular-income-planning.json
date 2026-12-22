@@ -7,9 +7,10 @@
     "url": "https://mmdai.in/financial-services/"
   },
   "seo": {
-    "title": "Regular Income Planning in Ranchi | MMDAI",
+    "title": "Regular Income Planning: SWP, SCSS, Annuity | MMDAI",
     "description": "Compare SWP, deposits, SCSS, POMIS and annuities in plain English. No recommendations. Our Ranchi team helps with set-up for clients across India.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "regular income planning"
   },
   "sample_note": "",
   "cta": "Book a call",
@@ -199,7 +200,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents by investor type",
+    "title": "Documents needed for regular income planning",
     "group_label": "Investor type",
     "groups": [
       {
@@ -249,7 +250,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You choose each one.",
+    "title": "How regular income planning works. Five steps. You choose each one.",
     "items": [
       [
         "Free call",
@@ -316,7 +317,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick how to start.",
+    "heading": "Regular income planning fees and how to start.",
     "heading_muted": "No separate fee. Where a commission applies, it is shown in writing.",
     "items": [
       {

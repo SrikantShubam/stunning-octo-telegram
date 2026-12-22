@@ -7,9 +7,10 @@
     "url": "https://mmdai.in/broking/"
   },
   "seo": {
-    "title": "Nominee Update in Demat Account, India | MMDAI",
+    "title": "Nominee Update in Demat Account Online, India | MMDAI",
     "description": "Add or change a nominee in your Bajaj Broking demat and trading account. MMDAI, its authorised person, prepares the form from Ranchi, across India.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "demat nominee update"
   },
   "sample_note": "",
   "cta": "Update my nominee",
@@ -225,7 +226,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents for your nomination",
+    "title": "Documents required for a demat nominee update",
     "group_label": "Request",
     "groups": [
       {
@@ -288,7 +289,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do one of them.",
+    "title": "How a demat nominee update works. Five steps. You do one of them.",
     "items": [
       [
         "Free call",
@@ -355,7 +356,7 @@
     ]
   },
   "plans": {
-    "heading": "What our help costs.",
+    "heading": "Our fee for a demat nominee update.",
     "heading_muted": "Nothing. Broker charges are Bajaj Broking's.",
     "items": [
       {

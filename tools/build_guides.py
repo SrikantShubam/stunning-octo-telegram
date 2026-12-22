@@ -88,8 +88,8 @@ def page(title, desc, body, js="", body_cls=""):
   <meta name="robots" content="noindex">
   <link rel="icon" href="../assets/img/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/styles.css?v=25">{loader_bits.HEAD}
-  <link rel="stylesheet" href="../css/division.css?v=22">
+  <link rel="stylesheet" href="../css/styles.css?v=26">{loader_bits.HEAD}
+  <link rel="stylesheet" href="../css/division.css?v=23">
   <link rel="stylesheet" href="../css/press.css?v=4">
   <link rel="stylesheet" href="../css/guide.css{CSS_V}">
 </head>
@@ -100,7 +100,7 @@ def page(title, desc, body, js="", body_cls=""):
   <main id="main">{body}
   </main>
 {partial("footer.html")}
-  <script src="../js/main.js?v=6" defer></script>
+  <script src="../js/main.js?v=7" defer></script>
   <script src="../js/nav.js?v=8" defer></script>{js}
 </body>
 </html>
@@ -139,10 +139,10 @@ FILTER_JS = f"""
 
 def news_strip():
     import build_press
-    items = build_press.load_news()[:3]
+    items = build_press.load_news()
     rows = "".join(f'<a class="pr-news" href="../press/{p["slug"]}.html"><span class="pr-date">{p["date"]}</span><div><h3>{p["title"]}</h3><p>{p["summary"]}</p></div>{ARROW}</a>' for p in items)
-    return f'''<section class="container dv-section pr-press">
-    <div class="pr-bar"><h2 class="h3">Company news</h2><a class="pr-all" href="../press/index.html">All news {ARROW}</a></div>
+    return f'''<section class="container dv-section pr-press" id="news">
+    <div class="pr-bar"><h2 class="h3">Company news</h2><a class="pr-all" href="mailto:contact@mmdai.in">Media enquiries {ARROW}</a></div>
     {rows}
   </section>'''
 
@@ -150,7 +150,7 @@ def news_strip():
 def hub(gs):
     a = GUIDES[0]
     feat = f'''<a class="pr-feature" href="{a["slug"]}.html">
-      <img src="{img(a["cover"]["src"])}" alt="" loading="lazy">
+      <img src="{img(a["cover"]["src"])}" alt="{H.escape(a["cover"].get("alt", ""))}" loading="lazy">
       <div><p class="pr-tag">{DIV[a["division"]]["name"]}</p><h2>{a["title"]}</h2><p>{a["dek"]}</p><span class="pr-read">{a["read_time"]} {ARROW}</span></div>
     </a>'''
     chips = '<button type="button" data-f="all" aria-pressed="true">All</button>' + "".join(
@@ -165,12 +165,12 @@ def hub(gs):
   <nav class="dv-crumbs container" aria-label="Breadcrumb"><a href="../index.html">Home</a><span>/</span><span aria-current="page">Press &amp; Insights</span></nav>
   <header class="container pr-hero">
     <p class="dv-label">Press &amp; Insights</p>
-    <h1>Plain-language guides on tax, business and money.</h1>
+    <h1>Plain-language guides on tax, GST, business and investing.</h1>
     <p class="dv-lead">Written by the MMDAI team for people who would rather understand a rule than be told about it. Plus news from the company.</p>
   </header>
   <section class="container">{feat}</section>
   <section class="container dv-section" data-hub id="all-guides">
-    <div class="pr-bar"><h2 class="h3">Guides</h2><span class="pr-count" data-count></span></div>
+    <div class="pr-bar"><h2 class="h3">All guides</h2><span class="pr-count" data-count></span></div>
     <div class="pr-chips" role="group" aria-label="Filter by division">{chips}</div>
     <div class="pr-grid">{"".join(card(g) for g in gs)}</div>
     <button class="btn btn-outline pr-more" type="button" data-more>Show more</button>
@@ -319,11 +319,11 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     gs = listing(GUIDES)
     with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8", newline="\n") as f:
-        f.write(page("Press & Insights | MMDAI", "Plain-language guides from MMDAI on tax, GST, company law, investing and more, plus company news.", hub(gs), FILTER_JS))
+        f.write(page("Tax, GST, Company and Investing Guides | MMDAI", "Plain-language guides on income tax, GST, company registration, investing, demat accounts and coal buying in India, plus MMDAI company news from Ranchi.", hub(gs), FILTER_JS))
     print("wrote guides/index.html")
     for g in GUIDES:
         with open(os.path.join(OUT, g["slug"] + ".html"), "w", encoding="utf-8", newline="\n") as f:
-            f.write(page(f'{g["title"]} | MMDAI', g["dek"], guide_page(g, gs), GUIDE_JS, "gd"))
+            f.write(page(g.get("seo_title") or f'{g["title"]} | MMDAI', g["dek"], guide_page(g, gs), GUIDE_JS, "gd"))
         print("wrote guides/" + g["slug"] + ".html")
     print(len(gs), "guides listed,", len(GUIDES), "written")
 

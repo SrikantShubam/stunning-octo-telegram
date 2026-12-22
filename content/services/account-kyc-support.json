@@ -7,9 +7,10 @@
     "url": "https://mmdai.in/broking/"
   },
   "seo": {
-    "title": "Demat Account KYC Update Support in India | MMDAI",
+    "title": "Demat Account KYC Update Online in India | MMDAI",
     "description": "KYC, nominee and bank changes for Bajaj Broking demat and trading accounts. MMDAI, its authorised partner, helps from our Ranchi office, across India.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "demat account KYC update"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Ask for help",
@@ -255,7 +256,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents for your request",
+    "title": "Documents required for a demat KYC update",
     "group_label": "Request",
     "groups": [
       {
@@ -318,7 +319,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How a demat KYC update works. Five steps. You do two of them.",
     "items": [
       [
         "Free call",
@@ -385,7 +386,7 @@
     ]
   },
   "plans": {
-    "heading": "What our help costs.",
+    "heading": "Our fee for a demat KYC update.",
     "heading_muted": "Nothing. Broker charges are Bajaj Broking's.",
     "items": [
       {

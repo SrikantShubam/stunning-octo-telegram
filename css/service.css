@@ -870,7 +870,7 @@ button.reel { padding: 0; border: 0; text-align: left; font: inherit; cursor: po
 .ll-time { font-family: var(--mono); font-size: 13px; color: var(--d-accent, var(--green-dark)); }
 .ll-head h3 { margin-top: 4px; font-size: 22px; font-weight: 600; line-height: 1.2; }
 .ll-head p:not(.ll-time) { margin-top: 6px; font-size: 14.5px; line-height: 1.5; color: var(--muted-dark); }
-.ll-reels { display: grid; grid-auto-flow: column; grid-auto-columns: 148px; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; scrollbar-width: thin; }
+.ll-reels { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 36px) / 4); gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; scrollbar-width: thin; }
 .ll-reels li { scroll-snap-align: start; }
 .ll-reel { display: grid; gap: 4px; width: 100%; text-align: left; }
 .ll-reel-media { position: relative; display: block; aspect-ratio: 9 / 14; border-radius: 16px; overflow: hidden; background: var(--d-wash, #ddd); }
@@ -905,7 +905,7 @@ button.reel { padding: 0; border: 0; text-align: left; font: inherit; cursor: po
 @media (max-width: 1200px) { .ll-step { grid-template-columns: 1fr; gap: 18px; } }
 @media (max-width: 640px) {
   .ll-step { padding: 18px; border-radius: 22px; }
-  .ll-reels { grid-auto-columns: 132px; margin-right: -18px; padding-right: 18px; }
+  .ll-reels { grid-auto-columns: calc((100% - 12px) / 2); }
   .ll-video { grid-template-columns: 1fr; gap: 12px; }
   .ll-video-body { padding: 0 6px 6px; }
   .ll-articles { grid-template-columns: 1fr; }

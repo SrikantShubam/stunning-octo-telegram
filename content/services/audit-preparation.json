@@ -7,9 +7,10 @@
     "url": "https://mmdai.in/business-consulting/"
   },
   "seo": {
-    "title": "Audit Preparation Support in Ranchi, India | MMDAI",
+    "title": "Audit Preparation Services in Ranchi, India | MMDAI",
     "description": "Books, schedules and reconciliations ready for a statutory or tax audit, for businesses across India. MMDAI prepares, the auditor audits. Ranchi office.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "audit preparation"
   },
   "sample_note": "",
   "cta": "Start my audit prep",
@@ -203,7 +204,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "What we need from you",
+    "title": "Documents required for audit preparation",
     "group_label": "Your business",
     "groups": [
       {
@@ -251,7 +252,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How audit preparation works. Five steps. You do two of them.",
     "items": [
       [
         "Free review call",
@@ -317,7 +318,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "Audit preparation fees.",
     "heading_muted": "Choose by your business size.",
     "items": [
       {

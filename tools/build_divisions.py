@@ -20,9 +20,9 @@ import os
 import links
 import re
 
-from build_services import ARROW, CONTENT, ICON, IMG, OUT, ROOT, TEL, TEL_LABEL, WA, attr, partial
+from build_services import ARROW, CONTENT, ICON, IMG, IMG_ALT, OUT, ROOT, TEL, TEL_LABEL, WA, attr, partial
 
-CSS_V = "?v=22"
+CSS_V = "?v=23"
 JS_V = "?v=8"
 CHEVRON = '<svg class="mm-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>'
 PIN = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 18s6-5.6 6-10A6 6 0 0 0 4 8c0 4.4 6 10 6 10z"/><circle cx="10" cy="8" r="2.2"/></svg>'
@@ -33,6 +33,9 @@ TEAM_URL = "../about/index.html#team"
 CALC_PAGES = {"taxation": ("tax-calculators.html", "Tax calculators"),
               "financial-services": ("investment-calculators.html", "Investment calculators"),
               "coal-trading": ("coal-calculators.html", "Coal calculators")}
+# How people search for each division, used in its section headings
+SEARCH_NAME = {"taxation": "Tax services", "business-consulting": "Company registration and compliance services", "software-web": "Website and software development services",
+               "coal-trading": "Coal supply services", "financial-services": "Investment services", "broking": "Demat and trading account services"}
 SCHEMA_TYPE = {"taxation": "AccountingService", "business-consulting": "ProfessionalService", "financial-services": "FinancialService",
                "broking": "FinancialService", "software-web": "ProfessionalService", "coal-trading": "LocalBusiness"}
 TODAY = datetime.date.today().isoformat()
@@ -226,7 +229,7 @@ def head(title, desc, extra=""):
   <meta name="robots" content="noindex">
   <link rel="icon" href="../assets/img/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/styles.css?v=25">{loader_bits.HEAD}
+  <link rel="stylesheet" href="../css/styles.css?v=26">{loader_bits.HEAD}
   <link rel="stylesheet" href="../css/division.css{CSS_V}">{extra}
 </head>'''
 
@@ -240,7 +243,7 @@ def page(title, desc, body, current="", body_cls="dv", extra_head="", extra_js="
   <main id="main">{body}
   </main>
 {partial("footer.html")}
-  <script src="../js/main.js?v=6" defer></script>
+  <script src="../js/main.js?v=7" defer></script>
   <script src="../js/nav.js{JS_V}" defer></script>{extra_js}
 </body>
 </html>
@@ -307,7 +310,7 @@ def hero(d, n):
       <div class="dv-actions"><a class="btn btn-dark" href="#services">See all {n} services {ARROW}</a><a class="btn dv-btn-ghost" href="../contact/index.html">Book a free consultation</a></div>
       <ul class="dv-trust">{trust}</ul>
     </div>
-    <figure class="dv-hero-img"><img src="{IMG}{d["image"]}" alt="{d["name"]} team at work" width="640" height="480"></figure>
+    <figure class="dv-hero-img"><img src="{IMG}{d["image"]}" alt="{IMG_ALT.get(d["image"], "")}" width="640" height="480"></figure>
   </section>'''
 
 
@@ -338,7 +341,7 @@ def services_block(d):
     cards = "".join(service_card(svc(s), g["label"]) for g in d["groups"] for s in g["services"] if s in SVC)
     cols = " dv-cards-3" if len(all_services(d)) in (3, 5, 6, 9) else ""
     return f'''<section class="dv-section container" id="services" aria-labelledby="dv-svc">
-    <div class="dv-head"><p class="dv-label">Services</p><h2 id="dv-svc">Pick a service. <span>Each page has the documents, steps, fees and a full guide.</span></h2></div>
+    <div class="dv-head"><p class="dv-label">Services</p><h2 id="dv-svc">{SEARCH_NAME[d["slug"]]} in Ranchi and across India. <span>Each page has the documents, steps, fees and a full guide.</span></h2></div>
     <ul class="dv-cards{cols}">{cards}</ul>
   </section>'''
 
@@ -348,7 +351,7 @@ def fee_table(d):
                    f'<td><a class="dv-fee-go" href="{s["href"]}" aria-label="{s["title"]}: full fee details">{ARROW}</a></td></tr>' for s in all_services(d))
     note = d.get("fee_note", "Each service page has the full fee breakdown.")
     return f'''<section class="dv-section container dv-fees" aria-labelledby="dv-fees">
-    <div class="dv-head"><p class="dv-label">Fees</p><h2 id="dv-fees">{d["name"]} fees at a glance. <span>In writing, before we start.</span></h2></div>
+    <div class="dv-head"><p class="dv-label">Fees</p><h2 id="dv-fees">{SEARCH_NAME[d["slug"]]}: fees at a glance. <span>In writing, before we start.</span></h2></div>
     <div class="dv-fee-wrap"><table class="dv-fee-table"><thead><tr><th scope="col">Service</th><th scope="col">Fee</th><th scope="col">Time</th><th><span class="sr-only">Details</span></th></tr></thead><tbody>{rows}</tbody></table></div>
     <p class="dv-fee-note">{note}</p>
   </section>'''
@@ -361,7 +364,7 @@ def audiences(d):
     if not tiles:
         return ""
     return f'''<section class="dv-section container" aria-labelledby="dv-aud">
-    <div class="dv-head"><p class="dv-label">Who we help</p><h2 id="dv-aud">Start from who you are. <span>We point you to the right service.</span></h2></div>
+    <div class="dv-head"><p class="dv-label">Who we help</p><h2 id="dv-aud">Who we help. <span>{SEARCH_NAME[d["slug"]]} for your situation.</span></h2></div>
     <ul class="dv-auds">{tiles}</ul>
   </section>'''
 
@@ -371,7 +374,7 @@ def cases(d):
     if not cards:
         return ""
     return f'''<section class="dv-section container" aria-labelledby="dv-cases">
-    <div class="dv-head"><p class="dv-label">Typical cases</p><h2 id="dv-cases">Problems we fix every week. <span>And what we do about them.</span></h2></div>
+    <div class="dv-head"><p class="dv-label">Typical cases</p><h2 id="dv-cases">Common problems we solve. <span>And how we handle them.</span></h2></div>
     <ul class="dv-cases">{cards}</ul>
   </section>'''
 
@@ -383,7 +386,7 @@ def calc_links(d):
     page_url = CALC_PAGES[d["slug"]][0]
     cards = "".join(f'''<li><a class="dv-calc" href="{page_url}#{c["id"]}"><span class="dv-calc-ico" aria-hidden="true">{c["icon"]}</span><strong>{c["title"]}</strong><span>{c["text"]}</span><em>Open calculator {ARROW}</em></a></li>''' for c in items)
     return f'''<section class="dv-section container dv-calcs" aria-labelledby="dv-calcs">
-    <div class="dv-head dv-head-row"><div><p class="dv-label">Free tools</p><h2 id="dv-calcs">Work it out first. <span>Free calculators.</span></h2></div><a class="dv-more" href="{page_url}">All calculators {ARROW}</a></div>
+    <div class="dv-head dv-head-row"><div><p class="dv-label">Free tools</p><h2 id="dv-calcs">Free {CALC_PAGES[d["slug"]][1].lower()}. <span>Work it out first.</span></h2></div><a class="dv-more" href="{page_url}">All calculators {ARROW}</a></div>
     <ul class="dv-calc-list">{cards}</ul>
   </section>'''
 
@@ -400,11 +403,11 @@ def instagram(d):
     reels = "".join(f'''<a class="reel" href="{r["url"]}" target="_blank" rel="noopener"><img src="{IMG}{r["image"]}" alt="" loading="lazy"><span class="reel-play" aria-hidden="true"><img src="../assets/img/play-icon.png" alt="" width="17" height="17"></span><span class="reel-caption"><span class="reel-sub">{r["sub"]}</span>{r["title"]}</span></a>''' for r in ig["reels"])
     return f'''<section class="dv-section dv-insta" aria-labelledby="dv-ig">
     <div class="container dv-insta-head">
-      <div><p class="dv-label">On Instagram</p><h2 id="dv-ig">{ig["title"]}</h2><p>{ig["text"]}</p></div>
+      <div><p class="dv-label">Watch on Instagram</p><h2 id="dv-ig">{ig["title"]}</h2><p>{ig["text"]}</p></div>
       <a class="btn btn-dark dv-insta-follow" href="{ig["url"]}" target="_blank" rel="noopener"><img src="../assets/icons/instagram-icon-light.svg" alt="" width="22" height="22">Follow {ig["handle"]}</a>
     </div>
     <div class="container dv-insta-reels"><div class="reels" data-reels>{reels}</div>
-      <button class="reel-pause dv-reel-pause" type="button" data-reels-toggle aria-pressed="false">Pause reel preview</button></div>
+      <button class="reel-pause dv-reel-pause" type="button" data-reels-toggle aria-pressed="false">Pause videos</button></div>
   </section>'''
 
 
@@ -417,7 +420,7 @@ def steps(d):
     ]
     lis = "".join(f'<li><span class="dv-step-n">{i}</span><strong>{t}</strong><p>{p}</p></li>' for i, (t, p) in enumerate(items, 1))
     return f'''<section class="dv-section container" aria-labelledby="dv-how">
-    <div class="dv-head"><p class="dv-label">How we work</p><h2 id="dv-how">Same four steps, <span>whichever service you pick.</span></h2></div>
+    <div class="dv-head"><p class="dv-label">How we work</p><h2 id="dv-how">How our {SEARCH_NAME[d["slug"]][0].lower() + SEARCH_NAME[d["slug"]][1:]} work. <span>Four steps, whichever you pick.</span></h2></div>
     <ol class="dv-steps">{lis}</ol>
   </section>'''
 
@@ -480,7 +483,7 @@ def search_faqs(d):
             picks.append(s["faqs"][0])
     items = "".join(f'<details class="dv-faq"><summary>{q}</summary><p>{a}</p></details>' for q, a in picks)
     return f'''<section class="dv-section container dv-faqs" aria-labelledby="dv-faq">
-    <div class="dv-head"><p class="dv-label">Questions</p><h2 id="dv-faq">Questions people ask about {d["name"].lower()}.</h2></div>
+    <div class="dv-head"><p class="dv-label">Questions</p><h2 id="dv-faq">{SEARCH_NAME[d["slug"]]}: frequently asked questions.</h2></div>
     <div class="dv-faq-list">{items}</div>
   </section>'''
 
@@ -578,6 +581,22 @@ CALCS = {
 }
 
 
+def calc_help(d):
+    """Explanation and FAQs under the calculators, from content/calculators.json."""
+    with open(os.path.join(ROOT, "content", "calculators.json"), encoding="utf-8") as f:
+        c = json.load(f)[d["slug"]]
+    secs = "".join(f'<h2>{x["title"]}</h2>{x["html"]}' for x in c["sections"])
+    faqs = "".join(f'<details class="dv-faq"><summary>{q}</summary><p>{a}</p></details>' for q, a in c["faqs"])
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in c["faqs"]]}
+    html = f'''
+  <section class="container calc-help">{secs}
+    <h2>{c["faq_title"]}</h2>
+    <div class="calc-faqs">{faqs}</div>
+  </section>'''
+    return c, html, f'\n  <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
+
+
 def calc_page(d):
     url, title = CALC_PAGES[d["slug"]]
     ids = [c["id"] for c in d.get("calculators", []) if c["id"] in CALCS]
@@ -596,18 +615,17 @@ def calc_page(d):
       </div>
     </div>
   </section>'''
-    names = " and ".join(CALCS[c]()[0] for c in ids)
+    info, help_html, ld = calc_help(d)
     body = f'''
   {crumbs((d["name"], div_href(d)), (title, ""))}
   <section class="container calc-hero">
     <p class="dv-label">Free tools</p>
-    <h1>{title}. <span>Quick estimates, then we help you act on them.</span></h1>
+    <h1>{info["h1"]} <span>{info["h1_muted"]}</span></h1>
+    <p class="calc-lead">{info["lead"]}</p>
     <nav class="calc-jump" aria-label="Calculators">{jump}</nav>
-  </section>{blocks}
+  </section>{blocks}{help_html}
   {cta(d)}'''
-    desc = f"Free {names.lower()} from MMDAI. Quick estimates in your browser, and help from our {d['name'].lower()} team when you need it."
-    seo_title = {"taxation": "Income Tax and GST Calculator, FY 2025-26 | MMDAI", "financial-services": "SIP and Lump Sum Calculator | MMDAI"}.get(d["slug"], f"{title}: {names} | MMDAI")
-    return page(seo_title, desc, body, d["slug"], "dv calc", extra_js='\n  <script src="../js/calculators.js?v=3" defer></script>')
+    return page(info["seo_title"], info["description"], body, d["slug"], "dv calc", extra_head=ld, extra_js='\n  <script src="../js/calculators.js?v=3" defer></script>')
 
 
 # ---------------------------------------------------------------- all services, A to Z
@@ -632,7 +650,7 @@ def directory():
     <p class="dv-empty" data-dv-empty hidden>No service matches. <a href="{WA}" target="_blank" rel="noopener">Ask us on WhatsApp</a>.</p>
   </section>
   {cta(None)}'''
-    return page("All Services: Tax, Company, Software, Coal, Investing | MMDAI",
+    return page("All 58 Services: Tax, Company, Software, Coal | MMDAI",
                 f"All {total} MMDAI services across taxation, business consulting, software and web, coal trading, financial services and broking. Clients across India.",
                 body, "", "dv dv-directory")
 
@@ -667,11 +685,11 @@ def update_home(header_html):
     h = re.sub(r'href="(?!https?:|#|mailto:|tel:|[a-z-]+/)([^"]+)"', r'href="services/\1"', h)
     home = re.sub(r'  <header class="site-header[^"]*">.*?</header>', lambda m: h.rstrip("\n"), home, count=1, flags=re.S)
     home = re.sub(r'\n  <link rel="stylesheet" href="css/division\.css[^"]*">', "", home)
-    home = home.replace('<link rel="stylesheet" href="css/styles.css?v=25">',
-                        f'<link rel="stylesheet" href="css/styles.css?v=25">\n  <link rel="stylesheet" href="css/division.css{CSS_V}">', 1)
+    home = home.replace('<link rel="stylesheet" href="css/styles.css?v=26">',
+                        f'<link rel="stylesheet" href="css/styles.css?v=26">\n  <link rel="stylesheet" href="css/division.css{CSS_V}">', 1)
     home = re.sub(r'\n  <script src="js/nav\.js[^"]*" defer></script>', "", home)
-    home = home.replace('<script src="js/main.js?v=6" defer></script>',
-                        f'<script src="js/main.js?v=6" defer></script>\n  <script src="js/nav.js{JS_V}" defer></script>', 1)
+    home = home.replace('<script src="js/main.js?v=7" defer></script>',
+                        f'<script src="js/main.js?v=7" defer></script>\n  <script src="js/nav.js{JS_V}" defer></script>', 1)
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(home)
     print("updated the header in index.html")

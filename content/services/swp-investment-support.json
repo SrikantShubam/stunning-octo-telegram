@@ -7,9 +7,10 @@
     "url": "https://mmdai.in/financial-services/"
   },
   "seo": {
-    "title": "SWP Investment Support, Systematic Withdrawal | MMDAI",
+    "title": "SWP in Mutual Funds: Systematic Withdrawal Plan | MMDAI",
     "description": "Systematic withdrawal plan explained and set up by our Ranchi team across India, with tax on withdrawals explained. Subject to market risks.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "SWP in mutual funds"
   },
   "sample_note": "",
   "cta": "Book a call",
@@ -203,7 +204,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents by investor type",
+    "title": "Documents required to start an SWP",
     "group_label": "Investor type",
     "groups": [
       {
@@ -253,7 +254,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You choose each one.",
+    "title": "How an SWP works. Five steps. You choose each one.",
     "items": [
       [
         "Free call",
@@ -319,7 +320,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick how to start.",
+    "heading": "SWP fees and how to start.",
     "heading_muted": "No separate fee. Our commission is built into regular-plan costs, which you pay, and is shown in writing.",
     "items": [
       {

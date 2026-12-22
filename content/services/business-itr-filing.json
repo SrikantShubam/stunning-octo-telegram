@@ -7,9 +7,10 @@
     "url": "https://mmdai.in/taxation/"
   },
   "seo": {
-    "title": "Business & Professional ITR Filing | Ranchi | MMDAI",
+    "title": "Business ITR Filing: ITR-3, ITR-4 | Ranchi, India | MMDAI",
     "description": "ITR-3 and ITR-4 filing for shops, traders, freelancers and professionals across India: presumptive scheme, books, tax audit check. Ranchi office.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "business ITR filing"
   },
   "sample_note": "",
   "cta": "File my business ITR",
@@ -214,7 +215,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents for a business or professional return",
+    "title": "Documents required for business ITR filing",
     "group_label": "Your work",
     "groups": [
       {
@@ -270,7 +271,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How business ITR filing works. Five steps. You do two of them.",
     "items": [
       [
         "Free call",
@@ -336,7 +337,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "Business ITR filing fees.",
     "heading_muted": "If you are past the due date, the late fee goes to the government.",
     "items": [
       {

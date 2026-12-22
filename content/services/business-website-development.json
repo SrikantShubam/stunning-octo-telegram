@@ -7,9 +7,10 @@
     "url": "https://mmdai.in/software-web/"
   },
   "seo": {
-    "title": "Website Development Company in Ranchi | MMDAI",
+    "title": "Website Development Company in Ranchi, India | MMDAI",
     "description": "Business website packages from ₹9,999 + GST. We design, build and launch, then hand over domain and logins. Ranchi office, serving clients across India.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "business website development"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Get a website quote",
@@ -222,7 +223,7 @@
   },
   "documents": {
     "label": "What we need from you",
-    "title": "What to send, by type of site",
+    "title": "What we need to build your business website",
     "group_label": "Type of site",
     "groups": [
       {
@@ -266,7 +267,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You approve each one.",
+    "title": "How business website development works. Five steps. You approve each one.",
     "items": [
       [
         "Free call and quote",
@@ -333,7 +334,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a package.",
+    "heading": "Business website development fees.",
     "heading_muted": "Domain and hosting are extra, at cost.",
     "items": [
       {
@@ -723,7 +724,7 @@
     {
       "title": "GST registration",
       "text": "Needed to sell online across states",
-      "href": "gst-registration-improved.html"
+      "href": "gst-registration.html"
     },
     {
       "title": "Private limited company registration",

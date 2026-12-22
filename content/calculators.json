@@ -1,0 +1,142 @@
+{
+  "taxation": {
+    "seo_title": "Income Tax Calculator FY 2025-26 and GST Calculator | MMDAI",
+    "description": "Free income tax calculator for FY 2025-26: compare the old and new regime. Plus a GST calculator that adds or removes GST and shows CGST, SGST and IGST.",
+    "h1": "Income tax and GST calculator.",
+    "h1_muted": "FY 2025-26, old and new regime.",
+    "lead": "Compare your tax under the old and new regime, or add and remove GST from any price. Free, with no sign-up.",
+    "sections": [
+      {
+        "title": "New regime income tax slabs for FY 2025-26",
+        "html": "<div class=\"calc-tbl\"><table><thead><tr><th scope=\"col\">Taxable income</th><th scope=\"col\">Rate</th></tr></thead><tbody><tr><td>Up to ₹4 lakh</td><td>Nil</td></tr><tr><td>₹4 lakh to ₹8 lakh</td><td>5%</td></tr><tr><td>₹8 lakh to ₹12 lakh</td><td>10%</td></tr><tr><td>₹12 lakh to ₹16 lakh</td><td>15%</td></tr><tr><td>₹16 lakh to ₹20 lakh</td><td>20%</td></tr><tr><td>₹20 lakh to ₹24 lakh</td><td>25%</td></tr><tr><td>Above ₹24 lakh</td><td>30%</td></tr></tbody></table></div><p>If your taxable income is ₹12 lakh or less, a rebate brings the tax on normal income to nil. Salaried people and pensioners also get a ₹75,000 standard deduction, so a salary of up to ₹12.75 lakh can be tax-free. Health and education cess of 4% is added to any tax due.</p>"
+      },
+      {
+        "title": "Old regime income tax slabs for FY 2025-26",
+        "html": "<div class=\"calc-tbl\"><table><thead><tr><th scope=\"col\">Taxable income (below 60)</th><th scope=\"col\">Rate</th></tr></thead><tbody><tr><td>Up to ₹2.5 lakh</td><td>Nil</td></tr><tr><td>₹2.5 lakh to ₹5 lakh</td><td>5%</td></tr><tr><td>₹5 lakh to ₹10 lakh</td><td>20%</td></tr><tr><td>Above ₹10 lakh</td><td>30%</td></tr></tbody></table></div><p>The nil slab goes up to ₹3 lakh from age 60 and ₹5 lakh from age 80. The old regime allows deductions such as 80C, 80D, HRA and home loan interest, and a ₹50,000 standard deduction for salary. Tax is nil if taxable income is ₹5 lakh or less.</p>"
+      },
+      {
+        "title": "How to choose between the old and new tax regime",
+        "html": "<p>The new regime has lower rates but drops most deductions. The old regime usually wins only when your deductions are large, for example a home loan with HRA, 80C and 80D together. Enter your real deductions above and compare the two totals. For a check of your own papers, see <a href=\"tax-planning.html\">tax planning</a> or <a href=\"income-tax-return-filing.html\">income tax return filing</a>.</p>"
+      },
+      {
+        "title": "How GST is calculated",
+        "html": "<p><strong>To add GST:</strong> price × GST rate ÷ 100. At 18%, GST on ₹10,000 is ₹1,800, so the total is ₹11,800.</p><p><strong>To remove GST:</strong> total × rate ÷ (100 + rate). At 18%, a bill of ₹11,800 contains ₹1,800 of GST.</p><p>For a sale within one state the GST is split equally into CGST and SGST. For a sale to another state it is charged as IGST. Need a number first? See <a href=\"gst-registration.html\">GST registration</a>, or <a href=\"gst-return-filing.html\">GST return filing</a> if you already have one.</p>"
+      }
+    ],
+    "faq_title": "Income tax and GST calculator: frequently asked questions",
+    "faqs": [
+      [
+        "Is income up to ₹12 lakh tax-free in FY 2025-26?",
+        "Under the new regime, yes, for normal income such as salary, interest or business profit. The rebate does not cover income taxed at special rates, such as most capital gains."
+      ],
+      [
+        "Which tax regime applies if I do nothing?",
+        "The new regime is the default. To use the old regime, a salaried person chooses it in the income tax return, filed by the due date."
+      ],
+      [
+        "Can I switch between the old and new regime every year?",
+        "If you have no business or professional income, yes, you can choose each year. If you do have such income, you can go back to the new regime only once after opting out."
+      ],
+      [
+        "Does this calculator include capital gains?",
+        "No. It covers income taxed at slab rates. Capital gains at special rates and marginal relief on surcharge are left out."
+      ],
+      [
+        "What are the GST rates now?",
+        "Most goods and services are taxed at 5% or 18%, with 40% on some luxury and sin goods and 3% on gold and jewellery. Some items are exempt or have special rates, so check the rate for your HSN or SAC code."
+      ],
+      [
+        "How do I take GST out of an MRP?",
+        "Choose \"Including GST\" in the calculator. MRP already includes GST, so the tool works backwards to the price before tax."
+      ]
+    ]
+  },
+  "financial-services": {
+    "seo_title": "SIP Calculator and Lump Sum Calculator Online | MMDAI",
+    "description": "Free SIP calculator and lump sum calculator. See what a monthly SIP or a one-time investment could grow to at a return you assume. Returns are not guaranteed.",
+    "h1": "SIP and lump sum calculator.",
+    "h1_muted": "See how the numbers work.",
+    "lead": "See what a monthly SIP or a one-time investment could grow to, at a yearly return you choose. An illustration, not a forecast.",
+    "sections": [
+      {
+        "title": "How the SIP calculator works",
+        "html": "<p>Each monthly instalment is assumed to grow at the same rate until the end, with monthly compounding. The formula is <strong>P × [((1 + i)<sup>n</sup> − 1) ÷ i] × (1 + i)</strong>, where P is the monthly amount, i is the yearly rate divided by 12, and n is the number of months.</p><p>For example, ₹5,000 a month for 10 years is ₹6,00,000 invested. At an assumed 10% a year it would become about ₹10,32,760. A real SIP will not grow evenly, and its value can fall.</p>"
+      },
+      {
+        "title": "How the lump sum calculator works",
+        "html": "<p>A one-time amount is compounded once a year: <strong>amount × (1 + rate)<sup>years</sup></strong>. At an assumed 10% a year, ₹1,00,000 would become about ₹2,59,374 in 10 years.</p>"
+      },
+      {
+        "title": "SIP or lump sum: what is the difference?",
+        "html": "<p>A <a href=\"sip-investment.html\">SIP</a> invests a fixed amount every month, so you buy at many different prices. A <a href=\"lump-sum-mutual-fund-investment.html\">lump sum</a> puts all the money in on one day, so the result depends more on when you invest. Neither one guarantees a gain or protects you from a loss.</p>"
+      },
+      {
+        "title": "What these calculators leave out",
+        "html": "<p>They do not include tax on gains, exit load, or months you skip. The return is your own assumption, not one we suggest. MMDAI distributes mutual funds and does not give investment advice.</p>"
+      }
+    ],
+    "faq_title": "SIP and lump sum calculator: frequently asked questions",
+    "faqs": [
+      [
+        "Is the SIP calculator result guaranteed?",
+        "No. It shows simple maths on a return you assume. Mutual fund returns change with the market and can be negative."
+      ],
+      [
+        "What return should I enter?",
+        "We do not suggest one. Try a low, a middle and a high figure to see how much the result depends on it."
+      ],
+      [
+        "Does the calculator include tax?",
+        "No. Tax on gains depends on the type of fund and how long you hold it."
+      ],
+      [
+        "Can I change or stop a SIP later?",
+        "Usually yes. Most fund houses let you pause, change or cancel a SIP with some notice. See our SIP investment page for the steps."
+      ],
+      [
+        "How do I start a SIP?",
+        "Complete your KYC, choose a scheme, then set up a bank mandate for the monthly amount. Our Ranchi team can help with the paperwork, for clients across India."
+      ]
+    ]
+  },
+  "coal-trading": {
+    "seo_title": "Coal Cost Calculator: Compare Price per GCV | MMDAI",
+    "description": "Free coal cost calculator. Compare coal offers by price per 1,000 kcal instead of price per tonne, using landed price and GCV. Made for industrial buyers.",
+    "h1": "Coal cost calculator.",
+    "h1_muted": "Compare offers by heat, not by tonne.",
+    "lead": "The cheapest coal per tonne is not always the cheapest to burn. Enter the price and GCV of up to three offers to compare what you pay for heat.",
+    "sections": [
+      {
+        "title": "How to calculate coal cost per 1,000 kcal",
+        "html": "<p>Divide the price per tonne by the GCV in kcal/kg. A tonne is 1,000 kg, so the answer is the price of 1,000 kcal of heat.</p><div class=\"calc-tbl\"><table><thead><tr><th scope=\"col\">Offer</th><th scope=\"col\">Price per tonne</th><th scope=\"col\">GCV (kcal/kg)</th><th scope=\"col\">Cost per 1,000 kcal</th></tr></thead><tbody><tr><td>A</td><td>₹6,000</td><td>5,000</td><td>₹1.20</td></tr><tr><td>B</td><td>₹5,200</td><td>4,000</td><td>₹1.30</td></tr></tbody></table></div><p>Offer B looks ₹800 cheaper per tonne, but its heat costs about 8% more. These figures are examples, not our prices.</p>"
+      },
+      {
+        "title": "Compare coal prices on the same basis",
+        "html": "<p>Use the landed price, with freight, loading and any other charges to your gate. Compare every offer before GST, or every offer with it. Check that each GCV is on the same basis too: \"as received\" includes moisture and \"air dried\" does not include surface moisture, so the same coal shows a higher number air dried.</p>"
+      },
+      {
+        "title": "What GCV does not tell you",
+        "html": "<p>Two coals with the same GCV can still behave differently. Ash, moisture, volatile matter, size and ash fusion temperature affect your boiler or kiln. Put those limits in the order and agree how the coal will be tested. See <a href=\"coal-sourcing-and-quality-testing.html\">coal sourcing and quality testing</a> and <a href=\"industrial-coal-supply.html\">industrial coal supply</a>.</p>"
+      }
+    ],
+    "faq_title": "Coal cost calculator: frequently asked questions",
+    "faqs": [
+      [
+        "What is GCV in coal?",
+        "GCV is gross calorific value: the heat released when one kilogram of coal burns completely. It is measured in kcal/kg, and a higher number means more heat."
+      ],
+      [
+        "Why compare coal by heat instead of by tonne?",
+        "You buy coal for its heat. A lower-GCV coal needs more tonnes for the same work, which also means more freight, handling and ash."
+      ],
+      [
+        "Should I include GST in the price?",
+        "Compare all offers the same way. Many registered businesses compare before GST, because input tax credit is usually claimable."
+      ],
+      [
+        "Are the prices in the calculator MMDAI's prices?",
+        "No. They are examples to show how it works. Send us your specification and location for a quote."
+      ]
+    ]
+  }
+}

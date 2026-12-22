@@ -7,9 +7,10 @@
     "url": "https://mmdai.in/taxation/"
   },
   "seo": {
-    "title": "ITR Filing for Salaried Employees | Ranchi | MMDAI",
+    "title": "ITR Filing for Salaried Employees Online | Ranchi | MMDAI",
     "description": "Salaried ITR filing online across India: Form 16, HRA, old or new regime, AIS and 26AS match and refund follow-up, by MMDAI's Ranchi tax office.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "ITR filing for salaried employees"
   },
   "sample_note": "",
   "cta": "File my salaried ITR",
@@ -199,7 +200,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents for a salaried return",
+    "title": "Documents required for salaried ITR filing",
     "group_label": "Your situation",
     "groups": [
       {
@@ -248,7 +249,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How salaried ITR filing works. Five steps. You do two of them.",
     "items": [
       [
         "Free call",
@@ -314,7 +315,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "Salaried ITR filing fees.",
     "heading_muted": "If you are past the due date, the late fee goes to the government.",
     "items": [
       {

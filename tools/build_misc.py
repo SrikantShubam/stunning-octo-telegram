@@ -18,7 +18,7 @@ REPLY = "[within one working day]"
 with open(os.path.join(ROOT, "content", "divisions.json"), encoding="utf-8") as f:
     DIVS = json.load(f)["divisions"]
 
-POPULAR = [("GST registration", "services/gst-registration-improved.html"),
+POPULAR = [("GST registration", "services/gst-registration.html"),
            ("Income tax return filing", "services/income-tax-return-filing.html"),
            ("Company registration", "services/private-limited-company-registration.html"),
            ("Demat account opening", "services/demat-account-opening.html"),
@@ -37,8 +37,8 @@ def page(title, body, desc, root=False):
   <meta name="robots" content="noindex">
   <link rel="icon" href="../assets/img/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/styles.css?v=25">{loader_bits.HEAD}
-  <link rel="stylesheet" href="../css/division.css?v=22">
+  <link rel="stylesheet" href="../css/styles.css?v=26">{loader_bits.HEAD}
+  <link rel="stylesheet" href="../css/division.css?v=23">
   <link rel="stylesheet" href="../css/misc.css{CSS_V}">
 </head>
 <body class="dv ms">
@@ -48,7 +48,7 @@ def page(title, body, desc, root=False):
   <main id="main">{body}
   </main>
 {partial("footer.html")}
-  <script src="../js/main.js?v=6" defer></script>
+  <script src="../js/main.js?v=7" defer></script>
   <script src="../js/nav.js?v=8" defer></script>
 </body>
 </html>

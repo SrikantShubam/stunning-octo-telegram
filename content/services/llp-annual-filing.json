@@ -9,7 +9,8 @@
   "seo": {
     "title": "LLP Annual Filing in India: Form 11, Form 8 | MMDAI",
     "description": "LLP Form 11, Form 8 and ITR-5 filed for LLPs across India by MMDAI's Ranchi team. Plans by LLP size, clear fees, and catch-up help for missed years.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "LLP annual filing"
   },
   "sample_note": "",
   "cta": "Start my LLP filing",
@@ -209,7 +210,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "What we need from you",
+    "title": "Documents required for LLP annual filing",
     "group_label": "Your LLP",
     "groups": [
       {
@@ -259,7 +260,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How LLP annual filing works. Five steps. You do two of them.",
     "items": [
       [
         "Free review call",
@@ -325,7 +326,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "LLP annual filing fees.",
     "heading_muted": "Choose by your LLP's size.",
     "items": [
       {

@@ -9,7 +9,8 @@
   "seo": {
     "title": "F&O Activation on Trading Account in India | MMDAI",
     "description": "Get F&O activated on your Bajaj Broking trading account. MMDAI, its authorised partner, helps with income proof and explains the risks. Ranchi, India-wide.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "F&O activation"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Prepare my request",
@@ -216,7 +217,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents for your profile",
+    "title": "Documents required for F&O activation",
     "group_label": "Applicant",
     "groups": [
       {
@@ -275,7 +276,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How F&O activation works. Five steps. You do two of them.",
     "items": [
       [
         "Read the risk",
@@ -342,7 +343,7 @@
     ]
   },
   "plans": {
-    "heading": "What our help costs.",
+    "heading": "Our fee for F&O activation.",
     "heading_muted": "Nothing. Broker charges are Bajaj Broking's.",
     "items": [
       {

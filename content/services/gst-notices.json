@@ -9,7 +9,8 @@
   "seo": {
     "title": "GST Notice Reply Consultant | Ranchi, India | MMDAI",
     "description": "GST notice reply help across India: ASMT-10, DRC-01A, show cause notice and appeal drafting. Reply before the due date with MMDAI's Ranchi tax team.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "GST notice reply"
   },
   "sample_note": "",
   "cta": "Send my notice",
@@ -249,7 +250,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents for your type of notice",
+    "title": "Documents required for a GST notice reply",
     "group_label": "Notice type",
     "groups": [
       {
@@ -293,7 +294,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How a GST notice reply works. Five steps. You do two of them.",
     "items": [
       [
         "Send the notice",
@@ -360,7 +361,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "GST notice reply fees.",
     "heading_muted": "The government fee for a reply is nil.",
     "items": [
       {

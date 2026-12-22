@@ -7,9 +7,10 @@
     "url": "https://mmdai.in/business-consulting/"
   },
   "seo": {
-    "title": "Sole Proprietorship Setup in Ranchi, India | MMDAI",
+    "title": "Sole Proprietorship Registration in Ranchi, India | MMDAI",
     "description": "Start a sole proprietorship anywhere in India. MMDAI's Ranchi team sets up Udyam, GST, shop licence and a current account. See documents and fees.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "sole proprietorship registration"
   },
   "sample_note": "",
   "cta": "Start my proprietorship",
@@ -195,7 +196,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "What we need from you",
+    "title": "Documents required for a sole proprietorship",
     "group_label": "Your situation",
     "groups": [
       {
@@ -244,7 +245,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You approve each one.",
+    "title": "How sole proprietorship registration works. Five steps. You approve each one.",
     "items": [
       [
         "Free call",
@@ -286,7 +287,7 @@
       ],
       [
         "Bank and GST",
-        "We prepare the current account papers. In the ₹2,999 plan we also file GST registration. See <a href=\"gst-registration-improved.html\">GST registration</a>."
+        "We prepare the current account papers. In the ₹2,999 plan we also file GST registration. See <a href=\"gst-registration.html\">GST registration</a>."
       ]
     ],
     "not_included": [
@@ -311,7 +312,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "Sole proprietorship registration fees.",
     "heading_muted": "Government fees are paid at actual cost.",
     "items": [
       {
@@ -512,7 +513,7 @@
         "label": "GST",
         "question": "When do I need GST registration?",
         "topic": "process",
-        "body": "<p>GST registration is compulsory once your yearly turnover crosses ₹40 lakh for goods or ₹20 lakh for services. Lower limits apply in some special category states, and some businesses must register whatever their turnover, for example when selling across states or through e-commerce sites [confirm for your activity].</p><p>You can also register by choice, for example to give buyers an input tax credit. Read more on the <a href=\"gst-registration-improved.html\">GST registration</a> page.</p>",
+        "body": "<p>GST registration is compulsory once your yearly turnover crosses ₹40 lakh for goods or ₹20 lakh for services. Lower limits apply in some special category states, and some businesses must register whatever their turnover, for example when selling across states or through e-commerce sites [confirm for your activity].</p><p>You can also register by choice, for example to give buyers an input tax credit. Read more on the <a href=\"gst-registration.html\">GST registration</a> page.</p>",
         "watch": "sp-gst"
       },
       {
@@ -624,7 +625,7 @@
     {
       "title": "GST registration",
       "text": "Get a GSTIN for your business",
-      "href": "gst-registration-improved.html"
+      "href": "gst-registration.html"
     },
     {
       "title": "GST return filing",

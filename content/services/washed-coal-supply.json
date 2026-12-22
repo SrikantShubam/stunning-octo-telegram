@@ -1,13 +1,14 @@
 {
   "service": "Washed coal supply",
   "seo": {
-    "title": "Washed Coal Supply in Jharkhand, India | MMDAI",
+    "title": "Washed Coal Supplier in Jharkhand, India | MMDAI",
     "description": "Washed coal with lower ash, quoted per tonne with test reports. Who uses it and what it costs per unit of heat. India-wide supply, coal desk in Ranchi.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "washed coal supply"
   },
   "cta": "Request a quote",
   "hero": {
-    "title": "Washed coal supply",
+    "title": "Washed coal supply,",
     "title_muted": "lower ash, quoted per tonne with a test report.",
     "promise": "Looking for washed coal? Washing removes stone and shale, so the ash in the coal drops. Tell us your plant, the ash limit and the size you need. We check what we can source, quote a per-tonne price, and the order names the test that decides the quality. Availability: [confirm washed coal availability].",
     "facts": [
@@ -176,7 +177,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "What a washed coal buyer provides",
+    "title": "Details needed for a washed coal quote",
     "group_label": "Buyer type",
     "groups": [
       {
@@ -236,7 +237,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps from enquiry to delivery.",
+    "title": "How a washed coal order works. Five steps from enquiry to delivery.",
     "items": [
       [
         "Share your need",
@@ -302,7 +303,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a supply mode.",
+    "heading": "Washed coal price and supply options.",
     "heading_muted": "Every price is quoted per tonne.",
     "items": [
       {

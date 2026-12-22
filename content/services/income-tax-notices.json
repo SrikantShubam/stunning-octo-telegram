@@ -9,7 +9,8 @@
   "seo": {
     "title": "Income Tax Notice Reply Consultant | Ranchi, India | MMDAI",
     "description": "Got an income tax notice? We read it, prepare the reply and file it online on the portal. India-wide service from MMDAI's Ranchi office. Free first check.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "income tax notice reply"
   },
   "sample_note": "",
   "cta": "Get my notice checked",
@@ -216,7 +217,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents for your notice",
+    "title": "Documents required for an income tax notice reply",
     "group_label": "Notice type",
     "groups": [
       {
@@ -268,7 +269,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How an income tax notice reply works. Five steps. You do two of them.",
     "items": [
       [
         "Free first check",
@@ -335,7 +336,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "Income tax notice reply fees.",
     "heading_muted": "Fees are shown before we start.",
     "items": [
       {

@@ -7,9 +7,10 @@
     "url": "https://mmdai.in/financial-services/"
   },
   "seo": {
-    "title": "STP Investment Support, Systematic Transfer Plan | MMDAI",
+    "title": "STP in Mutual Funds: Systematic Transfer Plan | MMDAI",
     "description": "Systematic transfer plan explained and set up by our Ranchi team across India: source and target scheme, date and amount. Subject to market risks.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "STP in mutual funds"
   },
   "sample_note": "",
   "cta": "Book a call",
@@ -213,7 +214,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents by investor type",
+    "title": "Documents required to start an STP",
     "group_label": "Investor type",
     "groups": [
       {
@@ -263,7 +264,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You choose each one.",
+    "title": "How an STP works. Five steps. You choose each one.",
     "items": [
       [
         "Free call",
@@ -329,7 +330,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick how to start.",
+    "heading": "STP fees and how to start.",
     "heading_muted": "No separate fee. Our commission is built into regular-plan costs, which you pay, and is shown in writing.",
     "items": [
       {

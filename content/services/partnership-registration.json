@@ -9,7 +9,8 @@
   "seo": {
     "title": "Partnership Firm Registration in Ranchi, India | MMDAI",
     "description": "Partnership firm registration online across India. MMDAI's Ranchi team drafts your partnership deed, files with the Registrar of Firms and gets PAN.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "partnership firm registration"
   },
   "sample_note": "",
   "cta": "Start partnership registration",
@@ -199,7 +200,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "What we need from you",
+    "title": "Documents required for partnership firm registration",
     "group_label": "Your situation",
     "groups": [
       {
@@ -250,7 +251,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Six steps. You approve each one.",
+    "title": "How partnership firm registration works. Six steps. You approve each one.",
     "items": [
       [
         "Free call",
@@ -321,7 +322,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "Partnership firm registration fees.",
     "heading_muted": "Stamp duty and the Registrar's fee are paid at actual cost.",
     "items": [
       {
@@ -655,7 +656,7 @@
     {
       "title": "GST registration",
       "text": "Get a GSTIN for your firm",
-      "href": "gst-registration-improved.html"
+      "href": "gst-registration.html"
     },
     {
       "title": "Income tax return filing",

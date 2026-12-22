@@ -9,7 +9,8 @@
   "seo": {
     "title": "TDS Correction Statement and TRACES Default Fix | MMDAI",
     "description": "Fix TDS and TCS errors: PAN, challan mismatch, TRACES defaults, late fee and interest. Online across India, from MMDAI's Ranchi office. Free first check.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "TDS correction"
   },
   "sample_note": "",
   "cta": "Start my correction",
@@ -234,7 +235,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents for a correction",
+    "title": "Documents required for a TDS correction return",
     "group_label": "Problem",
     "groups": [
       {
@@ -283,7 +284,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How a TDS correction works. Five steps. You do two of them.",
     "items": [
       [
         "Free check",
@@ -350,7 +351,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "TDS correction fees.",
     "heading_muted": "Fees are shown before we start.",
     "items": [
       {

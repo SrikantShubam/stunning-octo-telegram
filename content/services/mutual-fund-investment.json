@@ -7,9 +7,10 @@
     "url": "https://mmdai.in/financial-services/"
   },
   "seo": {
-    "title": "Mutual Fund Distributor in Ranchi | MMDAI",
+    "title": "Mutual Fund Distributor in Ranchi, Jharkhand | MMDAI",
     "description": "Understand mutual funds, complete KYC and open a folio with our Ranchi team, serving all India. Mutual fund investments are subject to market risks.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "mutual fund investment"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Book a call",
@@ -267,7 +268,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "KYC documents by investor type",
+    "title": "KYC documents required for mutual funds",
     "group_label": "Investor type",
     "groups": [
       {
@@ -320,7 +321,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You approve every one.",
+    "title": "How mutual fund investment works. Five steps. You approve every one.",
     "items": [
       [
         "Free call",
@@ -386,7 +387,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick how to start.",
+    "heading": "Mutual fund fees and how to start.",
     "heading_muted": "No separate fee. Our commission is built into regular-plan costs, which you pay, and is shown in writing before you invest.",
     "items": [
       {

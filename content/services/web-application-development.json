@@ -9,7 +9,8 @@
   "seo": {
     "title": "Web Application Development in Ranchi, India | MMDAI",
     "description": "Customer portals, dashboards, booking and tracking software. Paid discovery first, then a fixed price for phase one. Ranchi office, serving all India.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "web application development"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Book a discovery call",
@@ -233,7 +234,7 @@
   },
   "documents": {
     "label": "What we need from you",
-    "title": "What to share, by project type",
+    "title": "What we need to scope your web application",
     "group_label": "Project type",
     "groups": [
       {
@@ -277,7 +278,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. Each one has your approval.",
+    "title": "How web application development works. Five steps. Each one has your approval.",
     "items": [
       [
         "Free call",
@@ -344,7 +345,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a way to start.",
+    "heading": "Web application development fees.",
     "heading_muted": "The build is priced after discovery.",
     "items": [
       {

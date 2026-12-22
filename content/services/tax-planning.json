@@ -9,7 +9,8 @@
   "seo": {
     "title": "Tax Planning Consultant in Ranchi, India | MMDAI",
     "description": "Legal tax planning for individuals and businesses across India: regime comparison, deductions, advance tax and capital gains timing. Ranchi office.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "tax planning"
   },
   "sample_note": "",
   "cta": "Plan my tax",
@@ -212,7 +213,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents for your tax plan",
+    "title": "Documents required for tax planning",
     "group_label": "Your income",
     "groups": [
       {
@@ -265,7 +266,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How tax planning works. Five steps. You do two of them.",
     "items": [
       [
         "Free call",
@@ -331,7 +332,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "Tax planning fees.",
     "heading_muted": "Legal planning only. We do not help hide income or evade tax.",
     "items": [
       {

@@ -176,6 +176,15 @@
     restart();
   }
 
+  /* ---------- Back to top ---------- */
+  var toTop = document.querySelector("[data-to-top]");
+  if (toTop) toTop.addEventListener("click", function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+    var brand = document.querySelector(".brand");
+    if (brand) brand.focus({ preventScroll: true });   /* keyboard users continue from the top too */
+  });
+
   /* ---------- Accordion (one open at a time) ---------- */
   var accordion = document.querySelector("[data-accordion]");
   var openItem = function (item, open) {
@@ -220,7 +229,7 @@
     var sync = function () {
       clearInterval(reelTimer);
       if (!paused) reelTimer = setInterval(step, 3500);
-      reelToggle.textContent = paused ? "Play reel preview" : "Pause reel preview";
+      reelToggle.textContent = paused ? "Play videos" : "Pause videos";
       reelToggle.setAttribute("aria-pressed", String(paused));
     };
     reelToggle.addEventListener("click", function () { paused = !paused; sync(); });

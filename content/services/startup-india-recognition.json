@@ -7,9 +7,10 @@
     "url": "https://mmdai.in/business-consulting/"
   },
   "seo": {
-    "title": "Startup India Recognition (DPIIT) Help, India | MMDAI",
+    "title": "Startup India Registration, DPIIT Recognition | MMDAI",
     "description": "DPIIT Startup India recognition help across India. MMDAI's Ranchi team checks eligibility, files your application and explains the tax benefits.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "Startup India registration"
   },
   "sample_note": "",
   "cta": "Apply for DPIIT recognition",
@@ -213,7 +214,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "What we need from you",
+    "title": "Documents required for DPIIT recognition",
     "group_label": "Your situation",
     "groups": [
       {
@@ -261,7 +262,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You approve each one.",
+    "title": "How Startup India registration works. Five steps. You approve each one.",
     "items": [
       [
         "Free call",
@@ -328,7 +329,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "Startup India registration fees.",
     "heading_muted": "DPIIT recognition itself has no government fee [confirm].",
     "items": [
       {

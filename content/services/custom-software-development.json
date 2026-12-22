@@ -9,7 +9,8 @@
   "seo": {
     "title": "Custom Software Development in Ranchi, India | MMDAI",
     "description": "Custom software, CRMs, automation, integrations and mobile apps, with a written scope first from ₹15,000 + GST. Ranchi office, serving all India.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "custom software development"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Book a scoping call",
@@ -230,7 +231,7 @@
   },
   "documents": {
     "label": "What we need from you",
-    "title": "What to share, by kind of project",
+    "title": "What we need to scope your custom software",
     "group_label": "Kind of project",
     "groups": [
       {
@@ -274,7 +275,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. Each one has your approval.",
+    "title": "How custom software development works. Five steps. Each one has your approval.",
     "items": [
       [
         "Free call",
@@ -341,7 +342,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a way to work.",
+    "heading": "Custom software development fees.",
     "heading_muted": "Scoping comes first for anything above a small fix.",
     "items": [
       {

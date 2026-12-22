@@ -9,7 +9,8 @@
   "seo": {
     "title": "TCS Return Filing: Form 27EQ and 143 | Ranchi | MMDAI",
     "description": "File TCS returns online for collectors anywhere in India. Form 27EQ is now Form 143. Due dates, late fees and certificates, from MMDAI's Ranchi office.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "TCS return filing"
   },
   "sample_note": "",
   "cta": "Start TCS filing",
@@ -223,7 +224,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents for each return",
+    "title": "Documents required for TCS return filing",
     "group_label": "Return type",
     "groups": [
       {
@@ -274,7 +275,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How TCS return filing works. Five steps. You do two of them.",
     "items": [
       [
         "Free call",
@@ -341,7 +342,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "TCS return filing fees.",
     "heading_muted": "The government fee is nil if you file on time.",
     "items": [
       {

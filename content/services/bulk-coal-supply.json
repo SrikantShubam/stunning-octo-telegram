@@ -3,7 +3,8 @@
   "seo": {
     "title": "Bulk Coal Supplier in Jharkhand, India | MMDAI",
     "description": "Plan bulk coal procurement for monthly or long-term needs: truck and rake volumes, price formulas, payment terms. Jharkhand coal desk, supplying India.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "bulk coal supply"
   },
   "cta": "Request a quote",
   "hero": {
@@ -194,7 +195,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "What a buyer provides",
+    "title": "Details needed for a bulk coal quote",
     "group_label": "Buyer type",
     "groups": [
       {
@@ -274,7 +275,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps from volume plan to first lot.",
+    "title": "How a bulk coal order works. Five steps from volume plan to first lot.",
     "items": [
       [
         "Share the plan",
@@ -340,7 +341,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a contract.",
+    "heading": "Bulk coal price and contract options.",
     "heading_muted": "Every price is quoted per tonne.",
     "items": [
       {

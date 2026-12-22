@@ -104,8 +104,8 @@ def page(title, desc, body, cls):
   <meta name="robots" content="noindex">
   <link rel="icon" href="../assets/img/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/styles.css?v=25">{loader_bits.HEAD}
-  <link rel="stylesheet" href="../css/division.css?v=22">
+  <link rel="stylesheet" href="../css/styles.css?v=26">{loader_bits.HEAD}
+  <link rel="stylesheet" href="../css/division.css?v=23">
   <link rel="stylesheet" href="../css/company.css{CSS_V}">
 </head>
 <body class="dv co {cls}">
@@ -115,7 +115,7 @@ def page(title, desc, body, cls):
   <main id="main">{body}
   </main>
 {partial("footer.html")}
-  <script src="../js/main.js?v=6" defer></script>
+  <script src="../js/main.js?v=7" defer></script>
   <script src="../js/nav.js?v=8" defer></script>
 {profile_dialog()}
   {TEAM_JS}
@@ -325,7 +325,7 @@ def about_page():
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    title, desc = "About MMDAI: Tax, Company, Investing, Software, Coal | MMDAI", "MMDAI is a Ranchi company serving clients across India in six divisions: taxation, business consulting, financial services, broking, software and coal."
+    title, desc = "About MMDAI: Tax, Business and Software Company in Ranchi", "MMDAI is a Ranchi company serving clients across India in six divisions: taxation, business consulting, financial services, broking, software and coal."
     with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8", newline="\n") as f:
         f.write(page(title, desc, about_page(), "co-c"))
     print("built about/index.html")

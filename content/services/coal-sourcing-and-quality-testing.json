@@ -3,7 +3,8 @@
   "seo": {
     "title": "Coal Sourcing and Quality Testing, Jharkhand | MMDAI",
     "description": "Coal sourced to your calorific value, ash and moisture limits, with sampling and independent testing arranged. Jharkhand coal desk, serving all India.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "coal sourcing and quality testing"
   },
   "cta": "Request a quote",
   "hero": {
@@ -185,7 +186,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "What a buyer provides",
+    "title": "Details needed for coal sourcing and testing",
     "group_label": "Buyer type",
     "groups": [
       {
@@ -255,7 +256,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps from specification to test report.",
+    "title": "How coal sourcing and testing works. Five steps from specification to test report.",
     "items": [
       [
         "Share what you need",
@@ -321,7 +322,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick what you need.",
+    "heading": "Coal sourcing and testing prices.",
     "heading_muted": "Coal is priced per tonne. Tests are quoted per sample.",
     "items": [
       {

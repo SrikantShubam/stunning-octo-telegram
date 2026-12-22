@@ -7,9 +7,10 @@
     "url": "https://mmdai.in/software-web/"
   },
   "seo": {
-    "title": "Ecommerce Website Development India | MMDAI",
+    "title": "Ecommerce Website Development in Ranchi, India | MMDAI",
     "description": "Online store development with UPI and card payments, GST invoices and shipping set-up. From ₹29,999 + GST. Ranchi office, serving businesses across India.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "ecommerce website development"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Get a store quote",
@@ -216,7 +217,7 @@
   },
   "documents": {
     "label": "What we need from you",
-    "title": "What to send, by type of seller",
+    "title": "What we need to build your online store",
     "group_label": "Type of seller",
     "groups": [
       {
@@ -272,7 +273,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You approve each one.",
+    "title": "How ecommerce website development works. Five steps. You approve each one.",
     "items": [
       [
         "Free call and quote",
@@ -339,7 +340,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a package.",
+    "heading": "Ecommerce website development fees.",
     "heading_muted": "Gateway fees and hosting are extra.",
     "items": [
       {
@@ -700,7 +701,7 @@
     {
       "title": "GST registration",
       "text": "Needed to sell across states",
-      "href": "gst-registration-improved.html"
+      "href": "gst-registration.html"
     },
     {
       "title": "GST return filing",

@@ -3,7 +3,8 @@
   "seo": {
     "title": "Thermal Coal Supplier in Jharkhand, India | MMDAI",
     "description": "Request a quote for thermal coal for boilers, captive power and industrial heating. See grades, what to specify and taxes. Jharkhand desk, supplying India.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "thermal coal supply"
   },
   "cta": "Request a quote",
   "hero": {
@@ -183,7 +184,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "What a buyer provides",
+    "title": "Details needed for a thermal coal quote",
     "group_label": "Buyer type",
     "groups": [
       {
@@ -260,7 +261,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps from enquiry to delivery.",
+    "title": "How a thermal coal order works. Five steps from enquiry to delivery.",
     "items": [
       [
         "Tell us your plant",
@@ -326,7 +327,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a supply mode.",
+    "heading": "Thermal coal price and supply options.",
     "heading_muted": "Every price is quoted per tonne.",
     "items": [
       {

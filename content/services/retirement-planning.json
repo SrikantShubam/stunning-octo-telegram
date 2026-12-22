@@ -7,9 +7,10 @@
     "url": "https://mmdai.in/financial-services/"
   },
   "seo": {
-    "title": "Retirement Planning Support in Ranchi | MMDAI",
+    "title": "Retirement Planning in Ranchi: EPF, PPF, NPS | MMDAI",
     "description": "Understand EPF, PPF, NPS and mutual funds and get accounts set up by our Ranchi team, serving India. Education, not advice. Subject to market risks.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "retirement planning"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Book a call",
@@ -248,7 +249,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "What to bring, by stage",
+    "title": "What you need to plan your retirement",
     "group_label": "Your stage",
     "groups": [
       {
@@ -311,7 +312,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You decide each one.",
+    "title": "How retirement planning works. Five steps. You decide each one.",
     "items": [
       [
         "Free call",
@@ -378,7 +379,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick how to start.",
+    "heading": "Retirement planning fees and how to start.",
     "heading_muted": "The first call is free. No separate fee if you invest through us.",
     "items": [
       {

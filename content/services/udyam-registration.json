@@ -7,9 +7,10 @@
     "url": "https://mmdai.in/business-consulting/"
   },
   "seo": {
-    "title": "Udyam (MSME) Registration in India | MMDAI Ranchi",
+    "title": "Udyam (MSME) Registration Online in India | MMDAI",
     "description": "Get Udyam registration online from anywhere in India. MMDAI's Ranchi team checks your category, picks NIC codes and files. Government fee is nil.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "Udyam registration"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Start registration",
@@ -255,7 +256,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Details for your business type",
+    "title": "Documents required for Udyam registration",
     "group_label": "Business type",
     "groups": [
       {
@@ -309,7 +310,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How Udyam registration works. Five steps. You do two of them.",
     "items": [
       [
         "Free call",
@@ -375,7 +376,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "Udyam registration fees.",
     "heading_muted": "The government fee is nil.",
     "items": [
       {
@@ -729,7 +730,7 @@
     {
       "title": "GST registration",
       "text": "Get your GSTIN and link it to Udyam",
-      "href": "gst-registration-improved.html"
+      "href": "gst-registration.html"
     },
     {
       "title": "Private limited company registration",

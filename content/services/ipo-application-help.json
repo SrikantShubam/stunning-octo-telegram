@@ -9,7 +9,8 @@
   "seo": {
     "title": "IPO Application Help, UPI and ASBA, India | MMDAI",
     "description": "Apply for an IPO through UPI or ASBA with your Bajaj Broking account. MMDAI, its authorised person, helps with the steps from Ranchi, across India.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "IPO application help"
   },
   "sample_note": "",
   "cta": "Get IPO help",
@@ -212,7 +213,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "What to have ready",
+    "title": "What you need to apply for an IPO",
     "group_label": "Applicant",
     "groups": [
       {
@@ -275,7 +276,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do three of them.",
+    "title": "How an IPO application works. Five steps. You do three of them.",
     "items": [
       [
         "Free call",
@@ -342,7 +343,7 @@
     ]
   },
   "plans": {
-    "heading": "What our help costs.",
+    "heading": "Our fee for IPO application help.",
     "heading_muted": "Nothing. Broker charges are Bajaj Broking's.",
     "items": [
       {

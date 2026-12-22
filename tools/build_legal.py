@@ -66,7 +66,7 @@ PRIVACY = {
 
 TERMS = {
     "title": "Terms of Use", "slug": "terms-of-use",
-    "summary": "The rules for using mmdai.in and the information on it.",
+    "summary": "The rules for using mmdai.in: what the information here is for, your responsibilities, our liability and which law applies.",
     "sections": [
         ("agreement", "Using this website", f"""<p>This website is run by {COMPANY} ("MMDAI"). By using it you agree to these terms. If you do not agree, please do not use the site.</p>"""),
         ("information", "Information, not advice", """<p>Articles, guides, calculators and service pages are general information. They are not tax, legal or investment advice for your situation. Rules and rates change, so check with us or a qualified professional before you act on anything you read here.</p>
@@ -141,7 +141,7 @@ COMPLAINTS = {
 
 REFUND = {
     "title": "Refund and Cancellation", "slug": "refund-policy",
-    "summary": "When you can cancel a service, and what is refunded.",
+    "summary": "When you can cancel an MMDAI service, what is refunded, and how to ask for a refund on tax, company, software and other services.",
     "sections": [
         ("fees", "Service fees", """<p>The fee for each service is confirmed in writing before we start. Payment terms are set out in that confirmation.</p>"""),
         ("cancel", "Cancelling before work starts", """<p>If you cancel before we have started work, we refund the professional fee in full [confirm], less any payment gateway charges.</p>"""),
@@ -183,8 +183,8 @@ def page(p, body):
   <meta name="robots" content="noindex">
   <link rel="icon" href="../assets/img/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/styles.css?v=25">{loader_bits.HEAD}
-  <link rel="stylesheet" href="../css/division.css?v=22">
+  <link rel="stylesheet" href="../css/styles.css?v=26">{loader_bits.HEAD}
+  <link rel="stylesheet" href="../css/division.css?v=23">
   <link rel="stylesheet" href="../css/legal.css{CSS_V}">
 </head>
 <body class="dv">
@@ -194,7 +194,7 @@ def page(p, body):
   <main id="main">{body}
   </main>
 {partial("footer.html")}
-  <script src="../js/main.js?v=6" defer></script>
+  <script src="../js/main.js?v=7" defer></script>
   <script src="../js/nav.js?v=8" defer></script>
 </body>
 </html>

@@ -69,8 +69,8 @@ def page(title, desc, body, cls):
   <meta name="robots" content="noindex">
   <link rel="icon" href="../assets/img/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/styles.css?v=25">{loader_bits.HEAD}
-  <link rel="stylesheet" href="../css/division.css?v=22">
+  <link rel="stylesheet" href="../css/styles.css?v=26">{loader_bits.HEAD}
+  <link rel="stylesheet" href="../css/division.css?v=23">
   <link rel="stylesheet" href="../css/contact.css{CSS_V}">
 </head>
 <body class="dv ct {cls}">
@@ -80,7 +80,7 @@ def page(title, desc, body, cls):
   <main id="main">{body}
   </main>
 {partial("footer.html")}
-  <script src="../js/main.js?v=6" defer></script>
+  <script src="../js/main.js?v=7" defer></script>
   <script src="../js/nav.js?v=8" defer></script>
   <script src="../js/contact.js?v=3" defer></script>
 </body>
@@ -219,8 +219,8 @@ def contact_page():
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    title = "Contact MMDAI: Call, WhatsApp or Visit Us in Ranchi | MMDAI"
-    desc = f"Contact MMDAI for tax, company, investing, broking, software and coal services. Call {TEL_LABEL}, WhatsApp or email {EMAIL}. Office in Ranchi; clients across India."
+    title = "Contact MMDAI in Ranchi: Phone, WhatsApp, Office Address"
+    desc = f"Call or WhatsApp {TEL_LABEL}, email {EMAIL} or visit our Argora, Ranchi office for tax, company, software, coal, investing and demat account help."
     with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8", newline="\n") as f:
         f.write(page(title, desc, contact_page(), "ct-page"))
     print("built contact/index.html")

@@ -7,9 +7,10 @@
     "url": "https://mmdai.in/business-consulting/"
   },
   "seo": {
-    "title": "Payroll Outsourcing in Ranchi, India | MMDAI",
+    "title": "Payroll Outsourcing Services in Ranchi, India | MMDAI",
     "description": "Monthly payroll, payslips, PF, ESI, Jharkhand professional tax, salary TDS and Form 16 for businesses across India. MMDAI, Ranchi. Plans by headcount.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "payroll outsourcing"
   },
   "sample_note": "",
   "cta": "Start my payroll",
@@ -210,7 +211,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "What we need from you",
+    "title": "Documents needed for payroll processing",
     "group_label": "Your business",
     "groups": [
       {
@@ -258,7 +259,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How payroll outsourcing works. Five steps. You do two of them.",
     "items": [
       [
         "Free review call",
@@ -324,7 +325,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "Payroll outsourcing fees.",
     "heading_muted": "Choose by your headcount.",
     "items": [
       {

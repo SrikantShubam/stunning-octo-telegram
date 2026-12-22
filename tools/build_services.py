@@ -33,7 +33,7 @@ CONTENT = os.path.join(ROOT, "content", "services")
 OUT = os.path.join(ROOT, "services")
 
 # Bump these when css/service.css or js/service.js change, so browsers fetch the new files
-CSS_VERSION = "?v=24"
+CSS_VERSION = "?v=25"
 JS_VERSION = "?v=24"
 
 IMG = "../assets/img/"
@@ -44,6 +44,19 @@ INSTAGRAM = "https://www.instagram.com/mmdai.in/"
 
 ARROW = '<svg class="arrow" viewBox="0 0 21 21" aria-hidden="true"><path d="M1 20 20 1M6 1h14v14"/></svg>'
 SAMPLE = ''  # no 'Sample' tags on the pages
+# What each photo shows, for search engines and screen readers. Small repeated thumbnails stay unlabelled.
+IMG_ALT = {
+    "divisions/taxation.webp": "Tax consultant checking a GST invoice against a GST return",
+    "divisions/business-consulting.webp": "Two people going through company incorporation papers",
+    "divisions/financial-services.webp": "Financial statements being reviewed at a desk",
+    "divisions/broking.webp": "Man watching stock market charts on several screens",
+    "divisions/software-and-web.webp": "Developer building a business website on two screens",
+    "divisions/coal-trading.webp": "Coal being loaded from a conveyor into railway wagons",
+    "hero-image.webp": "GST invoice and GST return being checked beside a laptop",
+    "intro-image.webp": "Modern office building at dusk",
+    "reel-thumbnail-2.webp": "Adviser explaining financial charts to a client",
+    "contact-portrait.webp": "Smiling man in a navy jacket in an office",
+}
 PLAY_IMG = '<span class="reel-play" aria-hidden="true"><img src="../assets/img/play-icon.png" alt="" width="17" height="17"></span>'
 ICON = {
     "check": '<path d="M4 10.5l4 4 8-9"/>',
@@ -77,13 +90,15 @@ class Page:
         self.div = links.division_of(c["category"]["name"])
         self.cta = c.get("cta", "Get started")
         self.fee = c["price"]["fee"]
+        self.kw = c["seo"].get("keyword", c["service"])   # the phrase people search for, used in headings
+        self.Kw = self.kw[0].upper() + self.kw[1:]
         c.setdefault("plans", {}).setdefault("items", [])
         self.media = {}
         if c.get("video"):
             v = c["video"]
             self.media[v["key"]] = dict(v, shape="wide", kind="Video")
         for r in c.get("reels", []):
-            self.media[r["key"]] = dict(r, shape="tall", kind="Reel")
+            self.media[r["key"]] = dict(r, shape="tall", kind="Short video")
 
     def ghref(self, a):
         """A guide link: the written guide, or the guides page filtered to this division."""
@@ -136,9 +151,9 @@ class Page:
   <link rel="icon" href="../assets/img/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/styles.css?v=25">{loader_bits.HEAD}
+  <link rel="stylesheet" href="../css/styles.css?v=26">{loader_bits.HEAD}
   <link rel="stylesheet" href="../css/service.css{CSS_VERSION}">
-  <link rel="stylesheet" href="../css/division.css?v=22">
+  <link rel="stylesheet" href="../css/division.css?v=23">
   <script type="application/ld+json">{json.dumps(faq_ld, ensure_ascii=False)}</script>
   <script type="application/ld+json">{json.dumps(crumb_ld, ensure_ascii=False)}</script>
 </head>
@@ -226,7 +241,7 @@ class Page:
             items.append(f'<li><a href="#{i}" data-spy="{i}"><span class="sn-dot" aria-hidden="true"></span><span class="sn-label">{t}</span>{count}</a>{sub}</li>')
         tiles = []
         if c.get("reels"):
-            tiles.append(("#learn-reels", "play", "Reels", str(len(c["reels"]))))
+            tiles.append(("#learn-reels", "play", "Short videos", str(len(c["reels"]))))
         if c.get("video"):
             tiles.append(("#video", "video", "Tutorial", c["video"]["length"]))
         if c.get("articles"):
@@ -271,7 +286,7 @@ class Page:
   <div class="m-sec-head"><p class="small-label">Video walkthrough · {v["length"]}</p><h2 class="m-h2">{v["heading"]} <span class="muted">{v["heading_muted"]}</span></h2></div>
   <div class="mf-grid">
     <button class="mf-player" type="button" {self.play_attrs(v["key"])} aria-label="Play: {attr(v["title"])}, {v["length"]}">
-      <img src="{IMG}{v["image"]}" alt="" loading="eager">
+      <img src="{IMG}{v["image"]}" alt="{attr(IMG_ALT.get(v["image"], ""))}" loading="eager">
       <span class="mf-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
       <span class="mf-caption"><span class="mf-kicker">{v.get("kicker", "MMDAI · Tutorial")}</span><strong>{v["title"]}</strong></span>
       <span class="reel-len mf-len">{v["length"]}</span>
@@ -338,14 +353,14 @@ class Page:
                 f'<span class="ll-reel-len">{r["length"]}</span></span><strong>{r["title"]}</strong><span>{r["hook"]}</span></button></li>' for r in reels)
             steps.append(f'''
     <li class="ll-step" id="learn-reels">
-      <div class="ll-head"><span class="ll-n">{n}</span><div><p class="ll-time">Under a minute each</p><h3>Reels</h3><p>{len(reels)} short answers to the questions people ask most.</p></div></div>
+      <div class="ll-head"><span class="ll-n">{n}</span><div><p class="ll-time">Under a minute each</p><h3>Short videos on {self.kw}</h3><p>{len(reels)} quick answers to common questions.</p></div></div>
       <ul class="ll-reels">{items}</ul>
     </li>''')
         if v:
             n += 1
             steps.append(f'''
     <li class="ll-step" id="learn-tutorial">
-      <div class="ll-head"><span class="ll-n">{n}</span><div><p class="ll-time">{v["length"]}</p><h3>The full tutorial</h3><p>{v.get("ladder_text", "")}</p></div></div>
+      <div class="ll-head"><span class="ll-n">{n}</span><div><p class="ll-time">{v["length"]}</p><h3>{self.Kw}: full video tutorial</h3><p>{v.get("ladder_text", "")}</p></div></div>
       <button type="button" class="ll-video" {self.play_attrs(v["key"])}>
         <span class="ll-video-media"><img src="{IMG}{v["image"]}" alt="" loading="lazy"><span class="ll-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></span></span>
         <span class="ll-video-body"><strong>{v["title"]}</strong><span>{v["hook"]}</span><span class="ll-link">Play the walkthrough {ARROW}</span></span>
@@ -360,14 +375,14 @@ class Page:
                               f'<span>Every question, one chapter each. Search it or filter by topic.</span></span>{ARROW}</a>')
             steps.append(f'''
     <li class="ll-step" id="learn-read">
-      <div class="ll-head"><span class="ll-n">{n}</span><div><p class="ll-time">5 to 10 minutes each</p><h3>Go deep</h3><p>{self.c.get("learn_read_text", "Articles that go further, and the complete guide.")}</p></div></div>
+      <div class="ll-head"><span class="ll-n">{n}</span><div><p class="ll-time">5 to 10 minutes each</p><h3>{self.Kw} guides and articles</h3><p>{self.c.get("learn_read_text", "Articles that go further, and the complete guide.")}</p></div></div>
       <div class="ll-read">
         <ul class="ll-articles">{lis}</ul>{guide_card}
       </div>
     </li>''')
         return f'''<section class="m-block m-ladder" id="learn">
   <div class="m-sec-head m-sec-row">
-    <div><p class="small-label">Watch and read</p><h2 class="m-h2">Learn it in a minute. <span class="muted">Or go deep.</span></h2>
+    <div><p class="small-label">Watch and read</p><h2 class="m-h2">{self.Kw} explained. <span class="muted">In short videos, a tutorial and a full guide.</span></h2>
     <p class="ll-intro">Pick by the time you have. Each step goes further than the last.</p></div>
     <a class="m-insta" href="{INSTAGRAM}" target="_blank" rel="noopener"><img src="../assets/icons/instagram-icon-dark.svg" alt="" width="20" height="20">@mmdai.in</a>
   </div>
@@ -388,7 +403,7 @@ class Page:
     def guide(self):
         g = self.c.get("guide")
         faqs = f'''<section class="m-block" id="faqs">
-  <div class="m-sec-head"><p class="small-label">FAQs</p><h2 class="m-h2">Questions we hear most</h2></div>
+  <div class="m-sec-head"><p class="small-label">FAQs</p><h2 class="m-h2">{self.Kw}: frequently asked questions</h2></div>
   {self.faqs()}
 </section>'''
         if not g:
@@ -492,7 +507,7 @@ class Page:
         note = ""
         return f'''<section class="m-related" aria-labelledby="m-related-title">
   <div class="container">
-    <h2 class="visually-hidden" id="m-related-title">Keep exploring</h2>
+    <h2 class="visually-hidden" id="m-related-title">Guides and searches related to {self.kw}</h2>
     <div class="mr-grid">{cols}
     </div>{note}
   </div>
@@ -529,7 +544,7 @@ class Page:
     # ---------- whole page ----------
     def render(self):
         player = '''<dialog class="m-player" aria-labelledby="m-player-title">
-  <div class="m-player-frame"><p class="m-player-ph">Your video plays here.<span>Instagram reel or YouTube embed</span></p></div>
+  <div class="m-player-frame"><p class="m-player-ph">This video is coming soon.<span>The guide on this page covers the same topic.</span></p></div>
   <div class="m-player-bar"><p id="m-player-title"></p><button type="button" class="m-player-close" data-player-close aria-label="Close video">&times;</button></div>
 </dialog>'''
         apply = f'''<dialog class="m-apply" aria-labelledby="m-apply-title">
@@ -562,7 +577,7 @@ class Page:
   {apply}
   {bar}
 {partial("footer.html")}
-  <script src="../js/main.js?v=6" defer></script>
+  <script src="../js/main.js?v=7" defer></script>
   <script src="../js/service.js{JS_VERSION}" defer></script>
   <script src="../js/nav.js?v=8" defer></script>
 </body>

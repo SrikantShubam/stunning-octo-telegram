@@ -9,7 +9,8 @@
   "seo": {
     "title": "Bookkeeping & Accounting Services in India | MMDAI",
     "description": "Monthly bookkeeping for small businesses across India, from MMDAI's Ranchi office. Tally, Zoho, Busy or Excel. GST-ready books, clear plans.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "bookkeeping and accounting services"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Start my books",
@@ -264,7 +265,7 @@
   },
   "documents": {
     "label": "What you share each month",
-    "title": "What we need from you, by business type",
+    "title": "Documents needed for monthly bookkeeping",
     "group_label": "Business type",
     "groups": [
       {
@@ -320,7 +321,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do one of them each month.",
+    "title": "How monthly bookkeeping works. Five steps. You do one of them each month.",
     "items": [
       [
         "Free review call",
@@ -386,8 +387,8 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan by monthly volume.",
-    "heading_muted": "Count one entry per bill or bank line. For example, 60 sales bills, 20 purchase bills and 40 bank lines is about 120 entries, so Growth.",
+    "heading": "Bookkeeping and accounting fees.",
+    "heading_muted": "Priced by monthly volume. Count one entry per bill or bank line. For example, 60 sales bills, 20 purchase bills and 40 bank lines is about 120 entries, so Growth.",
     "items": [
       {
         "name": "Starter, up to 100 entries a month",
@@ -779,7 +780,7 @@
     {
       "title": "GST registration",
       "text": "Get your GSTIN, with queries handled",
-      "href": "gst-registration-improved.html"
+      "href": "gst-registration.html"
     },
     {
       "title": "Private limited company registration",

@@ -9,7 +9,8 @@
   "seo": {
     "title": "Transmission of Shares After Death in India | MMDAI",
     "description": "Claim shares of a deceased holder, demat or paper. MMDAI, authorised person of Bajaj Broking, prepares the papers from Ranchi, across India.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "transmission of shares"
   },
   "sample_note": "",
   "cta": "Start the claim",
@@ -230,7 +231,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents for your claim",
+    "title": "Documents required for transmission of shares",
     "group_label": "Claimant",
     "groups": [
       {
@@ -293,7 +294,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How transmission of shares works. Five steps. You do two of them.",
     "items": [
       [
         "Free call",
@@ -360,7 +361,7 @@
     ]
   },
   "plans": {
-    "heading": "What our help costs.",
+    "heading": "Our fee for transmission of shares.",
     "heading_muted": "Nothing. Broker charges are Bajaj Broking's.",
     "items": [
       {

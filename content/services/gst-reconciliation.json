@@ -9,7 +9,8 @@
   "seo": {
     "title": "GST Reconciliation: GSTR-2B, GSTR-9 | Ranchi, India | MMDAI",
     "description": "GST reconciliation service across India: match GSTR-2B with purchases, GSTR-1 with 3B and prepare for GSTR-9. Done by MMDAI's Ranchi tax team.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "GST reconciliation"
   },
   "sample_note": "",
   "cta": "Get my reconciliation",
@@ -242,7 +243,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Records for your type of reconciliation",
+    "title": "Records required for GST reconciliation",
     "group_label": "Reconciliation type",
     "groups": [
       {
@@ -286,7 +287,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How GST reconciliation works. Five steps. You do two of them.",
     "items": [
       [
         "Send your records",
@@ -353,7 +354,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "GST reconciliation fees.",
     "heading_muted": "The government fee is nil.",
     "items": [
       {
@@ -634,7 +635,7 @@
     {
       "title": "GST registration",
       "text": "New GSTIN, done for you",
-      "href": "gst-registration-improved.html"
+      "href": "gst-registration.html"
     },
     {
       "title": "Income tax return filing",

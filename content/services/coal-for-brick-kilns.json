@@ -3,11 +3,12 @@
   "seo": {
     "title": "Coal for Brick Kilns: Supplier in Ranchi, India | MMDAI",
     "description": "Coal for brick kiln owners, with per-tonne quotes, GCV and size checked, GST and e-way bill covered. India-wide supply, coal desk in Ranchi, Jharkhand.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "brick kiln coal supply"
   },
   "cta": "Request a quote",
   "hero": {
-    "title": "Coal for brick kilns",
+    "title": "Coal for brick kilns,",
     "title_muted": "quoted per tonne, delivered to your kiln.",
     "promise": "Looking for a coal for brick kiln supplier? Tell us your kiln type, monthly burn and delivery place. We arrange coal of the size and heat value your kiln needs, plan lots around the firing season, and quote one delivered price per tonne with GST shown separately. Supply depends on [grades MMDAI can source for kilns].",
     "facts": [
@@ -185,7 +186,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "What a kiln owner provides",
+    "title": "Details needed for a brick kiln coal quote",
     "group_label": "Kiln type",
     "groups": [
       {
@@ -235,7 +236,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps from enquiry to your kiln yard.",
+    "title": "How a brick kiln coal order works. Five steps from enquiry to your kiln yard.",
     "items": [
       [
         "Share your need",
@@ -301,7 +302,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a supply mode.",
+    "heading": "Brick kiln coal price and supply options.",
     "heading_muted": "Every price is quoted per tonne.",
     "items": [
       {

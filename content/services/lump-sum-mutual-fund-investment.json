@@ -9,7 +9,8 @@
   "seo": {
     "title": "Lump Sum Mutual Fund Investment in Ranchi | MMDAI",
     "description": "Lump sum mutual fund investment explained and set up: KYC, folio, payment and nominee by our Ranchi team, across India. Subject to market risks.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "lump sum mutual fund investment"
   },
   "sample_note": "",
   "cta": "Book a call",
@@ -213,7 +214,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents by investor type",
+    "title": "Documents required for a lump sum investment",
     "group_label": "Investor type",
     "groups": [
       {
@@ -263,7 +264,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You choose each one.",
+    "title": "How a lump sum investment works. Five steps. You choose each one.",
     "items": [
       [
         "Free call",
@@ -329,7 +330,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick how to start.",
+    "heading": "Lump sum investment fees and how to start.",
     "heading_muted": "No separate fee. Our commission is built into regular-plan costs, which you pay, and is shown in writing.",
     "items": [
       {

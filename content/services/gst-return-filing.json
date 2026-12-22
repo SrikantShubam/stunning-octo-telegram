@@ -9,7 +9,8 @@
   "seo": {
     "title": "GST Return Filing Online: GSTR-1, 3B | Ranchi, India | MMDAI",
     "description": "File GST returns online from anywhere in India: GSTR-1, GSTR-3B, QRMP and composition. Due dates, late fees and plans from MMDAI's Ranchi tax office.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "GST return filing"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Start filing",
@@ -249,7 +250,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Records for your type of filing",
+    "title": "Documents required for GST return filing",
     "group_label": "Filing type",
     "groups": [
       {
@@ -305,7 +306,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps each month. You do two of them.",
+    "title": "How GST return filing works. Five steps each month. You do two of them.",
     "items": [
       [
         "Reminder from us",
@@ -372,7 +373,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "GST return filing fees.",
     "heading_muted": "The government fee is nil if you file on time.",
     "items": [
       {
@@ -741,7 +742,7 @@
     {
       "title": "GST registration",
       "text": "New GSTIN, done for you",
-      "href": "gst-registration-improved.html"
+      "href": "gst-registration.html"
     },
     {
       "title": "Bookkeeping and accounting",

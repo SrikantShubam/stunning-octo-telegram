@@ -71,8 +71,8 @@
         "enabled": true,
         "handle": "@mmdai.in",
         "url": "https://www.instagram.com/mmdai.in/",
-        "title": "Taxation in a minute",
-        "text": "Short reels on taxation for businesses and families across India. New ones every week.",
+        "title": "Short videos on tax, GST and TDS",
+        "text": "Quick, plain-language answers for individuals and businesses across India.",
         "reels": [
           {
             "title": "GST in 60 seconds",
@@ -222,7 +222,7 @@
         ],
         [
           "Do I need GST registration for my business?",
-          "Usually once turnover crosses ₹40 lakh for goods or ₹20 lakh for services, and earlier for some businesses, such as inter-state sellers. The <a href=\"gst-registration-improved.html\">GST registration page</a> has a quick check."
+          "Usually once turnover crosses ₹40 lakh for goods or ₹20 lakh for services, and earlier for some businesses, such as inter-state sellers. The <a href=\"gst-registration.html\">GST registration page</a> has a quick check."
         ]
       ],
       "cases": [
@@ -321,8 +321,8 @@
         "enabled": false,
         "handle": "@mmdai.in",
         "url": "https://www.instagram.com/mmdai.in/",
-        "title": "Business Consulting in a minute",
-        "text": "Short reels on business consulting for businesses and families across India. New ones every week.",
+        "title": "Short videos on company registration and compliance",
+        "text": "Quick, plain-language answers for businesses across India.",
         "reels": []
       },
       "blog": {
@@ -516,8 +516,8 @@
         "enabled": false,
         "handle": "@mmdai.in",
         "url": "https://www.instagram.com/mmdai.in/",
-        "title": "Software and Web in a minute",
-        "text": "Short reels on software and web for businesses and families across India. New ones every week.",
+        "title": "Short videos on websites and software",
+        "text": "Quick, plain-language answers for businesses across India.",
         "reels": []
       },
       "blog": {
@@ -672,8 +672,8 @@
         "enabled": false,
         "handle": "@mmdai.in",
         "url": "https://www.instagram.com/mmdai.in/",
-        "title": "Coal Trading in a minute",
-        "text": "Short reels on coal trading for businesses and families across India. New ones every week.",
+        "title": "Short videos on buying industrial coal",
+        "text": "Quick, plain-language answers for businesses across India.",
         "reels": []
       },
       "blog": {
@@ -837,8 +837,8 @@
         "enabled": false,
         "handle": "@mmdai.in",
         "url": "https://www.instagram.com/mmdai.in/",
-        "title": "Financial Services in a minute",
-        "text": "Short reels on financial services for businesses and families across India. New ones every week.",
+        "title": "Short videos on mutual funds and investing",
+        "text": "Quick, plain-language answers for individuals and businesses across India.",
         "reels": []
       },
       "blog": {
@@ -1006,8 +1006,8 @@
         "enabled": false,
         "handle": "@mmdai.in",
         "url": "https://www.instagram.com/mmdai.in/",
-        "title": "Broking in a minute",
-        "text": "Short reels on broking for businesses and families across India. New ones every week.",
+        "title": "Short videos on demat and trading accounts",
+        "text": "Quick, plain-language answers for individuals and businesses across India.",
         "reels": []
       },
       "blog": {

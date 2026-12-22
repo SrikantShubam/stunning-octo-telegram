@@ -1,13 +1,14 @@
 {
   "service": "Coal for sponge iron plants",
   "seo": {
-    "title": "Coal for Sponge Iron Plants in India | MMDAI",
+    "title": "Coal for Sponge Iron Plants: Supplier in India | MMDAI",
     "description": "Non-coking coal for sponge iron (DRI) kilns: fixed carbon, ash and reactivity checked, per-tonne quotes. Supply across India, coal desk in Ranchi.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "sponge iron coal supply"
   },
   "cta": "Request a quote",
   "hero": {
-    "title": "Coal for sponge iron plants",
+    "title": "Coal for sponge iron plants,",
     "title_muted": "specified by the number, quoted per tonne.",
     "promise": "For DRI and sponge iron kilns that need non-coking coal to a written specification. Tell us your kiln, size range and limits for fixed carbon, ash, volatile matter and reactivity. We arrange domestic coal, and imported coal where asked, for a blend if your plant uses one. You get one delivered price per tonne. Supply depends on [grades and sources MMDAI can supply].",
     "facts": [
@@ -186,7 +187,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "What a sponge iron buyer provides",
+    "title": "Details needed for a sponge iron coal quote",
     "group_label": "Plant type",
     "groups": [
       {
@@ -240,7 +241,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps from enquiry to delivery.",
+    "title": "How a sponge iron coal order works. Five steps from enquiry to delivery.",
     "items": [
       [
         "Share your need",
@@ -306,7 +307,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a supply mode.",
+    "heading": "Sponge iron coal price and supply options.",
     "heading_muted": "Every price is quoted per tonne.",
     "items": [
       {

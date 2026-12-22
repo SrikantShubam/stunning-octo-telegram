@@ -3,7 +3,8 @@
   "seo": {
     "title": "Industrial Coal Supplier in Jharkhand, India | MMDAI",
     "description": "Per-tonne coal quotes for sponge iron, steel, cement and brick plants. See supply modes, grades, GST and TCS. Jharkhand coal desk, supplying across India.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "industrial coal supply"
   },
   "cta": "Request a quote",
   "hero": {
@@ -192,7 +193,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "What a buyer provides",
+    "title": "Details needed for an industrial coal quote",
     "group_label": "Buyer type",
     "groups": [
       {
@@ -270,7 +271,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps from enquiry to delivery.",
+    "title": "How an industrial coal order works. Five steps from enquiry to delivery.",
     "items": [
       [
         "Share your need",
@@ -336,7 +337,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a supply mode.",
+    "heading": "Industrial coal price and supply options.",
     "heading_muted": "Every price is quoted per tonne.",
     "items": [
       {

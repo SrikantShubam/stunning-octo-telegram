@@ -7,9 +7,10 @@
     "url": "https://mmdai.in/business-consulting/"
   },
   "seo": {
-    "title": "Annual Compliance for Companies in India | MMDAI",
+    "title": "Annual ROC Compliance for Companies in India | MMDAI",
     "description": "ROC filings, AGM papers and audit coordination for companies across India, handled by MMDAI's Ranchi company law team. Plans by size, clear fees.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "annual ROC compliance"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Start my compliance",
@@ -209,7 +210,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "What we need from you",
+    "title": "Documents required for annual ROC compliance",
     "group_label": "Your company",
     "groups": [
       {
@@ -260,7 +261,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How annual ROC compliance works. Five steps. You do two of them.",
     "items": [
       [
         "Free review call",
@@ -326,7 +327,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "Annual ROC compliance fees.",
     "heading_muted": "Choose by your company's size.",
     "items": [
       {

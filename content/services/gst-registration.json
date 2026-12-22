@@ -1,6 +1,6 @@
 {
   "slug": "gst-registration",
-  "output": "gst-registration-improved.html",
+  "output": "gst-registration.html",
   "service": "GST registration",
   "category": {
     "name": "Taxation",
@@ -10,7 +10,8 @@
   "seo": {
     "title": "GST Registration Online in India | Ranchi Office | MMDAI",
     "description": "Apply for GST registration online from anywhere in India. See if you need it, the documents by business type, and get your GSTIN via MMDAI's Ranchi office.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "GST registration"
   },
   "sample_note": "<strong>Design sample: improved after the UX review.</strong> Proof figures and the document policy are placeholders. <a href=\"compare.html\">Compare side by side</a> · <a href=\"gst-registration.html\">Original</a>",
   "cta": "Start registration",
@@ -231,7 +232,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents for your business type",
+    "title": "Documents required for GST registration",
     "group_label": "Business type",
     "groups": [
       {
@@ -289,7 +290,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How GST registration works. Five steps. You do two of them.",
     "items": [
       [
         "Free eligibility call",
@@ -356,7 +357,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "GST registration fees.",
     "heading_muted": "The government fee is nil.",
     "items": [
       {

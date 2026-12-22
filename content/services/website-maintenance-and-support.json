@@ -9,7 +9,8 @@
   "seo": {
     "title": "Website Maintenance Services in Ranchi, India | MMDAI",
     "description": "Monthly website maintenance from ₹999 + GST: updates, backups, security and fixes, with a short report. Ranchi office, supporting sites across India.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "website maintenance"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Choose a plan",
@@ -227,7 +228,7 @@
   },
   "documents": {
     "label": "What we need from you",
-    "title": "What to share, by type of site",
+    "title": "What we need to maintain your website",
     "group_label": "Type of site",
     "groups": [
       {
@@ -271,7 +272,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Four steps. You stay in control.",
+    "title": "How website maintenance works. Four steps. You stay in control.",
     "items": [
       [
         "Free review",
@@ -334,7 +335,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a monthly plan.",
+    "heading": "Website maintenance fees.",
     "heading_muted": "Hosting and renewals are extra.",
     "items": [
       {

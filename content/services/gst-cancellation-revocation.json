@@ -9,7 +9,8 @@
   "seo": {
     "title": "GST Cancellation and Revocation | Ranchi, India | MMDAI",
     "description": "Cancel your GST registration (REG-16), file the final return GSTR-10 or revoke a cancelled GSTIN (REG-21). Online from MMDAI's Ranchi tax office.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "GST cancellation and revocation"
   },
   "sample_note": "",
   "cta": "Start cancellation",
@@ -241,7 +242,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents for your type of case",
+    "title": "Documents required for GST cancellation or revocation",
     "group_label": "Case",
     "groups": [
       {
@@ -285,7 +286,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How GST cancellation and revocation works. Five steps. You do two of them.",
     "items": [
       [
         "Tell us the position",
@@ -352,7 +353,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "GST cancellation and revocation fees.",
     "heading_muted": "The government fee is nil.",
     "items": [
       {
@@ -619,7 +620,7 @@
     {
       "title": "GST registration",
       "text": "New GSTIN, done for you",
-      "href": "gst-registration-improved.html"
+      "href": "gst-registration.html"
     },
     {
       "title": "Bookkeeping and accounting",

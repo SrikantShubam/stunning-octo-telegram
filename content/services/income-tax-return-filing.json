@@ -9,7 +9,8 @@
   "seo": {
     "title": "Income Tax Return (ITR) Filing | Ranchi, India | MMDAI",
     "description": "File your income tax return online from anywhere in India. Form and regime check, AIS match, belated and updated returns, by MMDAI's Ranchi tax office.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "income tax return filing"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "File my return",
@@ -246,7 +247,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "Documents for your type of income",
+    "title": "Documents required for ITR filing",
     "group_label": "Your income",
     "groups": [
       {
@@ -302,7 +303,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Five steps. You do two of them.",
+    "title": "How income tax return filing works. Five steps. You do two of them.",
     "items": [
       [
         "Free call",
@@ -368,7 +369,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "Income tax return filing fees.",
     "heading_muted": "If you are past the due date, the late fee goes to the government.",
     "items": [
       {
@@ -750,7 +751,7 @@
     {
       "title": "GST registration",
       "text": "Register your business for GST",
-      "href": "gst-registration-improved.html"
+      "href": "gst-registration.html"
     },
     {
       "title": "Udyam registration",

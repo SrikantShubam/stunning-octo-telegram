@@ -1,4 +1,4 @@
-"""Company news: press/index.html and one page per announcement at press/<slug>.html.
+"""Company news: one page per announcement at press/<slug>.html. The list of news is on Press & Insights (guides/index.html, built by build_guides.py).
 
 Each announcement is a JSON file in content/press/: title, date, place, summary, html, an optional
 image {src, alt, caption} (leave src empty for a text-only page) and an optional cta. Only real
@@ -44,8 +44,8 @@ def page(title, desc, body):
   <meta name="robots" content="noindex">
   <link rel="icon" href="../assets/img/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/styles.css?v=25">{loader_bits.HEAD}
-  <link rel="stylesheet" href="../css/division.css?v=22">
+  <link rel="stylesheet" href="../css/styles.css?v=26">{loader_bits.HEAD}
+  <link rel="stylesheet" href="../css/division.css?v=23">
   <link rel="stylesheet" href="../css/press.css{CSS_V}">
 </head>
 <body class="dv">
@@ -55,27 +55,11 @@ def page(title, desc, body):
   <main id="main">{body}
   </main>
 {partial("footer.html")}
-  <script src="../js/main.js?v=6" defer></script>
+  <script src="../js/main.js?v=7" defer></script>
   <script src="../js/nav.js?v=8" defer></script>
 </body>
 </html>
 '''
-
-
-def news_index(items):
-    def row(p):
-        im = (p.get("image") or {}).get("src")
-        end = f'<img src="{img(im)}" alt="" loading="lazy">' if im else ARROW
-        return f'<a class="pr-news{" has-img" if im else ""}" href="{p["slug"]}.html"><span class="pr-date">{p["date"]}</span><div><h3>{p["title"]}</h3><p>{p["summary"]}</p></div>{end}</a>'
-    return f'''
-  <nav class="dv-crumbs container" aria-label="Breadcrumb"><a href="../index.html">Home</a><span>/</span><a href="../guides/index.html">Press &amp; Insights</a><span>/</span><span aria-current="page">Company news</span></nav>
-  <header class="container pr-hero">
-    <p class="dv-label">Press</p>
-    <h1>Company news.</h1>
-    <p class="dv-lead">Announcements from MMDAI. For media enquiries, write to <a href="mailto:contact@mmdai.in">contact@mmdai.in</a>.</p>
-  </header>
-  <section class="container pr-press pr-news-list">{"".join(row(p) for p in items)}</section>
-  <section class="container dv-section"><a class="pr-all" href="../guides/index.html">Read our guides {ARROW}</a></section>'''
 
 
 def news_page(p):
@@ -90,7 +74,7 @@ def news_page(p):
         <a class="btn btn-green" href="{cta["href"]}">{cta["label"]} {ARROW}</a>
       </aside>''' if cta else ""
     return f'''
-  <nav class="dv-crumbs container" aria-label="Breadcrumb"><a href="../index.html">Home</a><span>/</span><a href="index.html">Company news</a><span>/</span><span aria-current="page">{p["date"]}</span></nav>
+  <nav class="dv-crumbs container" aria-label="Breadcrumb"><a href="../index.html">Home</a><span>/</span><a href="../guides/index.html#news">Press &amp; Insights</a><span>/</span><span aria-current="page">{p["date"]}</span></nav>
   <article class="pr-article">
     <header class="container pr-art-head">
       <p class="pr-tag">Company news</p>
@@ -113,9 +97,6 @@ def news_page(p):
 def main():
     os.makedirs(OUT, exist_ok=True)
     items = load_news()
-    with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8", newline="\n") as f:
-        f.write(page("Company news | MMDAI", "Announcements and company news from MMDAI.", news_index(items)))
-    print("wrote press/index.html")
     for p in items:
         with open(os.path.join(OUT, p["slug"] + ".html"), "w", encoding="utf-8", newline="\n") as f:
             f.write(page(f'{p["title"]} | MMDAI', p["summary"], news_page(p)))

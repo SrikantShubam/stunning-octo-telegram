@@ -9,7 +9,8 @@
   "seo": {
     "title": "LLP Registration in India: Fees, Documents | MMDAI",
     "description": "Register an LLP online from anywhere in India. MMDAI's Ranchi team files FiLLiP, drafts your LLP agreement and files Form 3. See fees and documents.",
-    "noindex": true
+    "noindex": true,
+    "keyword": "LLP registration"
   },
   "sample_note": "<strong>Design sample.</strong> Proof figures, prices and the document policy are placeholders.",
   "cta": "Start LLP registration",
@@ -213,7 +214,7 @@
   },
   "documents": {
     "label": "What you will need",
-    "title": "What we need from you",
+    "title": "Documents required for LLP registration",
     "group_label": "Your situation",
     "groups": [
       {
@@ -265,7 +266,7 @@
   },
   "steps": {
     "label": "How it works",
-    "title": "Six steps. You approve each one.",
+    "title": "How LLP registration works. Six steps. You approve each one.",
     "items": [
       [
         "Free call",
@@ -336,7 +337,7 @@
     ]
   },
   "plans": {
-    "heading": "Pick a plan.",
+    "heading": "LLP registration fees.",
     "heading_muted": "Government fee and stamp duty are paid at actual cost.",
     "items": [
       {
@@ -719,7 +720,7 @@
     {
       "title": "GST registration",
       "text": "Get a GSTIN for your LLP",
-      "href": "gst-registration-improved.html"
+      "href": "gst-registration.html"
     },
     {
       "title": "Bookkeeping and accounting",
